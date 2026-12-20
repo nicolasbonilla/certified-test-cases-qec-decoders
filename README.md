@@ -10,6 +10,7 @@ Universidad Nacional de Colombia, Bogotá, Colombia · SRH University, Munich, G
 [![Paper](https://img.shields.io/badge/paper-PDF-b31b1b.svg)](paper/main.pdf)
 [![Supplemental Material](https://img.shields.io/badge/supplement-PDF-b31b1b.svg)](paper/supplement_record.pdf)
 [![Registered study](https://img.shields.io/badge/registered-OSF-337ab7.svg)](https://osf.io/r4m7a/)
+[![verify](https://github.com/nicolasbonilla/certified-test-cases-qec-decoders/actions/workflows/verify.yml/badge.svg)](https://github.com/nicolasbonilla/certified-test-cases-qec-decoders/actions/workflows/verify.yml)
 [![Licence: MIT](https://img.shields.io/badge/code-MIT-green.svg)](LICENSE)
 [![Licence: CC BY 4.0](https://img.shields.io/badge/paper%2C%20data%2C%20docs-CC--BY--4.0-lightgrey.svg)](LICENSE)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](requirements-verify.txt)
@@ -359,7 +360,7 @@ runs of levels 1 and 2, in the stored results of the run that made them.*
 | **The searches, the study of all pairs, the sampled measurements** | ❌ recorded, not re-run; their counts are checked against the stored summaries | level 0 |
 | **The fine-tuning study**: its files against the registration; every table and number of its section written again from the deposited outputs | ✅ **PASS** (2026-12-20): PASS, 6 checks with `--account-name`; PASS, every rebuilt table and number equals the deposited one | `verify/verify_study.py`, `tools/rebuild_study_tables.py` |
 | **The training runs and the evaluation of the fine-tuned models** | ❌ recorded, not re-run: they need NVIDIA's code and weights and a graphics card | `retraining/records/`, `retraining/results/` |
-| **Continuous integration** | ⚠️ a workflow that had not run when the deposit was made | `.github/workflows/verify.yml` |
+| **Continuous integration** | ⚠️ level 0, its tests and level 1 run on GitHub at every push; no result of this deposit is taken from those runs | `.github/workflows/verify.yml` |
 
 Level 1 compares class weights to a relative tolerance of `1e-9`, the verdicts exactly. The level-2 re-check of
 the 506 sets made 1,012 passes of the network, counted with the Fast model's budget, which stands at 497,155 of

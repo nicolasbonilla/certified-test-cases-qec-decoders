@@ -239,5 +239,9 @@ with the exact-weight certificate. They need the packages of level 1 and no weig
 
 ## Continuous integration
 
-`.github/workflows/verify.yml` unpacks the large result files and runs level 0, its tests and level 1 on
-every push. It had not run when the deposit was made: it is **untested until the repository exists**.
+`.github/workflows/verify.yml` unpacks the large result files and runs level 0, its tests and level 1 on GitHub
+at every push (Linux; Python 3.11 for level 0, Python 3.13 for level 1). No result of this deposit is taken from
+those runs; the badge on the front page shows the state of the latest one. On the first upload of the deposit,
+level 0 (585 checks, 0 failures) and level 1 (1,592 sets compared, none differed) passed there, and two tests of
+level 0 failed because that run wrote its report into the top folder, where the check "no file outside the list"
+counts it. The workflow now writes its reports to `verify/reports/`, which that check leaves out.
