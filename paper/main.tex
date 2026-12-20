@@ -1,0 +1,1136 @@
+\documentclass[aps,pra,reprint,superscriptaddress,amsmath,amssymb,nofootinbib,longbibliography,floatfix]{revtex4-2}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{pifont}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,calc}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.17}
+\newcommand{\FCdir}{figs/}%
+\input{figs/figstyle}%
+\usepackage[colorlinks=true,allcolors=blue!55!black]{hyperref}
+\makeatletter%
+\expandafter\gdef\csname r@sec:predict\endcsname{{S1}{1}{}{section*.2}{supplement_record.pdf}}%
+\expandafter\gdef\csname r@tab:predict\endcsname{{SI}{1}{}{table.1}{supplement_record.pdf}}%
+\expandafter\gdef\csname r@sec:accurate_further\endcsname{{S2}{2}{}{section*.3}{supplement_record.pdf}}%
+\expandafter\gdef\csname r@sec:rates_further\endcsname{{S3}{2}{}{section*.4}{supplement_record.pdf}}%
+\expandafter\gdef\csname r@sec:rt_further\endcsname{{S5}{3}{}{section*.8}{supplement_record.pdf}}%
+\expandafter\gdef\csname r@tab:rt_runs\endcsname{{SII}{4}{}{table.2}{supplement_record.pdf}}%
+\expandafter\gdef\csname r@tab:rt_guards\endcsname{{SIII}{5}{}{table.3}{supplement_record.pdf}}%
+\expandafter\gdef\csname r@tab:rt_e1\endcsname{{SIV}{5}{}{table.4}{supplement_record.pdf}}%
+\expandafter\gdef\csname r@tab:rt_e2\endcsname{{SV}{6}{}{table.5}{supplement_record.pdf}}%
+\expandafter\gdef\csname r@tab:rt_e3b\endcsname{{SVI}{7}{}{table.6}{supplement_record.pdf}}%
+\expandafter\gdef\csname r@tab:rt_secondary\endcsname{{SVII}{8}{}{table.7}{supplement_record.pdf}}%
+\expandafter\gdef\csname r@tab:rt_dge11\endcsname{{SVIII}{8}{}{table.8}{supplement_record.pdf}}%
+\expandafter\gdef\csname r@tab:rt_variants\endcsname{{SIX}{9}{}{table.9}{supplement_record.pdf}}%
+\expandafter\gdef\csname r@tab:rt_crossvenue\endcsname{{SX}{9}{}{table.10}{supplement_record.pdf}}%
+\expandafter\gdef\csname r@sec:supp_methods\endcsname{{S6}{10}{}{section*.21}{supplement_record.pdf}}%
+\expandafter\gdef\csname r@sec:setting\endcsname{{S6\,A}{10}{}{section*.22}{supplement_record.pdf}}%
+\expandafter\gdef\csname r@tab:rt_explore_l2sp\endcsname{{SXI}{11}{}{table.11}{supplement_record.pdf}}%
+\expandafter\gdef\csname r@sec:defs\endcsname{{S6\,A\,3}{11}{}{section*.25}{supplement_record.pdf}}%
+\expandafter\gdef\csname r@eq:ineq\endcsname{{S2}{11}{}{equation.2}{supplement_record.pdf}}%
+\expandafter\gdef\csname r@sec:terms\endcsname{{S6\,A\,4}{12}{}{section*.26}{supplement_record.pdf}}%
+\expandafter\gdef\csname r@sec:protocol\endcsname{{S6\,B}{12}{}{section*.27}{supplement_record.pdf}}%
+\expandafter\gdef\csname r@sec:copy\endcsname{{S6\,C}{12}{}{section*.28}{supplement_record.pdf}}%
+\expandafter\gdef\csname r@sec:search\endcsname{{S6\,D}{13}{}{section*.29}{supplement_record.pdf}}%
+\expandafter\gdef\csname r@sec:pairs\endcsname{{S6\,D\,1}{13}{}{section*.30}{supplement_record.pdf}}%
+\expandafter\gdef\csname r@sec:ratesmethod\endcsname{{S6\,E}{13}{}{section*.31}{supplement_record.pdf}}%
+\expandafter\gdef\csname r@sec:rt_methods\endcsname{{S6\,F}{14}{}{section*.37}{supplement_record.pdf}}%
+\expandafter\gdef\csname r@sec:pmalone\endcsname{{S7}{17}{}{section*.55}{supplement_record.pdf}}%
+\expandafter\gdef\csname r@sec:floor\endcsname{{S8}{18}{}{section*.56}{supplement_record.pdf}}%
+\expandafter\gdef\csname r@fig:floor\endcsname{{S1}{18}{}{figure.1}{supplement_record.pdf}}%
+\expandafter\gdef\csname r@app:repro\endcsname{{S9}{19}{}{section*.57}{supplement_record.pdf}}%
+\expandafter\gdef\csname r@tab:path17\endcsname{{SXII}{20}{}{table.12}{supplement_record.pdf}}%
+\expandafter\gdef\csname r@tab:margins\endcsname{{SXIII}{21}{}{table.13}{supplement_record.pdf}}%
+\expandafter\gdef\csname r@fig:pathfrac\endcsname{{S2}{21}{}{figure.2}{supplement_record.pdf}}%
+\expandafter\gdef\csname r@tab:three\endcsname{{SXIV}{22}{}{table.14}{supplement_record.pdf}}%
+\expandafter\gdef\csname r@app:copy\endcsname{{S10}{23}{}{section*.58}{supplement_record.pdf}}%
+\expandafter\gdef\csname r@app:explor\endcsname{{S11}{23}{}{section*.59}{supplement_record.pdf}}%
+\expandafter\gdef\csname r@fig:rates\endcsname{{S3}{24}{}{figure.3}{supplement_record.pdf}}%
+\expandafter\gdef\csname r@app:proofs\endcsname{{S12}{24}{}{section*.60}{supplement_record.pdf}}%
+\expandafter\gdef\csname r@tab:rates\endcsname{{SXV}{25}{}{table.15}{supplement_record.pdf}}%
+\expandafter\gdef\csname r@sec:objects\endcsname{{S13}{26}{}{section*.61}{supplement_record.pdf}}%
+\expandafter\gdef\csname r@sec:rules\endcsname{{S14}{26}{}{section*.62}{supplement_record.pdf}}%
+\expandafter\gdef\csname r@sec:stagesrecord\endcsname{{S15}{27}{}{section*.63}{supplement_record.pdf}}%
+\expandafter\gdef\csname r@sec:timeline\endcsname{{S16}{27}{}{section*.64}{supplement_record.pdf}}%
+\expandafter\gdef\csname r@tab:stages\endcsname{{SXVI}{28}{}{table.16}{supplement_record.pdf}}%
+\expandafter\gdef\csname r@sec:budget\endcsname{{S17}{28}{}{section*.65}{supplement_record.pdf}}%
+\expandafter\gdef\csname r@sec:criteria\endcsname{{S18}{29}{}{section*.66}{supplement_record.pdf}}%
+\expandafter\gdef\csname r@sec:stops\endcsname{{S19}{29}{}{section*.67}{supplement_record.pdf}}%
+\expandafter\gdef\csname r@sec:incidents\endcsname{{S20}{29}{}{section*.68}{supplement_record.pdf}}%
+\expandafter\gdef\csname r@sec:measurements\endcsname{{S21}{31}{}{section*.69}{supplement_record.pdf}}%
+\expandafter\gdef\csname r@sec:pairsrecord\endcsname{{S22}{32}{}{section*.70}{supplement_record.pdf}}%
+\expandafter\gdef\csname r@sec:verify\endcsname{{S23}{32}{}{section*.71}{supplement_record.pdf}}%
+\expandafter\gdef\csname r@app:rt_per_seed\endcsname{{S24}{32}{}{section*.72}{supplement_record.pdf}}%
+\expandafter\gdef\csname r@app:rt_deviations\endcsname{{S25}{32}{}{section*.73}{supplement_record.pdf}}%
+\expandafter\gdef\csname r@tab:rt_per_seed_1\endcsname{{SXVII}{33}{}{table.17}{supplement_record.pdf}}%
+\expandafter\gdef\csname r@tab:rt_per_seed_2\endcsname{{SXVIII}{34}{}{table.18}{supplement_record.pdf}}%
+\expandafter\gdef\csname r@tab:rt_per_seed_3\endcsname{{SXIX}{35}{}{table.19}{supplement_record.pdf}}%
+\expandafter\gdef\csname r@tab:rt_deviations\endcsname{{SXX}{36}{}{table.20}{supplement_record.pdf}}%
+\makeatother
+
+\definecolor{pdblue}{HTML}{0072B2}
+\definecolor{pdorange}{HTML}{E69F00}
+\definecolor{pdgreen}{HTML}{009E73}
+\definecolor{pdred}{HTML}{D55E00}
+\definecolor{pdpurple}{HTML}{CC79A7}
+
+\newcommand{\Mp}{\mathcal{M}_p}
+\newcommand{\Pp}{\mathcal{P}_p}
+\newcommand{\Net}{\mathcal{N}}
+\newcommand{\Fpipe}{F_{\mathrm{pipe}}}
+\newcommand{\Wmin}{W_{\min}}
+
+\providecommand{\PENDING}[1]{\textcolor{red}{[PENDING: #1]}}
+\makeatletter
+\providecommand{\PENDINGkey}[1]{\textcolor{red}{[PENDING: \detokenize{#1}]}}
+\providecommand{\RT}[1]{\@ifundefined{RT@#1}{\PENDINGkey{#1}}{\csname RT@#1\endcsname}}
+\makeatother
+\InputIfFileExists{retraining/data/numbers.tex}{}{}
+\begin{document}
+
+\title{Certified Test Cases for AI Decoders in Quantum Error Correction: Failures Below Half the Code Distance}
+
+
+\author{Nicol\'as Bonilla Vargas}
+\email{ngbonillav@unal.edu.co}
+\affiliation{Universidad Nacional de Colombia, Bogot\'a, Colombia}
+\affiliation{SRH University, Munich, Germany}
+\affiliation{Daita AI, Munich, Germany}
+
+\date{20 December 2026}
+
+\begin{abstract}
+AI decoders for quantum error correction are fast but, unlike matching, seldom guarantee which
+errors they correct. We propose certified test cases: sets of circuit-level faults on which a pre-decoder provably
+turns a correct matching decision into a wrong one. Two proofs, an interval enclosure of the network and exact
+matching weights of both logical classes, exclude artefacts of rounding and tie-breaking. For NVIDIA's two
+open-weight pre-decoders followed by PyMatching, the smallest test cases we find have fewer faults than half
+the code distance $d$: for the Fast model, three at $d=9$, four at $d=11$ and $13$, six at $d=17$ and seven at
+$d=21$; for the Accurate model, four at $d=13$. At $d=9$ no single fault or pair fails for the Fast model in our
+implementation, so three is the minimum there. In a pre-specified measurement at $d=9$, the
+Fast pipeline, in our implementation, made about 1.5 and 1.6 times as many logical errors as PyMatching alone at
+$p=0.0015$ and $0.001$, and the Accurate pipeline 0.6 times as many at $p=0.0015$. \RT{outcome.sentence}
+A fallback rule without training (PyMatching alone if at most one detection event is left) fixed more of these sets
+(55.3\,\%); in this fine-tuning the logical error rate was 7\,\% and 4\,\% above the released model's at
+$p=0.001$ and $0.0015$, and new three-fault failing sets appeared. We release the test cases and propose that decoder releases report the smallest failing set found.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}
+
+This paper proposes certified test cases for learned decoders: small sets of circuit-level faults on which a
+learned pre-decoder provably turns a correct matching decision into a wrong one. We call a set on which this happens
+a \emph{failing set}; a certified test case is a failing set with its certificates. The \emph{smallest failing
+weight} of a pre-decoder with the matcher that follows it is the smallest number of faults in any failing set. Each
+test case bounds it from above, and the smallest failing weight found, with the search that found it, is a number
+that a release of a learned pre-decoder can report. The test cases also serve to measure remedies: for the released
+Fast model at $d=9$, a fallback rule that needs no training fixed more than half of 600 further failing sets
+(Sec.~\ref{sec:retrain}).
+
+Learned decoders are moving into real-time decoding for quantum error correction. In April~2026 NVIDIA released two
+convolutional neural pre-decoders for the surface code~\cite{nvidia2026isingfast,nvidia2026isingaccurate}. They run
+before a matching decoder, and the accompanying paper reports decoding in about a microsecond per
+round~\cite{chamberland2026fast}. We refer to them as the Fast model and the Accurate model (models~1 and~4 of
+Ref.~\cite{chamberland2026fast}), and we call a pre-decoder followed by its matcher a \emph{pipeline}. Matching comes
+with a guarantee: an exact minimum-weight matcher decodes correctly every fault set whose syndrome has an explanation
+in the right logical class lighter than half the lightest logical error, where weight is measured in the matching
+graph and is not the number of faults. A learned first stage comes with no such guarantee. We show how to test one
+with explicit fault sets and proofs, and that the released pipelines do not inherit the matcher's guarantee: they
+fail on fault sets that it covers.
+
+\begin{figure*}[t]
+\centering
+\input{figs/fig_pipeline}
+\caption{\textbf{A failing set and its three certificates.} A set $F$ of circuit-level faults produces a syndrome
+$s(F)$ and a logical flip $o(F)$. PyMatching alone predicts $o(F)$. The pre-decoder proposes corrections that turn
+the syndrome into a residual $s'$ and carry a logical frame $\ell$ (their parity on the support of the logical
+operator); PyMatching then decodes $s'$, and the pipeline predicts $\ell\oplus\Mp(s')\neq o(F)$. The set is
+\emph{certified} when (i)~NVIDIA's code as shipped, its network module in 16-bit arithmetic and its unmodified program, returns the
+same wrong prediction, (ii)~an interval enclosure fixes the sign of the logit of every decision of the network (every
+output that can change the result), and (iii)~exact minimum weights fix both matching outcomes beyond the matcher's
+integer rounding. Filled badges: the two proofs; open badge: the reproduction. The three small stacks show the
+faults, the detection events and the residual event of the example of Fig.~\ref{fig:case}.}
+\label{fig:pipeline}
+\end{figure*}
+
+The stakes are practical. A fault-tolerant quantum computer must decode its syndromes in real
+time~\cite{terhal2015quantum,skoric2023parallel}. Experiments now do so on trapped
+ions~\cite{ryananderson2021realization}, neutral atoms~\cite{bluvstein2024logical} and superconducting
+qubits~\cite{google2025quantum,caune2026demonstrating}, with decoders built into dedicated
+hardware~\cite{barber2025realtime,ziad2025local}. For the surface code~\cite{dennis2002topological,fowler2012surface},
+minimum-weight perfect matching~\cite{edmonds1965paths,higgott2025sparse} is the reference decoder. Search-based and
+belief-propagation decoders extend accurate decoding to other codes~\cite{beni2025tesseract,bravyi2024high}, and
+improved belief propagation is reported to suffice for real-time decoding of a quantum
+memory~\cite{muller2025improved}.
+A growing family of learned decoders competes with matching in
+accuracy~\cite{torlai2017neural,varsamopoulos2018decoding,baireuther2018machine,chamberland2018deep,
+sweke2021reinforcement,meinerz2022scalable,gicev2023scalable,varbanov2025neural,lange2025data,bausch2024learning}
+and now decodes in real time~\cite{senior2025scalable}; the hardware cost of such decoders has been studied in its
+own right~\cite{overwater2022neural}. A practical compromise is the
+\emph{pre-decoder}: a fast local first stage handles most of the syndrome data and leaves the rest to a global
+decoder~\cite{delfosse2020hierarchical,smith2023local,ravi2023better,chamberland2023techniques,
+caune2023belief,alavisamani2024promatch,knapen2026pinball,tang2026hierarchical}.
+
+NVIDIA's release is of this kind. It includes the weights and the training and evaluation code, and the accompanying
+paper reports logical error rates below those of global decoding alone~\cite{chamberland2026fast}. Others already
+build on these models~\cite{wegmann2026zerog}, retrain them and compare with
+them~\cite{miao2026qadapt,gao2026quantispect}, and evaluate them on hardware data~\cite{manor2026sim}. Open weights
+also make the models auditable: we can ask which small fault sets the released function itself gets wrong.
+
+Some decoders and decoding architectures come with proofs. The union-find decoder corrects every error of weight
+up to $(d-1)/2$~\cite{delfosse2021almost}. Modular decoding preserves the fault distance under a buffering
+condition~\cite{bombin2023modular}. A recent pre-decoding scheme is built to preserve the optimality of
+matching~\cite{fu2026beyond}. Losing such properties has a price even without learning: in a phenomenological
+example, a greedy local pre-decoder was estimated to need $50\%$ more qubits than the optimal
+decoder~\cite{smith2023local}. A neural pre-decoder rewrites the syndrome before the global decoder sees it, and no
+bound controls what it does on inputs rarely seen in training. This limitation is acknowledged in the literature.
+For an earlier family of local neural decoders, Chamberland \emph{et al.}\ wrote that ``NN decoders offer no
+fault-tolerance guarantees'' and estimated an effective distance from sampled
+data~\cite{chamberland2023techniques}. The paper that accompanies the released models~\cite{chamberland2026fast}
+notes that the receptive field limits ``the maximum effective decoding distance''. It adds that ``there exist
+regimes in which model~1 + PyMatching slightly underperforms PyMatching alone''. It also
+reports improvement factors (the matcher's logical error rate divided by the pipeline's) below one for that model at
+$d=13$, $17$ and $21$ for $p=0.003$. Sampled error rates, however, cannot say which small fault sets fail, or
+whether any do: at the noise strengths where sampling is feasible, the rare low-weight failures are buried under the
+many high-weight ones. Yet at low noise these failures decide how fast the logical error probability can fall. In the detector error model, a set of $w$ faults on which a decoder fails contributes a term of order $p^{w}$
+(Sec.~\ref{sec:floor}); as long as it keeps failing as $p$ decreases, the smallest such $w$ caps the power
+of $p$ with which that probability falls.
+
+
+Explicit fault sets can show which small sets fail. Rare logical events have long been
+studied without direct sampling~\cite{bravyi2013simulation,mayer2026rare}. Counting the minimum-weight configurations
+on which a decoder fails gives the leading term of its logical error rate at low
+noise~\cite{fowler2013analytic,watson2014logical}. The fraction of fault sets of each size that fail, the
+\emph{failure spectrum}, has been proposed, together with the minimum-weight failing configurations, as a description
+of a decoder~\cite{beverland2025fail}. By enumerating fault
+sets, Hernando de la Fuente \emph{et al.}\ showed that correlated matching loses one unit of the surface code's
+effective distance~\cite{hernando2026correlated}. Pacenti \emph{et al.}\ found, for iterative decoders of a
+bivariate bicycle code, failures ``well below the correction capability implied by the circuit-level
+distance''~\cite{pacenti2026trapping}. Decoders have also been analysed by program
+verification~\cite{molavi2026analyzing}, and adversarial searches have found inputs that mislead learned
+decoders~\cite{lenssen2025fooling,ikeda2025probing}, in the spirit of adversarial examples in machine
+learning~\cite{szegedy2013intriguing}. Concurrently with this work, Rahman and
+Arafat~\cite{rahman2026certified} evaluated every single fault and every pair of faults for the two pre-decoders
+studied here at $d=5$ and $7$, distances smaller than the receptive fields of the two models, and fine-tuned the
+networks against the failing pairs they found; the two studies are compared at the end of the Conclusion and in
+Sec.~\ref{sec:rt_discussion}. Their failing pairs, too, have fewer than $d/2$ faults. To our knowledge, no other
+work has exhibited explicit sets of fewer than $d/2$ faults on which a \emph{released} neural pre-decoder followed by matching fails at
+a distance at least as large as its receptive field, and none has certified such a failure, at any distance, by
+proofs that answer two objections: that the outcome depends on floating-point rounding in the network, a known
+source of unsoundness in neural-network verification~\cite{jia2021exploiting,voracek2022sound}, and that it depends
+on how the matcher breaks ties.
+
+We supply both: explicit fault sets and their certification. We propose them as a routine test for learned decoders
+and demonstrate the test on the two released models, each followed by
+PyMatching~\cite{higgott2022pymatching,higgott2025sparse} (Fig.~\ref{fig:pipeline}). Our contributions are as
+follows.
+\begin{itemize}
+\item \emph{A method to certify test cases} (Sec.~\ref{sec:cert}): two proofs, carried out by a program for each
+set, about the function that the released weights define and about the matching problem, completed by runs of
+NVIDIA's code as shipped. An interval enclosure, a set of intervals that provably contain the exact outputs of the
+network, fixes the sign of every decision, and exact minimum matching weights of both logical classes fix both
+matching outcomes. The two proofs apply to any feed-forward pre-decoder with piecewise-monotone activations placed before a
+matching decoder, on syndromes with a moderate number of detection events.
+\item \emph{Test cases for NVIDIA's released models.} Both pipelines have certified test cases with fewer faults than
+half the distance (Secs.~\ref{sec:certified} and~\ref{sec:accurate}): the smallest we find have three faults at
+$d=9$, four at $d=11$ and $13$, six at $d=17$ and seven at $d=21$ for the Fast model, and four at $d=13$ for the
+Accurate model.
+\item \emph{A number that a release can report.} The smallest failing weight found is an upper bound, and in one
+case we determine it exactly. For the Fast model at $d=9$, no single fault and no pair of faults is a failing set in
+our implementation; since certified test cases of three faults exist there, three is the smallest failing weight of
+that pipeline at that distance (Secs.~\ref{sec:pairsres} and~\ref{sec:pairs}).
+\item \emph{A criterion for failures on a logical path.} For faults on a minimum-weight logical path, when the
+pre-decoder corrects only edges of that path, the pipeline is wrong, ties aside, exactly when the string of faults
+and corrections that it leaves weighs more than half the path (Sec.~\ref{sec:mechanism}). The criterion follows from
+the matching inequality; which strings the pre-decoder leaves is an observation. From this account and the failing
+sets of $d=17$ we wrote sets for $d=21$, each with a predicted outcome, before evaluating any: two of the three
+families predicted to fail gave certified failing sets in every case, and the third gave none
+(Sec.~\ref{sec:predict}).
+\item \emph{A pre-specified measurement of sampled error rates.} At $d=9$, at $p=0.0015$ and $0.001$, a quarter and
+a sixth of the training value $p=0.006$, the Fast pipeline, in our implementation, made more logical errors than
+PyMatching alone on the same shots, which confirmed an exploratory measurement; a prediction of an excess at $d=11$
+also held, in our implementation. In a comparison fixed in advance, the Accurate pipeline, in our implementation,
+made fewer logical errors than PyMatching alone at $d=9$, below its receptive field of 13, where NVIDIA's model
+card~\cite{nvidia2026isingaccurate} claims no performance. NVIDIA's unmodified program returned the same outcome as
+our implementation on every shot given to it (Sec.~\ref{sec:rates}).
+\item \emph{A fallback rule that needs no training.} For the released Fast model at $d=9$, decoding with
+PyMatching alone whenever the pre-decoder leaves at most one detection event fixed 332 of 600 further failing sets
+(55.3\,\%), more than the fine-tuning described next. On the registered shot lists it lowered the number of logical
+errors at $p=0.001$ and $0.0015$ (from $1\,901$ to $1\,408$ and from $6\,027$ to $5\,117$), still above PyMatching
+alone (959 and $4\,181$), and raised it slightly at $p=0.003$ and $0.006$ (Secs.~\ref{sec:recommend}
+and~\ref{sec:retrain}).
+\item \emph{A registered fine-tuning study} (Sec.~\ref{sec:retrain}). We fine-tuned the released Fast model with
+NVIDIA's own training code, mixing training examples built from certified failing sets of $d=9$ into the training
+batches. The design, the
+tests, their order and the sentence allowed for each outcome were registered before any model of the study was
+trained~\cite{p6registration}. The primary test asks whether failing sets that share at most one fault with any
+training case are fixed more often than under the same fine-tuning without certified sets; further tests ask
+whether the fine-tuning lowers the sampled logical error rate at $p=0.001$ and $0.0015$ and raises it by no more
+than 5\,\% at $p=0.003$ and $0.006$. The sentence registered for the outcome obtained reads: \RT{outcome.sentence}
+The logical error rate rose at the two lowest $p$ and new failing sets appeared; the fallback rule fixed more of
+these sets.
+\item \emph{Recommendations for releases of learned decoders} (Sec.~\ref{sec:recommend}): report the smallest
+failing weight found and the search that found it, certify each case, publish the cases as tests, check retrained
+models against them, and consider run-time checks.
+\end{itemize}
+The failing sets are not a comparison of error rates. At the training value $p=0.006$ the pipelines, in our
+implementation, made fewer logical errors than PyMatching alone on our test shots (the Fast model at $d=9$, the
+Accurate model at $d=13$), as in NVIDIA's tables (descriptive counts, Sec.~\ref{app:copy}). Nor does the
+definition of a failing set (Sec.~\ref{sec:results}) assume that the matcher corrects every set of fewer than $d/2$
+faults: PyMatching alone fails on some such sets (Sec.~\ref{sec:pmalone}), and on a certified set we prove that
+it is right.
+
+The Results (Sec.~\ref{sec:results}) come first, then the Discussion (Sec.~\ref{sec:discussion}), the fine-tuning
+study (Sec.~\ref{sec:retrain}) and the Conclusion; the Methods (Sec.~\ref{sec:methods}) give the three certificates.
+The Supplemental Material~\cite{supplement}, whose sections, tables, figures and equations carry the prefix S, holds
+the setting, the searches, the sampled measurements, the methods and the further results of the fine-tuning study,
+the details, and the record of the audit and of the study.
+
+\section{Results}
+\label{sec:results}
+
+We study the memory experiment of Ref.~\cite{chamberland2026fast}. It uses a rotated surface code of odd distance $d$
+and $T=d$ rounds of syndrome extraction, under circuit-level noise of strength $p$ (Sec.~\ref{sec:setting}). A
+\emph{fault set} $F$ is a set of distinct fault \emph{mechanisms} of one memory experiment: a mechanism is one of the
+distinct effects, on the detectors and on the logical observable, that a single circuit fault can have, so a set of
+$t$ mechanisms is the effect of $t$ faults. A fault set has a syndrome $s(F)$, a logical flip $o(F)$, and a
+\emph{weight} $|F|$, its number of faults. The weight of a fault set is always this number; the weights of edges,
+paths, strings and logical classes are those of the matching graph, in which an edge of probability $q$ weighs
+$\ln[(1-q)/q]$. The pre-decoder reads the syndrome and proposes corrections, some of which are accepted. These give a
+residual syndrome $s'$ and a logical frame $\ell$. PyMatching then decodes $s'$, and the pipeline predicts
+$\Pp(s)=\ell\oplus\Mp(s')$, where $\Mp$ is the prediction of PyMatching built for noise strength $p$. The network
+does not depend on $p$; the matcher does, through its edge weights. The fault sets are studied at $p=0.006$, the
+training value, and at $p=0.003$, the two values of NVIDIA's tables; ``both values of $p$'' means these two.
+
+\begin{quote}
+\emph{Definition.} A fault set $F$ is a \emph{failing set} at $p$ if
+$\Pp(s(F))\neq o(F)$ and $\Mp(s(F))=o(F)$.
+\end{quote}
+
+The second condition attributes the failure to the pre-decoder: the matcher alone decodes the syndrome of $F$
+correctly. The \emph{smallest failing
+weight} of a pipeline at $p$ is the smallest number of faults in any failing set at $p$; every failing set found
+bounds it from above. It is a property of the pipeline: it depends on the matcher that follows the pre-decoder and,
+through the matcher's weights, on $p$. It counts only fault sets that the matcher alone decodes correctly, so it
+measures what the pre-decoder adds to the matcher's own failures and is never smaller than the fewest faults on which
+the pipeline fails at all. We search for failing sets with fewer faults than half the distance.
+
+A failing set is \emph{certified} at $p$ when three checks, its certificates, hold at that $p$ (Sec.~\ref{sec:cert}).
+First, NVIDIA's code returns the failure as shipped: its network module in 16-bit arithmetic and its unmodified
+program through its own launcher, each with and without its compilation step (Sec.~\ref{sec:asshipped}). Second, an
+interval enclosure of the whole network fixes the sign of the logit of every decision. Third, exact minimum weights
+of the two logical classes fix the outcome of both matchings beyond the matcher's integer rounding. The last two are
+computer-assisted proofs, and certification asks for more than them: a set that satisfies both proofs but was not given to
+NVIDIA's code, or was given to it at one value of $p$ only, is reported as satisfying the two proofs and is not
+counted as certified where that code was not run. Unless stated otherwise, a set ``fails'' in our double-precision
+implementation followed by PyMatching (Sec.~\ref{sec:copy}). For a certified set the two proofs extend this to
+the function that the released weights define and to any exact minimum-weight matcher on the integer weights that
+PyMatching builds (Sec.~\ref{sec:cert}).
+
+\emph{Terms.} A few terms recur below; Sec.~\ref{sec:terms} gives them in full. A \emph{candidate} is a fault set
+that a search evaluates at both values of $p$ with our own implementation of the pipeline. The network returns a real
+number, a \emph{logit}, for each proposed correction and accepts the proposal when the logit is non-negative. The
+outputs that can change $(s',\ell)$ are its \emph{decisions}. The \emph{margin} $m(F)$ of a set is the smallest
+distance of a decision's exact logit $z_v(F)$ from the threshold. The \emph{calibrated margin} is the distance from
+the threshold within which NVIDIA's 16-bit arithmetic and our double precision may take different decisions. In the
+large searches a single-precision copy of our implementation, \emph{the screen}, evaluates each candidate first;
+every failing set reported is one in double precision.
+
+\subsection{Certified failing sets below half the distance}
+\label{sec:certified}
+
+Both pipelines have certified failing sets with fewer faults than half the code distance (Table~\ref{tab:summary},
+Fig.~\ref{fig:sizes}). For the Fast pipeline the smallest that we found have three faults at $d=9$, four at $d=11$ and
+$13$, six at $d=17$ and seven at $d=21$. Half the distance is $4.5$, $5.5$, $6.5$, $8.5$ and $10.5$ at these five
+distances. The failing sets at $d=21$ satisfy the two proofs at both values of $p$; NVIDIA's code was run on them at
+$p=0.006$ only, so they are certified at $p=0.006$. For the Accurate pipeline the smallest that we found have four
+faults at $d=13$ (Sec.~\ref{sec:accurate}). 
+
+\begin{table*}[t]
+\caption{\textbf{Searches and certified failing sets.} ``Weights'': numbers of faults of the candidates; ``1 (all)'':
+every single mechanism. ``Images'': failing sets found at $d=9$, placed at the larger distance with each fault at the
+same position relative to the nearest corner of the patch, in the same round. ``Path subsets'': subsets of the edges
+of one minimum-weight logical path per basis. ``Fail'': candidates on which, in our double-precision implementation,
+the pipeline is wrong and PyMatching alone is right at $p=0.003$, at $p=0.006$ or at both. ``Certified'': the three
+certificates of Sec.~\ref{sec:cert} hold; in parentheses, at both values of $p$. Failing sets that the certificates
+did not examine are undecided. For the Accurate model the interval certificate held for all $1\,929$ sets
+examined; of the $1\,345$ that are not certified, $1\,336$ were not sent to NVIDIA's code and nine did not pass one
+of the other two certificates (Sec.~\ref{app:repro}). At $d=9$ every pair of mechanisms, $141\,562\,404$ in all, was also evaluated, in a
+separate enumeration, and none fails (Sec.~\ref{sec:pairsres}). The one failing image at $d=13$ is one of the 184 of the
+next row. The 148 sets at $d=21$ were written down, each with a predicted outcome, before evaluation; the four entries
+of their row, separated by semicolons, are their families (i) to (iv) (Table~\ref{tab:predict}). NVIDIA's code was
+run on their failing sets at $p=0.006$ only; at $p=0.003$ these sets satisfy the two proofs.}
+\label{tab:summary}
+\footnotesize
+\begin{ruledtabular}
+\begin{tabular}{llrrrrl}
+Model & $d=T$ & Candidates & Weights & Fail & Certified (at both $p$) & Smallest certified \\
+\hline
+Fast & 9 & $23\,797$ & 1 (all) & 0 & -- & -- \\
+Fast & 9 & $97\,756$ & 2--4 & 490 & 490 (480) & 3 faults (8 sets) \\
+Fast & 11 & 48 images & 3--4 & 11 & 11 (11) & 4 faults (11 sets) \\
+Fast & 13 & 48 images & 3--4 & 1 & 1 (1) & 4 faults (1 set) \\
+Fast & 13 & $90\,000$ & 2--4 & 184 & 184 (172) & 4 faults (184 sets) \\
+Fast & 17 & $100\,000$ & 2--4 & 0 & -- & -- \\
+Fast & 17 & $39\,128$ path subsets & 5--8 & 367 & 256 (256) of 256 examined & 6 faults (74 sets) \\
+Fast & 21 & $100\,000$ & 2--4 & 0 & -- & -- \\
+Fast & 21 & 148 fixed in advance & 6--8 & 0; 0; 41; 25 & --; --; 41; 25, at $p=0.006$ & 7 faults (6 sets) \\
+Accurate & 13 & 48 images & 3--4 & 0 & -- & -- \\
+Accurate & 13 & $499\,952$ & 1--6 & $22\,025$ & 584 (584) of $1\,929$ examined & 4 faults (331 sets) \\
+\end{tabular}
+\end{ruledtabular}
+\end{table*}
+
+\begin{figure}[tb]
+\centering
+\input{figs/fig_sizes}
+\caption{\textbf{Weights of the smallest failing sets found.} Filled symbols: the smallest certified failing sets
+of the two pipelines (those at $d=13$ are offset horizontally for visibility). Open discs: the smallest certified
+failing sets of the Fast pipeline among the subsets of one logical path per basis (at $d=21$, certified at
+$p=0.006$). All lie below half the distance (dashed). Each is an upper bound on the smallest failing weight of its
+pipeline. At $d=9$ the bound is attained for the Fast pipeline: no single fault and no pair of faults fails, so three
+is its smallest failing weight (Sec.~\ref{sec:pairsres}). Dotted: the weights (two to four) of the candidates sampled
+for the Fast pipeline at $d=17$ and $21$; none of these candidates fails, which does not exclude failing sets of
+these weights. Triangles, for comparison: the smallest sets on which the same searches recorded PyMatching alone as
+wrong (Sec.~\ref{sec:pmalone}). These are not failing sets in the sense of the Definition: on them the lightest
+explanation in the right class weighs more than half the lightest logical path, outside the matcher's guarantee. The
+searches were aimed at the pipelines, so the two kinds of symbol are not on an equal footing. No dependence on $d$ is
+fitted.}
+\label{fig:sizes}
+\end{figure}
+
+\emph{Fast model, $d=9$.} No single mechanism produces a failure: on each of the $23\,797$ mechanisms, at both values
+of $p$, the pipeline and PyMatching alone are right. No pair fails either: an enumeration of all $141\,562\,404$
+pairs of mechanisms found no failing set (Sec.~\ref{sec:pairsres}). That enumeration is separate from the search of
+Table~\ref{tab:summary}, which evaluated $97\,756$ candidate fault sets of two to four faults; of these, $55\,316$
+are pairs, which include $2.4\%$ of the pairs that share a detector. The search found 490 failing sets: 8 with three
+faults (5 in the $X$ basis, 3 in the $Z$ basis; Table~\ref{tab:three} of Sec.~\ref{app:repro}) and 482 with
+four. All 490 are certified at least at one value of $p$, and 480 at both, among them the eight three-fault sets.
+The other ten are failing sets at one value of $p$ only: the network does not depend on $p$, but the matcher's edge
+weights do, and at the other value they change the outcome. The candidates come from three families
+(Sec.~\ref{sec:terms}): subsets of minimum-weight and near-minimum-weight logical paths (family~A), a local search by
+mutation of a fault set (family~B), and pairs of mechanisms that share a detector (family~C). Among the 252
+four-fault subsets of the one minimum-weight logical path found in each basis, 52 are failing sets, one in five. None
+of the 240 subsets of two or three faults of these paths fails. The mutation search (family~B) gave the rest, among
+them all eight three-fault sets. Family~C gave none. Seven of the eight three-fault sets combine common mechanisms,
+of probability up to $3.8\times10^{-3}$ at $p=0.003$, with rarer ones, of probability $2\times10^{-4}$ (two-qubit
+Pauli terms) to $1.2\times10^{-3}$; the eighth contains only rarer ones.
+
+\emph{Fast model, $d=11$ and $13$.} We evaluated, at each of the two distances, the 48 \emph{images} (family~T) of
+the eight three-fault sets and of the first forty four-fault sets found at $d=9$, with each fault at the same
+position relative to the nearest corner of the patch, in the same round. Eleven are failing sets of the Fast pipeline at $d=11$ and one at $d=13$. All twelve have four
+faults and are certified at both values of $p$. No image of a three-fault set fails. The search of the Fast model at
+$d=13$, over $90\,000$ candidates of two to four faults, found 184 failing sets, all with four faults: none of its
+$1\,307$ candidates with two faults and none of the $9\,107$ with three fails. All 184 are certified at $p=0.006$
+and 172 at both values. Of the 184, 175 are \emph{placements} (family~D): the fault patterns of 27 of the 490
+failing sets found at $d=9$, moved elsewhere in space and time. Each of these 175 acts on a qubit within two and a
+half data-qubit spacings of an edge of the patch (Sec.~\ref{app:repro}).
+
+\emph{Two to four faults at $d=17$ and $21$.} For the Fast model, the same kind of search (families T, A, D and B),
+with $100\,000$ candidates at each distance, found no failing set at $d=17$ or $21$. No three-fault candidate fails
+at $d=13$, 17 or 21; the three-fault candidates include the images of the eight three-fault sets and $3\,109$ other
+placements of their patterns. The candidates are a sample of the sets of at most four faults, built around the
+failures found at $d=9$ (Sec.~\ref{app:repro}). In this search and in the path search below, that a candidate
+does not fail rests for most candidates on the screen (Sec.~\ref{sec:search}).
+
+\emph{Five to eight faults on a logical path, $d=17$ and $21$.} For the Fast pipeline at $d=17$, failing sets appear at six
+faults among the subsets of one minimum-weight logical path per basis. Each path has seventeen edges and runs along a
+diagonal of the patch (Table~\ref{tab:path17} of Sec.~\ref{app:repro}). None of the $12\,376$ subsets of five
+edges of the two paths fails, and 74 of the $24\,752$ subsets of six edges do ($0.3\%$). In uniform samples of 400
+subsets of seven edges and 300 subsets of eight per basis, 16 and 9 of the seven-edge subsets fail in the two bases,
+and 94 and 76 of the eight-edge ones. A further 98 failing subsets of seven were obtained by removing one edge from
+failing sets of eight; they are not a uniform sample. In all, 367 candidates fail, every one at both values of $p$.
+The certificates were applied to all 74 failing sets of six faults, all 123 of seven and 59 of the 170 of eight. All
+256 sets examined are certified at both values of $p$; the other 111, all with eight faults, were not examined. The
+74 six-fault sets are closely related: every one contains the eighth or the ninth edge, in the middle of the path.
+At $d=21$ the certified sets come from 148 sets written down in advance, again on one path per basis
+(Sec.~\ref{sec:predict}).
+
+\emph{Margins of the proofs.} The proofs hold with wide margins. For the sets of Table~\ref{tab:margins} of
+Sec.~\ref{app:repro}, the exact logit of every decision lies at least 341 times the radius of its enclosing
+interval from zero, and the minimum weights of the two logical classes differ by about $3\,400$ times the rounding
+bound $\delta$ of Sec.~\ref{sec:exact} or more. Any implementation whose error on every logit is below the
+margin $m(F)$ of a set takes the same decisions on it (Sec.~\ref{sec:terms}). Some sets, none at $d=21$, have a
+decision inside the calibrated margin. For these, another 16-bit implementation could take a different decision; that NVIDIA's code fails on
+them is an observation on one type of graphics card.
+
+\emph{The matcher's guarantee.} A set is \emph{inside the matcher's guarantee} when its syndrome has an explanation
+(a matching) in the right class lighter than $\Wmin/2$, half the weight of the lightest logical path. At $d=9$, 11,
+13 and 17 it is enough to weigh the part of the matching graph that carries the logical observable
+(Sec.~\ref{sec:defs}). On such a set no exact minimum-weight matcher can fail. The smallest certified sets at every
+distance, and most of the others, are inside the guarantee. These include the eight three-fault sets at $d=9$, for
+which the lightest explanation in the right class of the raw syndrome $s(F)$ weighs, in that part of the graph,
+$0.348$ to $0.492$ of $\Wmin$. They also include every set certified at $d=11$ and $13$ for either model, and, by
+construction, the path subsets at $d=17$ and $21$ (Sec.~\ref{app:repro}).
+
+\subsection{A three-fault failing set at distance 9 in detail}
+\label{sec:example}
+
+\begin{figure*}[t]
+\centering
+\input{figs/fig_case3d}
+\caption{\textbf{A certified three-fault failing set of the Fast pipeline at $d=9$, in space and time} (set
+Z:11602 of Table~\ref{tab:three} of Sec.~\ref{app:repro}; $Z$-basis memory). Each sheet is one round of
+detectors ($t=1$, 2, 3); time runs upwards. The three faults occur in rounds 0, 1 and 2 of the circuit, which are
+numbered from~0 (Table~\ref{tab:three}), and flip detectors of rounds 1 to~3. The
+yellow band is the support of $Z_L$; the arrows $x$, $y$ give the lattice coordinates of Table~\ref{tab:three}.
+Numbered diamonds: the three faults, each joined to the detectors it flips (a vertical line joins two rounds; the
+dashed link goes to a detector that is not a neighbour of the marked qubit). Discs: the four detection events; open
+circles: detectors flipped twice, which stay silent. (a)~PyMatching alone pairs the two $Z$-type events and the two
+$X$-type events (amber arcs) and predicts no logical flip, which is right. (b)~The pre-decoder accepts four
+proposals (blue; lettered squares are corrected data qubits): two $X$ corrections at the corner in round~1, which
+form a chain that ends on the boundary and crosses $Z_L$; a $Z$ correction in round~2, which removes the two
+$X$-type events; and one measurement flip in round~2, which moves the event of round~3 down to round~2. That event
+(black ring) is the whole residual syndrome. PyMatching pairs it with the boundary without crossing $Z_L$, so the
+pipeline predicts a flip, which is wrong. Drawn from the stored records. The arcs show which events are paired, not
+the paths of the matching; a pairing with the boundary is drawn on the side that the stored logical class implies.}
+\label{fig:case}
+\end{figure*}
+
+Figure~\ref{fig:case} shows the three-fault set with the largest margin, Z:11602 (Table~\ref{tab:three} of
+Sec.~\ref{app:repro}). Its faults lie along a diagonal, one in each of rounds 0, 1 and 2. They trigger four
+detectors and leave the logical observable unflipped. PyMatching alone pairs the two $Z$-type events with each
+other and the two $X$-type events with each other. It predicts no flip, which is right. At $p=0.006$ the exact
+minimum weights of the two classes are $19.23$ for the right one (no flip) and $25.85$ for the other. The set is
+inside the matcher's guarantee. The detectors of the two check types form two parts of the matching graph, and only
+one part carries the observable (Sec.~\ref{sec:defs}); of the $19.23$, that part contributes $15.36$, which is below
+$\Wmin/2=16.80$.
+
+The pre-decoder accepts four proposals among its $2\,097$ decisions. Two $X$ corrections form a chain from the first
+$Z$-type event to the boundary, through the corner qubit. That qubit lies on the support of the logical operator, so
+the frame is $\ell=1$. A $Z$ correction removes the two $X$-type events, and a measurement flip moves the remaining
+$Z$-type event from round~3 to round~2. That event is the whole residual syndrome. The matcher pairs it with the
+boundary without crossing the logical operator ($14.55$ against $19.04$ for the other class at $p=0.006$). The
+pipeline thus predicts $\ell\oplus 0=1$, a logical error, since the faults left the observable unflipped: the
+pre-decoder's chain to the boundary crosses the logical operator and the matcher's pairing does not. The margin
+$m(F)$ of this set is $0.567$, about forty times the calibrated margin (Sec.~\ref{sec:terms}).
+Sec.~\ref{app:repro} gives the faults and the class weights at both values of $p$.
+
+\subsection{Three faults is the smallest failing weight of the Fast pipeline at distance 9}
+\label{sec:pairsres}
+
+At $d=9$ we evaluated the Fast pipeline on every unordered pair of distinct mechanisms of one basis ($11\,899$
+mechanisms in the $X$ basis and $11\,898$ in the $Z$ basis), $141\,562\,404$ pairs, each at
+both values of $p$ (Sec.~\ref{sec:pairs}). None is a failing set of our implementation. Every single mechanism was
+evaluated as well, and none fails. Certified failing sets of three faults exist (Sec.~\ref{sec:certified}). Three is
+therefore the smallest failing weight of the Fast pipeline at $d=9$, at both values of $p$, in the detector error
+model. The two halves of this statement differ in standing. That three faults can fail is certified. That no smaller
+set fails is an exhaustive evaluation in our implementation, not a proof: the single-precision screen evaluated every
+pair, $1\,563\,754$ of them were evaluated again in double precision, among them every pair with a decision inside
+the calibrated margin, and NVIDIA's code was not run on the pairs. For the other pairs, the claim rests on the measured
+agreement of the screen with double precision.
+
+The three-fault sets have a direct consequence for the logical error probability. In the detector error model, each
+certified set defines an event, that exactly its mechanisms occur; these events are disjoint, so their probabilities
+add (Sec.~\ref{sec:floor}). The 490 sets certified at $d=9$ and 25 translations in time of some of them, 515 sets
+in all, were re-examined by the two proofs on a grid of values of $p$ from $10^{-5}$ to $10^{-2}$. Counted only where
+the proofs hold, they give a proved lower bound on the pipeline's logical error probability in that model. Between
+$p=10^{-5}$ and $10^{-4}$ this bound grows by a factor of about $670$ (Fig.~\ref{fig:floor} of Sec.~\ref{sec:floor}). A term of order $p^3$
+alone would grow by $10^{3}$; the bound grows by less, mainly because it counts only shots in which no other fault occurs. A
+decoder that corrected every set of up to four faults would have a logical error probability of order $p^5$.
+PyMatching alone is not such a decoder at the noise strengths of the searches: it fails on some four-fault sets at
+$d=9$ (Sec.~\ref{sec:pmalone}). At present noise strengths the bound lies far below the sampled rates for the same
+reason: a shot then contains many faults (Sec.~\ref{sec:floor}).
+
+\subsection{How a failure arises on a logical path}
+\label{sec:mechanism}
+
+\begin{figure*}[t]
+\centering
+\input{figs/fig_mechanism}
+\caption{\textbf{How a failure arises on a logical path} (set X:7848 of the path search at $d=17$, Fast model;
+weights at $p=0.006$). The path is drawn as a line: sixteen detectors between two boundaries, seventeen edges.
+(a)~PyMatching alone sees five detection events and joins them along the six faulty edges, the lighter of the two
+explanations. (b)~The pre-decoder corrects three edges that the faults did not touch, joining neighbouring events.
+Faults and corrections now form one string of nine edges, heavier than half the path, with a single event at its
+end. (c)~PyMatching sees only that event and completes the string the lighter way, through the other eight edges.
+Faults, corrections and matching together flip every edge of the path: a logical error. The pre-decoder commits to
+its corrections before the matcher weighs the whole syndrome. Drawn from the stored records of the search and of the
+exact-weight certificate.}
+\label{fig:mechanism}
+\end{figure*}
+
+For fault sets on a minimum-weight logical path, one inequality decides the outcome (Fig.~\ref{fig:mechanism}). Let
+$P$ be a minimum-weight logical path of the matching graph at $p$, of weight $\Wmin(p)$, and let $F\subset P$ be the
+set of faulty edges. Suppose that the pre-decoder accepts only corrections of edges of $P$, and let $C\subset P$ be
+the set of edges that it corrects. The residual syndrome is that of $R=F\oplus C$, the edges that lie in exactly one
+of $F$ and $C$. We call $R$ the \emph{string} that the pre-decoder leaves; it need not be connected. The frame of the
+corrections is the logical flip of $C$, and the flip of $R$ is that of $F$ plus that of $C$. The pipeline is
+therefore right exactly when the matcher returns the class of $R$ on the residual. The two classes of matchings of
+the residual syndrome contain $R$ and $P\setminus R$, respectively. Their minimum weights are thus at most $w(R)$ and
+$\Wmin-w(R)$, where $w(\cdot)$ is the sum of the edge weights of a set. Two matchings of one syndrome in different
+classes differ by a set of edges that contains a logical path, so the two minima add up to at least $\Wmin$
+[inequality~\eqref{eq:ineq}, Sec.~\ref{sec:defs}]. Both bounds are therefore attained, and a minimum-weight matcher
+completes $R$ the lighter way. Provided that $w(R)$ and $\Wmin-w(R)$ differ (for PyMatching's integer weights, by
+more than the bound $\delta$ of Sec.~\ref{sec:exact}):
+\begin{quote}
+\emph{for faults on a minimum-weight logical path, when the pre-decoder corrects only edges of that path, the
+pipeline is wrong exactly when the string that it leaves weighs more than half the path.}
+\end{quote}
+
+The criterion follows from the matching inequality; which strings the pre-decoder leaves is a matter of
+observation. We read them from outputs that the searches had
+stored, without evaluating the network again. These are the accepted proposals of the Fast model, as thresholded by
+the screen. They cover the $62\,728$ candidates of the searches at $d=13$, 17 and 21 that are subsets of
+two to eight edges of one minimum-weight logical path per basis (the first that the searches stored;
+Sec.~\ref{app:repro}). The residual syndrome and the frame rebuilt from them agree with the stored record on
+every candidate. On $57\,861$ of them every accepted proposal corrects an edge of the path. The criterion holds on
+each, as it must: the pipeline is wrong on all 296 whose string is heavier than half the path and right on all
+$57\,565$ whose string is lighter. On the other $4\,867$ the pre-decoder also accepts a data correction off the path,
+in the same round, and the criterion does not apply.
+
+\begin{table}[tb]
+\caption{\textbf{What the Fast pre-decoder corrects on a fault string} (path search at $d=17$; subsets of five to
+eight edges of one path per basis on which the pre-decoder corrects path edges only; outputs of the single-precision
+screen). A \emph{run} is a maximal set of consecutive faulty edges; a \emph{gap} is the set of fault-free edges
+between two runs. The first three rows count runs that do not touch a boundary. In the subsets of two to four edges
+searched earlier, isolated faults and pairs are corrected more often ($98.2$ to $99.7\%$ and $87.5$ to $96.2\%$,
+respectively, at $d=13$, 17 and 21), and gaps of one and of two edges are filled less often (at most $20.8\%$ and
+$1.7\%$, respectively). The frequencies thus depend on the surroundings; the range of the corrections does not.}
+\label{tab:mechanism}
+\footnotesize
+\begin{ruledtabular}
+\begin{tabular}{lrl}
+Piece of the string & Cases & What the pre-decoder did \\
+\hline
+Run of 1 edge & $87\,339$ & corrected: $94\%$ \\
+Run of 2 & $28\,033$ & corrected: $73\%$ (partly: $10\%$) \\
+Run of 3 & $7\,367$ & never whole (partly: $40\%$) \\
+Run of 4 or more & $2\,216$ & never touched \\
+Gap of 1 edge & $41\,627$ & filled: $39\%$ \\
+Gap of 2 & $27\,834$ & filled: $8\%$ (partly: $10\%$) \\
+Gap of 3 & $17\,788$ & never filled (partly: $2\%$) \\
+Gap of 4 or more & $24\,471$ & never touched \\
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+
+The pre-decoder works at short range (Table~\ref{tab:mechanism}). It removes most isolated faults and most pairs of
+adjacent faults. It sometimes joins two runs across a gap of one or two edges. It never touched a run or a gap of four
+edges or more, on any of the $57\,861$ candidates on which it corrects path edges only. Each proposal is accepted on
+the sign of its own logit (Sec.~\ref{sec:setting}), so the accepted corrections need not form a matching. On some
+sets it both fills a gap and corrects the isolated fault next to it, which leaves an event between them.
+
+Most often, a failure arises when the faults form short runs separated by gaps of one or two edges and the
+pre-decoder fills the gaps. The runs then merge into a single string from a boundary, with one event at its far end
+and no partner within reach. If that string is heavier than half the path, a minimum-weight matcher completes it to
+the whole path, a logical error. Among the 296 failing candidates above, the string left is a single run from a
+boundary in 192. The run has nine edges in 122 of them, ten in 45 and eleven or more in 25. In the other 104 it
+consists of several runs. In Fig.~\ref{fig:mechanism}, three corrections turn six faults into a string of nine
+edges. The matcher alone decodes the same six faults correctly, by weight: $22.3$ for the right class against $41.7$
+for the other.
+
+This account describes the Fast model on subsets of one minimum-weight logical path per basis and distance (the first
+that the searches stored), whose detectors lie in one round. The frequencies of Table~\ref{tab:mechanism} are those
+measured at $d=17$. The account covers 296 of the 367 failing sets of the path search. The other 71, among them 11 of
+the 74 six-fault sets, have a correction off the path. We found no rule for when the pre-decoder fills a gap. We
+scored three simple models of its corrections against the stored outcomes; none reproduces them well enough to be
+used (Sec.~\ref{app:repro}).
+
+\subsection{Certified failing sets of the Accurate model at distance 13}
+\label{sec:accurate}
+
+For the Accurate model, 584 failing sets are certified at $d=13$, each at both values of $p$: 331 with four faults
+and 253 with five (Table~\ref{tab:byweight}). They come from a search over $499\,952$ candidates of one to six
+faults, of which $22\,025$ fail in double precision: 333 with four faults, $1\,764$ with five and $19\,928$ with
+six. None of the $25\,421$ candidates with two or three faults fails, and neither does any single mechanism: all
+$80\,145$ were evaluated. For most of these candidates, among them $79\,376$ of the single mechanisms, that they do
+not fail rests on the single-precision screen and not on an evaluation in double precision (Sec.~\ref{sec:search}).
+None of the 48 images, and none of the images of all 490 failing sets of $d=9$ (family~T), is a failing set of this
+pipeline.
+
+\begin{table}[tb]
+\caption{\textbf{The search for the Accurate model at $d=13$, by weight.} Candidates evaluated, candidates that
+fail in double precision (at one or both values of $p$) and sets certified. The interval certificate examined all
+333 failing sets of weight four, $1\,596$ of weight five and none of weight six. Last two columns: the subsets of
+minimum-weight and near-minimum-weight logical paths (family~A) and how many of them fail.}
+\label{tab:byweight}
+\footnotesize
+\begin{ruledtabular}
+\begin{tabular}{rrrrrl}
+ & & & & Path & of which \\
+Weight & Candidates & Fail & Certified & subsets & fail \\
+\hline
+1 & $80\,145$ & 0 & -- & -- & -- \\
+2 & $371$ & 0 & -- & -- & -- \\
+3 & $25\,050$ & 0 & -- & $11\,640$ & 0 \\
+4 & $176\,027$ & 333 & 331 & $28\,956$ & 0 \\
+5 & $107\,477$ & $1\,764$ & 253 & $57\,685$ & $1\,463$ ($2.5\%$) \\
+6 & $110\,882$ & $19\,928$ & 0 & $81\,719$ & $19\,685$ ($24\%$) \\
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+
+Family~D gave 331 failing sets; all have four faults and all are certified. Each is a placement of one of eleven four-fault failing sets of the Fast pipeline at $d=9$. One pattern
+accounts for 109 of them and another for 97. Forty-three are also certified failing sets of the Fast pipeline at
+$d=13$, with the same faults, 40 of them at both values of $p$ for both models. The two other four-fault failing sets
+satisfy the two proofs but were not among those sent to NVIDIA's code. The 253 five-fault sets are subsets of
+logical paths (family~A). The 584 are thus not 584 independent failure modes. In 531 of them the pre-decoder leaves
+a single detection event (309 of the 331 placements, 222 of the 253 path subsets), and in the others two or three.
+Because a few patterns dominate these sets, this count describes the certified sets and is not a property of the
+model.
+
+How far the certificates ran, the six-fault subsets of logical paths that fail in our implementation and are not
+certified, and the two sets that NVIDIA's code did not confirm are reported in Sec.~\ref{sec:accurate_further}.
+
+\subsection{Sampled logical error rates at noise below NVIDIA's tables}
+\label{sec:rates}
+
+\paragraph{The confirmation at $d=9$.} In a pre-specified measurement made to confirm an exploratory one, the Fast
+pipeline at $d=T=9$, in our implementation, made more logical errors than PyMatching alone on the same shots
+(Table~\ref{tab:confirm}). It did so at both values of $p$ tested, which lie below the lowest noise of
+NVIDIA's tables. At $p=0.0015$ it made 345 logical errors against 224 for PyMatching alone in $6\times10^6$ shots, a
+ratio of $1.54$ ($95\%$ conditional interval $1.32$ to $1.80$). At $p=0.001$ it made 123 against 76 in
+$1.4\times10^7$ shots, a ratio of $1.62$ ($1.24$ to $2.10$). The measurement was specified before any of
+its shots, in a plan that is identified by its digest and was not registered with a third party
+(Sec.~\ref{sec:ratesmethod}). Both numbers of
+shots were fixed in advance and both were reached. The measurement counts logical errors and does not identify the
+faults of a shot, so it does not show that the certified failing sets cause the excess. The shot lists of the
+fine-tuning study (Sec.~\ref{sec:retrain}), sampled later under that study's registration, repeat the comparison at
+$d=T=9$: the released Fast pipeline made $1\,901$ logical errors against 959 for PyMatching alone in
+$1.8\times10^8$ shots at $p=0.001$, and $6\,027$ against $4\,181$ in $1.0\times10^8$ shots at $p=0.0015$. The ratios,
+1.98 and 1.44, are descriptive; at $p=0.0015$ those lists end when the pipeline has made a fixed number of errors.
+
+\begin{table*}[t]
+\caption{\textbf{Pre-specified measurement: logical errors on the same sampled shots} (counts of our
+implementation; NVIDIA's unmodified program returned the same outcome on every shot given to it and was not
+run on the others, so its count of the pipeline's errors is a lower bound). $n_{10}$: shots on which the pipeline
+is wrong and PyMatching alone is right; $n_{01}$: shots on which PyMatching alone is wrong and the pipeline is right.
+``Sign test'': exact two-sided $p$-value of $n_{10}$ against $n_{01}$, two bases together, level $0.05/4$; the test
+had to reject for five variants of this pair of counts, specified in advance (Sec.~\ref{sec:ratesmethod}); the five
+coincide in every row. ``Ratio'': logical errors of the pipeline over those of PyMatching alone, with the $95\%$
+interval conditional on the numbers of discordant shots ($n_{10}+n_{01}$) and of shots on which both are wrong, per
+row and not adjusted for the four tests. ``NVIDIA's code'': shots passed to NVIDIA's unmodified program, and on how
+many it returned our outcome. Rows: a confirmation (Fast, $d=9$), a prediction at a second distance (Fast, $d=11$)
+and a comparison with no direction predicted (Accurate). $^{a}$At $d=9$, below this model's receptive field of 13,
+where NVIDIA's model card~\cite{nvidia2026isingaccurate} claims no performance.}
+\label{tab:confirm}
+\footnotesize
+\begin{ruledtabular}
+\begin{tabular}{lllrrrrrlll}
+ & & & & \multicolumn{2}{c}{Logical errors} & & & & & \\
+Model & $d=T$ & $p$ & Shots & Pipeline & PyMatching & $n_{10}$ & $n_{01}$ & Sign test & Ratio (interval) & NVIDIA's code \\
+\hline
+Fast & 9 & $0.0015$ & $6\times10^{6}$ & 345 & 224 & 302 & 181 & $4.1\times10^{-8}$ & $1.54$ ($1.32$--$1.80$) & $4\,725$, all same \\
+Fast & 9 & $0.001$ & $1.4\times10^{7}$ & 123 & 76 & 104 & 57 & $2.6\times10^{-4}$ & $1.62$ ($1.24$--$2.10$) & $4\,576$, all same \\
+Fast & 11 & $0.0015$ & $8\times10^{6}$ & 139 & 84 & 127 & 72 & $1.2\times10^{-4}$ & $1.65$ ($1.27$--$2.15$) & $9\,311$, all same \\
+Accurate$^{a}$ & 9 & $0.0015$ & $6\times10^{6}$ & 139 & 232 & 111 & 204 & $1.8\times10^{-7}$ & $0.60$ ($0.49$--$0.73$) & $3\,793$, all same \\
+\end{tabular}
+\end{ruledtabular}
+\end{table*}
+
+The test is an exact two-sided sign test (Sec.~\ref{sec:ratesmethod}) of the shots on which only the pipeline is
+wrong ($n_{10}$) against those on which only the matcher is wrong ($n_{01}$); these are the \emph{discordant}
+shots. At each $p$ it rejects at the level $0.05/4$ (four comparisons were specified), with more errors for the
+pipeline: $302$ against $181$ at $p=0.0015$ ($p$-value $4.1\times10^{-8}$) and $104$ against $57$ at $p=0.001$
+($2.6\times10^{-4}$). The plan required the rejection for five variants of these counts, which differ in whose
+outcomes are counted and in how the shots that were not re-evaluated enter (Sec.~\ref{sec:ratesmethod}). The five
+coincide here: on the shots re-evaluated, double precision changed no outcome of the screen, NVIDIA's code returned
+our outcome on every shot it was given, and no shot of the control sample was a pipeline error.
+
+NVIDIA's unmodified program was given every shot on which our implementation's pipeline and the matcher differed,
+every shot on which the matcher was wrong, and, as a control sample, one in ten of the others with a decision inside
+the calibrated margin (Table~\ref{tab:confirm}, last column). Hence $n_{01}$ is exact and $n_{10}$ is a lower bound:
+the rejections cannot be an artefact of the shots that were not re-evaluated (Sec.~\ref{sec:rates_further}).
+
+We set these ratios beside those of the exploratory measurement at the same values of $p$, without pooling the
+counts. There the ratios were $1.40$ ($1.22$ to $1.61$) at $p=0.0015$ and $2.06$ ($1.62$ to $2.60$) at $p=0.001$
+(Table~\ref{tab:rates} of Sec.~\ref{app:explor}). In the confirmatory measurement each basis alone also shows
+the excess, and its sign test rejects at the level $0.05/4$ in three of the four cases. The exception is the $Z$
+basis at $p=0.001$, with 51 against 32 ($p$-value $0.048$). The tests per basis are descriptive; the test that
+decides is that of the two bases together, as specified in advance.
+
+The plan fixed two further comparisons, whose counts are the last two rows of Table~\ref{tab:confirm}: a prediction
+for the Fast model at $d=11$, which held, and a comparison for the Accurate model at $d=9$, below its receptive
+field, in which the pipeline, in our implementation, made fewer logical errors than PyMatching alone. Both are
+reported in Sec.~\ref{sec:rates_further}.
+
+\section{Discussion}
+\label{sec:discussion}
+
+\subsection{What the failing sets show}
+
+For some sets of fewer than $d/2$ faults, the released pre-decoders, run before PyMatching as in NVIDIA's evaluation,
+turn a syndrome that the matcher decodes correctly into one that it decodes incorrectly. For the Fast model this could
+be expected from its authors' remarks and from its receptive field. The explicit sets make it definite at every
+distance examined. For the Accurate model, whose sampled performance improves on the matcher at every distance its
+authors report, four faults suffice at $d=13$, at both values of $p$. In the language of
+failure spectra~\cite{beverland2025fail}, the numbers of faults in the last column of Table~\ref{tab:summary} bound
+the smallest failing weight of the pipelines from above. For the Fast pipeline at $d=9$ the bound is attained: no
+single fault and no pair of faults fails (Sec.~\ref{sec:pairsres}), so the smallest failing weight there is exactly
+three. At this distance the Fast pipeline's logical error probability, in the detector error model, is bounded below
+by a term of order $p^3$ at the grid values of $p$ between $10^{-5}$ and $10^{-4}$ (Sec.~\ref{sec:floor}).
+
+These sets rule out a fault-tolerance guarantee of the usual kind, which the authors of the models do not claim. At
+the values of $p$ at which the sets are certified, no guarantee that the Fast pipeline corrects every set of up to $t$
+faults can hold for $t$ above two at distance 9. The same holds for $t$ above three at distances 11 and 13, five at
+distance 17 and six at distance 21, and for the Accurate pipeline for $t$ above three at distance 13. A decoder that
+corrected every set of fewer than $d/2$ faults would give such a guarantee for $t$ up to four, five, six, eight and
+ten at these five distances, respectively. PyMatching alone also fails on some four-fault sets at distance 9
+(Sec.~\ref{sec:pmalone}). The difference is that the sets above are ones the matcher alone decodes correctly.
+
+On a logical path, for the Fast model, we can also say how the failure arises. The pre-decoder acts at short range
+and commits to its corrections before the matcher weighs the whole syndrome. The matcher then takes the lightest
+explanation of what it is shown, as a minimum-weight decoder must, and this is the wrong one when the string that the
+pre-decoder leaves weighs more than half the path. Sets written in advance from
+this account, as observed at $d=17$, gave certified failing sets at $d=21$. Where an extension predicted to fail did
+not, the stored outputs show the same account at work: the pre-decoder filled the gap and also removed the fault
+added after it.
+
+Two further features say more than the number of sets. First, the failing sets that are simplest to describe lie
+along logical paths. A string of faults that covers less than half of a logical path is the textbook case that
+matching resolves by weight. Where we found many such failures, the pre-decoders resolve a sizeable fraction of the
+evaluated subsets the other way. This is the case for the Fast pipeline at $d=9$, for the Accurate pipeline at $d=13$
+and for the eight-edge subsets of the paths examined at $d=17$ (52 of 252 four-fault subsets, $24\%$ of the six-fault
+subsets and 94 and 76 of the 300 subsets sampled in each basis, respectively). In each case this is the largest
+number of faults below half the distance, where the two explanations are closest in weight. With fewer faults the
+fraction drops: none of the
+240 subsets of two or three edges at $d=9$, $2.5\%$ of the five-fault subsets for the Accurate pipeline at $d=13$, and
+16 and 9 of the 400 subsets of seven edges sampled in each basis at $d=17$. By contrast, for the Fast pipeline with
+four faults, five of $8\,465$ subsets of logical paths fail at $d=13$, and none of $23\,666$ at $d=17$ and $21$
+(Sec.~\ref{app:repro}). We did not test for a trend in $d$.
+
+Second, in the certified sets the pre-decoder often removes all detection events but one. It does so in the worked
+example, in most sets certified at $d=13$ (531 of 584 for the Accurate model, 153 of 184 for the Fast model) and in
+165 of the 256 certified at $d=17$. The matcher can then only pair that event with a boundary. In these cases the
+pre-decoder has left no hard problem to the global decoder. It has committed to corrections whose lightest completion
+is the wrong one, and left a residual that looks easy. Sec.~\ref{app:repro} adds two observations: the smallest
+certified failing sets that we found for the Accurate model are placements at $d=13$ of patterns on which the Fast
+pipeline fails at $d=9$, and only some placements of a given pattern fail there.
+
+The sampled measurement adds a practical point. At $d=9$ and at both noise strengths of the pre-specified
+measurement, below the lowest noise of NVIDIA's tables, the Fast pipeline, in our implementation, made more logical errors than PyMatching alone on the same shots; a user would have had fewer logical
+errors without the pre-decoder. The comparison fixed in advance for the Accurate model, at $d=9$ and $p=0.0015$, went
+the other way in our implementation, below its receptive field of 13, where NVIDIA's model card claims no performance
+(Sec.~\ref{sec:rates}). This is one side of a trade between speed and accuracy: a pre-decoder is meant to reduce the
+decoding time, which is outside this study (Sec.~\ref{sec:scope}).
+
+\subsection{Certifying a failure of a learned decoder}
+
+Adversarial inputs to learned decoders have been reported~\cite{lenssen2025fooling,ikeda2025probing}. For a
+pre-decoder followed by a matcher, a claimed failure invites two objections, and the certificates answer both. One is
+numerical. A network evaluated in 16-bit arithmetic on a graphics card, in double precision on a processor, or after
+compilation is not one function. A decision close to its threshold (a logit of zero) may differ from one of these
+evaluations to another. The interval enclosure establishes what the function defined by the released weights does.
+The run of NVIDIA's code establishes what one shipped implementation does on the same inputs. The set of
+Sec.~\ref{sec:accurate_further} on which the two differ shows that the distinction matters. The other objection is
+combinatorial. A matching decoder may have several optimal solutions in different logical classes, and a claimed
+failure may be an artefact of how one implementation orders them. Exact class weights, with a gap beyond the rounding
+of the integer weights, remove this possibility. The two proofs apply beyond these models: the interval enclosure to
+any feed-forward pre-decoder with piecewise-monotone activations, and the exact class weights to any matching problem
+with a moderate number of detection events, the regime of low-weight fault sets. The word ``certified'' is also used
+for decoders that attach a certificate of optimality to each decision~\cite{krishnamoorthy2026certified}, and for
+the evaluation of a decoder on every fault set of a given size~\cite{rahman2026certified}. Here it qualifies a
+failure, not a decoder: one fault set, with proofs that hold whatever the arithmetic and the tie-breaking.
+
+\subsection{Recommendations for releases of learned decoders}
+\label{sec:recommend}
+
+Open releases are where the methods of this paper help most. We suggest five practices. The methods and programs of this paper support the first three directly and the
+certification step of the fourth; the fifth was measured for the released Fast model at $d=9$ in the fine-tuning study (Sec.~\ref{sec:retrain}).
+\begin{enumerate}
+\item \emph{Report the smallest failing weight found}, next to the sampled error rates, with a description of the
+search that found it and the largest weight up to which every fault set was evaluated without a failure. The first
+number alone is an upper bound, which a weaker search would only raise; the two together bracket the smallest failing
+weight. At small distances the bracket can close: evaluating all pairs of faults at $d=9$ took about twenty hours on
+two cloud graphics cards at once, about 39 card-hours (Sec.~\ref{sec:pairs}).
+\item \emph{Certify each failure} with the interval enclosure and the exact class weights, so that it is a property of
+the released function and of the matching problem, not of one arithmetic or one tie-breaking rule.
+\item \emph{Publish the failing sets as test cases.} They are small, exact and cheap to rerun, and other groups can
+check new releases against them.
+\item \emph{After any retraining or fine-tuning, search and certify again.} The same tools show whether the
+known failures are removed. A new search can find new ones; unless it is exhaustive, it cannot show that there are
+none. Whether training on the test cases helps is a separate question. In our registered test of one such
+fine-tuning at $d=9$ (Sec.~\ref{sec:retrain}), fewer of the listed sets failed, the logical error rate at $p=0.001$
+and $0.0015$ rose, and failing sets of three faults appeared that the released model does not have.
+A concurrent preprint carries out the loop with an exhaustive evaluation of all pairs of faults at
+$d=5$~\cite{rahman2026certified}.
+\item \emph{Consider run-time checks.} In most of the sets certified at $d=13$ and $17$ the pre-decoder leaves a
+single detection event, as noted above. Decoding the original syndrome of such shots with the matcher alone is a possible safeguard. This feature
+describes the certified sets and is not a property of the model (Sec.~\ref{sec:accurate}). The fine-tuning study
+measured such a rule for the released Fast model at $d=9$: PyMatching alone whenever the pre-decoder leaves at most
+one detection event (Sec.~\ref{sec:retrain}). On the registered shot lists it lowered the number of logical errors
+at $p=0.001$ and $0.0015$ (from $1\,901$ to $1\,408$ and from $6\,027$ to $5\,117$), still above PyMatching alone (959
+and $4\,181$), and raised it slightly at $p=0.003$ and $0.006$ (from $16\,016$ to $16\,122$ and from $19\,739$ to
+$19\,961$); it fixed 332 of 600 further failing sets of the Fast model. At low noise the rule decides
+most shots: PyMatching alone then decodes, on the full syndrome, at least 90\,\% of the shots at $p=0.001$ and at
+least 51\,\% at $p=0.003$ (Sec.~\ref{sec:rt_design}). The fraction itself and the cost in decoding time were not
+measured.
+\end{enumerate}
+Beyond these five, we also suggest reporting sampled error rates at noise strengths well below the training value,
+beyond the factor of two covered by the tables of Ref.~\cite{chamberland2026fast}, in the range that resource
+estimates for large computations assume~\cite{gidney2021factor}.
+
+\subsection{Limitations}
+\label{sec:scope}
+
+The searches are exhaustive only for the Fast model at $d=9$, and there only for single faults and pairs of faults.
+That no pair fails there is an evaluation in our implementation, not a proof: the screen alone decided most
+pairs, its agreement with double precision is measured and not proved, and NVIDIA's code was not run on the pairs
+(Secs.~\ref{sec:pairsres} and~\ref{sec:pairs}). Everywhere else, the smallest certified sets of
+Table~\ref{tab:summary} and Fig.~\ref{fig:sizes} give upper bounds on the smallest failing weight. The results give
+neither a correction radius nor an effective distance in the sense of an exponent fitted to sampled rates, and we
+fit no law in $d$. Where effective distance denotes the fewest faults on which a decoder fails at
+all~\cite{rahman2026certified}, each certified set gives an upper bound on it. Half the code distance is a
+yardstick for the number of faults, not a guarantee of these circuits. Their fault distance could not be determined,
+so we do not claim that it equals $d$ (Sec.~\ref{sec:setting}), and PyMatching alone is itself wrong on some sets of
+four faults at $d=9$ (27 of the $195\,512$ evaluations of that search, Sec.~\ref{sec:pmalone}). Every certified
+set is one that PyMatching alone decodes correctly. The Accurate pipeline was searched
+at $d=13$ only. The failing sets at $d=17$ and $21$ are subsets of one minimum-weight logical path per basis, with all
+detectors in one round. Off these paths, no set of more than four faults was examined at these distances. Where both
+were searched, the smallest failing set found off the paths had as many faults as the smallest found on them (Fast
+model at $d=13$: four) or one fewer (Fast model at $d=9$: three against four; Accurate model at $d=13$: four against
+five). At $d=21$ the failing sets satisfy the two proofs at both values of $p$, but NVIDIA's code was run on them at
+$p=0.006$ only, so they are certified at $p=0.006$ only. The samples of two to four faults that gave no failing set
+at $d=17$ and $21$ exclude nothing. The eight three-fault sets of $d=9$ have all their faults in the first three
+rounds, and the path sets of $d=17$ and $21$ have their detectors in round~1. Every failing placement of the Fast
+pipeline at $d=13$ acts on a qubit within two and a half data-qubit spacings of an edge of the patch, and none of the
+$10\,432$ placements farther from every edge fails. The one three-fault set of $d=9$ whose shifts in time are valid
+fault sets still fails when shifted by one to four rounds and no longer when shifted by five. In a wider
+construction, which moves the mechanisms of the detector error model and is evaluated in double precision without
+certificates, the released pipeline fails on $1\,306$ of the $1\,546$ copies of the 490 sets moved in time
+(Sec.~\ref{sec:retrain}). Whether failing sets of
+these weights exist in the bulk of a larger patch, or in a longer experiment, is open (Sec.~\ref{app:repro}).
+The certificates concern the released weight files, in double precision and in the 16-bit arithmetic as shipped; the
+decoding times of Ref.~\cite{chamberland2026fast} were obtained with another inference engine, at 8-bit precision,
+which we did not test.
+
+The account of Sec.~\ref{sec:mechanism} covers the Fast model on path subsets. It covers neither the Accurate model nor the
+failing sets at $d=9$, and it says where the faults of a failing set must lie, not how few suffice.
+
+The certified sets are not independent failure modes. Of the 584 sets of the Accurate model, 331 are placements of
+eleven patterns and 253 are subsets of logical paths. Of the 184 of the Fast model at $d=13$, 175 are placements of
+27 patterns. Nor are they a comparison of error rates: we give no estimate of what they contribute at the values of
+$p$ of NVIDIA's tables (Sec.~\ref{sec:floor}).
+
+The sampled results hold for one noise family and for the points of the pre-specified measurement. For the Fast
+model these are $p=0.0015$ and $0.001$ at $d=9$ and $p=0.0015$ at $d=11$; for the Accurate model, $p=0.0015$ at
+$d=9$. NVIDIA's program ran only on the shots that our implementation selected. The measurement does not identify the
+faults of a shot, so it does not show that the certified failing sets cause the excess. We do not extrapolate in $p$
+or in $d$, fit no curve and state no crossing of the two rates. No entry of the tables of
+Ref.~\cite{chamberland2026fast} is contradicted: these tables stop at $p=0.003$.
+
+All results concern memory experiments with $T=d$ rounds, one noise family, uncorrelated matching and the two
+released models; a retrained or fine-tuned model is a different object, and those of Sec.~\ref{sec:retrain} are
+studied there. The fault sets are studied at two noise
+strengths, $p=0.003$ and $0.006$. NVIDIA's code was run on one type of graphics card and in one of the arithmetics in
+which the models can be run. We measured no decoding time or throughput.
+
+\def\RTpart{main}\def\RTcut{short}
+\input{retraining/retraining_section}
+
+\section{Conclusion}
+
+We propose certified test cases as a check on learned decoders, one that sampled error rates cannot provide: explicit
+fault sets on which, provably, a pre-decoder turns a correct matching decision into a wrong one. The smallest failing
+weight is the smallest number of faults in any such failing set; the smallest failing weight found, with the search
+that found it, is a number that a release of a learned pre-decoder can report. Applied to NVIDIA's released Fast and
+Accurate pre-decoders, each followed by PyMatching as in NVIDIA's evaluation, the method finds such sets of three to
+eight circuit-level faults, fewer than half the code distance. They exist at distances 9, 11, 13, 17 and 21 for the
+Fast model and at distance 13 for the Accurate model, at one or both of the two values of NVIDIA's tables,
+$p=0.003$ and $0.006$ (at distance 21 they are certified at $p=0.006$ only). Each failure is a property of the
+function that the released weights define and of the matching problem, proved by a program for each set, and
+therefore not an artefact of floating-point rounding or of tie-breaking. NVIDIA's code as shipped, its network
+module in 16-bit arithmetic and its unmodified program, reproduces it. The smallest sets found lie where minimum-weight matching
+provably succeeds. For the Fast pipeline at distance 9, no single fault or pair of faults fails in our
+implementation, so three is the smallest failing weight there. In the detector error model, the certified sets at
+that distance give this pipeline's logical error probability a proved lower bound at each value of $p$ of a grid
+from $10^{-5}$ to $10^{-2}$; between $10^{-5}$ and $10^{-4}$ the bound grows by a factor of about 670, where a term
+of order $p^3$ alone would grow by $10^3$. On a
+logical path one inequality explains the failure. Sets written from it in advance gave certified failing sets at
+distance 21 in two of the three families predicted to fail; the third gave none.
+
+A separate, pre-specified measurement was made to confirm an exploratory one. In it, the Fast pipeline at $d=9$, in
+our implementation, made more logical errors than PyMatching alone on the same shots at $p=0.0015$ and $0.001$,
+below the lowest noise of NVIDIA's tables: the ratios were $1.54$ ($95\%$ conditional interval $1.32$ to $1.80$)
+and $1.62$ ($1.24$ to $2.10$). NVIDIA's unmodified program returned the same outcome as our implementation on every
+shot given to it. A prediction at a second distance, $d=11$ at $p=0.0015$, also held, in our implementation (ratio
+$1.65$, $1.27$ to $2.15$). In a pre-specified comparison, the Accurate pipeline, in our implementation, made fewer
+logical errors than PyMatching alone at $d=9$ and $p=0.0015$ (ratio $0.60$, $0.49$ to $0.73$), below this model's receptive
+field of 13, where NVIDIA's model card~\cite{nvidia2026isingaccurate} claims no performance. The measurement does not
+identify the faults of a shot, so it does not show that the certified sets cause the excess. It contradicts no number
+published by NVIDIA, whose tables stop at $p=0.003$. At the training value $p=0.006$ the pipelines, in our
+implementation, made fewer logical errors than PyMatching alone on the test shots of our validation, as in NVIDIA's
+tables (descriptive counts, Sec.~\ref{app:copy}).
+
+These results leave open the question on which their practical importance turns: does the smallest failing weight
+stay bounded as the distance grows? Beyond distance 9 we have only upper bounds, from searches that are not
+exhaustive and that neither support a bounded value nor exclude it.
+
+Certified test cases and sampled rates answer different questions, and a release of a learned pre-decoder can
+report both. NVIDIA's decision to release its models openly
+made this study possible. We release the test cases and
+the programs in the same spirit, so that the next generation of learned decoders can be checked against them.
+
+We also tested, in a registered study, whether training on the certified test cases helps.
+\RT{outcome.sentence} Fine-tuning with the test cases fixed failing sets that share at most one fault with any
+training case more often than the same fine-tuning without them. It did not lower the logical error rate: at
+$p=0.001$ and $0.0015$ the fine-tuned models made 7 and 4\,\% more logical errors than the released model, and more
+in every seed. A fallback rule that needs no training fixed more of these sets (55.3\,\%) and made fewer logical
+errors at these two values of $p$. No guarantee is restored: more than half of the sets were not fixed, and each
+model fine-tuned with the test cases has failing sets of three faults that the released model does not have
+(Sec.~\ref{sec:retrain}). The study says nothing about what training at NVIDIA's scale would do.
+
+\emph{Concurrent work.} While the fine-tuning study of Sec.~\ref{sec:retrain} was in progress, a preprint by Rahman
+and Arafat appeared (arXiv:2612.11630, posted on 7~December 2026)~\cite{rahman2026certified}. For the two
+pre-decoders studied here, each followed by PyMatching, it evaluates every single fault and every pair of faults of
+a $Z$-basis memory experiment at $d=5$ and $7$, distances smaller than the receptive fields of the models. It finds
+failing pairs for both models at $d=5$ and one, for the Fast model, at $d=7$, and it proves that a lookup table of
+the syndromes of all sets of up to $(d-1)/2$ faults, consulted before the decoder, restores their correction. It
+treats the graph-neural-network decoders of Lange \emph{et al.}~\cite{lange2025data} in the same way. Its
+fine-tuning experiments are set beside ours in Sec.~\ref{sec:rt_discussion}. The two audits are complementary.
+Theirs is exhaustive for pairs at small distances. Our certified failing sets are at distances at least as large as
+the receptive fields, where no pair of faults is a failing set of the Fast pipeline at $d=9$ in our implementation
+and the smallest failing sets found have three to seven faults, and each failure is proved independently of the
+arithmetic and of tie-breaking. That preprint reports that one failing pair of each model at $d=5$ is decoded
+correctly in 32-bit arithmetic; for the sets certified here, the two proofs exclude a dependence of this kind.
+``Certificate'' denotes there an
+exhaustive evaluation of all fault sets of a given size, and here one of three checks on a single fault set, two of
+them proofs. The audit reported in the Results was complete, and the fine-tuning study registered, before that
+preprint was posted, and so without knowledge of it.
+
+\section{Methods}
+\label{sec:methods}
+
+
+This section gives the three certificates on which every certified set rests; the other methods are in
+Sec.~\ref{sec:supp_methods} of the Supplemental Material.
+
+\subsection{The three certificates}
+\label{sec:cert}
+
+A failing set is \emph{certified at $p$} when the three certificates below hold at that $p$. The first is an
+observation: NVIDIA's code, as shipped, returns the failure. The second and third are proofs, carried out by a
+program for each set. Together, the two proofs give the following.
+
+\begin{quote}
+\emph{Proved statement.} Let $\Net$ be the function that the released weight file defines in exact real arithmetic.
+For a certified set $F$ at $p$, the decisions of $\Net$ on $s(F)$ are those of our double-precision implementation.
+Any exact minimum-weight matcher on the integer weights that PyMatching builds at $p$ returns $o(F)$ on $s(F)$ and,
+on the residual $s'$, returns the class that makes the pipeline wrong.
+\end{quote}
+
+The two proofs are outputs of programs, not formally verified derivations. Sec.~\ref{app:proofs} gives the
+details of the three certificates and makes explicit the trusted base on which the two proofs rest.
+
+\subsubsection{NVIDIA's code as shipped}
+\label{sec:asshipped}
+
+For each failing set $F$ submitted to NVIDIA's code, we run that code at the pinned commit on the syndrome $s(F)$
+in four ways. Its network module runs in 16-bit arithmetic with automatic mixed precision, with its compilation step
+and without it. Its complete, unmodified program runs through its launcher, again with and without compilation. The
+launcher reports only the program's outputs, so whether the complete program ran in 16-bit arithmetic cannot be
+checked from outside; the 16-bit arithmetic is established for the runs of the network module. The failure is
+\emph{confirmed as shipped} if all four runs return the pipeline's wrong prediction. The circuit, the network input
+and the matcher's prediction on the raw syndrome must also be identical to ours. Alongside these runs, NVIDIA's
+network is also evaluated in double precision; its decisions were those of our implementation on every submitted
+set. Sec.~\ref{app:proofs} states which failing sets were submitted at each distance.
+
+The 16-bit runs differed from our double-precision implementation on a few decisions only, all with the logit inside
+the calibrated margin. All runs used one type of graphics card and one of the arithmetics in which
+the models are deployed; Sec.~\ref{app:proofs} gives the comparisons and these limits.
+
+\subsubsection{Independence from rounding: an interval enclosure of the network}
+\label{sec:interval}
+
+The released file defines a real function: the weights are 16-bit binary floating-point numbers, hence exact (dyadic)
+rationals; the input takes the values $0$, $\tfrac12$ and $1$; and the activation $g$ is the formula of Sec.~\ref{sec:setting}, as
+in NVIDIA's code, with the real constants $\sqrt{2/\pi}$ and $0.044715$. A floating-point evaluation returns only an
+approximation of the exact logit $z_v(F)$, so a decision with $z_v$ near zero could be decided by rounding.
+Neglecting this is a known source of unsoundness in neural-network
+verification~\cite{jia2021exploiting,voracek2022sound}. The certificate rules out this possibility for every decision
+of a certified set: it computes an interval that provably contains $z_v$ and does not contain zero. The certificate
+belongs to the family of interval and bound-propagation certificates for neural
+networks~\cite{gehr2018ai2,gowal2018effectiveness,singh2019abstract,wang2021beta}. The property certified here is the
+sign of the logit of each decision of a released network on one fixed input, rather than robustness over a
+neighbourhood. The enclosure also bounds the rounding errors of its own computation, so it is sound for the exact
+function and not only for one floating-point evaluation of it.
+
+The interval is obtained by propagating a centre and a radius through the layers (Sec.~\ref{app:proofs}). The certificate \emph{holds} for $F$ if, for every decision $v$, the
+interval lies strictly on one side of zero and that side agrees with the decision of our double-precision
+implementation. The corrections that define $(s',\ell)$ are then those of the exact network, and so is the residual
+syndrome given to the matcher. The certificate says nothing about 16-bit arithmetic. The errors of that arithmetic,
+up to $0.042$ on a logit in our calibration (Table~\ref{tab:margins}), exceed the smallest margins certified here,
+which is why the first certificate is needed. The calibrated margin is smaller than the largest of these errors
+because it is fixed from the decisions whose logit lies within~1 of the threshold (Sec.~\ref{app:copy}). A second program re-evaluated the network on 32
+sets with $d\le13$ and found every decision on the side given by the interval certificate
+(Sec.~\ref{app:proofs}). At $d=17$ and $21$ the interval certificate rests on one program.
+
+\subsubsection{Independence from tie-breaking: exact class weights}
+\label{sec:exact}
+
+A matching decoder returns the logical class of a minimum-weight matching. If the two classes had minima of equal or
+nearly equal weight, the outcome could depend on the order in which the algorithm explores them. It could also depend
+on the rounding of the weights. For a syndrome $s$, a \emph{matching} joins every detection event to another event
+or to the boundary by a path of the matching graph at $p$. Its weight is the sum of the edge weights of its paths,
+and its logical flip is the parity of the observable along them. For a class $c\in\{0,1\}$, let $W_p(s,c)$ be the
+minimum weight of a matching of $s$ whose logical flip is $c$. We compute $W_p(s,c)$ for both classes by an exact
+optimisation, not a heuristic, carried out in double precision: shortest paths in a graph doubled by the parity of
+the logical flip, combined by a dynamic-programming recursion over subsets of the detection events
+(Sec.~\ref{app:proofs}). The recursion is exponential in the number of events, of which the certified sets have
+at most~13. Between the two class minima we require a gap larger than a bound $\delta$, proportional to the sum of
+the two weights compared. This bound covers what PyMatching's rounding of the weights to integers, and the
+floating-point rounding of our own sums, can change (Sec.~\ref{app:proofs}). The certificate \emph{holds} for $F$
+at $p$ if
+\begin{align}
+  W_p\bigl(s,o(F)\bigr) &< W_p\bigl(s,\overline{o(F)}\bigr)-\delta, \label{eq:raw}\\
+  W_p\bigl(s',\overline{o'}\bigr) &< W_p\bigl(s',o'\bigr)-\delta, \label{eq:res}
+\end{align}
+with $s=s(F)$, $(s',\ell)=\Net(s)$ and $o'=o(F)\oplus\ell$. Here $o'$ is the flip that the matcher would have to
+return on the residual for the pipeline to be right, and an overline denotes the other class.
+Inequality~\eqref{eq:raw} implies that every minimum-weight matching of the raw syndrome, for the floating-point
+weights and for PyMatching's integer weights alike, is in the right class. Inequality~\eqref{eq:res} implies that
+every minimum-weight matching of the residual is in the wrong one. Any exact minimum-weight matcher on these weights
+then returns the outcomes that make $F$ a failing set. Two assumptions enter. The statement about the integer weights
+assumes that we read the rule for those integers correctly from PyMatching's source. Its transfer to PyMatching
+itself assumes that the sparse blossom algorithm~\cite{higgott2025sparse} returns an exact minimum-weight matching
+for its integer weights.
+
+\begin{acknowledgments}
+The author thanks the authors of
+Ref.~\cite{chamberland2026fast} for releasing their models and code openly, which made this audit possible.
+\end{acknowledgments}
+
+\section*{Competing interests}
+The author declares no competing interests. This work is independent of NVIDIA and is not endorsed by it; NVIDIA
+took no part in it.
+
+\section*{Data and code availability}
+Everything needed to check this paper, except NVIDIA's weight files and code, is openly available in a public
+repository, \url{https://github.com/nicolasbonilla/certified-test-cases-qec-decoders}, with a permanent archived copy, \href{https://doi.org/10.5281/zenodo.25459425}{doi:10.5281/zenodo.25459425}.
+The deposit holds the certified fault sets
+with their circuit-level faults, syndromes, certificates and the recorded outcomes of the runs of NVIDIA's code, and
+the uncertified ones with their status. It holds the 148 sets at $d=21$ with
+their predictions and outcomes, and the audit code as it ran, with its self-checks and the notebooks. It also holds
+the rules and plans with their digests, the logs and summaries of every run, and, for every block of the sampled
+measurements, its seed, its counts and the digest of its shots. The sources of this paper and of its figures are
+included. A verification script works at three levels. Without any download, it checks the deposited files against
+their digests, rebuilds the data files from the stored results, and checks a list of statements, tables and figure
+coordinates of the paper against them. With Stim and PyMatching, it rebuilds the circuits and recomputes the syndrome
+and the exact-weight certificate of every certified set. With the two weight files, it
+recomputes the decisions of the network and the interval certificate. The deposit contains neither the weight files,
+which NVIDIA distributes under the NVIDIA Open Model License~\cite{nvidia2025openmodellicense}, nor any file of
+NVIDIA's code repository, except the lines that surround each of our changes in the patch files of the fine-tuning
+study, which are kept with the licence (Apache~2.0) and the notice file of that repository. The Supplemental
+Material identifies the weight files and the code by their digests and the commit, and states on which sets the
+verification script has been run.
+For the fine-tuning study, the deposit holds the registered package (design, hypotheses, outcome map and the frozen
+evaluation programs, with their digests), the list of departures from it, the training record of every run, the
+evaluation outputs from which every table of Sec.~\ref{sec:retrain} is rebuilt, including the outcome of every shot
+of the registered shot lists, and the two proofs for each new failure. The fine-tuned weight files derive from
+NVIDIA's weight file and, like it, are not part of the release; without them a reader can check these outputs and
+proofs for consistency but cannot recompute them.
+
+\section*{AI use disclosure}
+The author conceived, directed and revised this work and takes full responsibility for its content. AI tools
+(Anthropic's Claude) were used as assistants in its preparation.
+
+\bibliography{main}
+
+\end{document}

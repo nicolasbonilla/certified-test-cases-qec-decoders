@@ -1,0 +1,866 @@
+{
+ "checks": [
+  {
+   "check": "every listed file is present (477 listed)",
+   "detail": "",
+   "group": "manifest",
+   "status": "PASS"
+  },
+  {
+   "check": "no file outside the list",
+   "detail": "",
+   "group": "manifest",
+   "status": "PASS"
+  },
+  {
+   "check": "SHA-256 of every listed file",
+   "detail": "",
+   "group": "manifest",
+   "status": "PASS"
+  },
+  {
+   "check": "results/LARGE_FILES.zip holds the 6 large result files of results/LARGE_FILES.tsv, each with its listed SHA-256, and nothing else",
+   "detail": "",
+   "group": "manifest",
+   "status": "PASS"
+  },
+  {
+   "check": "large result files unpacked: 6 of 6, each with its listed SHA-256",
+   "detail": "",
+   "group": "manifest",
+   "status": "PASS"
+  },
+  {
+   "check": ".gitignore keeps the large result files out of the Git repository",
+   "detail": "",
+   "group": "manifest",
+   "status": "PASS"
+  },
+  {
+   "check": "data/MANIFEST.sha256: 11 data files",
+   "detail": "",
+   "group": "manifest",
+   "status": "PASS"
+  },
+  {
+   "check": "no weight file, archive, array or configuration dump",
+   "detail": "",
+   "group": "exclusions",
+   "status": "PASS"
+  },
+  {
+   "check": "no folder of vendor reference dumps (ref_*)",
+   "detail": "",
+   "group": "exclusions",
+   "status": "PASS"
+  },
+  {
+   "check": "no file named like a credential",
+   "detail": "",
+   "group": "exclusions",
+   "status": "PASS"
+  },
+  {
+   "check": "placeholders of identifiers that do not exist yet (DOI, arXiv, dates)",
+   "detail": "4 files: .zenodo.json, CITATION.cff, README.md, RELEASE_CHECKLIST.md",
+   "group": "exclusions",
+   "status": "INFO"
+  },
+  {
+   "check": "no absolute path of a personal machine",
+   "detail": "",
+   "group": "exclusions",
+   "status": "PASS"
+  },
+  {
+   "check": "no e-mail address other than the author's public one",
+   "detail": "",
+   "group": "exclusions",
+   "status": "PASS"
+  },
+  {
+   "check": "no string shaped like an access token",
+   "detail": "",
+   "group": "exclusions",
+   "status": "PASS"
+  },
+  {
+   "check": "no table of per-tensor statistics of the weight files",
+   "detail": "",
+   "group": "exclusions",
+   "status": "PASS"
+  },
+  {
+   "check": "account name inside the paths of the Kaggle datasets",
+   "detail": "103 occurrences, 1 distinct name(s): an open decision of RELEASE_CHECKLIST.md",
+   "group": "exclusions",
+   "status": "INFO"
+  },
+  {
+   "check": "rules/SHA256SUMS lists the 5 files of rules/ with their SHA-256",
+   "detail": "",
+   "group": "rules and code",
+   "status": "PASS"
+  },
+  {
+   "check": "rules/PLAN_SESION_2.md has the digest recorded on Kaggle by the run 2026-11-18_144215_sesion2",
+   "detail": "7fafe3edc345f7c3",
+   "group": "rules and code",
+   "status": "PASS"
+  },
+  {
+   "check": "rules/PLAN_SESION_3.md has the digest recorded on Kaggle by the run 2026-11-19_211645_sesion3",
+   "detail": "26a42827b37f1e2b",
+   "group": "rules and code",
+   "status": "PASS"
+  },
+  {
+   "check": "rules/PLAN_SESION_3.md has the digest recorded on Kaggle by the run 2026-11-19_204218_sesion3",
+   "detail": "26a42827b37f1e2b",
+   "group": "rules and code",
+   "status": "PASS"
+  },
+  {
+   "check": "rules/PLAN_SESION_4.md has the digest recorded on Kaggle by the run 2026-11-20_225137_sesion4",
+   "detail": "0ef808920f5d2e30",
+   "group": "rules and code",
+   "status": "PASS"
+  },
+  {
+   "check": "rules/PLAN_SESION_4.md has the digest recorded on Kaggle by the run 2026-11-20_182753_sesion4",
+   "detail": "0ef808920f5d2e30",
+   "group": "rules and code",
+   "status": "PASS"
+  },
+  {
+   "check": "rules/REGLAS_DE_PARADA.md has the digest recorded on Kaggle by every run",
+   "detail": "6 session folders",
+   "group": "rules and code",
+   "status": "PASS"
+  },
+  {
+   "check": "rules/PLAN_SESION_5.md: its session has not run, no session has recorded its digest yet",
+   "detail": "SHA-256 4433ec424b9b1452ad0fb786fba03175666080b75c37458d547a97d694febd87",
+   "group": "rules and code",
+   "status": "INFO"
+  },
+  {
+   "check": "the digest pinned in src/session4.py is that of rules/PLAN_SESION_4.md",
+   "detail": "",
+   "group": "rules and code",
+   "status": "PASS"
+  },
+  {
+   "check": "the 4 digests printed in docs/RULES_AND_PLANS.md are those of the files",
+   "detail": "",
+   "group": "rules and code",
+   "status": "PASS"
+  },
+  {
+   "check": "the accepted block of rule 1 is the text pinned in src/rules_gate.py",
+   "detail": "accepted 2026-11-16",
+   "group": "rules and code",
+   "status": "PASS"
+  },
+  {
+   "check": "src/ and vm/ are the 47 files that ran in the last session",
+   "detail": "",
+   "group": "rules and code",
+   "status": "PASS"
+  },
+  {
+   "check": "2026-11-17_154931: 53 files as stored, 1 filtered, 136 excluded, 0 deduplicated",
+   "detail": "",
+   "group": "stored results",
+   "status": "PASS"
+  },
+  {
+   "check": "2026-11-18_144215_sesion2: 35 files as stored, 1 filtered, 46 excluded, 0 deduplicated",
+   "detail": "",
+   "group": "stored results",
+   "status": "PASS"
+  },
+  {
+   "check": "2026-11-19_211645_sesion3: 53 files as stored, 1 filtered, 88 excluded, 0 deduplicated",
+   "detail": "",
+   "group": "stored results",
+   "status": "PASS"
+  },
+  {
+   "check": "2026-11-19_204218_sesion3: 20 files as stored, 1 filtered, 4 excluded, 0 deduplicated",
+   "detail": "",
+   "group": "stored results",
+   "status": "PASS"
+  },
+  {
+   "check": "2026-11-20_225137_sesion4: 64 files as stored, 1 filtered, 46 excluded, 0 deduplicated",
+   "detail": "",
+   "group": "stored results",
+   "status": "PASS"
+  },
+  {
+   "check": "2026-11-20_182753_sesion4: 49 files as stored, 1 filtered, 46 excluded, 4 deduplicated",
+   "detail": "",
+   "group": "stored results",
+   "status": "PASS"
+  },
+  {
+   "check": "files left out, by rule (results/EXCLUDED_FILES.tsv)",
+   "detail": "S1: 1, V1: 348, V2: 18, V3: 7, Z0: 6",
+   "group": "stored results",
+   "status": "INFO"
+  },
+  {
+   "check": "the 16 input files carried by later sessions are in results/",
+   "detail": "",
+   "group": "stored results",
+   "status": "PASS"
+  },
+  {
+   "check": "the ledgers of rule 3 chain from session to session and stay within the cap",
+   "detail": "Fast 131291, Accurate 500000 of 500000",
+   "group": "stored results",
+   "status": "PASS"
+  },
+  {
+   "check": "data/certified_accurate_d13.json is what tools/build_data.py writes",
+   "detail": "",
+   "group": "data from results",
+   "status": "PASS"
+  },
+  {
+   "check": "data/certified_fast_d11.json is what tools/build_data.py writes",
+   "detail": "",
+   "group": "data from results",
+   "status": "PASS"
+  },
+  {
+   "check": "data/certified_fast_d13.json is what tools/build_data.py writes",
+   "detail": "",
+   "group": "data from results",
+   "status": "PASS"
+  },
+  {
+   "check": "data/certified_fast_d9.json is what tools/build_data.py writes",
+   "detail": "",
+   "group": "data from results",
+   "status": "PASS"
+  },
+  {
+   "check": "data/floor_fast_d9.csv is what tools/build_data.py writes",
+   "detail": "",
+   "group": "data from results",
+   "status": "PASS"
+  },
+  {
+   "check": "data/ledgers.json is what tools/build_data.py writes",
+   "detail": "",
+   "group": "data from results",
+   "status": "PASS"
+  },
+  {
+   "check": "data/sessions.json is what tools/build_data.py writes",
+   "detail": "",
+   "group": "data from results",
+   "status": "PASS"
+  },
+  {
+   "check": "data/transferred_images.csv is what tools/build_data.py writes",
+   "detail": "",
+   "group": "data from results",
+   "status": "PASS"
+  },
+  {
+   "check": "data/two_proofs_only_fast_d9_time_translations.json is what tools/build_data.py writes",
+   "detail": "",
+   "group": "data from results",
+   "status": "PASS"
+  },
+  {
+   "check": "data/uncertified_accurate_d13.csv is what tools/build_data.py writes",
+   "detail": "",
+   "group": "data from results",
+   "status": "PASS"
+  },
+  {
+   "check": "certified_fast_d9.json: 490 sets (434 with the detectors of every member)",
+   "detail": "",
+   "group": "data consistency",
+   "status": "PASS"
+  },
+  {
+   "check": "certified_fast_d11.json: 11 sets (0 with the detectors of every member)",
+   "detail": "",
+   "group": "data consistency",
+   "status": "PASS"
+  },
+  {
+   "check": "certified_fast_d13.json: 1 sets (0 with the detectors of every member)",
+   "detail": "",
+   "group": "data consistency",
+   "status": "PASS"
+  },
+  {
+   "check": "certified_accurate_d13.json: 584 sets (0 with the detectors of every member)",
+   "detail": "",
+   "group": "data consistency",
+   "status": "PASS"
+  },
+  {
+   "check": "uncertified_accurate_d13.csv: 21441 sets, none of them certified",
+   "detail": "",
+   "group": "data consistency",
+   "status": "PASS"
+  },
+  {
+   "check": "no uncertified set carries the verdict 'demonstrated' at both p",
+   "detail": "",
+   "group": "data consistency",
+   "status": "PASS"
+  },
+  {
+   "check": "paper/main.tex",
+   "detail": "SHA-256 132c92788466d7863c8a2ad72235f5dbb1080dbada8b21f35671b3147fcc1ab2; with 5 figure and table files",
+   "group": "paper",
+   "status": "INFO"
+  },
+  {
+   "check": "abstract: sets certified for the Accurate model",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "abstract: sets inside the matcher's guarantee",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "introduction: the search at d = 9",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "introduction: larger distances",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "introduction: the search at d = 13",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "introduction: certified by weight",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "Sec. III.B: shots compared",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "Sec. III.B: margins",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "Sec. III.B: decisions inside the margin",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "Sec. III.B: the empty syndrome",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "Sec. III.C: single mechanisms at d = 9",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "Sec. III.C: candidates by weight at d = 9",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "Sec. III.C: single mechanisms at d = 13",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "Sec. III.C: re-evaluated in double precision",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "Sec. V.A: failing sets by weight and basis",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "Sec. V.A: path subsets",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "Sec. V.A: certified at both p",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "Sec. V.A: interval certificate",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "Sec. V.A: smallest gap",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "Sec. V.A: margins",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "Sec. V.A: smallest margin",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "Sec. V.A: smallest weight of a logical path",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "Sec. V.B: weights of the raw syndrome of the example",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "Sec. V.B: weights of the residual of the example",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "Sec. V.B: margin of the example",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "Sec. V.B: decisions of the example",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "Sec. V.C: images",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "Sec. V.D: failing sets by weight",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "Sec. V.D: two or three faults",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "Sec. V.D: interval certificate examined",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "Sec. V.D: exact weights decided",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "Sec. V.D: submitted to the vendor's code",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "Sec. V.D: certified sets",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "Sec. V.D: patterns",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "Sec. V.D: number of patterns",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "Sec. V.D: interval certificate and smallest gap",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "Sec. V.D: margins",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "Sec. V.D: smallest margin",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "Sec. V.D: residual of one event",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "Sec. V.D: decisions inside the margin",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "Sec. V.D: smallest weight of a logical path",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "Sec. V.D: inside the matcher's guarantee",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "Sec. V.D: both proofs at both p",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "Sec. V.D: not reached",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "Sec. V.D: passed the interval certificate",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "Sec. V.D: six-fault path subsets",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "Sec. V.E: the matcher alone at d = 9",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "Sec. V.E: the matcher alone at d = 13",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "Sec. V.F: the floor at p = 1e-4",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "Sec. V.F: leading coefficient",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "fig:floor: leading term as plotted",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "Appendix A: budget of the Fast model",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "Appendix A: evaluations by stage",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "Appendix A: budget of the Accurate model",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:summary (Table I), row 1",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:summary (Table I), row 2",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:summary (Table I), row 3",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:summary (Table I), row 4",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:summary (Table I), row 5",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:summary (Table I), row 6",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:summary: the certified images have four faults and are certified at both p",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:byweight (Table II), weight 1",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:byweight (Table II), weight 2",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:byweight (Table II), weight 3",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:byweight (Table II), weight 4",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:byweight (Table II), weight 5",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:byweight (Table II), weight 6",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:byweight: the weights add up to the candidates and to the failing sets",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "fig:sizes: smallest certified sets of the Fast pipeline",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "fig:sizes: smallest certified set of the Accurate pipeline",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "fig:sizes: smallest recorded failure of PyMatching alone",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "fig:floor: the 10 plotted points of the floor are grid values of data/floor_fast_d9.csv, to 1 %",
+   "detail": "largest difference 0.54 %",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "fig:floor: sampled rates of PyMatching alone (X and Z added)",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:three (Table III) lists the 8 three-fault sets of the data",
+   "detail": "X:10072, X:10985, X:1847, X:2032, X:3111, Z:11602, Z:16744, Z:19028",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "paper/data/make_numbers.py ran",
+   "detail": "",
+   "group": "paper scripts",
+   "status": "PASS"
+  },
+  {
+   "check": "paper/data/numbers_for_text.md is regenerated byte for byte",
+   "detail": "",
+   "group": "paper scripts",
+   "status": "PASS"
+  },
+  {
+   "check": "paper/data/floor.csv is regenerated byte for byte",
+   "detail": "",
+   "group": "paper scripts",
+   "status": "PASS"
+  },
+  {
+   "check": "paper/data/pm_sampled.csv is regenerated byte for byte",
+   "detail": "",
+   "group": "paper scripts",
+   "status": "PASS"
+  },
+  {
+   "check": "paper/data/radius_ratios.csv is regenerated byte for byte",
+   "detail": "",
+   "group": "paper scripts",
+   "status": "PASS"
+  },
+  {
+   "check": "paper/data/pm_alone_failures.csv is regenerated byte for byte",
+   "detail": "",
+   "group": "paper scripts",
+   "status": "PASS"
+  },
+  {
+   "check": "paper/data/make_tab_three.py ran",
+   "detail": "",
+   "group": "paper scripts",
+   "status": "PASS"
+  },
+  {
+   "check": "paper/data/tab_three.csv is regenerated byte for byte",
+   "detail": "",
+   "group": "paper scripts",
+   "status": "PASS"
+  },
+  {
+   "check": "paper/tables/tab_three.tex is regenerated byte for byte",
+   "detail": "",
+   "group": "paper scripts",
+   "status": "PASS"
+  },
+  {
+   "check": "paper/figs/make_fig_case_data.py ran",
+   "detail": "",
+   "group": "paper scripts",
+   "status": "PASS"
+  },
+  {
+   "check": "paper/figs/fig_case_data.csv is regenerated byte for byte",
+   "detail": "",
+   "group": "paper scripts",
+   "status": "PASS"
+  },
+  {
+   "check": "paper/figs/fig_case_params.tex is regenerated byte for byte",
+   "detail": "",
+   "group": "paper scripts",
+   "status": "PASS"
+  },
+  {
+   "check": "paper/figs/fig_case_source.json is regenerated byte for byte",
+   "detail": "",
+   "group": "paper scripts",
+   "status": "PASS"
+  }
+ ],
+ "deposit_check": "level 0",
+ "packages": {},
+ "platform": "win32",
+ "python": "3.11.4",
+ "seconds": 7.3,
+ "sets": [],
+ "started_utc": "2026-11-21T09:51:24Z",
+ "summary": {
+  "FAIL": 0,
+  "INFO": 5,
+  "PASS": 136,
+  "SKIP": 0,
+  "sets_compared": 0,
+  "sets_failed": 0
+ },
+ "verdict": "PASS"
+}

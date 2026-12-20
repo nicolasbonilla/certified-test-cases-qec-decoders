@@ -1,0 +1,102 @@
+pass  test_session5a.test_a1_a_process_is_killed_at_its_time_limit_and_stopped_at_its_memory_limit   3.02s
+FAIL  test_session5a.test_a1_one_call_through_the_real_worker_with_the_real_limits   0.96s
+Traceback (most recent call last):
+  File "/kaggle/working/ideaA_code/src/tests/test_session5a.py", line 1432, in main
+    globals()[name]()
+    ~~~~~~~~~~~~~~~^^
+  File "/kaggle/working/ideaA_code/src/tests/test_session5a.py", line 553, in test_a1_one_call_through_the_real_worker_with_the_real_limits
+    assert r["status"] == "decided" and r["check"]["ok"] and 1 <= r["value"] <= 3, r
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: {'circuit': {'T': 3, 'basis': 'X', 'd': 3, 'detectors': 24, 'mechanisms': 178, 'p': 0.006}, 'memory_limit_bytes': 12884901888, 'pid': 420, 'reason': "the call raised AttributeError: 'stim._stim_sse2.DetectorErrorModel' object has no attribute 'shortest_error_sat_problem'", 'seconds_of_the_process': 0.11044144630432129, 'started_utc': '2026-11-21T11:40:01Z', 'status': 'not decided', 'task': {'basis': 'X', 'd': 3, 'kind': 'sat'}, 'value': None, 'versions': {'python': '3.13.18', 'python-sat': '1.9.dev24', 'stim': '1.16.0'}, 'process': {'returncode': 0, 'timed_out': False, 'seconds': 0.31543517112731934, 'signal': None, 'max_rss_kb_of_children': 91792, 'stopped_by': None, 'wall_limit_s': 300.0}, 'name': 'item3_d3_X'}
+FAIL  test_session5a.test_a1_stims_calls_and_rc2_at_distance_3                 0.14s
+Traceback (most recent call last):
+  File "/kaggle/working/ideaA_code/src/tests/test_session5a.py", line 1432, in main
+    globals()[name]()
+    ~~~~~~~~~~~~~~~^^
+  File "/kaggle/working/ideaA_code/src/tests/test_session5a.py", line 498, in test_a1_stims_calls_and_rc2_at_distance_3
+    assert probe["ok_sat"], probe
+           ~~~~~^^^^^^^^^^
+AssertionError: {'ok_stim': True, 'ok_sat': False, 'stim': '1.16.0', 'stim_methods': {'DetectorErrorModel.shortest_graphlike_error': True, 'DetectorErrorModel.shortest_error_sat_problem': False, 'Circuit.search_for_undetectable_logical_errors': True}, 'ok_stim_sat_problem': False, 'python-sat': '1.9.dev24', 'rc2_tiny_cost': 2}
+pass  test_session5a.test_a1_the_matchers_value_against_a_hop_count_search_at_d_3_and_5   1.21s
+pass  test_session5a.test_a1_the_wdimacs_reader_and_the_check_of_a_solution    0.00s
+/kaggle/working/ideaA_code/src/exact_matching.py:520: RuntimeWarning: invalid value encountered in subtract
+  num = np.abs(D - Dt)[both]
+pass  test_session5a.test_a2_and_a3_end_to_end_on_a_small_universe_at_d_3      0.42s
+pass  test_session5a.test_a2_the_verdict_for_one_syndrome_on_a_graph_with_a_known_answer   0.00s
+pass  test_session5a.test_a2_w_min_and_the_lemma_on_real_graphs_at_d_3_and_5   0.63s
+pass  test_session5a.test_a2_w_min_on_hand_made_graphs                         0.17s
+pass  test_session5a.test_a4_a_random_network_of_the_released_architecture_at_distance_3   9.03s
+pass  test_session5a.test_a4_gmpy2_at_another_version_counts_as_not_available   0.00s
+pass  test_session5a.test_a4_one_set_end_to_end_with_the_ledger                3.42s
+pass  test_session5a.test_a4_python_flints_interface_and_the_tiny_network      0.02s
+pass  test_session5a.test_a4_the_first_layer_against_exact_fractions_and_two_layers_against_mpmath   0.01s
+pass  test_session5a.test_a4_the_released_weight_file_is_only_read             0.42s
+pass  test_session5a.test_a5_the_four_calls_and_what_each_outcome_means        7.00s
+pass  test_session5a.test_a5_the_real_script_refuses_level_2_without_the_weight_file   0.38s
+pass  test_session5a.test_the_declaration_of_earlier_runs                      0.00s
+pass  test_session5a.test_the_deposits_copy_is_checked_against_its_manifest    0.00s
+pass  test_session5a.test_the_ledger_of_part_a_refuses_beyond_its_reservation   0.66s
+pass  test_session5a.test_the_plans_numbers_are_the_codes                      0.00s
+pass  test_session5a.test_the_real_input_files_give_the_counts_of_plan_section_0   2.52s
+pass  test_session5a.test_the_sets_of_a4_come_in_the_plans_order               0.01s
+IDEA A -- SESSION 5, PART A -- SUMMARY (no graphics card; no new fault set evaluated by either network)
+status       : 
+reason       : -
+exit code    : 0  (0 every analysis ran to its end; 14 something is incomplete; 13 a defect)
+plan SHA-256 : fdc0ebee66aadf5a99e6b78f228a8eafed9c2da8bf541b674c7b247626aaae9e  (pinned in src/s5a_inputs.py: fdc0ebee66aadf5a99e6b78f228a8eafed9c2da8bf541b674c7b247626aaae9e)
+rules SHA-256: rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr
+code hash    : ;  minutes: ;  earlier runs of part A declared: 
+
+STEPS (name, exit code, seconds):
+
+INPUTS (plan section 0): 1 files of sessions 2-4 pinned; the deposit's copy 3 files, manifest mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm
+  certified sets: Fast d=9 490 (8 three-fault, 480 at both p), d=11 11, d=13 1; Accurate d=13 584; two proofs only: 25 translations at d=9, 1337 Accurate sets (None more at one p only)
+
+A1. FAULT DISTANCE OF THE CIRCUITS (p = 0.006, T = d; each call in its own process, 12 GB and its time limit)
+  d basis  matcher's edges  graph-like (plain) heuristic    exact minimum  exact = d
+  9 X      9                9                  9            not decided    not decided
+  9 Z      None             None               None         not decided    not decided
+  11 X     None             None               None         not decided    not decided
+  11 Z     None             None               None         not decided    not decided
+  13 X     None             None               None         not decided    not decided
+  13 Z     None             None               None         not decided    not decided
+  17 X     None             (only the matcher's model at this distance)
+  17 Z     None             (only the matcher's model at this distance)
+  21 X     None             (only the matcher's model at this distance)
+  21 Z     None             (only the matcher's model at this distance)
+  not decided: item3_d9_X: killed at its limit of 40.0 min
+
+A2. THE MATCHER'S GUARANTEE (exact W_min(p); verdict of the RIGHT class on the observable-carrying part)
+  d basis  p       W_min          boundary path  edges  cross-type  W_min attained by
+  9 X      0.006   33.070000      33.070000      9      0           the boundary-to-boundary path
+  checks: {}
+  model     d   class             p          n   below   equal   above undecid.   ratio W(right)/W_min: min / median / max
+  fast      9   certified         0.006      1       1       0       0        0   0.3500 / 0.3500 / 0.3500
+  (per number of faults and family: the 'table' of session5a_summary.json; every set: a23/a2_results.json)
+  three faults: fast_d9:X:1        p=0.006  W(right) 11.600000  ratio 0.3500  below
+
+A3. THE RECORDED FAILURES OF PYMATCHING ALONE (no network evaluated)
+  1 of 1 pairs (set, p); grid: 61 values done, 0 not reached, 0 rows
+  pm_s2:X:5031     p=0.006  whole W(right) 25.0000 W(wrong) 18.0000 | carrier W(right) 20.0000 (ratio 0.6000) W(wrong) 13.0000 (ratio 0.4000) | PyMatching predicts 1 (fails: True) | PyMatching alone surely fails | subset of a stored path: False
+
+A4. INDEPENDENT RE-EVALUATION IN BALL ARITHMETIC (Arb through python-flint, 128 bits)
+  python-flint 0.9.0; R4.3's interval recomputed with gmpy2 2.2.1
+  sets: holds 1, does not hold 0, DEFECT 0, not reached 0, not done 0, never started 0 (adopted from an earlier run: 0)
+  seven drawn positions among the 580 other certified sets: [1, 2, 3, 4, 5, 6, 7]
+   1 fast_d9:X:1              holds          decisions 2097; largest radius 1e-36; largest |mid - f64| 1e-13; smallest |mid| 0.4
+
+A5. THE DEPOSIT'S VERIFICATION SCRIPT (a test of the script, not a new result)
+  level0           mismatch  at least one mismatch (exit code 1)
+      [FAIL] paper x
+
+RULE 3, FAST MODEL (part A's own ledger; part B's prior is 132857 whatever part A did)
+  prior 131291 + started in this run 3 = 131294 of 500000; part A in all its runs: 3 of its 1566 (A4 3 of 60, A5 0 of 1506; unattributed 0)
+  counted apart (sets of the Accurate model, in no ledger): A4 0, A5 0
+
+Nothing was shut down or deleted.  No candidate was searched; NVIDIA's code was not downloaded or run.
+
+pass  test_session5a.test_the_summary_and_its_exit_codes                       0.04s
+------------------------------------------------------------------------------
+tests passed: 22   failed: 2   skipped: 0   total time: 30.1s
+failed: test_a1_one_call_through_the_real_worker_with_the_real_limits, test_a1_stims_calls_and_rc2_at_distance_3
+RESULT: FAILED

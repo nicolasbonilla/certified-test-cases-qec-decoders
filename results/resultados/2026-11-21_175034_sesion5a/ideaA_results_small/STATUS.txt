@@ -1,0 +1,22 @@
+IDEA A, SESSION 5 PART A ON KAGGLE -- STATUS
+status            : SESSION FINISHED: all steps ran and every analysis ran to its end (read SESSION5A_SUMMARY.txt; a call of A1 that is 'not decided' is an outcome, not an unfinished step)
+reason            : -
+session exit code : 0   (0 = SESSION FINISHED: all steps ran and every analysis ran to its end (read SESSION5A_SUMMARY.txt; a call of A1 that is 'not decided' is an outcome, not an unfinished step); 10 = SESSION STOPPED: a refused start, a failed self-check, or a step that could not run (on Kaggle a new push does NOT resume); 13 = SESSION STOPPED: A DEFECT (A2/A3: a stored syndrome not reproduced or the lemma of W_min violated; A4: a ball disjoint from R4.3's interval or on the other side of zero; A5: a set the deposit's script does not reproduce); nothing is claimed for the sets concerned until it is understood (read the DEFECT files); 14 = SESSION ENDED WITH SOMETHING INCOMPLETE: an analysis is 'not done', sets or grid values were not reached, or a level of the deposit's script could not run (read the flags in SESSION5A_SUMMARY.txt); None = the session did not run)
+set-up exit code  : 0
+minutes           : 262.3
+graphics card     : not used (part A runs without one); NVIDIA's code: not downloaded, not run
+Python            : 3.13.18
+rules file SHA-256: e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a
+rules accepted    : yes   (> **Aceptación:** ACEPTADO por el autor el 16-11-2026)
+rule text (block) : SHA-256 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d; identical to the text pinned in the code: yes
+plan file SHA-256 : e14322188dc3b240d02d4ab6e4281ec1c5b5d9943489a821776fc43c3a6a9bb5   (PLAN_SESION_5.md of the code dataset; pinned in src/s5a_inputs.py: e14322188dc3b240d02d4ab6e4281ec1c5b5d9943489a821776fc43c3a6a9bb5; equal: yes)
+deposit's copy    : manifest RELEASE_CANDIDATE.sha256 SHA-256 9e079995f3cbb7b95a37a8f31bc738211a08b2a31b42a7b8dd521bac5615c8ac (pinned in src/s5a_inputs.py: 9e079995f3cbb7b95a37a8f31bc738211a08b2a31b42a7b8dd521bac5615c8ac; equal: yes)
+rule 3, Fast model: prior 131291 of 500000; part A may use at most 1566 passes in all its runs (its own ledger file); part B's prior is 132857 whatever part A did (src/s5a_inputs.py)
+earlier runs      : declared in SESSION5A_EARLIER_RUNS.txt: earlier_runs_of_session5a: 0
+earlier part A    : none (no session5a_prior/ in the code dataset: nothing is added to the prior)
+for a later run   : /kaggle/working/ideaA_session5a_prior.tar.gz (0.01 MB): s5a_rule3_ledger_fast.json, s5a_passes.json, a4_results.json
+large outputs     : written to /kaggle/temp/ideaA_work; in the notebook output: ['/kaggle/working/ideaA_large_outputs/session5a.tar (0.01 GB)']
+
+Kaggle's own status 'complete' only says that the notebook ended.  What the session found is in
+SESSION5A_SUMMARY.txt (in this folder, when the session ran).
+Nothing was shut down or deleted.

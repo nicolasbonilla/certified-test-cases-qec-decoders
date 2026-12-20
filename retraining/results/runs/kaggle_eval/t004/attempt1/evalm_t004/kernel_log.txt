@@ -1,0 +1,26 @@
+[   0.00 min] evaluation session t004, mode t4 (frozen programs; outputs sealed)
+[   0.00 min] step machine: 4 CPU(s); GPUs: Tesla T4; Tesla T4
+[   0.84 min] step code: package manifest 0ac2c6dbd6ec56202c0b03085307a2e0e3f78d34f60e0e758a8e8a489a153a0d = registered; 673 files verified
+[   1.10 min] step pins: pip rc=0; versions {"gmpy2": "IMPORT-ERROR ModuleNotFoundError", "mpmath": "1.3.0", "numpy": "2.1.3", "pymatching": "2.4.0", "python": "3.13.16", "scipy": "1.16.3", "stim": "1.16.0", "torch": "2.11.0+cu130"}
+[   1.10 min] step eval shim: sitecustomize.py 975f8812ef83a4678d3fae73b8366673950f1de05af549d515b73e4534bdc0e6
+[   1.12 min] step inputs: 2 model file(s) and the lists file verified by SHA-256
+[   1.12 min] step weight-load self-check (A3_1104, shim on): PASS
+[   1.16 min] step gpu probe: process p0 sees Tesla T4
+[   1.19 min] step gpu probe: process p1 sees Tesla T4
+task e3a__A3_1104: process p0, exit codes [0], status ok
+task e3a__A3_1105: process p1, exit codes [0], status ok
+sha256 bcec58d93b950a95c0cdf598cdb003fec30e3b9b23633e4e871f86edae91e298  SEALED_DO_NOT_OPEN/e3a__A3_1104/e3a_A3_1104.json
+sha256 e9f82a4e50de2c11e70e87d74758dd70dc4ae9dd65482245cf6c5f8da92ae065  SEALED_DO_NOT_OPEN/e3a__A3_1104/stdout.txt
+sha256 c17012462dd080d22859a1d0585c6260c0eb8b56440105e1fd5479d5d6092034  SEALED_DO_NOT_OPEN/e3a__A3_1105/e3a_A3_1105.json
+sha256 31fb8fe8043d9cb848a7d7daa72f69402e1cae46ccbe000f7f4c75f786a8bbce  SEALED_DO_NOT_OPEN/e3a__A3_1105/stdout.txt
+sha256 1013e86bf158dcf043b97516a4404a0adbaaf35ec969f1817bae54d84ac5e944  SESSION_MANIFEST.json
+sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  diagnostics/e3a__A3_1104.stderr.txt
+sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  diagnostics/e3a__A3_1105.stderr.txt
+sha256 07d3984c6505b684399f1cb1b32f1132ecae6a50e393d24114f4445fef6b68cf  diagnostics/gpu_probe_0.txt
+sha256 89e050c3ddbe18759575b0628d8778fa54108b79e61fe6a41224358a04f3e4ab  diagnostics/gpu_probe_1.txt
+sha256 9218d8baeefe2cbf4010f5c2792f2ecbafc185b6dcdd50a402321a8c266b8781  diagnostics/nvidia_smi.txt
+sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  diagnostics/pip_install.txt
+sha256 48a1e49bf553d44bd0125f6fd3702e0f1af58f01168c807b0fde6f6c43459dde  diagnostics/versions_probe.txt
+sha256 b7dd96e17624da415c251d4569b56ebfcc27fbbf8c4ef4d9c3a2557f43f63fd6  diagnostics/weight_load_selfcheck.txt
+session status: DONE
+END

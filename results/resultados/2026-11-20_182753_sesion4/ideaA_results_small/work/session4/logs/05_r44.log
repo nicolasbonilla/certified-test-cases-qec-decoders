@@ -1,0 +1,11 @@
+[2026-11-20T16:40:11Z +    12.9s] R4.4: up to 24 events (memory available (MemAvailable of /proc/meminfo) >= 4 x the subset table's peak at 24 events (about 0.7 GB, PLAN_SESION_4.md section 3); else 20 events)
+[2026-11-20T16:40:12Z +    14.7s] d=13 basis X: 2184 detectors, 40073 mechanisms (1.8 s)
+[2026-11-20T16:40:14Z +    16.4s] d=13 basis Z: 2184 detectors, 40072 mechanisms (1.7 s)
+[2026-11-20T16:40:17Z +    18.9s] R4.4 oracle d=13 basis X p=0.006: 10872 edges, rebuild check True, derived from PyMatching 2.4.0's source, rho 7.51e-08, max events 24 (0.8 s)
+/kaggle/working/ideaA_code/src/exact_matching.py:520: RuntimeWarning: invalid value encountered in subtract
+  num = np.abs(D - Dt)[both]
+[2026-11-20T16:40:18Z +    19.8s] R4.4 oracle d=13 basis X p=0.003: 10872 edges, rebuild check True, derived from PyMatching 2.4.0's source, rho 6.54e-08, max events 24 (0.8 s)
+[2026-11-20T16:40:52Z +    54.1s] R4.4 oracle d=13 basis Z p=0.006: 10872 edges, rebuild check True, derived from PyMatching 2.4.0's source, rho 7.48e-08, max events 24 (0.8 s)
+[2026-11-20T16:40:53Z +    54.9s] R4.4 oracle d=13 basis Z p=0.003: 10872 edges, rebuild check True, derived from PyMatching 2.4.0's source, rho 6.52e-08, max events 24 (0.8 s)
+[2026-11-20T16:57:48Z +  1070.5s] R4.4: 44050 (hit, p): holds 10016, does not hold 12, not decided 34022 (more than 24 events 0, not reached 34022); CUT: less than 0.5 min were left of the step's time limit (18 min)
+RESULT: R4.4 ended: holds 10016, does not hold 12, not decided 34022 (cut: less than 0.5 min were left of the step's time limit (18 min))

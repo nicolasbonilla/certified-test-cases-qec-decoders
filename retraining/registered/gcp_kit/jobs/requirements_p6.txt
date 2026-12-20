@@ -1,0 +1,27 @@
+# gcp_kit/jobs/requirements_p6.txt -- the Python stack of every GPU job on Google Cloud (preregistration Section 8.2).
+# Pinned to the versions the Kaggle T4 runs actually used (feasibility test:
+# kaggle/resultados/2026-11-30_195632_train_feasibility/feas_results/pip_freeze_relevant.txt and pip_install_tail.txt;
+# seed test and evaluation tests used the same install route), so that L4 and T4 differ in GPU, driver and Python
+# minor version only.  Installed OFFLINE into a venv on the VM (jobs_lib.sh p6_setup_python) from wheels staged by
+# stage_inputs.sh; the image's own torch 2.9 is not used (NVIDIA's requirements file explains why torch must come
+# from the cu128 index with cuquantum-python-cu12).  Download needs:
+#   --extra-index-url https://download.pytorch.org/whl/cu128   (torch only; given on the pip command line)
+torch==2.11.0+cu128
+cuquantum-python-cu12==26.11.0
+custabilizer-cu12==0.5.0
+cuda-bindings==12.9.11
+nvmath-python==1.0.1
+cupy-cuda12x==14.2.0
+nvidia-cudnn-cu12==9.19.0.56
+nvidia-nccl-cu12==2.28.9
+numpy==2.1.3
+scipy==1.16.3
+stim==1.16.0
+PyMatching==2.4.0
+hydra-core==1.3.8
+omegaconf==2.3.1
+antlr4-python3-runtime==4.9.3
+safetensors==0.8.0
+torchinfo==1.8.0
+# evaluation programs: certificates use gmpy2 2.2.1 (MPFR interval enclosure)
+gmpy2==2.2.1

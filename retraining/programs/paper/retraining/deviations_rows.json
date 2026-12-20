@@ -1,0 +1,157 @@
+{
+ "about": "Rows of the table 'Changes from the registration of the fine-tuning study' (Supplemental Material). One row per entry of osf_registration/DEVIATIONS_LOG.md, in the order of the log; make_retraining_tables.py --deviations-only stops if a row and an entry do not match. Text is LaTeX. Rule (2026-12-12): what the plan said, what was done, the effect; no clock times, digests, program or job names, no account of why it happened. 'table' (author's instruction of 2026-12-12): true = the row is printed (it concerns how a quantity was computed, what was run again, what was known before unblinding, or when the notes were registered); false = logistics (the hosting of the jobs, communication, comment lines of a file): the note stays in the registered log and the paper only counts it. The row on the registration of the notes says 'on the day this paper was posted': true only once the complete log is registered on OSF that day.",
+ "rows": [
+  {
+   "date": "2026-12-05",
+   "title_has": "design not shared with NVIDIA",
+   "table": false,
+   "plan": "The registered design is shared with the lead author of NVIDIA's model when the study starts.",
+   "done": "It was not sent at the start of the study.",
+   "effect": "None (communication only)."
+  },
+  {
+   "date": "2026-12-06",
+   "title_has": "could not read the fine-tuned weight files",
+   "table": true,
+   "plan": "The evaluation programs are frozen before any fine-tuned model exists.",
+   "done": "The frozen loader asks for a label in the metadata of a weight file, which the fine-tuned files do not carry. A wrapper supplies the label in memory; the programs, the weight files and every tensor are unchanged.",
+   "effect": "None."
+  },
+  {
+   "date": "2026-12-06",
+   "title_has": "pilot E1 rerun with a longer time limit",
+   "table": true,
+   "plan": "The pilot evaluation E1 is rerun only after an infrastructure or tooling cause is fixed and written down, never because of its numbers.",
+   "done": "Its first run reached its time limit before the program ended and wrote no output. It was rerun with a longer limit.",
+   "effect": "None (same program and inputs)."
+  },
+  {
+   "date": "2026-12-06",
+   "title_has": "standard Google Cloud VMs instead of Spot VMs",
+   "table": false,
+   "plan": "Every training run uses preemptible cloud machines.",
+   "done": "Training runs used standard or preemptible machines of the same type, whichever had capacity.",
+   "effect": "None expected: the kind of machine does not enter the computation, and a resumed run was shown equal, bit for bit, to an uninterrupted one."
+  },
+  {
+   "date": "2026-12-08",
+   "title_has": "run-time information seen before unblinding",
+   "table": true,
+   "plan": "Outputs of fine-tuned models stay sealed until unblinding, and the run times of evaluation jobs are hidden by padding.",
+   "done": "The E1 evaluations of two models (arms A3 and A4, seed 1101) reached the time limit of their job, which became known before unblinding; no output existed or was opened. They were rerun in three parts with the same program and inputs, and the other main models of those arms were run in the same three parts from the start.",
+   "effect": "None on the computation; the analysis decisions had been fixed before."
+  },
+  {
+   "date": "2026-12-09",
+   "title_has": "other European zones",
+   "table": false,
+   "plan": "Cloud machines run in three zones of one region.",
+   "done": "When none of those zones had a free GPU, the same machine type was used in other European zones or, for the last evaluations, in North American ones; the registered zones were always tried first.",
+   "effect": "None expected: the zone does not enter the computation (checked on a test run before use)."
+  },
+  {
+   "date": "2026-12-09",
+   "title_has": "lasted longer than its time padding",
+   "table": true,
+   "plan": "An evaluation job on Kaggle ends at a fixed time after its start, so that its length says nothing about an outcome.",
+   "done": "One job that held 14 tasks ran longer than that fixed time. Only its total length became visible: no time per task or per model, and no outcome.",
+   "effect": "None."
+  },
+  {
+   "date": "2026-12-10",
+   "title_has": "requirements file staged with the wheels",
+   "table": false,
+   "plan": "The Python packages of every cloud job are pinned by a registered requirements file.",
+   "done": "The copy of that file read on the machines is an earlier text of it that differs in comment lines only; the same packages at the same versions are installed from the same files.",
+   "effect": "None."
+  },
+  {
+   "date": "2026-12-11",
+   "title_has": "pairs at once on the one GPU",
+   "table": true,
+   "plan": "The evaluation E2 runs with fixed settings, one pair of model and shot list at a time; any further speed-up must reproduce the frozen outputs on the released model and be registered before it evaluates a fine-tuned model.",
+   "done": "At $d=9$ two pairs are evaluated at the same time on the one GPU. Before use, the outputs on the released model were reproduced bit for bit on four registered lists.",
+   "effect": "None: the outputs are identical shot by shot."
+  },
+  {
+   "date": "2026-12-12",
+   "title_has": "second Kaggle account",
+   "table": false,
+   "plan": "Kaggle jobs run on two T4 GPUs and start only if the weekly GPU quota covers 1.25 times their expected time. No account is named.",
+   "done": "The shot lists of the released model at $d=17$ and $21$ may run under a second account, from private copies of the same inputs, compared file by file with the originals before use.",
+   "effect": "None on the registered tests: those lists enter only the descriptive results at $d=11$ to $21$."
+  },
+  {
+   "date": "2026-12-12",
+   "title_has": "registered on OSF on 2026-12-12",
+   "table": true,
+   "plan": "Each note is registered on OSF before the step it concerns.",
+   "done": "The notes were written in a dated log. The log was registered on OSF as a whole on 2026-12-12 and, complete, on the day this paper was posted; most notes were therefore registered after the step they concern.",
+   "effect": "None."
+  },
+  {
+   "date": "2026-12-12",
+   "title_has": "fine-tuned models may run on T4",
+   "table": false,
+   "plan": "Shot lists may be evaluated on Kaggle T4 GPUs by whole lists, with the same program. No account is named.",
+   "done": "Some $d=9$ lists of fine-tuned models may be evaluated on Kaggle T4 GPUs under the second account, from private copies of the models compared file by file with the originals before use.",
+   "effect": "None: each list is evaluated once, by the same program, with outputs per shot."
+  },
+  {
+   "date": "2026-12-13",
+   "title_has": "mapping check on the public hardware data",
+   "table": true,
+   "plan": "The exploratory comparison on public hardware data starts with a check that the hardware detectors, reordered to NVIDIA's input, have exactly the detector graph of the reference circuit; otherwise it is dropped. The registered program holds the check, and no reader of the datasets.",
+   "done": "A program written after registration reads the circuits of the two datasets and calls the registered check unchanged, also on a copy with the coordinates turned by $45^\\circ$. No experiment passed, and the comparison was dropped as registered.",
+   "effect": "None (the comparison is exploratory and outside the tests)."
+  },
+  {
+   "date": "2026-12-13",
+   "title_has": "certificates of new failures",
+   "table": true,
+   "plan": "New failures are reported with their weights and certificates. The evaluation programs are frozen before any fine-tuned model exists.",
+   "done": "No frozen program certifies a failing set of a fine-tuned model. A program written before unblinding, and tested on the released model only, applies the two proofs of the audit with the fine-tuned model's network to the sets of the registered list that fail for that model and not for the released one.",
+   "effect": "None on the tests; the counts are descriptive."
+  },
+  {
+   "date": "2026-12-13",
+   "title_has": "pairs of E3c",
+   "table": true,
+   "plan": "All pairs of faults at $d=9$ are evaluated for A3 and A2 of seed 1101. The 32-bit weights are a secondary column.",
+   "done": "The pairs are evaluated last, after every registered test, with the audit's pair program and the model's weight file. The 32-bit column was not produced: the frozen programs round every weight file to 16 bits.",
+   "effect": "None on the tests."
+  },
+  {
+   "date": "2026-12-14",
+   "title_has": "c076",
+   "table": true,
+   "plan": "As above: an evaluation job on Kaggle ends at a fixed time after its start.",
+   "done": "A second job that held 14 tasks ran longer than that fixed time (4.5 h instead of 4.0 h). Again only its total length became visible: no time per task or per model, and no outcome.",
+   "effect": "None."
+  },
+  {
+   "date": "2026-12-14",
+   "title_has": "A0+W on the E1 collections",
+   "table": true,
+   "plan": "The fine-tuned model is compared with the released model under the fallback rule on the certified sets and on sampled shots. The frozen programs cover the sampled shots only.",
+   "done": "A program written before unblinding, with the definition fixed then, says which certified sets the fallback rule fixes for the released model. It was run after unblinding, and the table program was changed to read its output.",
+   "effect": "None on the tests; the comparison is descriptive."
+  },
+  {
+   "date": "2026-12-14",
+   "title_has": "third Kaggle account",
+   "table": false,
+   "plan": "Kaggle sessions under one account (none is named).",
+   "done": "The last lists of A0 at d = 17 and 21 and the pair sessions of E3c may run under a third account of the author's group, from private copies of the inputs compared by SHA-256.",
+   "effect": "None: descriptive measurements only, by the frozen programs with inputs verified inside each session."
+  },
+  {
+   "date": "2026-12-14",
+   "title_has": "E2 of A3-L2SP at p = 0.001 and 0.0015",
+   "table": true,
+   "plan": "Fallback rule defined for A0 only; variants measured at p = 0.003 and 0.006.",
+   "done": "Added after unblinding, with the results known: the fallback rule read for the fine-tuned models, and A3-L2SP measured at p = 0.001 and 0.0015. Both are reported as exploratory.",
+   "effect": "None on the tests or the registered tables."
+  }
+ ]
+}

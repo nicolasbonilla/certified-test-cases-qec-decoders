@@ -1,0 +1,65 @@
+% data/numbers.tex -- written by paper/retraining/make_retraining_tables.py; do not edit by hand.
+% inputs file SHA-256 46f84399dd688d279eb2d20095312fb7579e5dbcfa1cb6e3a9ec7ffa110dc7dc; written 2026-12-20 03:48 UTC
+
+\expandafter\def\csname RT@a0w.below\endcsname{no}
+\expandafter\def\csname RT@a0w.diff\endcsname{$3.3\times10^{-5}$}
+\expandafter\def\csname RT@a0w.diff_ci\endcsname{$-2.1\times10^{-4}$--$2.8\times10^{-4}$}
+\expandafter\def\csname RT@a0w.ler_A0W\endcsname{0.02538}
+\expandafter\def\csname RT@a0w.ler_A3\endcsname{0.02541}
+\expandafter\def\csname RT@cv.sentence\endcsname{the H1 effect of seeds 1101--1102 retrained on Kaggle (two T4 GPUs) was consistent with the main venue by the pre-declared criteria (a) and (b)}
+\expandafter\def\csname RT@cv.verdict\endcsname{consistent}
+\expandafter\def\csname RT@design.E_A3_X\endcsname{2940.7}
+\expandafter\def\csname RT@design.E_A3_Z\endcsname{4031.6}
+\expandafter\def\csname RT@design.E_A4_X\endcsname{2940.7}
+\expandafter\def\csname RT@design.E_A4_Z\endcsname{4031.6}
+\expandafter\def\csname RT@design.E_A5_X\endcsname{4544.7}
+\expandafter\def\csname RT@design.E_A5_Z\endcsname{5153.8}
+\expandafter\def\csname RT@design.f\endcsname{5\,\%}
+\expandafter\def\csname RT@e3.new_total_A3\endcsname{715}
+\expandafter\def\csname RT@guards.ok_0.001\endcsname{yes}
+\expandafter\def\csname RT@guards.ok_0.003\endcsname{yes}
+\expandafter\def\csname RT@guards.ok_0.006\endcsname{yes}
+\expandafter\def\csname RT@guards.verdict\endcsname{all hold}
+\expandafter\def\csname RT@h1.ci\endcsname{0.1658--0.2389}
+\expandafter\def\csname RT@h1.fixed_A2_pct\endcsname{27.1\,\%}
+\expandafter\def\csname RT@h1.fixed_A3_pct\endcsname{47.4\,\%}
+\expandafter\def\csname RT@h1.groups\endcsname{600}
+\expandafter\def\csname RT@h1.mean_delta_all\endcsname{0.2031}
+\expandafter\def\csname RT@h1.mean_delta_nontied\endcsname{0.4398}
+\expandafter\def\csname RT@h1.nontied\endcsname{277}
+\expandafter\def\csname RT@h1.noov_groups\endcsname{570}
+\expandafter\def\csname RT@h1.noov_mean_delta\endcsname{0.1901}
+\expandafter\def\csname RT@h1.p\endcsname{$1.0\times10^{-5}$}
+\expandafter\def\csname RT@h1.seed_losses\endcsname{0}
+\expandafter\def\csname RT@h1.seed_p\endcsname{0.016}
+\expandafter\def\csname RT@h1.seed_ties\endcsname{0}
+\expandafter\def\csname RT@h1.seed_wins\endcsname{6}
+\expandafter\def\csname RT@h1.verdict\endcsname{rejected}
+\expandafter\def\csname RT@h1b.A3_d13c_pct\endcsname{94.9\,\%}
+\expandafter\def\csname RT@h1b.A3_heldout_pct\endcsname{94.0\,\%}
+\expandafter\def\csname RT@h1b.A3_s1_pct\endcsname{91.1\,\%}
+\expandafter\def\csname RT@h1b.A3_s2_pct\endcsname{90.1\,\%}
+\expandafter\def\csname RT@h1b.A3_train_pct\endcsname{99.7\,\%}
+\expandafter\def\csname RT@h1b.A3_val_s1_pct\endcsname{94.4\,\%}
+\expandafter\def\csname RT@h1b.A3_val_s2_pct\endcsname{98.4\,\%}
+\expandafter\def\csname RT@h2a.b\endcsname{$2\,728$}
+\expandafter\def\csname RT@h2a.c\endcsname{$2\,373$}
+\expandafter\def\csname RT@h2a.p\endcsname{1.000}
+\expandafter\def\csname RT@h2a.verdict\endcsname{not rejected}
+\expandafter\def\csname RT@h2b.ratio_0.003\endcsname{1.003}
+\expandafter\def\csname RT@h2b.ratio_0.006\endcsname{1.013}
+\expandafter\def\csname RT@h2b.upper_0.003\endcsname{1.014}
+\expandafter\def\csname RT@h2b.upper_0.006\endcsname{1.022}
+\expandafter\def\csname RT@h2b.verdict\endcsname{not tested}
+\expandafter\def\csname RT@h2c.b\endcsname{$2\,641$}
+\expandafter\def\csname RT@h2c.c\endcsname{$1\,831$}
+\expandafter\def\csname RT@h2c.p\endcsname{1.000}
+\expandafter\def\csname RT@h2c.verdict\endcsname{not tested}
+\expandafter\def\csname RT@outcome.code\endcsname{R1b}
+\expandafter\def\csname RT@outcome.prefix\endcsname{In a small fine-tuning of NVIDIA's released model with NVIDIA's training code (commit 2747f529, patched as listed; $N=2\times10^{7}$ samples, about 0.3\,\% of NVIDIA's training),}
+\expandafter\def\csname RT@outcome.sentence\endcsname{In a small fine-tuning of NVIDIA's released model with NVIDIA's training code (commit 2747f529, patched as listed; $N=2\times10^{7}$ samples, about 0.3\,\% of NVIDIA's training), certified failure cases removed 47.4\,\% of failures in new families (failing sets that share at most one fault with any training case) (A2, noise change only: 27.1\,\%); a reduction of the logical error rate beyond the noise change was not shown at $p=0.001$--$0.0015$; an increase at $p=0.003$ and $0.006$ of at most $5\,\%$ was not shown (upper limits 1.014, 1.022).}
+\expandafter\def\csname RT@outcome.share\endcsname{0.3\,\%}
+\expandafter\def\csname RT@runs.attempts\endcsname{307}
+\expandafter\def\csname RT@runs.failed\endcsname{222}
+\expandafter\def\csname RT@runs.preemptions\endcsname{8}
+\expandafter\def\csname RT@runs.verified\endcsname{44}

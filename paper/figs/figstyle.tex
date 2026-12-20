@@ -1,0 +1,114 @@
+\ifdefined\PsixStyleLoaded\else
+\def\PsixStyleLoaded{1}%
+\usetikzlibrary{arrows.meta,calc}%
+\definecolor{p6net}{HTML}{005B96}%
+\definecolor{p6fault}{HTML}{CF4A0E}%
+\definecolor{p6match}{HTML}{EDA600}%
+\definecolor{p6logical}{HTML}{F0E442}%
+\definecolor{p6ok}{HTML}{009E73}%
+\definecolor{p6ink}{HTML}{1C1C1C}%
+\colorlet{p6matchink}{p6match!58!black}%
+\colorlet{p6netsoft}{p6net!14}%
+\colorlet{p6matchsoft}{p6match!22}%
+\colorlet{p6faultsoft}{p6fault!20}%
+\colorlet{p6mute}{black!58}%
+\colorlet{p6hair}{black!30}%
+\colorlet{p6grid}{black!11}%
+\colorlet{p6tileZ}{black!10}%
+\providecommand{\PsixFamily}{\sffamily}%
+\providecommand{\PsixMathFamily}{\mathsf}%
+\newcommand{\PsixL}{\PsixFamily\fontsize{8}{9.6}\selectfont}%
+\newcommand{\PsixM}{\PsixFamily\fontsize{7}{8.4}\selectfont}%
+\newcommand{\PsixS}{\PsixFamily\fontsize{6}{7.2}\selectfont}%
+\newcommand{\PsixPow}[1]{$\PsixMathFamily{10^{#1}}$}%
+\newcommand{\PsixSub}[2]{$#1$\kern-0.04em\raisebox{-0.32ex}{\fontsize{6}{6}\selectfont$#2$}}%
+\newcommand{\PsixSup}[1]{\kern0.03em\raisebox{0.66ex}{\fontsize{6}{6}\selectfont$#1$}}%
+\tikzset{
+  p6/hair/.style={draw=p6hair, line width=0.2pt},
+  p6/rim/.style={draw=black!52, line width=0.35pt},
+  p6/thin/.style={draw=p6mute, line width=0.4pt},
+  p6/leader/.style={draw=black!62, line width=0.3pt, shorten >=0.6pt},
+  p6/arrow/.style={draw=p6ink, line width=0.5pt, -{Stealth[length=1.7mm,width=1.35mm]}},
+  p6/L/.style={font=\PsixL, text=p6ink, inner sep=1pt},
+  p6/M/.style={font=\PsixM, text=p6ink, inner sep=1pt},
+  p6/S/.style={font=\PsixS, text=p6ink, inner sep=1pt},
+  p6/sheet/.style={fill=white},
+  p6/tileZ/.style={fill=p6tileZ},
+  p6/logical/.style={fill=p6logical!88, draw=black!45, line width=0.2pt},
+  p6/qubit/.style={fill=black!55},
+}
+\colorlet{p6accurate}{p6net!52!black}%
+\pgfplotsset{
+  p6fast/.style={only marks, mark=*, mark size=2.3pt, mark options={fill=p6net, draw=white, line width=0.3pt}},
+  p6accurate/.style={only marks, mark=square*, mark size=2.1pt,
+                     mark options={fill=p6accurate, draw=white, line width=0.3pt}},
+  p6pm/.style={only marks, mark=triangle*, mark size=2.9pt,
+               mark options={draw=p6matchink, fill=white, line width=0.7pt}},
+}
+\newcommand{\PsixMarkFast}{\tikz[baseline=-0.6ex]\draw plot[only marks, mark=*, mark size=2.3pt,
+  mark options={fill=p6net, draw=white, line width=0.3pt}] coordinates {(0,0)};}%
+\newcommand{\PsixMarkAccurate}{\tikz[baseline=-0.6ex]\draw plot[only marks, mark=square*, mark size=2.1pt,
+  mark options={fill=p6accurate, draw=white, line width=0.3pt}] coordinates {(0,0)};}%
+\newcommand{\PsixMarkPM}{\tikz[baseline=-0.6ex]\draw plot[only marks, mark=triangle*, mark size=2.9pt,
+  mark options={draw=p6matchink, fill=white, line width=0.7pt}] coordinates {(0,0)};}%
+\newcommand{\PsixMarkNone}{\tikz[baseline=-0.6ex]{\draw[p6net, line width=0.9pt] (0pt,-0.75ex) -- (0pt,0.75ex)
+  (-2.6pt,-0.75ex) -- (2.6pt,-0.75ex) (-2.6pt,0.75ex) -- (2.6pt,0.75ex);}}%
+\newcommand{\PsixYes}{\tikz[baseline=-0.25ex]{\fill[p6ok] (0,0) circle[radius=0.85ex];
+  \draw[white, line width=0.16ex, line cap=round, line join=round] (-0.42ex,0.02ex) -- (-0.12ex,-0.32ex) -- (0.44ex,0.36ex);}}%
+\newcommand{\PsixNo}{\tikz[baseline=-0.25ex]{\fill[p6fault] (0,0) circle[radius=0.85ex];
+  \draw[white, line width=0.16ex, line cap=round] (-0.34ex,-0.34ex) -- (0.34ex,0.34ex) (-0.34ex,0.34ex) -- (0.34ex,-0.34ex);}}%
+\pgfplotsset{
+  p6axis/.style={
+    axis lines*=left,
+    axis line style={p6mute, line width=0.4pt},
+    tick style={p6mute, line width=0.4pt},
+    tick align=outside, major tick length=2.4pt, minor tick length=1.4pt,
+    tick label style={font=\PsixM, text=p6ink},
+    label style={font=\PsixL, text=p6ink},
+    xlabel style={yshift=1pt}, ylabel style={yshift=-2pt},
+    grid=major, grid style={p6grid, line width=0.3pt},
+    xticklabel={\pgfmathprintnumber[assume math mode=true]{\tick}},
+    yticklabel={\pgfmathprintnumber[assume math mode=true]{\tick}},
+    clip=false,
+  },
+}
+\newcommand{\PsixPatch}[2]{%
+  \begingroup
+  \pgfmathtruncatemacro{\PsxTd}{2*#1}\pgfmathtruncatemacro{\PsxTdm}{2*#1-1}%
+  \pgfmathtruncatemacro{\PsxBm}{#1-2}\pgfmathtruncatemacro{\PsxDm}{#1-1}%
+  \path[p6/sheet] (1,1) rectangle (\PsxTdm,\PsxTdm);
+  \foreach \PsxI in {0,...,\PsxBm}{%
+    \pgfmathtruncatemacro{\PsxPar}{mod(\PsxI,2)}\pgfmathtruncatemacro{\PsxB}{2*\PsxI+2}%
+    \ifnum\PsxPar=0
+      \path[p6/sheet, p6/tileZ] (1,\PsxB-1) arc[start angle=270, end angle=90, radius=1] -- cycle;
+      \path[p6/sheet] (\PsxB-1,\PsxTdm) arc[start angle=180, end angle=0, radius=1] -- cycle;
+    \else
+      \path[p6/sheet, p6/tileZ] (\PsxTdm,\PsxB-1) arc[start angle=-90, end angle=90, radius=1] -- cycle;
+      \path[p6/sheet] (\PsxB-1,1) arc[start angle=180, end angle=360, radius=1] -- cycle;
+    \fi}%
+  \foreach \PsxI in {0,...,\PsxBm}{\foreach \PsxJ in {0,...,\PsxBm}{%
+    \pgfmathtruncatemacro{\PsxPar}{mod(\PsxI+\PsxJ,2)}%
+    \ifnum\PsxPar=1 \path[p6/tileZ] (2*\PsxI+1,2*\PsxJ+1) rectangle (2*\PsxI+3,2*\PsxJ+3);\fi}}%
+  \path[p6/hair] (1,1) rectangle (\PsxTdm,\PsxTdm);
+  \foreach \PsxI in {1,...,\PsxBm}{%
+    \path[p6/hair] (2*\PsxI+1,1) -- (2*\PsxI+1,\PsxTdm) (1,2*\PsxI+1) -- (\PsxTdm,2*\PsxI+1);}%
+  \foreach \PsxI in {0,...,\PsxBm}{%
+    \pgfmathtruncatemacro{\PsxPar}{mod(\PsxI,2)}\pgfmathtruncatemacro{\PsxB}{2*\PsxI+2}%
+    \ifnum\PsxPar=0
+      \path[p6/rim] (1,\PsxB-1) arc[start angle=270, end angle=90, radius=1];
+      \path[p6/rim] (\PsxB-1,\PsxTdm) arc[start angle=180, end angle=0, radius=1];
+      \path[p6/rim] (\PsxTdm,\PsxB-1) -- (\PsxTdm,\PsxB+1) (\PsxB-1,1) -- (\PsxB+1,1);
+    \else
+      \path[p6/rim] (\PsxTdm,\PsxB-1) arc[start angle=-90, end angle=90, radius=1];
+      \path[p6/rim] (\PsxB-1,1) arc[start angle=180, end angle=360, radius=1];
+      \path[p6/rim] (1,\PsxB-1) -- (1,\PsxB+1) (\PsxB-1,\PsxTdm) -- (\PsxB+1,\PsxTdm);
+    \fi}%
+  \if#2Z%
+    \path[p6/logical] (0.52,0.60) rectangle (\PsxTdm+0.48,1.40);
+    \foreach \PsxI in {0,...,\PsxDm}{\path[p6/qubit] (2*\PsxI+1,1) circle[radius=0.13];}%
+  \else
+    \path[p6/logical] (0.60,0.52) rectangle (1.40,\PsxTdm+0.48);
+    \foreach \PsxI in {0,...,\PsxDm}{\path[p6/qubit] (1,2*\PsxI+1) circle[radius=0.13];}%
+  \fi
+  \endgroup}%
+\fi

@@ -1,0 +1,84 @@
+[measure F 2026-11-25T21:39:47Z] Measurement F (PLAN_MEDIDA_F.md).  Output: /kaggle/working/ideaA_work/measure_f
+[measure F 2026-11-25T21:39:47Z] machine: 4 logical CPUs; Linux 6.18.55+; Kaggle: 1; session cap: 540 min, of which 0 already used
+               total        used        free      shared  buff/cache   available
+Mem:              31           1          25           0           5          30
+Swap:              0           0           0
+        | RULES GATE: file /kaggle/working/ideaA_code/REGLAS_DE_PARADA.md
+        | RULES GATE: SHA-256 e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a (11544 bytes)
+        | RULES GATE: text of the 'Segundo cambio' block without its last line (lines 37-109): SHA-256 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d; pinned in rules_gate.py: 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d; identical: yes
+        | RULES GATE: ACCEPTED: line 111 of the rules file is the last line of the 'Segundo cambio' block and reads '> **Aceptación:** ACEPTADO por el autor el 16-11-2026'; the text of the block without that line is the pinned text (SHA-256 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d) (date 2026-11-16)
+[measure F 2026-11-25T21:39:47Z] stop rules file: /kaggle/working/ideaA_code/REGLAS_DE_PARADA.md; SHA-256 e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a; rules_gate.py found the author's acceptance
+[measure F 2026-11-25T21:39:48Z] plan of the measurement: /kaggle/working/ideaA_code/PLAN_MEDIDA_F.md; SHA-256 1ddfaa0d46b376f8a5d98c1fc4a55d21f8e9ee561fcb7e3cd1b4fd4890192a03; pinned in src/f_core.py: 1ddfaa0d46b376f8a5d98c1fc4a55d21f8e9ee561fcb7e3cd1b4fd4890192a03
+[measure F 2026-11-25T21:39:50Z] python: /usr/bin/python3; code hash: 544e8549b1b143e878224e482199fe90fc5bfbc518f8283fc9e3daecc54aed20; graphics card: Tesla T4 (CUDA compute capability 7.5); REQUIRE_GPU=1
+[measure F 2026-11-25T21:39:50Z] free disk space in the output folder: 19 GB
+[measure F 2026-11-25T21:39:50Z] START 00_weights_fast (time limit 5 min); log: /kaggle/working/ideaA_work/measure_f/logs/00_weights_fast.log
+[measure F 2026-11-25T21:39:50Z] END   00_weights_fast: exit code 0 after 0 min 0 s
+        |     receptive_field    = 9
+        | tensors     : 8, 912772 elements in total
+        |     key                    dtype shape                    elements          min          max       max|v|
+        |     net.0.bias             F16   (128,)                        128   [three statistics of the weight file removed in the public deposit]
+        |     net.0.weight           F16   (128, 4, 3, 3, 3)           13824   [three statistics of the weight file removed in the public deposit]
+        |     net.3.bias             F16   (128,)                        128   [three statistics of the weight file removed in the public deposit]
+        |     net.3.weight           F16   (128, 128, 3, 3, 3)        442368   [three statistics of the weight file removed in the public deposit]
+        |     net.6.bias             F16   (128,)                        128   [three statistics of the weight file removed in the public deposit]
+        |     net.6.weight           F16   (128, 128, 3, 3, 3)        442368   [three statistics of the weight file removed in the public deposit]
+        |     net.9.bias             F16   (4,)                            4   [three statistics of the weight file removed in the public deposit]
+        |     net.9.weight           F16   (4, 128, 3, 3, 3)           13824   [three statistics of the weight file removed in the public deposit]
+        | RESULT: OK
+[measure F 2026-11-25T21:39:50Z] START 00_model_fast (time limit 5 min); log: /kaggle/working/ideaA_work/measure_f/logs/00_model_fast.log
+[measure F 2026-11-25T21:39:50Z] END   00_model_fast: exit code 0 after 0 min 0 s
+        | parameters       : 912772
+        | all values fp16  : True
+        |     layer         in   out       max|w|       max|b|     max_o sum|w|
+        |     net.0          4   128   [three statistics of the weight file removed in the public deposit]
+        |     net.3        128   128   [three statistics of the weight file removed in the public deposit]
+        |     net.6        128   128   [three statistics of the weight file removed in the public deposit]
+        |     net.9        128     4   [three statistics of the weight file removed in the public deposit]
+        | weights-only bound on |fp16 logit - exact logit| (the margin of the ORIGINAL stop rule 1,
+        | most favourable rounding model)           : 7.14148e+07
+        | weights-only bound on |logit|              : 1.76875e+10
+        | (compare_reference.py reports how many decisions such a margin would swallow)
+        | RESULT: OK
+[measure F 2026-11-25T21:39:50Z] START 01_selfcheck_base (time limit 6 min); log: /kaggle/working/ideaA_work/measure_f/logs/01_selfcheck_base.log
+[measure F 2026-11-25T21:40:15Z] END   01_selfcheck_base: exit code 0 after 0 min 25 s
+        | INFO block of shots at d = T = 13 with 128 channels: 8 on the processor, 64 with the card's budget
+        | pass  test_screen_torch.test_stop_rule_2_on_the_port_and_the_block_size   0.04s
+        | INFO cpu: float32 port against double precision, 6 layers of 16 channels at d = T = 5: largest |difference| 1.54e-07 (logits up to 0.383)
+        | INFO cuda: float32 port against double precision, 6 layers of 16 channels at d = T = 5: largest |difference| 2.16e-07 (logits up to 0.383)
+        | pass  test_screen_torch.test_the_32_bit_port_against_my_copy    0.19s
+        | pass  test_screen_torch.test_the_port_in_double_precision_is_my_copy   0.11s
+        | INFO torch 2.11.0+cu130, cuda 13.0, cudnn 92700; devices ['cpu', 'cuda']; settings {'torch': '2.11.0+cu130', 'cuda_runtime': '13.0', 'cublas_workspace_config': ':4096:8', 'allow_tf32_matmul': False, 'allow_tf32_cudnn': False, 'float32_matmul_precision': 'highest', 'deterministic_algorithms': True, 'cudnn_benchmark': False, 'cudnn_deterministic': True, 'cudnn_version': 92700, 'cuda_available': True, 'errors_while_setting': {}}
+        | pass  test_screen_torch.test_the_switches_of_the_plan           0.00s
+        | pass  test_screen_torch.test_weights_must_convert_exactly_and_other_refusals   0.01s
+        | ------------------------------------------------------------------------------
+        | tests passed: 49   failed: 0   total time: 23.5s
+        | RESULT: OK
+[measure F 2026-11-25T21:40:15Z] START 01_selfcheck_f (time limit 10 min); log: /kaggle/working/ideaA_work/measure_f/logs/01_selfcheck_f.log
+[measure F 2026-11-25T21:43:52Z] END   01_selfcheck_f: exit code 0 after 3 min 37 s
+        | FLAGS
+        |   - the plan file was not checked against its pin (a self-check configuration)
+        |   - THE NETWORK IS NOT THE FAST MODEL: random-network-of-the-self-checks-of-measurement-F-4x12x12x4-seed-20261125-bias--0.6 (a self-check)
+        |   - the screen runs on the processor (its CPU fallback), not on a graphics card
+        | 
+        | Per block (seed, SHA-256 of its shots, the four counts by the screen and after the re-evaluation, the shots
+        | re-evaluated and changed): f_results.json, 'per_p' -> p -> 'blocks'.
+        | INFO exit 10 by a defect and by an unexpected error: no sentence for any p; exit 10 by a signal: the p that was complete keeps its sentences
+        | pass  test_measure_f.test_real_the_stops_with_exit_15_11_and_10                                  64.80s
+        | ------------------------------------------------------------------------------
+        | tests passed: 26   failed: 0   total time: 215.8s
+        | RESULT: OK
+        | INFO scipy cross-check of the Clopper-Pearson limits: agreed
+        | INFO mpmath cross-check of the Clopper-Pearson limits: agreed
+        | INFO the notebook folders are not next to the code here (Kaggle): their text is checked on the laptop
+        | INFO scipy cross-check of the sign test: agreed
+        | INFO a limit of 1.5 s: 2 block(s) of 200 shots were made (the block in progress is always finished)
+        | INFO the clocks of a small run: 0.0033 s per double-precision pass (3200 passes timed), 1.08 s to screen a block of 400 shots
+        | INFO double precision ran in: worker (asked: a separate process)
+        | INFO small random network: 1625 of 3200 shots have a screen decision inside the margin and are concordant; 1575 discordant; 0 outcomes changed in double precision
+        | INFO the two ways of running the double-precision passes (a separate process, the calling process) gave the same blocks, the same re-evaluated shots and the same changed outcomes
+        | INFO 192 shots per basis at d = 9, p = 0.003, random network of the Fast architecture: every prediction equals pipeline.run_pipeline in double precision; 384 shots had a screen decision inside the margin, 0 of them another prediction in double precision
+        | INFO throughput on this machine (screen on cpu, FOR INFORMATION): 40.6 shots per second while screening; double precision 0.032 s per pass; the whole small run 26 s
+        | INFO versions: stim 1.16.0, pymatching 2.4.0, numpy 2.1.3, torch 2.11.0+cu130
+        | INFO the released Fast weight file: 4 convolutions, channels 4-128-128-128-4, SHA-256 as pinned; NO forward pass was made with it
+        | INFO exit 10 by a defect and by an unexpected error: no sentence for any p; exit 10 by a signal: the p that was complete keeps its sentences
+[measure F 2026-11-25T21:43:52Z] START 02_measure (time limit 500 min); log: /kaggle/working/ideaA_work/measure_f/logs/02_measure.log

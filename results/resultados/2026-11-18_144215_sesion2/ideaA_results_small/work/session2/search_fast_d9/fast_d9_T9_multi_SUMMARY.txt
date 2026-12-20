@@ -1,0 +1,31 @@
+SEARCH WITH 2 TO 4 FAULTS (PLAN_SESION_2.md) -- fast_d9_T9_multi
+finished: True   stop reason: None   cap of rule 3 reached: False
+numbers as PLAN_SESION_2.md fixes them: True
+readings and precisions: fixed in PLAN_SESION_2.md section 5 (2026-11-17, evening, before session 2 ran) and followed by the code: D1, rule 3 and session 1: 24,152 prior evaluations (session 1's 23,797 single faults at d = 9 and the 355 of its d = 3 code exercise), the search stops when the total reaches 500,000; D2, section 0: session 1's large outputs are not attached (its two small files travel SHA-256 pinned; the mechanism lists are rebuilt and checked); family A: the exact path is path 1, then the distinct paths of the randomised runs; family B: the chains advance together, the voxels of the score, the mutation draw, duplicate steps, integer acceptance; generators and order; hits and confirmation: the 16-bit emulation inside the search step, NVIDIA's module on at least 256 rows and at most 2,000 distinct hits per basis; section 4, the case below the cap
+weights SHA-256: 22db7ad25b584d7588493d6ef815381c8d1263cfb29f212391a591b285ad0a05
+margin of rule 1b: 0.014380839148401492 (stop rule 1b margin from /kaggle/working/ideaA_code/session1_inputs/compare_fast_d9_summary.json); emulation fp16/separate (from /kaggle/working/ideaA_code/session1_inputs/compare_fast_d9_summary.json)
+evaluated and stored: 97756; evaluations started (ledger): 97756; cap 500000 minus prior evaluations 24152
+stop rule 2, basis X: decisions equal to 1 on the zero syndrome: 0
+stop rule 2, basis Z: decisions equal to 1 on the zero syndrome: 0
+family A basis X: 246 of budget 150000 evaluated (candidates exhausted); unused 149754
+family A basis Z: 246 of budget 150000 evaluated (candidates exhausted); unused 149754
+family B basis X: 23003 of budget 75000 evaluated (steps done); unused 51997
+family B basis Z: 24261 of budget 75000 evaluated (steps done); unused 50739
+family C basis X: 25000 of budget 25000 evaluated (budget used); unused 0
+family C basis Z: 25000 of budget 25000 evaluated (budget used); unused 0
+family C basis X: 1039873 pairs of mechanisms share a detector; fraction evaluated 0.024041397362947206, looked at 0.024070247039782743
+family C basis Z: 1039963 pairs of mechanisms share a detector; fraction evaluated 0.024039316783385563, looked at 0.02408162598092432
+family A basis X: W_min 33.069227932385864 (9 edges); path 1 is the exact path: True; 20000 runs; 1 distinct minimum-weight paths; kept 1; dropped 0 (no mechanism) and 0 (repeated edge)
+family A basis Z: W_min 33.59485394744581 (9 edges); path 1 is the exact path: True; 20000 runs; 1 distinct minimum-weight paths; kept 1; dropped 0 (no mechanism) and 0 (repeated edge)
+basis X: 48249 evaluated; HITS 283; both fail 10; inside the margin 1563; largest s 17
+    p=0.003: PyMatching alone fails 7 | pipeline fails 288 | HITS 281 | both fail 7
+    p=0.006: PyMatching alone fails 11 | pipeline fails 290 | HITS 280 | both fail 10
+    emulation fp16/separate on 1842 candidates: decisions differ on 43; emulated pipeline fails where PyMatching alone succeeds: p=0.003: 281 (not a hit in f64: 0), p=0.006: 280 (not a hit in f64: 0)
+    two-path check: {"checked": 481, "passed": true, "sample": "200 drawn with numpy default_rng(20261199) + every hit (at most 2000)", "seconds": 8.752426862716675}
+basis Z: 49507 evaluated; HITS 207; both fail 7; inside the margin 1301; largest s 15
+    p=0.003: PyMatching alone fails 2 | pipeline fails 209 | HITS 207 | both fail 2
+    p=0.006: PyMatching alone fails 7 | pipeline fails 209 | HITS 202 | both fail 7
+    emulation fp16/separate on 1503 candidates: decisions differ on 42; emulated pipeline fails where PyMatching alone succeeds: p=0.003: 207 (not a hit in f64: 0), p=0.006: 202 (not a hit in f64: 0)
+    two-path check: {"checked": 407, "passed": true, "sample": "200 drawn with numpy default_rng(20261200) + every hit (at most 2000)", "seconds": 7.475862979888916}
+HITS IN ALL: 490  (each is only a candidate for a case: rule 4 asks for the confirmation)
+file for NVIDIA's module: {"bases": ["X", "Z"], "file": "fast_d9_T9_multi_hits_for_nvidia.npz", "file_sha256": "6433dfaffd3d6ca7957795a64ffda286aadc74210a3d7408fe118ba090790a94", "hits_per_basis": {"X": 283, "Z": 207}, "hits_sent_per_basis": {"X": 283, "Z": 207}, "n_rows": 283, "truncated": {"X": false, "Z": false}}

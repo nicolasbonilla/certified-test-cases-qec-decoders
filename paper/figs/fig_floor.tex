@@ -1,0 +1,42 @@
+\makeatletter
+\ifx\documentclass\@twoclasseserror\def\PsixAlone{0}\else\def\PsixAlone{1}\fi
+\makeatother
+\ifnum\PsixAlone=1
+\documentclass[10pt,border=1pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{amsmath,amssymb}\usepackage{xcolor}
+\usepackage{tikz}\usepackage{pgfplots}\pgfplotsset{compat=1.17}
+\input{figstyle}
+\begin{document}
+\fi
+\ifdefined\PsixStyleLoaded\else\errmessage{fig_floor.tex: put \string\input{figs/figstyle} in the preamble}\fi
+\begin{tikzpicture}
+\begin{loglogaxis}[p6axis,
+    scale only axis, width=6.65cm, height=5.3cm,
+    xlabel={noise strength $p$}, ylabel={logical error probability ($X$ + $Z$)},
+    xmin=7e-6, xmax=1.4e-2, ymin=1e-17, ymax=1,
+    xtick={1e-5,1e-4,1e-3,1e-2},
+    xticklabels={\PsixPow{-5},\PsixPow{-4},\PsixPow{-3},\PsixPow{-2}},
+    ytick={1e-16,1e-12,1e-8,1e-4,1},
+    yticklabels={\PsixPow{-16},\PsixPow{-12},\PsixPow{-8},\PsixPow{-4},1},
+    tick label style={font=\PsixL, text=p6ink},
+    extra y ticks={1e-14,1e-10,1e-6,1e-2}, extra y tick labels={},
+    extra y tick style={grid=none, major tick length=1.5pt},
+    yminorticks=false,
+    xmajorgrids=false,
+  ]
+  \addplot[p6net!60, dash pattern=on 2.4pt off 1.5pt, line width=0.8pt, domain=1e-5:2e-4, samples=2] {0.508*x^3};
+  \addplot[p6net, line width=0.9pt, mark=*, mark size=1.7pt, mark repeat=5,
+           mark options={draw=white, line width=0.3pt},
+           restrict expr to domain={\thisrow{k}}{0:50}]
+      table[col sep=comma, x=p, y expr=\thisrow{F_X}+\thisrow{F_Z}] {\FCdir ../data/floor.csv};
+  \addplot[p6pm] coordinates {(3e-3,2.520e-3) (4e-3,9.805e-3) (6e-3,5.8844e-2)};
+  \node[p6/L, anchor=south, text=p6net, align=center] at (axis cs:5.0e-4,2.2e-11)
+       {proved floor $F_{\mathrm{pipe}}(p)$\\[-1pt]{\PsixM exactly the faults}\\[-1pt]{\PsixM of a failing set}};
+  \node[p6/M, anchor=south east, text=p6net!78, align=right] at (axis cs:1.05e-4,2.4e-12)
+       {leading term\\of the three-fault\\sets, 0.51\,$p$\PsixSup{\PsixMathFamily{3}}};
+  \node[p6/M, anchor=east, text=p6matchink, align=right] at (axis cs:2.3e-3,1.3e-2)
+       {PyMatching alone,\\sampled};
+\end{loglogaxis}
+\end{tikzpicture}%
+\ifnum\PsixAlone=1 \def\PsixEnd{\end{document}}\else\let\PsixEnd\relax\fi
+\PsixEnd

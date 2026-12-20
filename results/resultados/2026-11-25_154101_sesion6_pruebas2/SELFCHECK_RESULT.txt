@@ -1,0 +1,38 @@
+SELF-CHECKS OF SESSION 6 (AND OF SESSION 5, PART B) ON A MACHINE WITHOUT A GRAPHICS CARD
+result : PASSED
+reason : exit codes: test_session6.py 0, test_session5b.py 0
+minutes: 4.8
+Nothing of the plan was run: no port check, no search, no certificate on a hit of the real network; NVIDIA's code was not downloaded; nothing is counted in the rule-3 ledger.
+
+e04c20057b0499c3351efa42045316a8ced31b2cb1abbcb8bdb2b96d59b4a2d6  PLAN_SESION_6.md
+e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a  REGLAS_DE_PARADA.md
+55bd542d90e1cf353201ce9d5b503ac4d3b2c96cae71cb4619865d4da77c6e54  SESSION6_EARLIER_RUNS.txt
+8fee4f79362f114cd722b4f54c9ed0547bbbe99e242c5902d6b018985c42c378  vm/run_session6.sh
+27f10ed125f97385e131f7ad638acb77cb990222a1b3777d5381361bd5cafa3a  src/s6_core.py
+7f69d194b287f70a0c753bed3b5a4dae1ded9cc1a8916413110d3e07b5fa9ec3  src/s6_families.py
+287e1f20555815cc42a58d4c607f9d838314fd218638f5b29b39a35c53c9396d  src/s6_ledger.py
+04debabcd0ad077c78b81bcd022246db0501ce799a3286abde9f22a97973e88f  src/search6.py
+143b3e07bc5ea31a1f1038faffae5a0daa85b6ba9f592bebc3efeed8760ae231  src/s6_search_step.py
+b3cec0fb8178463ab39707fbf22dc7821f83198ad9ec2ea595fa271b0ef87ca2  src/s6_rule4.py
+243a933c6fe218ed3da9c83eed3f028c1ed0ae93b98f0115d16918f9e0b16ad5  src/s6_summary.py
+910539ebc228a1534edbaf26c9717eadcba43f39dc0be7593ec9233c4679a98b  src/session6.py
+6665c45451fedf116e9663602ef6ff4465e87f5ef8de93dc02005808e7688187  src/tests/test_session6.py
+aff0947749120ca07e0a8690bc2367d11ae4d969060fad289558bc696c652931  src/tests/test_session5b.py
+a286fff029ec6ff0bad5db0b0d2ce623d5fb86e055c1c23acc8bc30c10e3f1bc  src/search5.py
+44a5fba9b1b39aecbb1715189d1ddc2d7d88c6ab2145c13239522f57baa4c270  src/search4.py
+3390d3d713be293e1e642af9abc7c0c13769b5d55fa7a4103c67c13084e679ca  src/search_multi.py
+7346476cc0da77a226d268b0270477af53f1999b6a6f256fe20cc7bf1119dffa  src/screen_torch.py
+94beed41c3542c3bdfc2de2ef2c11c54c181825858f0ab2785a4e422debc7eb6  src/certify_interval.py
+47e7cc5eaaccce06e00f4a6303065916b374cf6f7abaf242e2a512301591fc0b  src/exact_matching.py
+46f2a0d2ed5e6e62fb3aae28419a48bd0f9af93b714a229eb72dbd846ab54d22  src/s5a_radius.py
+0a1b0fa2c7944d921bdb46a641d1d2f2d34f0d358aabeea600a31e0fc2b76734  src/confirm_hits.py
+3348ee8cc01fe8df32c58c8bea684e13d334e6d8d1855fb382a706751ad782b0  src/reference_dump.py
+cca2a5a4c20ae082ad5f8e79b165b16d475931e0a2128425267d0de9b52c0433  session6_inputs/compare_fast_d9_summary.json
+5a6ea5a692c225cb952b9808d013842f2238a26762ba9feaf28ea903982db115  session6_inputs/s5b_rule3_ledger_fast.json
+532b100ff9a2e00b083412b39d5a0673098ed6b6bee0b05aa2ba8c5ecf58809b  session6_inputs/s5b_fast_d17_summary.json
+205e0322e1758126c139e0512c5f4c69015bdd5673ad6bc25aa53f03347f21ad  session6_inputs/s5b_fast_d17_X_paths.json
+87f965f789bf82c4764d5234ef15420b140f18e302277fb2b451a17c3fc470b4  session6_inputs/s5b_fast_d17_Z_paths.json
+hash of src/ and vm/ as vm/run_session6.sh computes it: 9e5e77b5b5df621004dde9632cba4b4b58d7791a9b6b8192b388332ce4206ff4
+versions: python 3.13.18; torch 2.11.0+cpu; numpy 2.1.3; stim 1.16.0; pymatching 2.4.0; gmpy2 2.2.1; mpmath 1.3.0; cuda available: False
+src/tests/test_session6.py : exit code 0 in 3.0 min (step 01 of the session gives it 15 min; on the graphics card the screen is faster than here)
+src/tests/test_session5b.py: exit code 0 in 1.2 min

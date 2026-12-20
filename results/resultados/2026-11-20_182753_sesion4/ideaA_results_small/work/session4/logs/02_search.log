@@ -1,0 +1,269 @@
+[2026-11-20T12:45:51Z +     6.8s] basis X: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -4.77909
+[2026-11-20T12:45:52Z +     7.3s] basis Z: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -4.94858
+[2026-11-20T12:45:54Z +     9.3s] d=13 basis X: 2184 detectors, 40073 mechanisms; circuits {"0.003": "5031c3136af9197d9f41613f7f76ef76adcef52567a5a886821d90bf72cf04d9", "0.006": "497e212e7596ee9facd2030210d8d0a7886bd567de56102114f4d596123601ca"} (1.7 s)
+[2026-11-20T12:45:55Z +    10.9s] d=13 basis Z: 2184 detectors, 40072 mechanisms; circuits {"0.003": "80fc9ab72879016efdd95f037952a2ca5b582625ac84bd4be315d202db5ab40e", "0.006": "c944e5f37b91a00de5d1c084e4c5d260c621e5b0c5ec16f54323c8724cd30fa3"} (1.6 s)
+[2026-11-20T12:45:59Z +    15.1s] basis X: location table of Stim's explanation (d=13): 121239 locations, 0 ambiguous (2.7 s)
+[2026-11-20T12:46:24Z +    39.4s] basis X: family T: 283 of 283 images possible (24.3 s)
+[2026-11-20T12:46:28Z +    43.5s] basis Z: location table of Stim's explanation (d=13): 121240 locations, 0 ambiguous (2.8 s)
+[2026-11-20T12:46:46Z +    61.8s] basis Z: family T: 207 of 207 images possible (18.2 s)
+[2026-11-20T12:46:47Z +    62.4s] search: batch 256; ledger: prior 48, 0 started, 499952 allowed; start: fresh
+[2026-11-20T12:46:47Z +    62.5s] basis X: family A: 10872 edges in the matcher's graph at p=0.006; exact Dijkstra, then 20000 randomised runs
+[2026-11-20T12:47:18Z +    93.9s] basis X: path finder: 4216 runs, 15 distinct paths, 7.4 ms per run
+[2026-11-20T12:47:52Z +   127.6s] basis X: path finder: 8762 runs, 19 distinct paths, 7.4 ms per run
+[2026-11-20T12:48:23Z +   158.8s] basis X: path finder: 12998 runs, 22 distinct paths, 7.4 ms per run
+[2026-11-20T12:49:07Z +   203.0s] basis X: path finder: 18966 runs, 27 distinct paths, 7.4 ms per run
+[2026-11-20T12:49:15Z +   210.7s] basis X: family A: W_min 48.553358 (13 edges); 20000 runs, 27 distinct paths; 27 taken (1 at W_min), 27 kept, 0 + 0 dropped (148 s)
+[2026-11-20T12:49:15Z +   210.7s] basis Z: family A: 10872 edges in the matcher's graph at p=0.006; exact Dijkstra, then 20000 randomised runs
+[2026-11-20T12:49:46Z +   241.6s] basis Z: path finder: 4034 runs, 137 distinct paths, 7.6 ms per run
+[2026-11-20T12:50:16Z +   271.9s] basis Z: path finder: 8031 runs, 140 distinct paths, 7.6 ms per run
+[2026-11-20T12:51:27Z +   342.3s] basis Z: path finder: 17331 runs, 142 distinct paths, 7.6 ms per run
+[2026-11-20T12:51:46Z +   361.9s] basis Z: family A: W_min 49.078984 (13 edges); 20000 runs, 142 distinct paths; 142 taken (1 at W_min), 142 kept, 0 + 0 dropped (151 s)
+[2026-11-20T12:51:46Z +   361.9s] family S basis X: start (0 already evaluated)
+[2026-11-20T12:51:48Z +   363.7s] family S basis X: 256 evaluated in this family; 256 stored in all; ledger 512; re-evaluated 1 in this run; screen 0 s, double precision 0 s, matching 0 s
+[2026-11-20T12:51:48Z +   363.7s] checkpoint written (X 256, Z 0; ledger 512)
+[2026-11-20T12:52:49Z +   424.4s] family S basis X: 11008 evaluated in this family; 11008 stored in all; ledger 11264; re-evaluated 91 in this run; screen 17 s, double precision 15 s, matching 0 s
+[2026-11-20T12:53:49Z +   484.6s] family S basis X: 21760 evaluated in this family; 21760 stored in all; ledger 22016; re-evaluated 212 in this run; screen 31 s, double precision 35 s, matching 0 s
+[2026-11-20T12:54:49Z +   544.3s] checkpoint written (X 33024, Z 0; ledger 33280)
+[2026-11-20T12:54:50Z +   545.7s] family S basis X: 33280 evaluated in this family; 33280 stored in all; ledger 33536; re-evaluated 318 in this run; screen 47 s, double precision 53 s, matching 0 s
+[2026-11-20T12:55:27Z +   582.5s] family S basis X: budget used; 40073 evaluated
+[2026-11-20T12:55:27Z +   582.5s] family S basis Z: start (0 already evaluated)
+[2026-11-20T12:55:51Z +   606.4s] family S basis Z: 4352 evaluated in this family; 44425 stored in all; ledger 44681; re-evaluated 421 in this run; screen 64 s, double precision 69 s, matching 0 s
+[2026-11-20T12:56:52Z +   668.1s] family S basis Z: 15616 evaluated in this family; 55689 stored in all; ledger 55945; re-evaluated 550 in this run; screen 79 s, double precision 91 s, matching 1 s
+[2026-11-20T12:57:53Z +   729.0s] family S basis Z: 26880 evaluated in this family; 66953 stored in all; ledger 67209; re-evaluated 657 in this run; screen 95 s, double precision 109 s, matching 1 s
+[2026-11-20T12:58:27Z +   762.6s] checkpoint written (X 40073, Z 33024; ledger 73353)
+[2026-11-20T12:58:54Z +   790.2s] family S basis Z: 38144 evaluated in this family; 78217 stored in all; ledger 78473; re-evaluated 750 in this run; screen 111 s, double precision 124 s, matching 1 s
+[2026-11-20T12:59:05Z +   800.6s] family S basis Z: budget used; 40072 evaluated
+[2026-11-20T12:59:05Z +   800.6s] family T basis X: start (0 already evaluated)
+[2026-11-20T12:59:10Z +   806.1s] family T basis X: budget used; 283 evaluated
+[2026-11-20T12:59:10Z +   806.1s] family T basis Z: start (0 already evaluated)
+[2026-11-20T12:59:14Z +   810.0s] family T basis Z: budget used; 207 evaluated
+[2026-11-20T12:59:14Z +   810.0s] family D basis X: start (0 already evaluated)
+[2026-11-20T12:59:54Z +   850.2s] family D basis X: 4864 evaluated in this family; 85499 stored in all; ledger 85755; re-evaluated 960 in this run; screen 119 s, double precision 160 s, matching 1 s
+[2026-11-20T13:00:58Z +   914.1s] family D basis X: 9728 evaluated in this family; 90363 stored in all; ledger 90619; re-evaluated 1205 in this run; screen 119 s, double precision 204 s, matching 1 s
+[2026-11-20T13:01:59Z +   974.2s] family D basis X: 16640 evaluated in this family; 97275 stored in all; ledger 97531; re-evaluated 1439 in this run; screen 121 s, double precision 245 s, matching 2 s
+[2026-11-20T13:02:15Z +   991.0s] checkpoint written (X 58532, Z 40279; ledger 99067)
+[2026-11-20T13:03:01Z +  1036.7s] family D basis X: 22272 evaluated in this family; 102907 stored in all; ledger 103163; re-evaluated 1710 in this run; screen 122 s, double precision 294 s, matching 2 s
+[2026-11-20T13:04:01Z +  1096.9s] family D basis X: 28928 evaluated in this family; 109563 stored in all; ledger 109819; re-evaluated 1960 in this run; screen 122 s, double precision 337 s, matching 3 s
+[2026-11-20T13:05:04Z +  1159.2s] family D basis X: 33536 evaluated in this family; 114171 stored in all; ledger 114427; re-evaluated 2235 in this run; screen 122 s, double precision 387 s, matching 3 s
+[2026-11-20T13:05:16Z +  1171.4s] checkpoint written (X 74660, Z 40279; ledger 115195)
+[2026-11-20T13:06:06Z +  1221.8s] family D basis X: 37632 evaluated in this family; 118267 stored in all; ledger 118523; re-evaluated 2515 in this run; screen 122 s, double precision 438 s, matching 3 s
+[2026-11-20T13:07:09Z +  1284.8s] family D basis X: 43008 evaluated in this family; 123643 stored in all; ledger 123899; re-evaluated 2794 in this run; screen 122 s, double precision 487 s, matching 4 s
+[2026-11-20T13:08:11Z +  1347.0s] family D basis X: 48128 evaluated in this family; 128763 stored in all; ledger 129019; re-evaluated 3070 in this run; screen 123 s, double precision 536 s, matching 4 s
+[2026-11-20T13:08:19Z +  1354.7s] checkpoint written (X 88740, Z 40279; ledger 129275)
+[2026-11-20T13:09:16Z +  1411.3s] family D basis X: 51968 evaluated in this family; 132603 stored in all; ledger 132859; re-evaluated 3371 in this run; screen 123 s, double precision 590 s, matching 4 s
+[2026-11-20T13:10:12Z +  1467.3s] family D basis X: budget used; 55000 evaluated
+[2026-11-20T13:10:12Z +  1467.4s] family D basis Z: start (0 already evaluated)
+[2026-11-20T13:10:16Z +  1471.7s] family D basis Z: 512 evaluated in this family; 136147 stored in all; ledger 136403; re-evaluated 3655 in this run; screen 124 s, double precision 641 s, matching 4 s
+[2026-11-20T13:11:17Z +  1532.7s] family D basis Z: 8448 evaluated in this family; 144083 stored in all; ledger 144339; re-evaluated 3879 in this run; screen 126 s, double precision 678 s, matching 5 s
+[2026-11-20T13:12:27Z +  1602.6s] family D basis Z: 13824 evaluated in this family; 149459 stored in all; ledger 149715; re-evaluated 4176 in this run; screen 127 s, double precision 732 s, matching 5 s
+[2026-11-20T13:13:13Z +  1649.0s] checkpoint written (X 95356, Z 57175; ledger 152787)
+[2026-11-20T13:13:31Z +  1666.8s] family D basis Z: 18688 evaluated in this family; 154323 stored in all; ledger 154579; re-evaluated 4460 in this run; screen 128 s, double precision 784 s, matching 6 s
+[2026-11-20T13:14:32Z +  1727.3s] family D basis Z: 25856 evaluated in this family; 161491 stored in all; ledger 161747; re-evaluated 4702 in this run; screen 129 s, double precision 826 s, matching 6 s
+[2026-11-20T13:15:34Z +  1789.4s] family D basis Z: 30976 evaluated in this family; 166611 stored in all; ledger 166867; re-evaluated 4972 in this run; screen 129 s, double precision 875 s, matching 7 s
+[2026-11-20T13:16:15Z +  1830.2s] checkpoint written (X 95356, Z 75351; ledger 170963)
+[2026-11-20T13:16:34Z +  1850.0s] family D basis Z: 36864 evaluated in this family; 172499 stored in all; ledger 172755; re-evaluated 5224 in this run; screen 130 s, double precision 920 s, matching 7 s
+[2026-11-20T13:17:36Z +  1911.5s] family D basis Z: 42240 evaluated in this family; 177875 stored in all; ledger 178131; re-evaluated 5488 in this run; screen 131 s, double precision 968 s, matching 7 s
+[2026-11-20T13:18:39Z +  1974.4s] family D basis Z: 47360 evaluated in this family; 182995 stored in all; ledger 183251; re-evaluated 5765 in this run; screen 131 s, double precision 1018 s, matching 8 s
+[2026-11-20T13:19:16Z +  2011.6s] checkpoint written (X 95356, Z 90711; ledger 186323)
+[2026-11-20T13:19:44Z +  2039.8s] family D basis Z: 51968 evaluated in this family; 187603 stored in all; ledger 187859; re-evaluated 6060 in this run; screen 131 s, double precision 1072 s, matching 8 s
+[2026-11-20T13:20:22Z +  2078.1s] family D basis Z: budget used; 55000 evaluated
+[2026-11-20T13:20:22Z +  2078.1s] family A basis X: start (0 already evaluated)
+[2026-11-20T13:20:57Z +  2112.4s] family A basis X: 1024 evaluated in this family; 191659 stored in all; ledger 191915; re-evaluated 6401 in this run; screen 132 s, double precision 1134 s, matching 8 s
+[2026-11-20T13:21:58Z +  2173.7s] family A basis X: 1792 evaluated in this family; 192427 stored in all; ledger 192683; re-evaluated 6726 in this run; screen 132 s, double precision 1195 s, matching 9 s
+[2026-11-20T13:23:03Z +  2239.0s] family A basis X: 5120 evaluated in this family; 195755 stored in all; ledger 196011; re-evaluated 7048 in this run; screen 134 s, double precision 1254 s, matching 9 s
+[2026-11-20T13:23:41Z +  2277.2s] checkpoint written (X 100988, Z 95279; ledger 196523)
+[2026-11-20T13:24:05Z +  2300.7s] family A basis X: 7936 evaluated in this family; 198571 stored in all; ledger 198827; re-evaluated 7358 in this run; screen 135 s, double precision 1311 s, matching 9 s
+[2026-11-20T13:25:16Z +  2372.0s] family A basis X: 9472 evaluated in this family; 200107 stored in all; ledger 200363; re-evaluated 7733 in this run; screen 135 s, double precision 1379 s, matching 9 s
+[2026-11-20T13:26:19Z +  2435.1s] family A basis X: 12800 evaluated in this family; 203435 stored in all; ledger 203691; re-evaluated 8040 in this run; screen 137 s, double precision 1436 s, matching 10 s
+[2026-11-20T13:26:55Z +  2470.9s] checkpoint written (X 108668, Z 95279; ledger 204203)
+[2026-11-20T13:27:24Z +  2499.4s] family A basis X: 13568 evaluated in this family; 204203 stored in all; ledger 204459; re-evaluated 8379 in this run; screen 137 s, double precision 1499 s, matching 10 s
+[2026-11-20T13:28:31Z +  2566.4s] family A basis X: 16896 evaluated in this family; 207531 stored in all; ledger 207787; re-evaluated 8726 in this run; screen 138 s, double precision 1563 s, matching 10 s
+[2026-11-20T13:29:31Z +  2627.0s] family A basis X: 19200 evaluated in this family; 209835 stored in all; ledger 210091; re-evaluated 9041 in this run; screen 138 s, double precision 1621 s, matching 10 s
+[2026-11-20T13:30:05Z +  2660.4s] checkpoint written (X 116092, Z 95279; ledger 211627)
+[2026-11-20T13:30:41Z +  2696.9s] family A basis X: 21248 evaluated in this family; 211883 stored in all; ledger 212139; re-evaluated 9387 in this run; screen 139 s, double precision 1686 s, matching 10 s
+[2026-11-20T13:31:56Z +  2771.3s] family A basis X: 24576 evaluated in this family; 215211 stored in all; ledger 215467; re-evaluated 9751 in this run; screen 140 s, double precision 1754 s, matching 11 s
+[2026-11-20T13:32:58Z +  2833.3s] family A basis X: 26112 evaluated in this family; 216747 stored in all; ledger 217003; re-evaluated 10066 in this run; screen 141 s, double precision 1814 s, matching 11 s
+[2026-11-20T13:33:06Z +  2841.9s] checkpoint written (X 122236, Z 95279; ledger 217771)
+[2026-11-20T13:34:19Z +  2915.2s] family A basis X: 29184 evaluated in this family; 219819 stored in all; ledger 220075; re-evaluated 10469 in this run; screen 142 s, double precision 1890 s, matching 11 s
+[2026-11-20T13:35:32Z +  2987.4s] family A basis X: 32768 evaluated in this family; 223403 stored in all; ledger 223659; re-evaluated 10827 in this run; screen 144 s, double precision 1956 s, matching 12 s
+[2026-11-20T13:36:20Z +  3035.3s] checkpoint written (X 128636, Z 95279; ledger 224171)
+[2026-11-20T13:36:33Z +  3048.3s] family A basis X: 34560 evaluated in this family; 225195 stored in all; ledger 225451; re-evaluated 11135 in this run; screen 145 s, double precision 2013 s, matching 12 s
+[2026-11-20T13:37:37Z +  3112.8s] family A basis X: 36864 evaluated in this family; 227499 stored in all; ledger 227755; re-evaluated 11456 in this run; screen 146 s, double precision 2072 s, matching 12 s
+[2026-11-20T13:38:42Z +  3177.4s] family A basis X: 39936 evaluated in this family; 230571 stored in all; ledger 230827; re-evaluated 11784 in this run; screen 147 s, double precision 2132 s, matching 12 s
+[2026-11-20T13:39:35Z +  3230.6s] checkpoint written (X 136316, Z 95279; ledger 231851)
+[2026-11-20T13:39:55Z +  3250.8s] family A basis X: 41216 evaluated in this family; 231851 stored in all; ledger 232107; re-evaluated 12166 in this run; screen 147 s, double precision 2204 s, matching 13 s
+[2026-11-20T13:41:03Z +  3318.6s] family A basis X: 44800 evaluated in this family; 235435 stored in all; ledger 235691; re-evaluated 12501 in this run; screen 149 s, double precision 2265 s, matching 13 s
+[2026-11-20T13:42:12Z +  3387.8s] family A basis X: 47872 evaluated in this family; 238507 stored in all; ledger 238763; re-evaluated 12840 in this run; screen 151 s, double precision 2328 s, matching 13 s
+[2026-11-20T13:42:40Z +  3415.4s] checkpoint written (X 143740, Z 95279; ledger 239275)
+[2026-11-20T13:43:25Z +  3460.4s] family A basis X: 49152 evaluated in this family; 239787 stored in all; ledger 240043; re-evaluated 13210 in this run; screen 151 s, double precision 2399 s, matching 13 s
+[2026-11-20T13:44:27Z +  3523.0s] family A basis X: 52224 evaluated in this family; 242859 stored in all; ledger 243115; re-evaluated 13509 in this run; screen 152 s, double precision 2457 s, matching 14 s
+[2026-11-20T13:45:29Z +  3584.6s] family A basis X: 53504 evaluated in this family; 244139 stored in all; ledger 244395; re-evaluated 13820 in this run; screen 152 s, double precision 2517 s, matching 14 s
+[2026-11-20T13:45:41Z +  3596.5s] checkpoint written (X 149884, Z 95279; ledger 245419)
+[2026-11-20T13:46:37Z +  3652.4s] family A basis X: 56576 evaluated in this family; 247211 stored in all; ledger 247467; re-evaluated 14140 in this run; screen 153 s, double precision 2579 s, matching 14 s
+[2026-11-20T13:47:37Z +  3712.4s] family A basis X: 58624 evaluated in this family; 249259 stored in all; ledger 249515; re-evaluated 14431 in this run; screen 153 s, double precision 2637 s, matching 14 s
+[2026-11-20T13:48:46Z +  3782.2s] family A basis X: 60416 evaluated in this family; 251051 stored in all; ledger 251307; re-evaluated 14765 in this run; screen 154 s, double precision 2703 s, matching 15 s
+[2026-11-20T13:48:47Z +  3782.2s] checkpoint written (X 155772, Z 95279; ledger 251307)
+[2026-11-20T13:50:07Z +  3862.7s] family A basis X: 63232 evaluated in this family; 253867 stored in all; ledger 254123; re-evaluated 15153 in this run; screen 154 s, double precision 2780 s, matching 15 s
+[2026-11-20T13:51:13Z +  3928.5s] family A basis X: 66304 evaluated in this family; 256939 stored in all; ledger 257195; re-evaluated 15464 in this run; screen 155 s, double precision 2842 s, matching 15 s
+[2026-11-20T13:51:50Z +  3965.8s] checkpoint written (X 162428, Z 95279; ledger 257963)
+[2026-11-20T13:52:13Z +  3989.2s] family A basis X: 67328 evaluated in this family; 257963 stored in all; ledger 258219; re-evaluated 15760 in this run; screen 155 s, double precision 2901 s, matching 15 s
+[2026-11-20T13:53:24Z +  4059.2s] family A basis X: 70656 evaluated in this family; 261291 stored in all; ledger 261547; re-evaluated 16105 in this run; screen 155 s, double precision 2967 s, matching 16 s
+[2026-11-20T13:54:24Z +  4120.0s] family A basis X: 71936 evaluated in this family; 262571 stored in all; ledger 262827; re-evaluated 16408 in this run; screen 155 s, double precision 3027 s, matching 16 s
+[2026-11-20T13:54:58Z +  4153.3s] checkpoint written (X 169596, Z 95279; ledger 265131)
+[2026-11-20T13:55:36Z +  4191.4s] family A basis X: 75008 evaluated in this family; 265643 stored in all; ledger 265899; re-evaluated 16743 in this run; screen 157 s, double precision 3092 s, matching 16 s
+[2026-11-20T13:56:36Z +  4251.5s] family A basis X: 77824 evaluated in this family; 268459 stored in all; ledger 268715; re-evaluated 17036 in this run; screen 158 s, double precision 3148 s, matching 16 s
+[2026-11-20T13:58:01Z +  4336.7s] family A basis X: 79360 evaluated in this family; 269995 stored in all; ledger 270251; re-evaluated 17457 in this run; screen 158 s, double precision 3231 s, matching 17 s
+[2026-11-20T13:58:01Z +  4336.7s] checkpoint written (X 174716, Z 95279; ledger 270251)
+[2026-11-20T13:59:07Z +  4402.9s] family A basis X: 82688 evaluated in this family; 273323 stored in all; ledger 273579; re-evaluated 17765 in this run; screen 159 s, double precision 3291 s, matching 17 s
+[2026-11-20T14:00:10Z +  4465.5s] family A basis X: 84224 evaluated in this family; 274859 stored in all; ledger 275115; re-evaluated 18073 in this run; screen 159 s, double precision 3352 s, matching 17 s
+[2026-11-20T14:01:21Z +  4536.4s] family A basis X: 86784 evaluated in this family; 277419 stored in all; ledger 277675; re-evaluated 18409 in this run; screen 161 s, double precision 3419 s, matching 17 s
+[2026-11-20T14:01:21Z +  4536.5s] checkpoint written (X 182140, Z 95279; ledger 277675)
+[2026-11-20T14:02:23Z +  4598.8s] family A basis X: 89344 evaluated in this family; 279979 stored in all; ledger 280235; re-evaluated 18712 in this run; screen 161 s, double precision 3478 s, matching 18 s
+[2026-11-20T14:02:56Z +  4631.6s] family A basis X: budget used; 90000 evaluated
+[2026-11-20T14:02:56Z +  4631.6s] family A basis Z: start (0 already evaluated)
+[2026-11-20T14:03:32Z +  4667.7s] family A basis Z: 1024 evaluated in this family; 281659 stored in all; ledger 281915; re-evaluated 19051 in this run; screen 161 s, double precision 3543 s, matching 18 s
+[2026-11-20T14:04:34Z +  4729.2s] family A basis Z: 2560 evaluated in this family; 283195 stored in all; ledger 283451; re-evaluated 19366 in this run; screen 161 s, double precision 3603 s, matching 18 s
+[2026-11-20T14:05:39Z +  4794.7s] family A basis Z: 5376 evaluated in this family; 286011 stored in all; ledger 286267; re-evaluated 19675 in this run; screen 163 s, double precision 3663 s, matching 18 s
+[2026-11-20T14:05:56Z +  4812.1s] checkpoint written (X 185356, Z 101935; ledger 287547)
+[2026-11-20T14:06:43Z +  4858.5s] family A basis Z: 8192 evaluated in this family; 288827 stored in all; ledger 289083; re-evaluated 19984 in this run; screen 165 s, double precision 3721 s, matching 18 s
+[2026-11-20T14:07:48Z +  4924.2s] family A basis Z: 10496 evaluated in this family; 291131 stored in all; ledger 291387; re-evaluated 20307 in this run; screen 165 s, double precision 3783 s, matching 19 s
+[2026-11-20T14:09:00Z +  4995.2s] family A basis Z: 13824 evaluated in this family; 294459 stored in all; ledger 294715; re-evaluated 20645 in this run; screen 167 s, double precision 3849 s, matching 19 s
+[2026-11-20T14:09:00Z +  4995.3s] checkpoint written (X 185356, Z 109103; ledger 294715)
+[2026-11-20T14:10:00Z +  5056.1s] family A basis Z: 14592 evaluated in this family; 295227 stored in all; ledger 295483; re-evaluated 20950 in this run; screen 167 s, double precision 3909 s, matching 19 s
+[2026-11-20T14:11:17Z +  5132.8s] family A basis Z: 17664 evaluated in this family; 298299 stored in all; ledger 298555; re-evaluated 21313 in this run; screen 168 s, double precision 3980 s, matching 19 s
+[2026-11-20T14:12:08Z +  5183.9s] checkpoint written (X 185356, Z 114991; ledger 300603)
+[2026-11-20T14:12:39Z +  5214.3s] family A basis Z: 19968 evaluated in this family; 300603 stored in all; ledger 300859; re-evaluated 21689 in this run; screen 169 s, double precision 4058 s, matching 20 s
+[2026-11-20T14:13:40Z +  5275.5s] family A basis Z: 22272 evaluated in this family; 302907 stored in all; ledger 303163; re-evaluated 21981 in this run; screen 169 s, double precision 4117 s, matching 20 s
+[2026-11-20T14:14:53Z +  5349.0s] family A basis Z: 24576 evaluated in this family; 305211 stored in all; ledger 305467; re-evaluated 22332 in this run; screen 170 s, double precision 4186 s, matching 20 s
+[2026-11-20T14:15:15Z +  5370.8s] checkpoint written (X 185356, Z 120111; ledger 305723)
+[2026-11-20T14:16:05Z +  5421.0s] family A basis Z: 26624 evaluated in this family; 307259 stored in all; ledger 307515; re-evaluated 22677 in this run; screen 170 s, double precision 4256 s, matching 20 s
+[2026-11-20T14:17:18Z +  5493.8s] family A basis Z: 28672 evaluated in this family; 309307 stored in all; ledger 309563; re-evaluated 23032 in this run; screen 170 s, double precision 4326 s, matching 20 s
+[2026-11-20T14:18:21Z +  5557.1s] family A basis Z: 30976 evaluated in this family; 311611 stored in all; ledger 311867; re-evaluated 23319 in this run; screen 171 s, double precision 4386 s, matching 21 s
+[2026-11-20T14:18:21Z +  5557.2s] checkpoint written (X 185356, Z 126255; ledger 311867)
+[2026-11-20T14:19:26Z +  5621.4s] family A basis Z: 32768 evaluated in this family; 313403 stored in all; ledger 313659; re-evaluated 23621 in this run; screen 171 s, double precision 4448 s, matching 21 s
+[2026-11-20T14:20:30Z +  5685.9s] family A basis Z: 35072 evaluated in this family; 315707 stored in all; ledger 315963; re-evaluated 23904 in this run; screen 172 s, double precision 4509 s, matching 21 s
+[2026-11-20T14:21:22Z +  5737.6s] checkpoint written (X 185356, Z 131119; ledger 316731)
+[2026-11-20T14:21:30Z +  5745.9s] family A basis Z: 36352 evaluated in this family; 316987 stored in all; ledger 317243; re-evaluated 24169 in this run; screen 172 s, double precision 4567 s, matching 21 s
+[2026-11-20T14:22:32Z +  5807.4s] family A basis Z: 38912 evaluated in this family; 319547 stored in all; ledger 319803; re-evaluated 24436 in this run; screen 174 s, double precision 4624 s, matching 21 s
+[2026-11-20T14:23:36Z +  5871.3s] family A basis Z: 41728 evaluated in this family; 322363 stored in all; ledger 322619; re-evaluated 24717 in this run; screen 175 s, double precision 4682 s, matching 22 s
+[2026-11-20T14:24:32Z +  5927.8s] checkpoint written (X 185356, Z 138031; ledger 323643)
+[2026-11-20T14:24:57Z +  5953.0s] family A basis Z: 43008 evaluated in this family; 323643 stored in all; ledger 323899; re-evaluated 25090 in this run; screen 175 s, double precision 4762 s, matching 22 s
+[2026-11-20T14:26:13Z +  6029.1s] family A basis Z: 46336 evaluated in this family; 326971 stored in all; ledger 327227; re-evaluated 25420 in this run; screen 176 s, double precision 4833 s, matching 22 s
+[2026-11-20T14:27:14Z +  6089.6s] family A basis Z: 47872 evaluated in this family; 328507 stored in all; ledger 328763; re-evaluated 25696 in this run; screen 176 s, double precision 4891 s, matching 22 s
+[2026-11-20T14:27:32Z +  6108.0s] checkpoint written (X 185356, Z 144687; ledger 330299)
+[2026-11-20T14:28:22Z +  6157.7s] family A basis Z: 50432 evaluated in this family; 331067 stored in all; ledger 331323; re-evaluated 25995 in this run; screen 177 s, double precision 4956 s, matching 23 s
+[2026-11-20T14:29:23Z +  6219.2s] family A basis Z: 52224 evaluated in this family; 332859 stored in all; ledger 333115; re-evaluated 26277 in this run; screen 177 s, double precision 5015 s, matching 23 s
+[2026-11-20T14:30:27Z +  6282.4s] family A basis Z: 54528 evaluated in this family; 335163 stored in all; ledger 335419; re-evaluated 26552 in this run; screen 179 s, double precision 5072 s, matching 23 s
+[2026-11-20T14:30:57Z +  6312.3s] checkpoint written (X 185356, Z 150063; ledger 335675)
+[2026-11-20T14:31:37Z +  6352.9s] family A basis Z: 57600 evaluated in this family; 338235 stored in all; ledger 338491; re-evaluated 26860 in this run; screen 181 s, double precision 5137 s, matching 24 s
+[2026-11-20T14:32:38Z +  6414.0s] family A basis Z: 58624 evaluated in this family; 339259 stored in all; ledger 339515; re-evaluated 27140 in this run; screen 181 s, double precision 5197 s, matching 24 s
+[2026-11-20T14:33:49Z +  6484.6s] family A basis Z: 61952 evaluated in this family; 342587 stored in all; ledger 342843; re-evaluated 27445 in this run; screen 182 s, double precision 5261 s, matching 24 s
+[2026-11-20T14:34:01Z +  6496.5s] checkpoint written (X 185356, Z 157487; ledger 343099)
+[2026-11-20T14:34:49Z +  6545.1s] family A basis Z: 62976 evaluated in this family; 343611 stored in all; ledger 343867; re-evaluated 27728 in this run; screen 182 s, double precision 5320 s, matching 24 s
+[2026-11-20T14:35:59Z +  6614.3s] family A basis Z: 65792 evaluated in this family; 346427 stored in all; ledger 346683; re-evaluated 28038 in this run; screen 183 s, double precision 5385 s, matching 24 s
+[2026-11-20T14:36:59Z +  6674.9s] family A basis Z: 68096 evaluated in this family; 348731 stored in all; ledger 348987; re-evaluated 28308 in this run; screen 184 s, double precision 5442 s, matching 25 s
+[2026-11-20T14:37:06Z +  6682.1s] checkpoint written (X 185356, Z 163631; ledger 349243)
+[2026-11-20T14:38:14Z +  6749.5s] family A basis Z: 69376 evaluated in this family; 350011 stored in all; ledger 350267; re-evaluated 28651 in this run; screen 184 s, double precision 5515 s, matching 25 s
+[2026-11-20T14:39:21Z +  6816.4s] family A basis Z: 72448 evaluated in this family; 353083 stored in all; ledger 353339; re-evaluated 28936 in this run; screen 186 s, double precision 5576 s, matching 25 s
+[2026-11-20T14:40:07Z +  6862.3s] checkpoint written (X 185356, Z 169263; ledger 354875)
+[2026-11-20T14:40:26Z +  6881.7s] family A basis Z: 75008 evaluated in this family; 355643 stored in all; ledger 355899; re-evaluated 29222 in this run; screen 187 s, double precision 5636 s, matching 26 s
+[2026-11-20T14:41:51Z +  6967.1s] family A basis Z: 76032 evaluated in this family; 356667 stored in all; ledger 356923; re-evaluated 29612 in this run; screen 187 s, double precision 5720 s, matching 26 s
+[2026-11-20T14:43:11Z +  7046.3s] family A basis Z: 79616 evaluated in this family; 360251 stored in all; ledger 360507; re-evaluated 29954 in this run; screen 189 s, double precision 5793 s, matching 26 s
+[2026-11-20T14:43:11Z +  7046.4s] checkpoint written (X 185356, Z 174895; ledger 360507)
+[2026-11-20T14:44:11Z +  7106.5s] family A basis Z: 81920 evaluated in this family; 362555 stored in all; ledger 362811; re-evaluated 30218 in this run; screen 190 s, double precision 5849 s, matching 26 s
+[2026-11-20T14:45:28Z +  7184.0s] family A basis Z: 83712 evaluated in this family; 364347 stored in all; ledger 364603; re-evaluated 30566 in this run; screen 191 s, double precision 5924 s, matching 27 s
+[2026-11-20T14:46:11Z +  7226.9s] checkpoint written (X 185356, Z 181551; ledger 367163)
+[2026-11-20T14:46:30Z +  7245.4s] family A basis Z: 86784 evaluated in this family; 367419 stored in all; ledger 367675; re-evaluated 30834 in this run; screen 192 s, double precision 5980 s, matching 27 s
+[2026-11-20T14:47:33Z +  7309.2s] family A basis Z: 89088 evaluated in this family; 369723 stored in all; ledger 369979; re-evaluated 31121 in this run; screen 193 s, double precision 6040 s, matching 27 s
+[2026-11-20T14:48:22Z +  7358.0s] family A basis Z: budget used; 90000 evaluated
+[2026-11-20T14:48:22Z +  7358.0s] family B basis X: start (0 already evaluated)
+[2026-11-20T14:48:35Z +  7371.0s] family B basis X: 734 evaluated in this family; 371369 stored in all; ledger 371580; re-evaluated 31390 in this run; screen 194 s, double precision 6097 s, matching 27 s
+[2026-11-20T14:49:42Z +  7437.8s] family B basis X: 4556 evaluated in this family; 375191 stored in all; ledger 375311; re-evaluated 31635 in this run; screen 200 s, double precision 6148 s, matching 27 s
+[2026-11-20T14:50:43Z +  7498.8s] family B basis X: 7652 evaluated in this family; 378287 stored in all; ledger 378287; re-evaluated 31863 in this run; screen 209 s, double precision 6195 s, matching 28 s
+[2026-11-20T14:51:29Z +  7544.2s] checkpoint written (X 195427, Z 185279; ledger 380785)
+[2026-11-20T14:51:44Z +  7560.2s] family B basis X: 10753 evaluated in this family; 381388 stored in all; ledger 381481; re-evaluated 32087 in this run; screen 219 s, double precision 6240 s, matching 28 s
+[2026-11-20T14:52:45Z +  7620.7s] family B basis X: 13601 evaluated in this family; 384236 stored in all; ledger 384236; re-evaluated 32310 in this run; screen 228 s, double precision 6287 s, matching 28 s
+[2026-11-20T14:53:47Z +  7682.9s] family B basis X: 16303 evaluated in this family; 386938 stored in all; ledger 387042; re-evaluated 32538 in this run; screen 237 s, double precision 6335 s, matching 28 s
+[2026-11-20T14:54:30Z +  7725.8s] checkpoint written (X 203736, Z 185279; ledger 389111)
+[2026-11-20T14:54:54Z +  7749.7s] family B basis X: 19412 evaluated in this family; 390047 stored in all; ledger 390130; re-evaluated 32781 in this run; screen 247 s, double precision 6386 s, matching 29 s
+[2026-11-20T14:55:55Z +  7810.6s] family B basis X: 22137 evaluated in this family; 392772 stored in all; ledger 392860; re-evaluated 33007 in this run; screen 256 s, double precision 6432 s, matching 29 s
+[2026-11-20T14:57:00Z +  7875.8s] family B basis X: 24796 evaluated in this family; 395431 stored in all; ledger 395510; re-evaluated 33250 in this run; screen 265 s, double precision 6484 s, matching 29 s
+[2026-11-20T14:57:32Z +  7907.3s] checkpoint written (X 211506, Z 185279; ledger 396865)
+[2026-11-20T14:58:05Z +  7940.5s] family B basis X: 27476 evaluated in this family; 398111 stored in all; ledger 398187; re-evaluated 33490 in this run; screen 273 s, double precision 6534 s, matching 29 s
+[2026-11-20T14:59:05Z +  8001.2s] family B basis X: 29796 evaluated in this family; 400431 stored in all; ledger 400517; re-evaluated 33719 in this run; screen 281 s, double precision 6583 s, matching 29 s
+[2026-11-20T15:00:10Z +  8065.6s] family B basis X: 32471 evaluated in this family; 403106 stored in all; ledger 403177; re-evaluated 33961 in this run; screen 290 s, double precision 6633 s, matching 30 s
+[2026-11-20T15:00:36Z +  8091.5s] checkpoint written (X 218804, Z 185279; ledger 404163)
+[2026-11-20T15:01:10Z +  8125.6s] family B basis X: 34851 evaluated in this family; 405486 stored in all; ledger 405486; re-evaluated 34190 in this run; screen 298 s, double precision 6681 s, matching 30 s
+[2026-11-20T15:02:14Z +  8189.6s] family B basis X: 37401 evaluated in this family; 408036 stored in all; ledger 408111; re-evaluated 34428 in this run; screen 308 s, double precision 6731 s, matching 30 s
+[2026-11-20T15:03:18Z +  8254.1s] family B basis X: 40015 evaluated in this family; 410650 stored in all; ledger 410702; re-evaluated 34668 in this run; screen 317 s, double precision 6781 s, matching 30 s
+[2026-11-20T15:03:41Z +  8276.6s] checkpoint written (X 226328, Z 185279; ledger 411666)
+[2026-11-20T15:04:21Z +  8316.2s] family B basis X: 42556 evaluated in this family; 413191 stored in all; ledger 413243; re-evaluated 34893 in this run; screen 328 s, double precision 6829 s, matching 30 s
+[2026-11-20T15:05:28Z +  8383.8s] family B basis X: 45150 evaluated in this family; 415785 stored in all; ledger 415828; re-evaluated 35148 in this run; screen 338 s, double precision 6883 s, matching 31 s
+[2026-11-20T15:06:29Z +  8444.5s] family B basis X: 47629 evaluated in this family; 418264 stored in all; ledger 418303; re-evaluated 35372 in this run; screen 348 s, double precision 6930 s, matching 31 s
+[2026-11-20T15:06:43Z +  8458.4s] checkpoint written (X 233585, Z 185279; ledger 418933)
+[2026-11-20T15:07:30Z +  8505.9s] family B basis X: 50147 evaluated in this family; 420782 stored in all; ledger 420821; re-evaluated 35597 in this run; screen 358 s, double precision 6977 s, matching 31 s
+[2026-11-20T15:08:34Z +  8569.8s] family B basis X: 52690 evaluated in this family; 423325 stored in all; ledger 423384; re-evaluated 35835 in this run; screen 368 s, double precision 7027 s, matching 31 s
+[2026-11-20T15:09:39Z +  8634.8s] family B basis X: 55195 evaluated in this family; 425830 stored in all; ledger 425881; re-evaluated 36076 in this run; screen 379 s, double precision 7078 s, matching 31 s
+[2026-11-20T15:09:47Z +  8642.4s] checkpoint written (X 240858, Z 185279; ledger 426175)
+[2026-11-20T15:10:45Z +  8701.0s] family B basis X: 57669 evaluated in this family; 428304 stored in all; ledger 428349; re-evaluated 36325 in this run; screen 390 s, double precision 7130 s, matching 32 s
+[2026-11-20T15:11:46Z +  8761.7s] family B basis X: 59903 evaluated in this family; 430538 stored in all; ledger 430538; re-evaluated 36556 in this run; screen 399 s, double precision 7179 s, matching 32 s
+[2026-11-20T15:12:52Z +  8828.1s] family B basis X: 62274 evaluated in this family; 432909 stored in all; ledger 432951; re-evaluated 36804 in this run; screen 409 s, double precision 7231 s, matching 32 s
+[2026-11-20T15:12:52Z +  8828.2s] checkpoint written (X 247630, Z 185279; ledger 432951)
+[2026-11-20T15:13:52Z +  8887.5s] family B basis X: budget used; 64659 evaluated
+[2026-11-20T15:13:52Z +  8887.6s] family B basis Z: start (0 already evaluated)
+[2026-11-20T15:13:58Z +  8893.3s] family B basis Z: 256 evaluated in this family; 435550 stored in all; ledger 435784; re-evaluated 37040 in this run; screen 420 s, double precision 7281 s, matching 32 s
+[2026-11-20T15:15:01Z +  8956.3s] family B basis Z: 3434 evaluated in this family; 438728 stored in all; ledger 438876; re-evaluated 37279 in this run; screen 424 s, double precision 7331 s, matching 32 s
+[2026-11-20T15:16:03Z +  9018.6s] family B basis Z: 6665 evaluated in this family; 441959 stored in all; ledger 441959; re-evaluated 37510 in this run; screen 432 s, double precision 7379 s, matching 33 s
+[2026-11-20T15:16:56Z +  9072.0s] checkpoint written (X 250015, Z 194399; ledger 444512)
+[2026-11-20T15:17:06Z +  9081.2s] family B basis Z: 9578 evaluated in this family; 444872 stored in all; ledger 444872; re-evaluated 37744 in this run; screen 441 s, double precision 7427 s, matching 33 s
+[2026-11-20T15:18:08Z +  9143.9s] family B basis Z: 12620 evaluated in this family; 447914 stored in all; ledger 448010; re-evaluated 37971 in this run; screen 450 s, double precision 7474 s, matching 33 s
+[2026-11-20T15:19:12Z +  9208.1s] family B basis Z: 15681 evaluated in this family; 450975 stored in all; ledger 451058; re-evaluated 38206 in this run; screen 460 s, double precision 7523 s, matching 33 s
+[2026-11-20T15:20:02Z +  9258.1s] checkpoint written (X 250015, Z 203274; ledger 453374)
+[2026-11-20T15:20:17Z +  9273.1s] family B basis Z: 18674 evaluated in this family; 453968 stored in all; ledger 454043; re-evaluated 38446 in this run; screen 471 s, double precision 7572 s, matching 33 s
+[2026-11-20T15:21:20Z +  9336.1s] family B basis Z: 21306 evaluated in this family; 456600 stored in all; ledger 456699; re-evaluated 38678 in this run; screen 479 s, double precision 7621 s, matching 34 s
+[2026-11-20T15:22:23Z +  9399.0s] family B basis Z: 24005 evaluated in this family; 459299 stored in all; ledger 459392; re-evaluated 38911 in this run; screen 489 s, double precision 7670 s, matching 34 s
+[2026-11-20T15:23:03Z +  9438.3s] checkpoint written (X 250015, Z 211022; ledger 461037)
+[2026-11-20T15:23:25Z +  9461.0s] family B basis Z: 26657 evaluated in this family; 461951 stored in all; ledger 462000; re-evaluated 39137 in this run; screen 498 s, double precision 7718 s, matching 34 s
+[2026-11-20T15:24:29Z +  9524.9s] family B basis Z: 29563 evaluated in this family; 464857 stored in all; ledger 464924; re-evaluated 39364 in this run; screen 508 s, double precision 7766 s, matching 34 s
+[2026-11-20T15:25:36Z +  9591.3s] family B basis Z: 32171 evaluated in this family; 467465 stored in all; ledger 467562; re-evaluated 39614 in this run; screen 518 s, double precision 7819 s, matching 34 s
+[2026-11-20T15:26:09Z +  9624.5s] checkpoint written (X 250015, Z 218803; ledger 468881)
+[2026-11-20T15:26:36Z +  9651.4s] family B basis Z: 34560 evaluated in this family; 469854 stored in all; ledger 469854; re-evaluated 39843 in this run; screen 526 s, double precision 7866 s, matching 35 s
+[2026-11-20T15:27:36Z +  9711.9s] family B basis Z: 37111 evaluated in this family; 472405 stored in all; ledger 472405; re-evaluated 40063 in this run; screen 536 s, double precision 7913 s, matching 35 s
+[2026-11-20T15:28:41Z +  9777.2s] family B basis Z: 39901 evaluated in this family; 475195 stored in all; ledger 475253; re-evaluated 40306 in this run; screen 547 s, double precision 7963 s, matching 35 s
+[2026-11-20T15:29:12Z +  9808.2s] checkpoint written (X 250015, Z 226486; ledger 476573)
+[2026-11-20T15:29:43Z +  9839.2s] family B basis Z: 42487 evaluated in this family; 477781 stored in all; ledger 477816; re-evaluated 40552 in this run; screen 558 s, double precision 8011 s, matching 35 s
+[2026-11-20T15:30:49Z +  9904.7s] family B basis Z: 45572 evaluated in this family; 480866 stored in all; ledger 480922; re-evaluated 40799 in this run; screen 571 s, double precision 8059 s, matching 35 s
+[2026-11-20T15:31:50Z +  9965.4s] family B basis Z: 48076 evaluated in this family; 483370 stored in all; ledger 483424; re-evaluated 41033 in this run; screen 582 s, double precision 8106 s, matching 35 s
+[2026-11-20T15:32:19Z +  9994.4s] checkpoint written (X 250015, Z 234596; ledger 484682)
+[2026-11-20T15:32:51Z + 10026.5s] family B basis Z: 50668 evaluated in this family; 485962 stored in all; ledger 485962; re-evaluated 41268 in this run; screen 592 s, double precision 8153 s, matching 36 s
+[2026-11-20T15:33:52Z + 10087.8s] family B basis Z: 53069 evaluated in this family; 488363 stored in all; ledger 488406; re-evaluated 41505 in this run; screen 602 s, double precision 8201 s, matching 36 s
+[2026-11-20T15:34:54Z + 10149.9s] family B basis Z: 55586 evaluated in this family; 490880 stored in all; ledger 490947; re-evaluated 41747 in this run; screen 612 s, double precision 8249 s, matching 36 s
+[2026-11-20T15:35:19Z + 10174.6s] checkpoint written (X 250015, Z 241818; ledger 491884)
+[2026-11-20T15:35:58Z + 10214.0s] family B basis Z: 58068 evaluated in this family; 493362 stored in all; ledger 493425; re-evaluated 41997 in this run; screen 623 s, double precision 8299 s, matching 36 s
+[2026-11-20T15:36:59Z + 10274.7s] family B basis Z: 60517 evaluated in this family; 495811 stored in all; ledger 495857; re-evaluated 42218 in this run; screen 634 s, double precision 8346 s, matching 36 s
+[2026-11-20T15:38:00Z + 10335.7s] family B basis Z: 63003 evaluated in this family; 498297 stored in all; ledger 498350; re-evaluated 42442 in this run; screen 645 s, double precision 8393 s, matching 37 s
+[2026-11-20T15:38:22Z + 10357.9s] checkpoint written (X 250015, Z 249200; ledger 499273)
+[2026-11-20T15:38:41Z + 10376.4s] family B basis Z: budget used; 64658 evaluated
+SESSION 4, THE ACCURATE MODEL'S SEARCH (PLAN_SESION_4.md sections 1-2) -- s4_accurate_d13
+exit code 8; finished: True; stop reason: None; cap of rule 3 reached: True (a family stopped by its guard: False); all families ended: True
+numbers as the plan fixes them: True
+weights SHA-256: a78bc059543aca37a56ca6c7c4ebb791df7830f274a3bfc773e6605ce07e925b; margin 0.014029439426623824; start: fresh
+rule 3: prior 48 (session 3: 48; earlier runs of session 4: 0), started in this folder 499952, allowance left 0
+passes that are not candidates (counted apart): {"port_check_f64": 2000, "port_check_screen": 2000, "reevaluation_f64": 42591, "rule2_zero_syndrome_f64": 2, "rule2_zero_syndrome_port": 2}
+stop rule 2, basis X: decisions equal to 1 on the zero syndrome: my copy 0, the port 0
+stop rule 2, basis Z: decisions equal to 1 on the zero syndrome: my copy 0, the port 0
+family S basis X: 40073 of budget 40073 evaluated (budget used)
+family S basis Z: 40072 of budget 40072 evaluated (budget used)
+family T basis X: 283 of budget 283 evaluated (budget used)
+family T basis Z: 207 of budget 207 evaluated (budget used)
+family D basis X: 55000 of budget 55000 evaluated (budget used)
+family D basis Z: 55000 of budget 55000 evaluated (budget used)
+family A basis X: 90000 of budget 90000 evaluated (budget used)
+family A basis Z: 90000 of budget 90000 evaluated (budget used)
+family B basis X: 64659 of budget 64659 evaluated (budget used)
+family B basis Z: 64658 of budget 64658 evaluated (budget used)
+basis X: 250015 evaluated; HITS 11061; both fail 4; inside the margin 8475
+basis Z: 249937 evaluated; HITS 10964; both fail 1; inside the margin 7951
+screen: re-evaluated 42591 (screen hits 22025, inside the margin 16426, 1 % sample 5028); Delta_near largest 2.9741056558257872e-05, Delta_all largest 6.09978708610015e-05
+HITS IN ALL: 22025 (each is only a candidate for a case: rule 4 asks for the demonstration)
+[2026-11-20T15:43:38Z + 10674.1s] search: exit code 8; finished True; hits 22025

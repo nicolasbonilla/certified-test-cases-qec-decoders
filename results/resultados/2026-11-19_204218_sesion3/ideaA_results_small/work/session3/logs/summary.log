@@ -1,0 +1,42 @@
+IDEA A -- SESSION 3 SUMMARY (PLAN_SESION_3.md: rule 4 for the hits of session 2, rule 5)
+written (UTC): 2026-11-19T19:39:30Z
+status       : STOPPED
+reason       : self-checks failed (/kaggle/temp/ideaA_work/session3/logs/01_selfcheck.log): nothing of the plan is run
+minutes used : 1 of 540; graphics card: Tesla T4 (CUDA compute capability 7.5)
+REGLAS_DE_PARADA.md SHA-256: e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a
+PLAN_SESION_3.md    SHA-256: 26a42827b37f1e2b567437a1e4d1205e5dd7c252a10231760fb217e38e68d6fb
+code: hash of src/ and vm/ 3de9f6366b60aee3a152b2da83ef9017dbcd5541eeae0345c1d755fc9675c441; fingerprint of the numerical code 8dd00f32591ce7a06fba614a8b08170ad3c9afe19c7f04b3e4659b76ede6fd7f
+
+STEPS (name, exit code, seconds; 124 = time limit, 125 = not started, session cap)
+  00_gmpy2    0    2
+  00_weights_fast    0    0
+  00_model_fast    0    0
+  00_weights_accurate    0    0
+  00_model_accurate    0    1
+  01_selfcheck    1    39
+
+RULE 5 (what is worth an article; each YES / no / NOT DECIDED)
+  5(a) a demonstrated case in the Accurate model (d = 13)                     : NOT DECIDED
+  5(b) p* > 1e-4 at d = 9 (sets certified at each grid value, plan section 4) : NOT DECIDED  (p* = None; section 4 (step 07) did not finish)
+       note: -
+  5(c) a 3-fault case demonstrated at d = 9, 11 and 13                        : NOT DECIDED  (d=9 NOT DECIDED, d=11 NOT DECIDED, d=13 NOT DECIDED)
+
+SECTION 1: RULE 4 FOR THE 490 HITS OF SESSION 2 (Fast, d = 9, T = 9)
+  NOT COMPLETE
+
+SECTIONS 2 AND 3: THE TRANSFER TO d' = 11 AND 13, AND THE ACCURATE MODEL AT d = 13
+  NOT COMPLETE
+
+SECTION 4: F_pipe AND F_PM ON THE 61-POINT GRID (d = 9)
+  NOT COMPLETE
+
+RULE 3 LEDGERS (session 3 + before; cap 500,000 per model)
+  accurate: 'before' = sessions 1-2 only (0); no earlier session-3 run was added
+  fast: 'before' = sessions 1-2 only (121908); no earlier session-3 run was added
+
+FLAGS
+  STOP: self-checks failed (/kaggle/temp/ideaA_work/session3/logs/01_selfcheck.log): nothing of the plan is run
+
+Exit code of this summary: 0 (0 no demonstrated case; 20 demonstrated cases, no condition of rule 5; 21 a condition of rule 5 holds; 11 a real difference on NVIDIA's module)
+Nothing was shut down or deleted by the session.
+

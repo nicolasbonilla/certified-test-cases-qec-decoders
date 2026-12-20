@@ -1,0 +1,39 @@
+{
+  "by_use": {
+    "candidates_f64": 148,
+    "r43_passes": 132,
+    "rule2_zero_syndrome": 2,
+    "rule4_reevaluation": 66
+  },
+  "by_use_in_prior": {},
+  "cap": 500000,
+  "created_utc": "2026-11-25T21:39:42Z",
+  "evaluations_started": 348,
+  "meaning": "passes started in this output folder, counted before each pass; never reset; the program starts no pass that would take the ledger above 496708 (PLAN_SESION_7.md section 3)",
+  "meaning_by_use": "every forward pass of my copy of the Fast network (candidates, re-evaluations, R4.3) and every row of NVIDIA's module on the hits (5 per row and basis, p = 0.006), by use; written with the count, before the pass",
+  "prior_evaluations": 493165,
+  "records": {},
+  "session7_runs_in_prior": 0,
+  "table": {
+    "after_bound": 2050,
+    "cap": 500000,
+    "guard_total": 496708,
+    "prior_base": 493165,
+    "reserve_1": 2692,
+    "reserve_2": 600,
+    "row_caps": {
+      "candidates_f64": 148,
+      "confirm_hits_my_copy": 148,
+      "nvidia_rows": 2560,
+      "r43_passes": 296,
+      "rule2_zero_syndrome": 2,
+      "rule4_reevaluation": 148
+    },
+    "session_max": 3543,
+    "unplanned": 241,
+    "warmup_kept": 4
+  },
+  "updated_utc": "2026-11-25T22:00:35Z",
+  "weights_sha256": "22db7ad25b584d7588493d6ef815381c8d1263cfb29f212391a591b285ad0a05",
+  "writes": 220
+}

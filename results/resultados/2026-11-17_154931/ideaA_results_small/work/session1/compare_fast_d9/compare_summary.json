@@ -1,0 +1,1626 @@
+{
+  "all_cases_finished": true,
+  "cap_exceeded": [],
+  "cap_one_in": 10000,
+  "cases": [
+    "fast_d9_T9_p0.0060",
+    "fast_d9_T9_p0.0030"
+  ],
+  "code_fingerprint": "2405cfc5997ce56edd383b94708451478c0fa73a62f284634b80532670be574c",
+  "compiled_mode": {
+    "fast_d9_T9_p0.0030 unmodified program (compile0)": {
+      "inside_nvidia_process": "NOT CHECKED (the program runs unmodified; its log line is printed when torch.compile is called, not when a graph is compiled)",
+      "nvidia_log_line_says_on": "no",
+      "torch_compile_expected": "off"
+    },
+    "fast_d9_T9_p0.0030 unmodified program (compile1)": {
+      "inside_nvidia_process": "NOT CHECKED (the program runs unmodified; its log line is printed when torch.compile is called, not when a graph is compiled)",
+      "nvidia_log_line_says_on": "yes",
+      "torch_compile_expected": "on"
+    },
+    "fast_d9_T9_p0.0030/X hooked run 'asshipped'": {
+      "class_after_the_warm_up": "torch._dynamo.eval_frame.OptimizedModule",
+      "graphs_compiled_during_the_warm_up (information)": 0,
+      "module_wrapped_after_the_warm_up": "CONFIRMED",
+      "torch_compile_called": true
+    },
+    "fast_d9_T9_p0.0030/Z hooked run 'asshipped'": {
+      "class_after_the_warm_up": "torch._dynamo.eval_frame.OptimizedModule",
+      "graphs_compiled_during_the_warm_up (information)": 0,
+      "module_wrapped_after_the_warm_up": "CONFIRMED",
+      "torch_compile_called": true
+    },
+    "fast_d9_T9_p0.0060 unmodified program (compile0)": {
+      "inside_nvidia_process": "NOT CHECKED (the program runs unmodified; its log line is printed when torch.compile is called, not when a graph is compiled)",
+      "nvidia_log_line_says_on": "no",
+      "torch_compile_expected": "off"
+    },
+    "fast_d9_T9_p0.0060 unmodified program (compile1)": {
+      "inside_nvidia_process": "NOT CHECKED (the program runs unmodified; its log line is printed when torch.compile is called, not when a graph is compiled)",
+      "nvidia_log_line_says_on": "yes",
+      "torch_compile_expected": "on"
+    },
+    "fast_d9_T9_p0.0060/X hooked run 'asshipped'": {
+      "class_after_the_warm_up": "torch._dynamo.eval_frame.OptimizedModule",
+      "graphs_compiled_during_the_warm_up (information)": 1,
+      "module_wrapped_after_the_warm_up": "CONFIRMED",
+      "torch_compile_called": true
+    },
+    "fast_d9_T9_p0.0060/Z hooked run 'asshipped'": {
+      "class_after_the_warm_up": "torch._dynamo.eval_frame.OptimizedModule",
+      "graphs_compiled_during_the_warm_up (information)": 0,
+      "module_wrapped_after_the_warm_up": "CONFIRMED",
+      "torch_compile_called": true
+    }
+  },
+  "decisions_per_shot": {
+    "fast_d9_T9_p0.0030/X": {
+      "all_voxels": 2916,
+      "decisions": 2097,
+      "declared_in_the_rules": 2097,
+      "read_in_total": 2178,
+      "read_without_effect": 81
+    },
+    "fast_d9_T9_p0.0030/Z": {
+      "all_voxels": 2916,
+      "decisions": 2097,
+      "declared_in_the_rules": 2097,
+      "read_in_total": 2178,
+      "read_without_effect": 81
+    },
+    "fast_d9_T9_p0.0060/X": {
+      "all_voxels": 2916,
+      "decisions": 2097,
+      "declared_in_the_rules": 2097,
+      "read_in_total": 2178,
+      "read_without_effect": 81
+    },
+    "fast_d9_T9_p0.0060/Z": {
+      "all_voxels": 2916,
+      "decisions": 2097,
+      "declared_in_the_rules": 2097,
+      "read_in_total": 2178,
+      "read_without_effect": 81
+    }
+  },
+  "dump": "/kaggle/temp/ideaA_work/session1/ref_fast_d9",
+  "emulation": {
+    "fast": {
+      "bias_mode": "separate",
+      "mode": "fp16",
+      "not_bit_identical_logits": {
+        "fused": 459636,
+        "separate": 145418
+      }
+    }
+  },
+  "exit_code": 3,
+  "flags": [
+    "fast_d9_T9_p0.0060/X asshipped: 2 thresholded outputs differ from mine on cells NVIDIA's code reads without effect (in 2 shots); reported, they neither count towards the cap nor stop",
+    "fast_d9_T9_p0.0060/X asshipped_nocompile: 2 thresholded outputs differ from mine on cells NVIDIA's code reads without effect (in 2 shots); reported, they neither count towards the cap nor stop",
+    "fast_d9_T9_p0.0060/Z asshipped: PyTorch's own counters show no frame and no graph compiled during the warm-up call, although the module is wrapped by torch.compile (information)",
+    "fast_d9_T9_p0.0060/Z asshipped: 4 thresholded outputs differ from mine on cells NVIDIA's code reads without effect (in 4 shots); reported, they neither count towards the cap nor stop",
+    "fast_d9_T9_p0.0060/Z asshipped_nocompile: 5 thresholded outputs differ from mine on cells NVIDIA's code reads without effect (in 5 shots); reported, they neither count towards the cap nor stop",
+    "fast_d9_T9_p0.0030/X asshipped: PyTorch's own counters show no frame and no graph compiled during the warm-up call, although the module is wrapped by torch.compile (information)",
+    "fast_d9_T9_p0.0030/X asshipped: 4 thresholded outputs differ from mine on cells NVIDIA's code reads without effect (in 4 shots); reported, they neither count towards the cap nor stop",
+    "fast_d9_T9_p0.0030/X asshipped_nocompile: 1 thresholded outputs differ from mine on cells NVIDIA's code reads without effect (in 1 shots); reported, they neither count towards the cap nor stop",
+    "fast_d9_T9_p0.0030/Z asshipped: PyTorch's own counters show no frame and no graph compiled during the warm-up call, although the module is wrapped by torch.compile (information)"
+  ],
+  "hard_failure": null,
+  "largest_calibration_difference": {
+    "fast_d9_T9": 0.04160736598686299
+  },
+  "logit_tolerance": {
+    "atol": 1e-06,
+    "rtol": 1e-06,
+    "tie_eps_used_only_in_messages": 1e-09
+  },
+  "margin_safety": 2.0,
+  "margins": {
+    "fast_d9_T9": 0.014380839148401492
+  },
+  "max_diff_limit": 0.5,
+  "min_exact_shots": 10000,
+  "near_threshold": 1.0,
+  "notes": [
+    "fast_d9_T9_p0.0060/X calibration, asshipped: 1000 shots, 2097000 decisions, 11026 of them within 1 of the threshold in my copy; |NVIDIA 16-bit - my double|: largest within 1 of the threshold 0.006028, largest over all decisions 0.03105, median 0.00277, 99.9% 0.0171; 5 decisions flip, the farthest at |logit| = 0.001494; cells read without effect (reported only): largest difference 0.01274, 0 threshold flips",
+    "fast_d9_T9_p0.0060/X calibration, asshipped_nocompile: 1000 shots, 2097000 decisions, 11026 of them within 1 of the threshold in my copy; |NVIDIA 16-bit - my double|: largest within 1 of the threshold 0.005231, largest over all decisions 0.03308, median 0.00291, 99.9% 0.0182; 1 decisions flip, the farthest at |logit| = 0.0014; cells read without effect (reported only): largest difference 0.01378, 0 threshold flips",
+    "fast_d9_T9_p0.0060/X asshipped: my fp16 emulation (fused bias) on 64 calibration shots: 59717 of 186624 logits not bit-identical, 0 thresholded outputs differ",
+    "fast_d9_T9_p0.0060/X asshipped: my fp16 emulation (separate bias) on 64 calibration shots: 32746 of 186624 logits not bit-identical, 0 thresholded outputs differ",
+    "fast_d9_T9_p0.0060/X asshipped_nocompile: my fp16 emulation (fused bias) on 64 calibration shots: 59832 of 186624 logits not bit-identical, 0 thresholded outputs differ",
+    "fast_d9_T9_p0.0060/X asshipped_nocompile: my fp16 emulation (separate bias) on 64 calibration shots: 6626 of 186624 logits not bit-identical, 0 thresholded outputs differ",
+    "fast_d9_T9_p0.0060/Z calibration, asshipped: 1000 shots, 2097000 decisions, 11270 of them within 1 of the threshold in my copy; |NVIDIA 16-bit - my double|: largest within 1 of the threshold 0.005311, largest over all decisions 0.03781, median 0.00274, 99.9% 0.0238; 2 decisions flip, the farthest at |logit| = 0.0002874; cells read without effect (reported only): largest difference 0.01162, 0 threshold flips",
+    "fast_d9_T9_p0.0060/Z calibration, asshipped_nocompile: 1000 shots, 2097000 decisions, 11270 of them within 1 of the threshold in my copy; |NVIDIA 16-bit - my double|: largest within 1 of the threshold 0.00691, largest over all decisions 0.03986, median 0.00286, 99.9% 0.0249; 5 decisions flip, the farthest at |logit| = 0.001021; cells read without effect (reported only): largest difference 0.01098, 0 threshold flips",
+    "fast_d9_T9_p0.0060/Z asshipped: my fp16 emulation (fused bias) on 64 calibration shots: 58418 of 186624 logits not bit-identical, 0 thresholded outputs differ",
+    "fast_d9_T9_p0.0060/Z asshipped: my fp16 emulation (separate bias) on 64 calibration shots: 32149 of 186624 logits not bit-identical, 0 thresholded outputs differ",
+    "fast_d9_T9_p0.0060/Z asshipped_nocompile: my fp16 emulation (fused bias) on 64 calibration shots: 58496 of 186624 logits not bit-identical, 0 thresholded outputs differ",
+    "fast_d9_T9_p0.0060/Z asshipped_nocompile: my fp16 emulation (separate bias) on 64 calibration shots: 6386 of 186624 logits not bit-identical, 0 thresholded outputs differ",
+    "fast_d9_T9_p0.0030/X calibration, asshipped: 1000 shots, 2097000 decisions, 3110 of them within 1 of the threshold in my copy; |NVIDIA 16-bit - my double|: largest within 1 of the threshold 0.005661, largest over all decisions 0.02911, median 0.00355, 99.9% 0.0177; 1 decisions flip, the farthest at |logit| = 0.0009166; cells read without effect (reported only): largest difference 0.01381, 0 threshold flips",
+    "fast_d9_T9_p0.0030/X calibration, asshipped_nocompile: 1000 shots, 2097000 decisions, 3110 of them within 1 of the threshold in my copy; |NVIDIA 16-bit - my double|: largest within 1 of the threshold 0.006049, largest over all decisions 0.03051, median 0.00369, 99.9% 0.0189; 2 decisions flip, the farthest at |logit| = 0.001117; cells read without effect (reported only): largest difference 0.01468, 0 threshold flips",
+    "fast_d9_T9_p0.0030/X asshipped: my fp16 emulation (fused bias) on 64 calibration shots: 57789 of 186624 logits not bit-identical, 0 thresholded outputs differ",
+    "fast_d9_T9_p0.0030/X asshipped: my fp16 emulation (separate bias) on 64 calibration shots: 28065 of 186624 logits not bit-identical, 0 thresholded outputs differ",
+    "fast_d9_T9_p0.0030/X asshipped_nocompile: my fp16 emulation (fused bias) on 64 calibration shots: 57562 of 186624 logits not bit-identical, 0 thresholded outputs differ",
+    "fast_d9_T9_p0.0030/X asshipped_nocompile: my fp16 emulation (separate bias) on 64 calibration shots: 5549 of 186624 logits not bit-identical, 0 thresholded outputs differ",
+    "fast_d9_T9_p0.0030/Z calibration, asshipped: 1000 shots, 2097000 decisions, 3168 of them within 1 of the threshold in my copy; |NVIDIA 16-bit - my double|: largest within 1 of the threshold 0.004401, largest over all decisions 0.03789, median 0.0033, 99.9% 0.0252; 0 decisions flip, the farthest at |logit| = 0; cells read without effect (reported only): largest difference 0.01103, 0 threshold flips",
+    "fast_d9_T9_p0.0030/Z calibration, asshipped_nocompile: 1000 shots, 2097000 decisions, 3168 of them within 1 of the threshold in my copy; |NVIDIA 16-bit - my double|: largest within 1 of the threshold 0.00719, largest over all decisions 0.04161, median 0.00344, 99.9% 0.0271; 0 decisions flip, the farthest at |logit| = 0; cells read without effect (reported only): largest difference 0.01184, 0 threshold flips",
+    "fast_d9_T9_p0.0030/Z asshipped: my fp16 emulation (fused bias) on 64 calibration shots: 53908 of 186624 logits not bit-identical, 0 thresholded outputs differ",
+    "fast_d9_T9_p0.0030/Z asshipped: my fp16 emulation (separate bias) on 64 calibration shots: 28457 of 186624 logits not bit-identical, 0 thresholded outputs differ",
+    "fast_d9_T9_p0.0030/Z asshipped_nocompile: my fp16 emulation (fused bias) on 64 calibration shots: 53914 of 186624 logits not bit-identical, 0 thresholded outputs differ",
+    "fast_d9_T9_p0.0030/Z asshipped_nocompile: my fp16 emulation (separate bias) on 64 calibration shots: 5440 of 186624 logits not bit-identical, 0 thresholded outputs differ",
+    "fast_d9_T9_p0.0060/X: my double-precision pipeline on 10000 test shots: smallest |logit| of a decision = 5.027e-06; shots with a decision within 1e-3 / 1e-2 / 1e-1 of the threshold: 92 / 876 / 5476; largest |logit| = 113.2; logical errors: my pipeline 275, PyMatching alone 319",
+    "fast_d9_T9_p0.0060/Z: my double-precision pipeline on 10000 test shots: smallest |logit| of a decision = 1.481e-06; shots with a decision within 1e-3 / 1e-2 / 1e-1 of the threshold: 100 / 987 / 5582; largest |logit| = 114.3; logical errors: my pipeline 253, PyMatching alone 288",
+    "fast_d9_T9_p0.0030/X: my double-precision pipeline on 10000 test shots: smallest |logit| of a decision = 7.973e-05; shots with a decision within 1e-3 / 1e-2 / 1e-1 of the threshold: 23 / 200 / 1633; largest |logit| = 114.3; logical errors: my pipeline 12, PyMatching alone 14",
+    "fast_d9_T9_p0.0030/Z: my double-precision pipeline on 10000 test shots: smallest |logit| of a decision = 1.108e-04; shots with a decision within 1e-3 / 1e-2 / 1e-1 of the threshold: 26 / 218 / 1721; largest |logit| = 116.4; logical errors: my pipeline 16, PyMatching alone 11"
+  ],
+  "per_model": {
+    "fast": {
+      "baseline_logical_errors": 632,
+      "cap_allows": 8388,
+      "decisions": 83880000,
+      "deployed_decisions": 83880000,
+      "deployed_shots": 40000,
+      "exact_shots": 40000,
+      "explained_differences": 235,
+      "fraction_inside_weights_only_bound": 1.0,
+      "in_margin_decisions": 3494,
+      "in_margin_fraction": 4.1654744873628996e-05,
+      "in_margin_shots": 3190,
+      "inside_weights_only_bound": 83880000,
+      "my_logical_errors": 556,
+      "never_read_differences": 0,
+      "read_only_cells": 3240000,
+      "read_only_differences": 18,
+      "run_shots": {
+        "asshipped": 40000,
+        "asshipped_nocompile": 40000,
+        "runner_compile0": 40000,
+        "runner_compile1": 40000
+      },
+      "shots": 40000,
+      "weights_only_bound": 71414783.68039043
+    }
+  },
+  "rows": [
+    {
+      "basis": "X",
+      "case": "fast_d9_T9_p0.0060",
+      "check": "decisions per shot (voxels that change NVIDIA's result)",
+      "detail": "read without effect: 81; read in total: 2178; all voxels: 2916; number declared in the rules: 2097",
+      "mismatches": 0,
+      "n": 2097,
+      "tier": "struct",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d9_T9_p0.0060",
+      "check": "circuit",
+      "detail": "detectors=720",
+      "mismatches": 0,
+      "n": 720,
+      "tier": "struct",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d9_T9_p0.0060",
+      "check": "error model",
+      "detail": "bitwise=True cross-type components=0 readout components=0",
+      "mismatches": 0,
+      "n": 14399,
+      "tier": "struct",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d9_T9_p0.0060",
+      "check": "maps",
+      "detail": "parity, cells, weights, logicals",
+      "mismatches": 0,
+      "n": 10,
+      "tier": "struct",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d9_T9_p0.0060",
+      "check": "network inputs, every test shot",
+      "detail": "values [0.0, 0.5, 1.0]; saved from NVIDIA's variant 'fp64'",
+      "mismatches": 0,
+      "n": 10000,
+      "tier": "struct",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d9_T9_p0.0060",
+      "check": "network inputs, every auxiliary shot",
+      "detail": "values [0.0, 0.5, 1.0]; saved from NVIDIA's variant 'fp64'",
+      "mismatches": 0,
+      "n": 1001,
+      "tier": "struct",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d9_T9_p0.0060",
+      "check": "PyMatching alone (test shots)",
+      "detail": "logical errors=319",
+      "mismatches": 0,
+      "n": 10000,
+      "tier": "struct",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d9_T9_p0.0060",
+      "check": "PyMatching alone (auxiliary shots)",
+      "detail": "logical errors=27",
+      "mismatches": 0,
+      "n": 1001,
+      "tier": "struct",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d9_T9_p0.0060",
+      "check": "my post-processing + matcher on NVIDIA's decisions; decisions = (logits >= 0)",
+      "detail": "pipeline logical errors=275 of 10000 test shots",
+      "mismatches": 0,
+      "n": 11001,
+      "tier": "asshipped",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d9_T9_p0.0060",
+      "check": "my post-processing + matcher on NVIDIA's decisions; decisions = (logits >= 0)",
+      "detail": "pipeline logical errors=275 of 10000 test shots",
+      "mismatches": 0,
+      "n": 11001,
+      "tier": "asshipped_nocompile",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d9_T9_p0.0060",
+      "check": "my post-processing + matcher on NVIDIA's decisions; decisions = (logits >= 0)",
+      "detail": "pipeline logical errors=275 of 10000 test shots",
+      "mismatches": 0,
+      "n": 11001,
+      "tier": "fp32",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d9_T9_p0.0060",
+      "check": "my post-processing + matcher on NVIDIA's decisions; decisions = (logits >= 0)",
+      "detail": "pipeline logical errors=275 of 10000 test shots",
+      "mismatches": 0,
+      "n": 11001,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d9_T9_p0.0060",
+      "check": "zero syndrome through NVIDIA's module",
+      "detail": "decisions equal to 1: 0; cells read without effect equal to 1: 0; largest decision logit -4.69531; residual weight 0; pre_L 0",
+      "mismatches": 0,
+      "n": 1,
+      "tier": "asshipped",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d9_T9_p0.0060",
+      "check": "zero syndrome through NVIDIA's module",
+      "detail": "decisions equal to 1: 0; cells read without effect equal to 1: 0; largest decision logit -4.69531; residual weight 0; pre_L 0",
+      "mismatches": 0,
+      "n": 1,
+      "tier": "asshipped_nocompile",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d9_T9_p0.0060",
+      "check": "zero syndrome through NVIDIA's module",
+      "detail": "decisions equal to 1: 0; cells read without effect equal to 1: 0; largest decision logit -4.69528; residual weight 0; pre_L 0",
+      "mismatches": 0,
+      "n": 1,
+      "tier": "fp32",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d9_T9_p0.0060",
+      "check": "zero syndrome through NVIDIA's module",
+      "detail": "decisions equal to 1: 0; cells read without effect equal to 1: 0; largest decision logit -4.69528; residual weight 0; pre_L 0",
+      "mismatches": 0,
+      "n": 1,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d9_T9_p0.0060",
+      "check": "zero syndrome through my copy (double precision)",
+      "detail": "cells read without effect equal to 1: 0; largest decision logit -4.69528; residual weight 0",
+      "mismatches": 0,
+      "n": 1,
+      "tier": "mine",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d9_T9_p0.0060",
+      "check": "auxiliary: logits (tolerance 1e-06 + 1e-06*|x|)",
+      "detail": "max |difference| = 1.350e-12 over 1001 shots",
+      "mismatches": 0,
+      "n": 2918916,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d9_T9_p0.0060",
+      "check": "auxiliary: every decision",
+      "detail": "1001 shots x 2097 decisions; voxels that are not decisions: 0 differences at cells read without effect, 0 at cells never read (reported, they neither count nor stop)",
+      "mismatches": 0,
+      "n": 2099097,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d9_T9_p0.0060",
+      "check": "auxiliary: residual syndromes",
+      "detail": "",
+      "mismatches": 0,
+      "n": 1001,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d9_T9_p0.0060",
+      "check": "auxiliary: pre_L",
+      "detail": "",
+      "mismatches": 0,
+      "n": 1001,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d9_T9_p0.0060",
+      "check": "auxiliary: final predictions",
+      "detail": "",
+      "mismatches": 0,
+      "n": 1001,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d9_T9_p0.0060",
+      "check": "decisions per shot (voxels that change NVIDIA's result)",
+      "detail": "read without effect: 81; read in total: 2178; all voxels: 2916; number declared in the rules: 2097",
+      "mismatches": 0,
+      "n": 2097,
+      "tier": "struct",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d9_T9_p0.0060",
+      "check": "circuit",
+      "detail": "detectors=720",
+      "mismatches": 0,
+      "n": 720,
+      "tier": "struct",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d9_T9_p0.0060",
+      "check": "error model",
+      "detail": "bitwise=True cross-type components=0 readout components=0",
+      "mismatches": 0,
+      "n": 14408,
+      "tier": "struct",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d9_T9_p0.0060",
+      "check": "maps",
+      "detail": "parity, cells, weights, logicals",
+      "mismatches": 0,
+      "n": 10,
+      "tier": "struct",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d9_T9_p0.0060",
+      "check": "network inputs, every test shot",
+      "detail": "values [0.0, 0.5, 1.0]; saved from NVIDIA's variant 'fp64'",
+      "mismatches": 0,
+      "n": 10000,
+      "tier": "struct",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d9_T9_p0.0060",
+      "check": "network inputs, every auxiliary shot",
+      "detail": "values [0.0, 0.5, 1.0]; saved from NVIDIA's variant 'fp64'",
+      "mismatches": 0,
+      "n": 1001,
+      "tier": "struct",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d9_T9_p0.0060",
+      "check": "PyMatching alone (test shots)",
+      "detail": "logical errors=288",
+      "mismatches": 0,
+      "n": 10000,
+      "tier": "struct",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d9_T9_p0.0060",
+      "check": "PyMatching alone (auxiliary shots)",
+      "detail": "logical errors=25",
+      "mismatches": 0,
+      "n": 1001,
+      "tier": "struct",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d9_T9_p0.0060",
+      "check": "my post-processing + matcher on NVIDIA's decisions; decisions = (logits >= 0)",
+      "detail": "pipeline logical errors=252 of 10000 test shots",
+      "mismatches": 0,
+      "n": 11001,
+      "tier": "asshipped",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d9_T9_p0.0060",
+      "check": "my post-processing + matcher on NVIDIA's decisions; decisions = (logits >= 0)",
+      "detail": "pipeline logical errors=253 of 10000 test shots",
+      "mismatches": 0,
+      "n": 11001,
+      "tier": "asshipped_nocompile",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d9_T9_p0.0060",
+      "check": "my post-processing + matcher on NVIDIA's decisions; decisions = (logits >= 0)",
+      "detail": "pipeline logical errors=253 of 10000 test shots",
+      "mismatches": 0,
+      "n": 11001,
+      "tier": "fp32",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d9_T9_p0.0060",
+      "check": "my post-processing + matcher on NVIDIA's decisions; decisions = (logits >= 0)",
+      "detail": "pipeline logical errors=253 of 10000 test shots",
+      "mismatches": 0,
+      "n": 11001,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d9_T9_p0.0060",
+      "check": "zero syndrome through NVIDIA's module",
+      "detail": "decisions equal to 1: 0; cells read without effect equal to 1: 0; largest decision logit -4.75391; residual weight 0; pre_L 0",
+      "mismatches": 0,
+      "n": 1,
+      "tier": "asshipped",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d9_T9_p0.0060",
+      "check": "zero syndrome through NVIDIA's module",
+      "detail": "decisions equal to 1: 0; cells read without effect equal to 1: 0; largest decision logit -4.75391; residual weight 0; pre_L 0",
+      "mismatches": 0,
+      "n": 1,
+      "tier": "asshipped_nocompile",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d9_T9_p0.0060",
+      "check": "zero syndrome through NVIDIA's module",
+      "detail": "decisions equal to 1: 0; cells read without effect equal to 1: 0; largest decision logit -4.75443; residual weight 0; pre_L 0",
+      "mismatches": 0,
+      "n": 1,
+      "tier": "fp32",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d9_T9_p0.0060",
+      "check": "zero syndrome through NVIDIA's module",
+      "detail": "decisions equal to 1: 0; cells read without effect equal to 1: 0; largest decision logit -4.75443; residual weight 0; pre_L 0",
+      "mismatches": 0,
+      "n": 1,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d9_T9_p0.0060",
+      "check": "zero syndrome through my copy (double precision)",
+      "detail": "cells read without effect equal to 1: 0; largest decision logit -4.75443; residual weight 0",
+      "mismatches": 0,
+      "n": 1,
+      "tier": "mine",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d9_T9_p0.0060",
+      "check": "auxiliary: logits (tolerance 1e-06 + 1e-06*|x|)",
+      "detail": "max |difference| = 1.165e-12 over 1001 shots",
+      "mismatches": 0,
+      "n": 2918916,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d9_T9_p0.0060",
+      "check": "auxiliary: every decision",
+      "detail": "1001 shots x 2097 decisions; voxels that are not decisions: 0 differences at cells read without effect, 0 at cells never read (reported, they neither count nor stop)",
+      "mismatches": 0,
+      "n": 2099097,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d9_T9_p0.0060",
+      "check": "auxiliary: residual syndromes",
+      "detail": "",
+      "mismatches": 0,
+      "n": 1001,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d9_T9_p0.0060",
+      "check": "auxiliary: pre_L",
+      "detail": "",
+      "mismatches": 0,
+      "n": 1001,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d9_T9_p0.0060",
+      "check": "auxiliary: final predictions",
+      "detail": "",
+      "mismatches": 0,
+      "n": 1001,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d9_T9_p0.0030",
+      "check": "decisions per shot (voxels that change NVIDIA's result)",
+      "detail": "read without effect: 81; read in total: 2178; all voxels: 2916; number declared in the rules: 2097",
+      "mismatches": 0,
+      "n": 2097,
+      "tier": "struct",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d9_T9_p0.0030",
+      "check": "circuit",
+      "detail": "detectors=720",
+      "mismatches": 0,
+      "n": 720,
+      "tier": "struct",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d9_T9_p0.0030",
+      "check": "error model",
+      "detail": "bitwise=True cross-type components=0 readout components=0",
+      "mismatches": 0,
+      "n": 14399,
+      "tier": "struct",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d9_T9_p0.0030",
+      "check": "maps",
+      "detail": "parity, cells, weights, logicals",
+      "mismatches": 0,
+      "n": 10,
+      "tier": "struct",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d9_T9_p0.0030",
+      "check": "network inputs, every test shot",
+      "detail": "values [0.0, 0.5, 1.0]; saved from NVIDIA's variant 'fp64'",
+      "mismatches": 0,
+      "n": 10000,
+      "tier": "struct",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d9_T9_p0.0030",
+      "check": "network inputs, every auxiliary shot",
+      "detail": "values [0.0, 0.5, 1.0]; saved from NVIDIA's variant 'fp64'",
+      "mismatches": 0,
+      "n": 1001,
+      "tier": "struct",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d9_T9_p0.0030",
+      "check": "PyMatching alone (test shots)",
+      "detail": "logical errors=14",
+      "mismatches": 0,
+      "n": 10000,
+      "tier": "struct",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d9_T9_p0.0030",
+      "check": "PyMatching alone (auxiliary shots)",
+      "detail": "logical errors=4",
+      "mismatches": 0,
+      "n": 1001,
+      "tier": "struct",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d9_T9_p0.0030",
+      "check": "my post-processing + matcher on NVIDIA's decisions; decisions = (logits >= 0)",
+      "detail": "pipeline logical errors=12 of 10000 test shots",
+      "mismatches": 0,
+      "n": 11001,
+      "tier": "asshipped",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d9_T9_p0.0030",
+      "check": "my post-processing + matcher on NVIDIA's decisions; decisions = (logits >= 0)",
+      "detail": "pipeline logical errors=12 of 10000 test shots",
+      "mismatches": 0,
+      "n": 11001,
+      "tier": "asshipped_nocompile",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d9_T9_p0.0030",
+      "check": "my post-processing + matcher on NVIDIA's decisions; decisions = (logits >= 0)",
+      "detail": "pipeline logical errors=12 of 10000 test shots",
+      "mismatches": 0,
+      "n": 11001,
+      "tier": "fp32",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d9_T9_p0.0030",
+      "check": "my post-processing + matcher on NVIDIA's decisions; decisions = (logits >= 0)",
+      "detail": "pipeline logical errors=12 of 10000 test shots",
+      "mismatches": 0,
+      "n": 11001,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d9_T9_p0.0030",
+      "check": "zero syndrome through NVIDIA's module",
+      "detail": "decisions equal to 1: 0; cells read without effect equal to 1: 0; largest decision logit -4.69531; residual weight 0; pre_L 0",
+      "mismatches": 0,
+      "n": 1,
+      "tier": "asshipped",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d9_T9_p0.0030",
+      "check": "zero syndrome through NVIDIA's module",
+      "detail": "decisions equal to 1: 0; cells read without effect equal to 1: 0; largest decision logit -4.69531; residual weight 0; pre_L 0",
+      "mismatches": 0,
+      "n": 1,
+      "tier": "asshipped_nocompile",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d9_T9_p0.0030",
+      "check": "zero syndrome through NVIDIA's module",
+      "detail": "decisions equal to 1: 0; cells read without effect equal to 1: 0; largest decision logit -4.69528; residual weight 0; pre_L 0",
+      "mismatches": 0,
+      "n": 1,
+      "tier": "fp32",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d9_T9_p0.0030",
+      "check": "zero syndrome through NVIDIA's module",
+      "detail": "decisions equal to 1: 0; cells read without effect equal to 1: 0; largest decision logit -4.69528; residual weight 0; pre_L 0",
+      "mismatches": 0,
+      "n": 1,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d9_T9_p0.0030",
+      "check": "zero syndrome through my copy (double precision)",
+      "detail": "cells read without effect equal to 1: 0; largest decision logit -4.69528; residual weight 0",
+      "mismatches": 0,
+      "n": 1,
+      "tier": "mine",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d9_T9_p0.0030",
+      "check": "auxiliary: logits (tolerance 1e-06 + 1e-06*|x|)",
+      "detail": "max |difference| = 1.236e-12 over 1001 shots",
+      "mismatches": 0,
+      "n": 2918916,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d9_T9_p0.0030",
+      "check": "auxiliary: every decision",
+      "detail": "1001 shots x 2097 decisions; voxels that are not decisions: 0 differences at cells read without effect, 0 at cells never read (reported, they neither count nor stop)",
+      "mismatches": 0,
+      "n": 2099097,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d9_T9_p0.0030",
+      "check": "auxiliary: residual syndromes",
+      "detail": "",
+      "mismatches": 0,
+      "n": 1001,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d9_T9_p0.0030",
+      "check": "auxiliary: pre_L",
+      "detail": "",
+      "mismatches": 0,
+      "n": 1001,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d9_T9_p0.0030",
+      "check": "auxiliary: final predictions",
+      "detail": "",
+      "mismatches": 0,
+      "n": 1001,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d9_T9_p0.0030",
+      "check": "decisions per shot (voxels that change NVIDIA's result)",
+      "detail": "read without effect: 81; read in total: 2178; all voxels: 2916; number declared in the rules: 2097",
+      "mismatches": 0,
+      "n": 2097,
+      "tier": "struct",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d9_T9_p0.0030",
+      "check": "circuit",
+      "detail": "detectors=720",
+      "mismatches": 0,
+      "n": 720,
+      "tier": "struct",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d9_T9_p0.0030",
+      "check": "error model",
+      "detail": "bitwise=True cross-type components=0 readout components=0",
+      "mismatches": 0,
+      "n": 14408,
+      "tier": "struct",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d9_T9_p0.0030",
+      "check": "maps",
+      "detail": "parity, cells, weights, logicals",
+      "mismatches": 0,
+      "n": 10,
+      "tier": "struct",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d9_T9_p0.0030",
+      "check": "network inputs, every test shot",
+      "detail": "values [0.0, 0.5, 1.0]; saved from NVIDIA's variant 'fp64'",
+      "mismatches": 0,
+      "n": 10000,
+      "tier": "struct",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d9_T9_p0.0030",
+      "check": "network inputs, every auxiliary shot",
+      "detail": "values [0.0, 0.5, 1.0]; saved from NVIDIA's variant 'fp64'",
+      "mismatches": 0,
+      "n": 1001,
+      "tier": "struct",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d9_T9_p0.0030",
+      "check": "PyMatching alone (test shots)",
+      "detail": "logical errors=11",
+      "mismatches": 0,
+      "n": 10000,
+      "tier": "struct",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d9_T9_p0.0030",
+      "check": "PyMatching alone (auxiliary shots)",
+      "detail": "logical errors=6",
+      "mismatches": 0,
+      "n": 1001,
+      "tier": "struct",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d9_T9_p0.0030",
+      "check": "my post-processing + matcher on NVIDIA's decisions; decisions = (logits >= 0)",
+      "detail": "pipeline logical errors=16 of 10000 test shots",
+      "mismatches": 0,
+      "n": 11001,
+      "tier": "asshipped",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d9_T9_p0.0030",
+      "check": "my post-processing + matcher on NVIDIA's decisions; decisions = (logits >= 0)",
+      "detail": "pipeline logical errors=16 of 10000 test shots",
+      "mismatches": 0,
+      "n": 11001,
+      "tier": "asshipped_nocompile",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d9_T9_p0.0030",
+      "check": "my post-processing + matcher on NVIDIA's decisions; decisions = (logits >= 0)",
+      "detail": "pipeline logical errors=16 of 10000 test shots",
+      "mismatches": 0,
+      "n": 11001,
+      "tier": "fp32",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d9_T9_p0.0030",
+      "check": "my post-processing + matcher on NVIDIA's decisions; decisions = (logits >= 0)",
+      "detail": "pipeline logical errors=16 of 10000 test shots",
+      "mismatches": 0,
+      "n": 11001,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d9_T9_p0.0030",
+      "check": "zero syndrome through NVIDIA's module",
+      "detail": "decisions equal to 1: 0; cells read without effect equal to 1: 0; largest decision logit -4.75391; residual weight 0; pre_L 0",
+      "mismatches": 0,
+      "n": 1,
+      "tier": "asshipped",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d9_T9_p0.0030",
+      "check": "zero syndrome through NVIDIA's module",
+      "detail": "decisions equal to 1: 0; cells read without effect equal to 1: 0; largest decision logit -4.75391; residual weight 0; pre_L 0",
+      "mismatches": 0,
+      "n": 1,
+      "tier": "asshipped_nocompile",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d9_T9_p0.0030",
+      "check": "zero syndrome through NVIDIA's module",
+      "detail": "decisions equal to 1: 0; cells read without effect equal to 1: 0; largest decision logit -4.75443; residual weight 0; pre_L 0",
+      "mismatches": 0,
+      "n": 1,
+      "tier": "fp32",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d9_T9_p0.0030",
+      "check": "zero syndrome through NVIDIA's module",
+      "detail": "decisions equal to 1: 0; cells read without effect equal to 1: 0; largest decision logit -4.75443; residual weight 0; pre_L 0",
+      "mismatches": 0,
+      "n": 1,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d9_T9_p0.0030",
+      "check": "zero syndrome through my copy (double precision)",
+      "detail": "cells read without effect equal to 1: 0; largest decision logit -4.75443; residual weight 0",
+      "mismatches": 0,
+      "n": 1,
+      "tier": "mine",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d9_T9_p0.0030",
+      "check": "auxiliary: logits (tolerance 1e-06 + 1e-06*|x|)",
+      "detail": "max |difference| = 1.236e-12 over 1001 shots",
+      "mismatches": 0,
+      "n": 2918916,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d9_T9_p0.0030",
+      "check": "auxiliary: every decision",
+      "detail": "1001 shots x 2097 decisions; voxels that are not decisions: 0 differences at cells read without effect, 0 at cells never read (reported, they neither count nor stop)",
+      "mismatches": 0,
+      "n": 2099097,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d9_T9_p0.0030",
+      "check": "auxiliary: residual syndromes",
+      "detail": "",
+      "mismatches": 0,
+      "n": 1001,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d9_T9_p0.0030",
+      "check": "auxiliary: pre_L",
+      "detail": "",
+      "mismatches": 0,
+      "n": 1001,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d9_T9_p0.0030",
+      "check": "auxiliary: final predictions",
+      "detail": "",
+      "mismatches": 0,
+      "n": 1001,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d9_T9_p0.0060",
+      "check": "test: logits (tolerance 1e-06 + 1e-06*|x|)",
+      "detail": "max |difference| = 1.293e-12 over 10000 shots",
+      "mismatches": 0,
+      "n": 29160000,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d9_T9_p0.0060",
+      "check": "test: every decision",
+      "detail": "10000 shots x 2097 decisions; voxels that are not decisions: 0 differences at cells read without effect, 0 at cells never read (reported, they neither count nor stop)",
+      "mismatches": 0,
+      "n": 20970000,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d9_T9_p0.0060",
+      "check": "test: residual syndromes",
+      "detail": "",
+      "mismatches": 0,
+      "n": 10000,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d9_T9_p0.0060",
+      "check": "test: pre_L",
+      "detail": "",
+      "mismatches": 0,
+      "n": 10000,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d9_T9_p0.0060",
+      "check": "test: final predictions",
+      "detail": "",
+      "mismatches": 0,
+      "n": 10000,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d9_T9_p0.0060",
+      "check": "rule 1b: decisions against my double precision, margin 0.0143808",
+      "detail": "decisions differing inside the margin=40 (in 39 shots); differences at cells read without effect=2 (in 2 shots; reported, they neither count nor stop); at cells never read=0; shots whose residual / pre_L / prediction differ=39 / 4 / 0, of which without any decision inside the margin=0; logical errors=275; largest |16-bit - double| over the decisions of the test shots 0.0305 (167687 above the margin); over the cells read without effect 0.01401",
+      "mismatches": 0,
+      "n": 20970000,
+      "tier": "asshipped",
+      "verdict": "EXPLAINED"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d9_T9_p0.0060",
+      "check": "rule 1b: decisions against my double precision, margin 0.0143808",
+      "detail": "decisions differing inside the margin=54 (in 53 shots); differences at cells read without effect=2 (in 2 shots; reported, they neither count nor stop); at cells never read=0; shots whose residual / pre_L / prediction differ=53 / 2 / 0, of which without any decision inside the margin=0; logical errors=275; largest |16-bit - double| over the decisions of the test shots 0.03213 (236767 above the margin); over the cells read without effect 0.01486",
+      "mismatches": 0,
+      "n": 20970000,
+      "tier": "asshipped_nocompile",
+      "verdict": "EXPLAINED"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d9_T9_p0.0060",
+      "check": "rule 1b: NVIDIA's unmodified program (compile1, launcher) against my double precision",
+      "detail": "shots whose residual / prediction / recovered pre_L differ from mine=39 / 0 / 4; identical to the hooked run 'asshipped' on 10000 shots: True; logical errors=275",
+      "mismatches": 0,
+      "n": 10000,
+      "tier": "runner",
+      "verdict": "EXPLAINED"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d9_T9_p0.0060",
+      "check": "rule 1b: NVIDIA's unmodified program (compile0, launcher) against my double precision",
+      "detail": "shots whose residual / prediction / recovered pre_L differ from mine=53 / 0 / 2; identical to the hooked run 'asshipped_nocompile' on 10000 shots: True; logical errors=275",
+      "mismatches": 0,
+      "n": 10000,
+      "tier": "runner",
+      "verdict": "EXPLAINED"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d9_T9_p0.0060",
+      "check": "information: against my double precision (logits torch.float32)",
+      "detail": "shots affected=0 residual shots=0 prediction shots=0",
+      "mismatches": 0,
+      "n": 29160000,
+      "tier": "fp32",
+      "verdict": "INFORMATION"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d9_T9_p0.0060",
+      "check": "information: NVIDIA compiled against NVIDIA eager (two runs of their code)",
+      "detail": "shots affected=50 residual shots=48 prediction shots=0",
+      "mismatches": 50,
+      "n": 29160000,
+      "tier": "nvidia",
+      "verdict": "INFORMATION"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d9_T9_p0.0060",
+      "check": "information: my fp16 emulation (separate bias) against this run",
+      "detail": "shots affected=0 residual shots=0",
+      "mismatches": 0,
+      "n": 746496,
+      "tier": "asshipped_nocompile",
+      "verdict": "INFORMATION"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d9_T9_p0.0060",
+      "check": "test: logits (tolerance 1e-06 + 1e-06*|x|)",
+      "detail": "max |difference| = 1.293e-12 over 10000 shots",
+      "mismatches": 0,
+      "n": 29160000,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d9_T9_p0.0060",
+      "check": "test: every decision",
+      "detail": "10000 shots x 2097 decisions; voxels that are not decisions: 0 differences at cells read without effect, 0 at cells never read (reported, they neither count nor stop)",
+      "mismatches": 0,
+      "n": 20970000,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d9_T9_p0.0060",
+      "check": "test: residual syndromes",
+      "detail": "",
+      "mismatches": 0,
+      "n": 10000,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d9_T9_p0.0060",
+      "check": "test: pre_L",
+      "detail": "",
+      "mismatches": 0,
+      "n": 10000,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d9_T9_p0.0060",
+      "check": "test: final predictions",
+      "detail": "",
+      "mismatches": 0,
+      "n": 10000,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d9_T9_p0.0060",
+      "check": "rule 1b: decisions against my double precision, margin 0.0143808",
+      "detail": "decisions differing inside the margin=46 (in 46 shots); differences at cells read without effect=4 (in 4 shots; reported, they neither count nor stop); at cells never read=0; shots whose residual / pre_L / prediction differ=46 / 1 / 1, of which without any decision inside the margin=0; logical errors=252; largest |16-bit - double| over the decisions of the test shots 0.03859 (152043 above the margin); over the cells read without effect 0.01458",
+      "mismatches": 0,
+      "n": 20970000,
+      "tier": "asshipped",
+      "verdict": "EXPLAINED"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d9_T9_p0.0060",
+      "check": "rule 1b: decisions against my double precision, margin 0.0143808",
+      "detail": "decisions differing inside the margin=55 (in 54 shots); differences at cells read without effect=5 (in 5 shots; reported, they neither count nor stop); at cells never read=0; shots whose residual / pre_L / prediction differ=54 / 3 / 0, of which without any decision inside the margin=0; logical errors=253; largest |16-bit - double| over the decisions of the test shots 0.04455 (219005 above the margin); over the cells read without effect 0.01423",
+      "mismatches": 0,
+      "n": 20970000,
+      "tier": "asshipped_nocompile",
+      "verdict": "EXPLAINED"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d9_T9_p0.0060",
+      "check": "rule 1b: NVIDIA's unmodified program (compile1, launcher) against my double precision",
+      "detail": "shots whose residual / prediction / recovered pre_L differ from mine=46 / 1 / 1; identical to the hooked run 'asshipped' on 10000 shots: True; logical errors=252",
+      "mismatches": 0,
+      "n": 10000,
+      "tier": "runner",
+      "verdict": "EXPLAINED"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d9_T9_p0.0060",
+      "check": "rule 1b: NVIDIA's unmodified program (compile0, launcher) against my double precision",
+      "detail": "shots whose residual / prediction / recovered pre_L differ from mine=54 / 0 / 3; identical to the hooked run 'asshipped_nocompile' on 10000 shots: True; logical errors=253",
+      "mismatches": 0,
+      "n": 10000,
+      "tier": "runner",
+      "verdict": "EXPLAINED"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d9_T9_p0.0060",
+      "check": "information: against my double precision (logits torch.float32)",
+      "detail": "shots affected=1 residual shots=1 prediction shots=0",
+      "mismatches": 1,
+      "n": 29160000,
+      "tier": "fp32",
+      "verdict": "INFORMATION"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d9_T9_p0.0060",
+      "check": "information: NVIDIA compiled against NVIDIA eager (two runs of their code)",
+      "detail": "shots affected=42 residual shots=37 prediction shots=1",
+      "mismatches": 42,
+      "n": 29160000,
+      "tier": "nvidia",
+      "verdict": "INFORMATION"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d9_T9_p0.0060",
+      "check": "information: my fp16 emulation (separate bias) against this run",
+      "detail": "shots affected=0 residual shots=0",
+      "mismatches": 0,
+      "n": 746496,
+      "tier": "asshipped_nocompile",
+      "verdict": "INFORMATION"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d9_T9_p0.0030",
+      "check": "test: logits (tolerance 1e-06 + 1e-06*|x|)",
+      "detail": "max |difference| = 1.307e-12 over 10000 shots",
+      "mismatches": 0,
+      "n": 29160000,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d9_T9_p0.0030",
+      "check": "test: every decision",
+      "detail": "10000 shots x 2097 decisions; voxels that are not decisions: 0 differences at cells read without effect, 0 at cells never read (reported, they neither count nor stop)",
+      "mismatches": 0,
+      "n": 20970000,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d9_T9_p0.0030",
+      "check": "test: residual syndromes",
+      "detail": "",
+      "mismatches": 0,
+      "n": 10000,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d9_T9_p0.0030",
+      "check": "test: pre_L",
+      "detail": "",
+      "mismatches": 0,
+      "n": 10000,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d9_T9_p0.0030",
+      "check": "test: final predictions",
+      "detail": "",
+      "mismatches": 0,
+      "n": 10000,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d9_T9_p0.0030",
+      "check": "rule 1b: decisions against my double precision, margin 0.0143808",
+      "detail": "decisions differing inside the margin=8 (in 8 shots); differences at cells read without effect=4 (in 4 shots; reported, they neither count nor stop); at cells never read=0; shots whose residual / pre_L / prediction differ=8 / 1 / 0, of which without any decision inside the margin=0; logical errors=12; largest |16-bit - double| over the decisions of the test shots 0.03172 (286917 above the margin); over the cells read without effect 0.01397",
+      "mismatches": 0,
+      "n": 20970000,
+      "tier": "asshipped",
+      "verdict": "EXPLAINED"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d9_T9_p0.0030",
+      "check": "rule 1b: decisions against my double precision, margin 0.0143808",
+      "detail": "decisions differing inside the margin=13 (in 13 shots); differences at cells read without effect=1 (in 1 shots; reported, they neither count nor stop); at cells never read=0; shots whose residual / pre_L / prediction differ=13 / 0 / 0, of which without any decision inside the margin=0; logical errors=12; largest |16-bit - double| over the decisions of the test shots 0.03262 (437392 above the margin); over the cells read without effect 0.01526",
+      "mismatches": 0,
+      "n": 20970000,
+      "tier": "asshipped_nocompile",
+      "verdict": "EXPLAINED"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d9_T9_p0.0030",
+      "check": "rule 1b: NVIDIA's unmodified program (compile1, launcher) against my double precision",
+      "detail": "shots whose residual / prediction / recovered pre_L differ from mine=8 / 0 / 1; identical to the hooked run 'asshipped' on 10000 shots: True; logical errors=12",
+      "mismatches": 0,
+      "n": 10000,
+      "tier": "runner",
+      "verdict": "EXPLAINED"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d9_T9_p0.0030",
+      "check": "rule 1b: NVIDIA's unmodified program (compile0, launcher) against my double precision",
+      "detail": "shots whose residual / prediction / recovered pre_L differ from mine=13 / 0 / 0; identical to the hooked run 'asshipped_nocompile' on 10000 shots: True; logical errors=12",
+      "mismatches": 0,
+      "n": 10000,
+      "tier": "runner",
+      "verdict": "EXPLAINED"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d9_T9_p0.0030",
+      "check": "information: against my double precision (logits torch.float32)",
+      "detail": "shots affected=0 residual shots=0 prediction shots=0",
+      "mismatches": 0,
+      "n": 29160000,
+      "tier": "fp32",
+      "verdict": "INFORMATION"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d9_T9_p0.0030",
+      "check": "information: NVIDIA compiled against NVIDIA eager (two runs of their code)",
+      "detail": "shots affected=16 residual shots=13 prediction shots=0",
+      "mismatches": 16,
+      "n": 29160000,
+      "tier": "nvidia",
+      "verdict": "INFORMATION"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d9_T9_p0.0030",
+      "check": "information: my fp16 emulation (separate bias) against this run",
+      "detail": "shots affected=0 residual shots=0",
+      "mismatches": 0,
+      "n": 746496,
+      "tier": "asshipped_nocompile",
+      "verdict": "INFORMATION"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d9_T9_p0.0030",
+      "check": "test: logits (tolerance 1e-06 + 1e-06*|x|)",
+      "detail": "max |difference| = 1.307e-12 over 10000 shots",
+      "mismatches": 0,
+      "n": 29160000,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d9_T9_p0.0030",
+      "check": "test: every decision",
+      "detail": "10000 shots x 2097 decisions; voxels that are not decisions: 0 differences at cells read without effect, 0 at cells never read (reported, they neither count nor stop)",
+      "mismatches": 0,
+      "n": 20970000,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d9_T9_p0.0030",
+      "check": "test: residual syndromes",
+      "detail": "",
+      "mismatches": 0,
+      "n": 10000,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d9_T9_p0.0030",
+      "check": "test: pre_L",
+      "detail": "",
+      "mismatches": 0,
+      "n": 10000,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d9_T9_p0.0030",
+      "check": "test: final predictions",
+      "detail": "",
+      "mismatches": 0,
+      "n": 10000,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d9_T9_p0.0030",
+      "check": "rule 1b: decisions against my double precision, margin 0.0143808",
+      "detail": "decisions differing inside the margin=8 (in 8 shots); differences at cells read without effect=0 (in 0 shots; reported, they neither count nor stop); at cells never read=0; shots whose residual / pre_L / prediction differ=8 / 2 / 0, of which without any decision inside the margin=0; logical errors=16; largest |16-bit - double| over the decisions of the test shots 0.03847 (239418 above the margin); over the cells read without effect 0.01206",
+      "mismatches": 0,
+      "n": 20970000,
+      "tier": "asshipped",
+      "verdict": "EXPLAINED"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d9_T9_p0.0030",
+      "check": "rule 1b: decisions against my double precision, margin 0.0143808",
+      "detail": "decisions differing inside the margin=11 (in 11 shots); differences at cells read without effect=0 (in 0 shots; reported, they neither count nor stop); at cells never read=0; shots whose residual / pre_L / prediction differ=11 / 1 / 0, of which without any decision inside the margin=0; logical errors=16; largest |16-bit - double| over the decisions of the test shots 0.04488 (381016 above the margin); over the cells read without effect 0.01183",
+      "mismatches": 0,
+      "n": 20970000,
+      "tier": "asshipped_nocompile",
+      "verdict": "EXPLAINED"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d9_T9_p0.0030",
+      "check": "rule 1b: NVIDIA's unmodified program (compile1, launcher) against my double precision",
+      "detail": "shots whose residual / prediction / recovered pre_L differ from mine=8 / 0 / 2; identical to the hooked run 'asshipped' on 10000 shots: True; logical errors=16",
+      "mismatches": 0,
+      "n": 10000,
+      "tier": "runner",
+      "verdict": "EXPLAINED"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d9_T9_p0.0030",
+      "check": "rule 1b: NVIDIA's unmodified program (compile0, launcher) against my double precision",
+      "detail": "shots whose residual / prediction / recovered pre_L differ from mine=11 / 0 / 1; identical to the hooked run 'asshipped_nocompile' on 10000 shots: True; logical errors=16",
+      "mismatches": 0,
+      "n": 10000,
+      "tier": "runner",
+      "verdict": "EXPLAINED"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d9_T9_p0.0030",
+      "check": "information: against my double precision (logits torch.float32)",
+      "detail": "shots affected=0 residual shots=0 prediction shots=0",
+      "mismatches": 0,
+      "n": 29160000,
+      "tier": "fp32",
+      "verdict": "INFORMATION"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d9_T9_p0.0030",
+      "check": "information: NVIDIA compiled against NVIDIA eager (two runs of their code)",
+      "detail": "shots affected=11 residual shots=11 prediction shots=0",
+      "mismatches": 11,
+      "n": 29160000,
+      "tier": "nvidia",
+      "verdict": "INFORMATION"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d9_T9_p0.0030",
+      "check": "information: my fp16 emulation (separate bias) against this run",
+      "detail": "shots affected=0 residual shots=0",
+      "mismatches": 0,
+      "n": 746496,
+      "tier": "asshipped_nocompile",
+      "verdict": "INFORMATION"
+    }
+  ],
+  "rule1": "PASS",
+  "rule1a": "PASS",
+  "rule1b": "PASS",
+  "rule1b_cap": "RESPECTED",
+  "rule1b_failures": [],
+  "rule1b_incomplete": [],
+  "rule2": "PASS",
+  "rule2_examined_on": [
+    {
+      "my_copy": true,
+      "nvidia_variants": [
+        "asshipped",
+        "asshipped_nocompile",
+        "fp64"
+      ],
+      "nvidia_variants_information_only": [
+        "fp32"
+      ],
+      "pair": "fast_d9_T9_p0.0060/X"
+    },
+    {
+      "my_copy": true,
+      "nvidia_variants": [
+        "asshipped",
+        "asshipped_nocompile",
+        "fp64"
+      ],
+      "nvidia_variants_information_only": [
+        "fp32"
+      ],
+      "pair": "fast_d9_T9_p0.0060/Z"
+    },
+    {
+      "my_copy": true,
+      "nvidia_variants": [
+        "asshipped",
+        "asshipped_nocompile",
+        "fp64"
+      ],
+      "nvidia_variants_information_only": [
+        "fp32"
+      ],
+      "pair": "fast_d9_T9_p0.0030/X"
+    },
+    {
+      "my_copy": true,
+      "nvidia_variants": [
+        "asshipped",
+        "asshipped_nocompile",
+        "fp64"
+      ],
+      "nvidia_variants_information_only": [
+        "fp32"
+      ],
+      "pair": "fast_d9_T9_p0.0030/Z"
+    }
+  ],
+  "rule2_failure": null,
+  "rule2_pairs_expected": [
+    "fast_d9_T9_p0.0060/X",
+    "fast_d9_T9_p0.0060/Z",
+    "fast_d9_T9_p0.0030/X",
+    "fast_d9_T9_p0.0030/Z"
+  ],
+  "seconds": 1778.2586252689362,
+  "seconds_per_shot_my_forward": 0.03736474120977759,
+  "smoke": false,
+  "smoke_checks": null,
+  "verdict": "RULE 1a AND RULE 1b PASSED, WITH FLAGS (information)",
+  "versions": {
+    "machine": "x86_64",
+    "mpmath": "1.3.0",
+    "numpy": "2.1.3",
+    "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+    "pymatching": "2.4.0",
+    "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+    "stim": "1.16.0"
+  },
+  "weights_only_bound": {
+    "fast": 71414783.68039043
+  }
+}

@@ -1,0 +1,229 @@
+
+===== [setup 2026-11-25T20:49:06Z] 0. where things are (mode: hosted; part: base) =====
+audit code : /kaggle/temp/ideaA_code
+work folder: /kaggle/temp/ideaA_selfcheck_work
+NVIDIA code: /tmp/ideaA_nvidia/Ising-Decoding
+vm/run_session1.sh: shell syntax OK
+vm/run_session2.sh: shell syntax OK
+checking the author's acceptance of stop rule 1 in /kaggle/temp/ideaA_code/REGLAS_DE_PARADA.md
+RULES GATE: file /kaggle/temp/ideaA_code/REGLAS_DE_PARADA.md
+RULES GATE: SHA-256 e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a (11544 bytes)
+RULES GATE: text of the 'Segundo cambio' block without its last line (lines 37-109): SHA-256 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d; pinned in rules_gate.py: 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d; identical: yes
+RULES GATE: ACCEPTED: line 111 of the rules file is the last line of the 'Segundo cambio' block and reads '> **Aceptación:** ACEPTADO por el autor el 16-11-2026'; the text of the block without that line is the pinned text (SHA-256 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d) (date 2026-11-16)
+
+===== [setup 2026-11-25T20:49:06Z] 1. machine =====
+Linux d4e554a84949 6.18.55+ #1 SMP Thu Oct 22 16:37:21 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+PRETTY_NAME="Ubuntu 24.04.5 LTS"
+NAME="Ubuntu"
+VERSION_ID="24.04"
+VERSION="24.04.5 LTS (Noble Numbat)"
+VERSION_CODENAME=noble
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=noble
+LOGO=ubuntu-logo
+Architecture:                            x86_64
+CPU op-mode(s):                          32-bit, 64-bit
+Address sizes:                           46 bits physical, 48 bits virtual
+Byte Order:                              Little Endian
+CPU(s):                                  4
+On-line CPU(s) list:                     0-3
+Vendor ID:                               GenuineIntel
+Model name:                              Intel(R) Xeon(R) CPU @ 2.20GHz
+CPU family:                              6
+Model:                                   79
+Thread(s) per core:                      2
+Core(s) per socket:                      2
+Socket(s):                               1
+Stepping:                                0
+BogoMIPS:                                4400.45
+Flags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ss ht syscall nx pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology nonstop_tsc cpuid tsc_known_freq pni pclmulqdq ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm abm 3dnowprefetch pti ssbd ibrs ibpb stibp fsgsbase tsc_adjust bmi1 hle avx2 smep bmi2 erms invpcid rtm rdseed adx smap xsaveopt arat md_clear arch_capabilities
+Hypervisor vendor:                       KVM
+Virtualization type:                     full
+L1d cache:                               64 KiB (2 instances)
+L1i cache:                               64 KiB (2 instances)
+L2 cache:                                512 KiB (2 instances)
+L3 cache:                                55 MiB (1 instance)
+NUMA node(s):                            1
+NUMA node0 CPU(s):                       0-3
+Vulnerability Gather data sampling:      Not affected
+Vulnerability Ghostwrite:                Not affected
+Vulnerability Indirect target selection: Mitigation; Aligned branch/return thunks
+Vulnerability Itlb multihit:             Not affected
+Vulnerability L1tf:                      Mitigation; PTE Inversion
+Vulnerability Mds:                       Mitigation; Clear CPU buffers; SMT Host state unknown
+Vulnerability Meltdown:                  Mitigation; PTI
+Vulnerability Mmio stale data:           Vulnerable: Clear CPU buffers attempted, no microcode; SMT Host state unknown
+Vulnerability Old microcode:             Not affected
+Vulnerability Reg file data sampling:    Not affected
+Vulnerability Retbleed:                  Mitigation; IBRS
+Vulnerability Spec rstack overflow:      Not affected
+Vulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl
+Vulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization
+Vulnerability Spectre v2:                Mitigation; IBRS; IBPB conditional; STIBP conditional; RSB filling; PBRSB-eIBRS Not affected; BHI SW loop, KVM SW loop
+Vulnerability Srbds:                     Not affected
+Vulnerability Tsa:                       Not affected
+Vulnerability Tsx async abort:           Mitigation; Clear CPU buffers; SMT Host state unknown
+Vulnerability Vmscape:                   Not affected
+logical CPUs: 4
+               total        used        free      shared  buff/cache   available
+Mem:              31           0          26           0           4          30
+Swap:              0           0           0
+Filesystem      Size  Used Avail Use% Mounted on
+overlay         8.0T  5.6T  2.5T  70% /
+nvidia-smi is not present: no graphics card (only the exact tier of stop rule 1 can be evaluated)
+
+===== [setup 2026-11-25T20:49:06Z] 2. system packages: none installed in hosted mode =====
+
+===== [setup 2026-11-25T20:49:06Z] 3. Python: the interpreter of the service =====
+interpreter: /usr/bin/python3 (Python 3.13)
+
+===== [setup 2026-11-25T20:49:12Z] 4. missing Python packages (PyTorch and numpy are frozen by a constraints file) =====
+constraints:
+numpy==2.1.3
+torch==2.11.0
+installing stim==1.16.0 pymatching==2.4.0
+Collecting stim==1.16.0
+  Downloading stim-1.16.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (4.4 kB)
+Collecting pymatching==2.4.0
+  Downloading pymatching-2.4.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (18 kB)
+Requirement already satisfied: numpy in /usr/local/lib/python3.13/dist-packages (from stim==1.16.0) (2.1.3)
+Requirement already satisfied: scipy in /usr/local/lib/python3.13/dist-packages (from pymatching==2.4.0) (1.16.3)
+Requirement already satisfied: networkx in /usr/local/lib/python3.13/dist-packages (from pymatching==2.4.0) (3.7)
+Requirement already satisfied: matplotlib in /usr/local/lib/python3.13/dist-packages (from pymatching==2.4.0) (3.10.0)
+Requirement already satisfied: contourpy>=1.0.1 in /usr/local/lib/python3.13/dist-packages (from matplotlib->pymatching==2.4.0) (1.4.0)
+Requirement already satisfied: cycler>=0.10 in /usr/local/lib/python3.13/dist-packages (from matplotlib->pymatching==2.4.0) (0.12.1)
+Requirement already satisfied: fonttools>=4.22.0 in /usr/local/lib/python3.13/dist-packages (from matplotlib->pymatching==2.4.0) (4.67.0)
+Requirement already satisfied: kiwisolver>=1.3.1 in /usr/local/lib/python3.13/dist-packages (from matplotlib->pymatching==2.4.0) (1.5.1)
+Requirement already satisfied: packaging>=20.0 in /usr/local/lib/python3.13/dist-packages (from matplotlib->pymatching==2.4.0) (26.3)
+Requirement already satisfied: pillow>=8 in /usr/local/lib/python3.13/dist-packages (from matplotlib->pymatching==2.4.0) (13.0.0)
+Requirement already satisfied: pyparsing>=2.3.1 in /usr/local/lib/python3.13/dist-packages (from matplotlib->pymatching==2.4.0) (3.3.3)
+Requirement already satisfied: python-dateutil>=2.7 in /usr/local/lib/python3.13/dist-packages (from matplotlib->pymatching==2.4.0) (2.9.0.post0)
+Requirement already satisfied: six>=1.5 in /usr/local/lib/python3.13/dist-packages (from python-dateutil>=2.7->matplotlib->pymatching==2.4.0) (1.17.0)
+Downloading stim-1.16.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (5.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.3/5.3 MB 66.5 MB/s  0:00:00
+Downloading pymatching-2.4.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (625 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 625.9/625.9 kB 11.8 MB/s  0:00:00
+Installing collected packages: stim, pymatching
+
+Successfully installed pymatching-2.4.0 stim-1.16.0
+
+===== [setup 2026-11-25T20:49:18Z] 5. NVIDIA's repository: NOT cloned (part 'base'; session 2 clones it only if its search finds a hit) =====
+
+===== [setup 2026-11-25T20:49:18Z] 6. versions, hashes, syntax and import checks =====
+pip freeze written to /kaggle/temp/ideaA_selfcheck_work/logs/pip_freeze.txt (859 packages)
+sha256 of our own code written to /kaggle/temp/ideaA_selfcheck_work/logs/audit_code_sha256.txt:
+ef4b951b24ea23730c0650612410b35677b0049efc1c4b8de9737598d9977ae7  src/_util.py
+94beed41c3542c3bdfc2de2ef2c11c54c181825858f0ab2785a4e422debc7eb6  src/certify_interval.py
+323500578fd9c5cbc632aec328e2c898239b8f2a4431b38714e85ec8fb4581cc  src/circuit.py
+7976c3f9771d4afecd32ab64bf25f1ecd059ed298093497a26cff158edef1209  src/compare_reference.py
+0a1b0fa2c7944d921bdb46a641d1d2f2d34f0d358aabeea600a31e0fc2b76734  src/confirm_hits.py
+1431a21a663d809f48299caffade43b31f02124f687081dd2439766f53b0819a  src/encode.py
+47e7cc5eaaccce06e00f4a6303065916b374cf6f7abaf242e2a512301591fc0b  src/exact_matching.py
+859243f12481e694779c99d5c6d212334b01078bc30a13b7521588c990584f75  src/f_core.py
+5e6bdb521b999b764a940fee6704f60012cfe2ec26f4ff81356f54336f57798d  src/f_ledger.py
+919b51d59d90b013d46102658dad04af17d6c3ff18a5477bff4a0973790bdd5f  src/f_measure.py
+b5735d9b196c877c7a01b11d97c8a3dc0530e606269c8552e32651d0bac00b1e  src/f_reeval.py
+7ec13ae7b21546ec0851ce3ba64db24c63f7caba6ce3b9751823510e403fab26  src/f_stats.py
+e25e4d8e54f9dd1242e91e6bdb6fee85f061f7e19ac028dbe290be9814632b88  src/f_summary.py
+50d8dd948f31eec21dfd6b724fc98f6acde4b05060b757f6888f4024dce28831  src/inspect_weights_header.py
+cea492bf3a6ebf7ff68e69a1bb3f77487af6547980968297fe91cf287a3e6543  src/model.py
+8f392081baf5cfd7f0b0bf4bcac74b33253772edd1058d13667b4120abd920cd  src/pipeline.py
+ddc3e4b88e261d3f11c2c459b92d2353e635aab0db9e7795371ffa7a4f44f857  src/rate_sums.py
+3348ee8cc01fe8df32c58c8bea684e13d334e6d8d1855fb382a706751ad782b0  src/reference_dump.py
+d2f4485515e3c58e86f5c6b977ad4b98eb50e1a2993a50445c19109bd6288649  src/rules_gate.py
+b459cc143f0b2a5fedc460c10989e158780fa591995cacd6a9f560608c1ada5f  src/s3_common.py
+10a3b3504008059519f4a535fe33cdfe6bd93dc29c3696589fb9294d1cf7770d  src/s3_section4.py
+3b45aff6d531b9995b7e8f430c74371a4f4250f68e02def200d1191fa7d0f88e  src/s3_summary.py
+a720bb34dbe2475ba876b2839dca6058ed561acc93870215e4a83b077b4981bb  src/s4_rule4.py
+7b441d277d1832c8770bc6a52fb984cb8ef01784fe07f6a9231dc8fb04c14dd9  src/s4_summary.py
+ee61773acc531fa31697edd74b0254e9afd960527aff70c8688abc3f32e9fa8d  src/s5a_ball.py
+7b57ebd6e8f1e473bee5c4309da5d9f866362d232e72d065bf27c3098dc8c680  src/s5a_deposit.py
+7b06719cb558f9aeaa0cbf52d1bb2dedc887af8ce2fca16129b91324a9d36629  src/s5a_distance.py
+241bc0a8a2e349e176fcfd127fe2fba0b52956d6732cab6abd7f034af3cd371a  src/s5a_inputs.py
+46f2a0d2ed5e6e62fb3aae28419a48bd0f9af93b714a229eb72dbd846ab54d22  src/s5a_radius.py
+2862547804cd3a82baab5bda880fadafb228233a57b8ab299a60a56218a7d55c  src/s5a_summary.py
+ac075753df76ad24c78f88e4667a355b9f639d5eac5167cc94465e0c2ab54055  src/s5b_core.py
+06a49b1c5559bff89b3c478f4d54000852e596ce08931c946be8fc3d515afd5d  src/s5b_rule4.py
+ee1611e2ad3ae4b73976292e2ed91ffa5edba0c2631418e1009cdbcabfd16ffe  src/s5b_summary.py
+27f10ed125f97385e131f7ad638acb77cb990222a1b3777d5381361bd5cafa3a  src/s6_core.py
+7f69d194b287f70a0c753bed3b5a4dae1ded9cc1a8916413110d3e07b5fa9ec3  src/s6_families.py
+287e1f20555815cc42a58d4c607f9d838314fd218638f5b29b39a35c53c9396d  src/s6_ledger.py
+b3cec0fb8178463ab39707fbf22dc7821f83198ad9ec2ea595fa271b0ef87ca2  src/s6_rule4.py
+143b3e07bc5ea31a1f1038faffae5a0daa85b6ba9f592bebc3efeed8760ae231  src/s6_search_step.py
+243a933c6fe218ed3da9c83eed3f028c1ed0ae93b98f0115d16918f9e0b16ad5  src/s6_summary.py
+9d23ee84dff14107c766e0c1348ad696b3cb52530e23db90ba97f5cea99cd436  src/s7_core.py
+ba35bb8562e21c3f5270400c2022f81acd8dbb47c2933992ac97437ffa464072  src/s7_eval.py
+e7fc23d54d10cfeb83fab8fcb7c6ad1e3ba6caa7357b9ea0b7a1e9173a08597c  src/s7_ledger.py
+6d87849a26850403ea53b558ba012cf1030bda01f7a7cffb877a33a0b0cc3b62  src/s7_rule4.py
+35c336ec43f993e862d9673d724876781829dfedda6b841886e8a99c1c3c6716  src/s7_summary.py
+8185079c835142dd65096b5cb711cbae5a2454fc665415c9dac0bca11e9a2cf2  src/scan_weight1.py
+7346476cc0da77a226d268b0270477af53f1999b6a6f256fe20cc7bf1119dffa  src/screen_torch.py
+44a5fba9b1b39aecbb1715189d1ddc2d7d88c6ab2145c13239522f57baa4c270  src/search4.py
+a286fff029ec6ff0bad5db0b0d2ce623d5fb86e055c1c23acc8bc30c10e3f1bc  src/search5.py
+04debabcd0ad077c78b81bcd022246db0501ce799a3286abde9f22a97973e88f  src/search6.py
+3390d3d713be293e1e642af9abc7c0c13769b5d55fa7a4103c67c13084e679ca  src/search_multi.py
+fa39c41a0e8aa68e3202cad14615dae6e8dafe1d59f8ce6e81417033a0a71e50  src/session3.py
+e08fa1ebd6b7f9a1a51a611116af0ee8dadb4ebbd7f9fd0d4ba13d7b091ba803  src/session4.py
+ed5d54727d097b56c4aeed4ce51fae65d48ebac94cabff49d0634c0398c7885c  src/session5a.py
+adc2d6382d386b4ce823caddf48a44b26267aa2ebd41ec874ad4f1c931fc9c85  src/session5b.py
+910539ebc228a1534edbaf26c9717eadcba43f39dc0be7593ec9233c4679a98b  src/session6.py
+cc5e98120a8b629f16427e9461f603556cf1b01171ce3b5bb9ac8fb884fb919b  src/session7.py
+3b475e4a4766341ba339cc668114085a98a8d7015a88befa8777e4dc77d48682  src/st_reader.py
+f560dfd1710a7d1f84dc9aa7b0bd6221bf2f9d9a7e756eac9f4f55957277ea38  src/tests/run_all.py
+f2184e5af3be881853907a483a000d85ec18f64e090498c13ad345443fb94433  src/tests/test_certify_interval.py
+1826884ccefe7386f72234bb0f27bdf4f0e8f346314eb20da5c9b4d9b4442213  src/tests/test_circuit.py
+ec9737e60312a4b7650511a707fe21f0ae0337fe56438eab8f9ee9a38ace011c  src/tests/test_encode.py
+58e0df7e2e3061cfc636f24c338a84c910af2a5ba77d943121f3b4e4dd8544d2  src/tests/test_exact_matching.py
+7508acada95239e9272444520ef3e7fe27e5d01c1b32f613509a68ca8e04ad3f  src/tests/test_integration.py
+8b25f0a9f895c4fceee000b934ee38813ae88e3597eed9a4eb05f55e23b40033  src/tests/test_measure_f.py
+9eddd03545145d35391d5106f7343338119ae4dbbb9c09ad9a5dbf0c026c939c  src/tests/test_model.py
+5c81d959b3ab4e94dbe6b754e2f5d65ec3370ee51a1c0f6db7832c572160b2c7  src/tests/test_pipeline.py
+694a3d6231e708e2bd2ba8615e50e74c0708bdc581964b350ad2d6337271447f  src/tests/test_rules_gate.py
+23004281468b81d2527ce825af1a79e539d43bbd69376bbe71a469318fae8f77  src/tests/test_screen_torch.py
+95b10d5a819528491028d5042d1824ad4a83c2350c3aa21ab6ea92b8a756e100  src/tests/test_search4.py
+827261bb546e501a7f750d3b8a901340dd19725c48d9cfbb0055c7411d1c7c63  src/tests/test_search_multi.py
+f714d4792820edd44f94ee0745755748b49bc34f8c214b023204442283e17c03  src/tests/test_session3.py
+4e823aa83a368786b233c5775638fb6e05a1b370322f8c56c10801f4b0ba71b9  src/tests/test_session4.py
+28c6de788780ffb44bde04474121b55d5c9e4c583f2ea9cfd987843ed878717c  src/tests/test_session5a.py
+aff0947749120ca07e0a8690bc2367d11ae4d969060fad289558bc696c652931  src/tests/test_session5b.py
+6665c45451fedf116e9663602ef6ff4465e87f5ef8de93dc02005808e7688187  src/tests/test_session6.py
+817bf94cf881b6839e4a264047bac552315112186cf150e4768c6f64b904c3a5  src/tests/test_session7.py
+bdb1a577eba078c1a2df4379e54b679794135577daca66dbd7ff0bd5b483932d  src/tests/test_st_reader.py
+80b037c0742ece0a7d7599199c40328d5b4b59193bb43271b491985bc0d11e90  src/transfer.py
+160d3c22460f5cac65918ca2f34ca30dce9bb7685f8ddbc7200e1211543e6f5c  vm/collect_small_results.py
+a0cd199eb07b9f01b54f2ff2600faef1f6858ff54cf0db0e0ec515d2fcda5894  vm/run_measure_f.sh
+8d1ba5c9ec6bc6920044cb346ee7c5748fa3281d4f6930c3f6f84aca054789a8  vm/run_session1.sh
+c9a9a9b3f1f643388fca400febee350c4a83517af7ef452cfce6946a68067427  vm/run_session2.sh
+3bd0260b7c711d51539657a3a2f2265d72243f1a90b5dc0d376ff80ca2b39402  vm/run_session3.sh
+b1b990e19d3c743b8a0ddcab29771c74ef15bd0c01b636901ae927438bf2d9a3  vm/run_session4.sh
+6056d4f02e43a6209e1f42a8eb3db61c2df6e0857896fcb5fad7029e32b4e448  vm/run_session5a.sh
+a451bf9525912b3186947183fdf37bae6392847490b3e24b4e9cc83a185b283d  vm/run_session5b.sh
+8fee4f79362f114cd722b4f54c9ed0547bbbe99e242c5902d6b018985c42c378  vm/run_session6.sh
+8fa3a93be8d1d0598ef30eeab1a1a1b915a4069474f779ac1261a95eec5bac7b  vm/run_session7a.sh
+3392314408f4044821855921c62cfc523146076c7f77d9ac49b1c96fd564e139  vm/run_session7b.sh
+c218b5081dda624df1bff67e33ee5b1b6e7bb0b2b7a59b3f98efbb70866e7b4c  vm/setup.sh
+syntax of our own Python files (parsed, not executed, nothing written):
+79 files parse
+python       3.13.18
+numpy        2.1.3
+torch        2.11.0+cpu | CUDA available: False | threads: 2
+stim         1.16.0
+pymatching   2.4.0
+NVIDIA's modules: not imported (part 'base': NVIDIA's repository is not cloned)
+weight files (nothing is downloaded):
+  /kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-nvidia-ising-weights/ising_decoder_surface_code_1_fast_r9_v1.0.77_fp16.safetensors: present, sha256 matches the published value
+  /kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-nvidia-ising-weights/ising_decoder_surface_code_1_accurate_r13_v1.0.86_fp16.safetensors: present, sha256 matches the published value
+wrote /kaggle/temp/ideaA_selfcheck_work/setup_env.sh:
+# written by vm/setup.sh (mode hosted); read by vm/run_session1.sh.
+# Values already set in the environment win over these.
+: "${IDEA_A_PYTHON:=/usr/bin/python3}"
+: "${IDEA_A_NVIDIA_DIR:=/tmp/ideaA_nvidia/Ising-Decoding}"
+export IDEA_A_PYTHON IDEA_A_NVIDIA_DIR
+
+===== [setup 2026-11-25T20:49:27Z] done =====
+SETUP OK (part: base)

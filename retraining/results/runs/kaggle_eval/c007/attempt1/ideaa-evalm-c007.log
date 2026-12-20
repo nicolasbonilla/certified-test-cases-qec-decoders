@@ -1,0 +1,23 @@
+[{"stream_name":"stdout","time":0.964874459,"data":"[   0.00 min] evaluation session c007, mode cpu (frozen programs; outputs sealed)\n"}
+,{"stream_name":"stdout","time":0.965683189,"data":"[   0.00 min] step machine: 4 CPU(s); GPUs: none\n"}
+,{"stream_name":"stdout","time":22.242512995,"data":"[   0.35 min] step code: package manifest 0ac2c6dbd6ec56202c0b03085307a2e0e3f78d34f60e0e758a8e8a489a153a0d = registered; 673 files verified\n"}
+,{"stream_name":"stdout","time":34.900023317,"data":"[   0.57 min] step pins: pip rc=0; versions {\"gmpy2\": \"2.2.1\", \"mpmath\": \"1.3.0\", \"numpy\": \"2.1.3\", \"pymatching\": \"2.4.0\", \"python\": \"3.13.18\", \"scipy\": \"1.16.3\", \"stim\": \"1.16.0\", \"torch\": \"2.11.0+cpu\"}\n"}
+,{"stream_name":"stdout","time":34.900506888,"data":"[   0.57 min] step eval shim: sitecustomize.py 975f8812ef83a4678d3fae73b8366673950f1de05af549d515b73e4534bdc0e6\n"}
+,{"stream_name":"stdout","time":35.045306938,"data":"[   0.57 min] step inputs: 1 model file(s) and no lists file verified by SHA-256\n"}
+,{"stream_name":"stdout","time":35.352467772,"data":"[   0.57 min] step weight-load self-check (A4_1101, shim on): PASS\n"}
+,{"stream_name":"stdout","time":39120.961989745,"data":"task e1__A4_1101: process p0, exit codes ['killed_at_deadline'], status killed_at_deadline\n"}
+,{"stream_name":"stdout","time":39120.968111112,"data":"sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  SEALED_DO_NOT_OPEN/e1__A4_1101.NOT_DONE/stdout.txt\n"}
+,{"stream_name":"stdout","time":39120.968197862,"data":"sha256 5b8036ec62a7ac76fed4c6d8c7ddd317ebefb306f5cf568f10d72cf8824db5ef  SESSION_MANIFEST.json\n"}
+,{"stream_name":"stdout","time":39120.968259508,"data":"sha256 d703f4db3e385cd28acfa9576d6377ebe69908ec2f18ce5926877da8751de00a  diagnostics/e1__A4_1101.stderr.txt\n"}
+,{"stream_name":"stdout","time":39120.968319878,"data":"sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  diagnostics/pip_install.txt\n"}
+,{"stream_name":"stdout","time":39120.968363198,"data":"sha256 828cd21c9b2138c489f322e3a7088b7ad1ea8d11f9d45361e1f094b537c9e8fb  diagnostics/versions_probe.txt\n"}
+,{"stream_name":"stdout","time":39120.968506649,"data":"sha256 b7dd96e17624da415c251d4569b56ebfcc27fbbf8c4ef4d9c3a2557f43f63fd6  diagnostics/weight_load_selfcheck.txt\n"}
+,{"stream_name":"stdout","time":39120.968593782,"data":"session status: PARTIAL\n"}
+,{"stream_name":"stdout","time":39120.968675334,"data":"END\n"}
+,{"stream_name":"stderr","time":39124.30509765,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":39124.305135474,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":39124.662445017,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":39124.662480309,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":39125.731835951,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":39127.322025199,"data":"[NbConvertApp] Writing 464215 bytes to __results__.html\n"}
+]

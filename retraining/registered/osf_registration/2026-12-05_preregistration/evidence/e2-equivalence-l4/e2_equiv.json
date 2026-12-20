@@ -1,0 +1,298 @@
+{
+ "calibration_and_agreement": {
+  "d13_X": {
+   "calibration": {
+    "max_abs_delta": 9.947446749691835e-05,
+    "ok": true,
+    "shots": 2048,
+    "tau": 0.001
+   },
+   "differ": 0,
+   "engine": "cudnn",
+   "shots": 2048
+  },
+  "d13_Z": {
+   "calibration": {
+    "max_abs_delta": 0.00011974441156326066,
+    "ok": true,
+    "shots": 2048,
+    "tau": 0.001
+   },
+   "differ": 0,
+   "engine": "cudnn",
+   "shots": 2048
+  },
+  "d9_X": {
+   "calibration": {
+    "max_abs_delta": 8.501065263288865e-05,
+    "ok": true,
+    "shots": 2048,
+    "tau": 0.001
+   },
+   "differ": 0,
+   "engine": "cudnn",
+   "shots": 2048
+  },
+  "d9_Z": {
+   "calibration": {
+    "max_abs_delta": 0.00013427725389192346,
+    "ok": true,
+    "shots": 2048,
+    "tau": 0.001
+   },
+   "differ": 0,
+   "engine": "cudnn",
+   "shots": 2048
+  }
+ },
+ "env": {
+  "attempt": "3",
+  "capability": [
+   8,
+   9
+  ],
+  "cudnn": 91900,
+  "device_count": 1,
+  "driver": "580.178.04",
+  "gpus": [
+   "0, NVIDIA L4, 8.9, 23034 MiB, 580.178.04"
+  ],
+  "image": "projects/deeplearning-platform-release/global/images/pytorch-2-9-cu129-ubuntu-2404-nvidia-580-v20261125",
+  "job": "e2-equiv-l4",
+  "kernel": "7.0.0-1018-gcp",
+  "pip_freeze_relevant": [
+   "cuda-bindings==12.9.11",
+   "cupy-cuda12x==14.2.0",
+   "cuquantum-python-cu12==26.11.0",
+   "custabilizer-cu12==0.5.0",
+   "gmpy2==2.2.1",
+   "hydra-core==1.3.8",
+   "numpy==2.1.3",
+   "nvidia-cublas-cu12==12.8.4.1",
+   "nvidia-cudnn-cu12==9.19.0.56",
+   "nvidia-nccl-cu12==2.28.9",
+   "omegaconf==2.3.1",
+   "PyMatching==2.4.0",
+   "safetensors==0.8.0",
+   "scipy==1.16.3",
+   "stim==1.16.0",
+   "torch==2.11.0+cu128",
+   "triton==3.6.0"
+  ],
+  "py_external": "0",
+  "python": "3.12.3",
+  "shared_gpu": false,
+  "torch": "2.11.0+cu128",
+  "torch_cuda": "12.8",
+  "venue": "gcp-l4"
+ },
+ "equivalence_vs_frozen_A0copy": {
+  "identical": true,
+  "per_list": {
+   "s1101_d13_p0.003": {
+    "empty": true,
+    "pipe": true,
+    "pm": true,
+    "raw_events": true,
+    "res_events": true,
+    "shots": true,
+    "w": true
+   },
+   "s1101_d9_p0.001": {
+    "empty": true,
+    "pipe": true,
+    "pm": true,
+    "raw_events": true,
+    "res_events": true,
+    "shots": true,
+    "w": true
+   },
+   "s1101_d9_p0.0015": {
+    "empty": true,
+    "pipe": true,
+    "pm": true,
+    "raw_events": true,
+    "res_events": true,
+    "shots": true,
+    "w": true
+   },
+   "s1101_d9_p0.003": {
+    "empty": true,
+    "pipe": true,
+    "pm": true,
+    "raw_events": true,
+    "res_events": true,
+    "shots": true,
+    "w": true
+   },
+   "s1101_d9_p0.006": {
+    "empty": true,
+    "pipe": true,
+    "pm": true,
+    "raw_events": true,
+    "res_events": true,
+    "shots": true,
+    "w": true
+   }
+  },
+  "summaries_equal": {
+   "s1101_d13_p0.003": true,
+   "s1101_d9_p0.001": true,
+   "s1101_d9_p0.0015": true,
+   "s1101_d9_p0.003": true,
+   "s1101_d9_p0.006": true
+  }
+ },
+ "f64_rechecks_by_basis": {
+  "X": 112,
+  "Z": 144
+ },
+ "frozen_calibration_and_agreement": {
+  "d13_X": {
+   "calibration": {
+    "max_abs_delta": 9.947446749691835e-05,
+    "ok": true,
+    "shots": 2048,
+    "tau": 0.001
+   },
+   "differ": 0,
+   "engine": "cudnn",
+   "shots": 2048
+  },
+  "d13_Z": {
+   "calibration": {
+    "max_abs_delta": 0.00011974441156326066,
+    "ok": true,
+    "shots": 2048,
+    "tau": 0.001
+   },
+   "differ": 0,
+   "engine": "cudnn",
+   "shots": 2048
+  },
+  "d9_X": {
+   "calibration": {
+    "max_abs_delta": 8.501065263288865e-05,
+    "ok": true,
+    "shots": 2048,
+    "tau": 0.001
+   },
+   "differ": 0,
+   "engine": "cudnn",
+   "shots": 2048
+  },
+  "d9_Z": {
+   "calibration": {
+    "max_abs_delta": 0.00013427725389192346,
+    "ok": true,
+    "shots": 2048,
+    "tau": 0.001
+   },
+   "differ": 0,
+   "engine": "cudnn",
+   "shots": 2048
+  }
+ },
+ "frozen_f64_rechecks": 256,
+ "frozen_program_L4_reasons": [],
+ "frozen_program_L4_verdict": "PASS",
+ "frozen_program_on_L4_vs_T4_outputs_identical": true,
+ "longer_list_fast_vs_frozen_identical": true,
+ "reasons": [],
+ "throughput_d9_p0.003_TEST_ONLY_scale_0.5": {
+  "e2_ler_fast": {
+   "seconds": 1128.4,
+   "shots": 1179648,
+   "shots_per_s": 1045.4
+  },
+  "frozen_e2_ler_role_a0": {
+   "seconds": 724.8,
+   "shots": 1179648,
+   "shots_per_s": 1627.5
+  },
+  "note": "seconds include start-up and the calibration; the list is the first half of seed 1101's registered list"
+ },
+ "throughput_probe": {
+  "list": "s1101_d9_p0.003 (first half of seed 1101's registered list)",
+  "note": "seconds = the program's own per-point seconds (1 process) or the step's wall time (2 concurrent processes); they include start-up and calibration",
+  "rows": {
+   "p1": {
+    "identical_to_A0big": [
+     true
+    ],
+    "processes": 1,
+    "seconds": 725.3,
+    "shots": 1179648,
+    "shots_per_s": 1626.4,
+    "utilisation": {
+     "cpu_busy_pct_mean": 42.2,
+     "gpu_sm_pct_mean": 38.4,
+     "wall_s": 728
+    },
+    "what": "frozen e2_ler.py --role model, 1 process"
+   },
+   "p2": {
+    "identical_to_A0big": [
+     true,
+     true
+    ],
+    "processes": 2,
+    "seconds": 2319,
+    "shots": 2359296,
+    "shots_per_s": 1017.4,
+    "utilisation": {
+     "cpu_busy_pct_mean": 78.5,
+     "gpu_sm_pct_mean": 26.0,
+     "wall_s": 2319
+    },
+    "what": "frozen e2_ler.py --role model, 2 concurrent processes"
+   },
+   "p3": {
+    "identical_to_A0big": [
+     true
+    ],
+    "processes": 2,
+    "seconds": 528.1,
+    "shots": 1179648,
+    "shots_per_s": 2233.8,
+    "utilisation": {
+     "cpu_busy_pct_mean": 50.6,
+     "gpu_sm_pct_mean": 58.1,
+     "wall_s": 529
+    },
+    "what": "e2_ler_fast.py, 2 workers, threads = vCPUs/2 per worker"
+   },
+   "s2a": {
+    "identical_to_A0big": [],
+    "processes": 1,
+    "seconds": 724.8,
+    "shots": 1179648,
+    "shots_per_s": 1627.5,
+    "utilisation": {
+     "cpu_busy_pct_mean": 41.5,
+     "gpu_sm_pct_mean": 39.1,
+     "wall_s": 727
+    },
+    "what": "frozen e2_ler.py --role a0 (builds the list), 1 process"
+   },
+   "s2b": {
+    "identical_to_A0big": [
+     true
+    ],
+    "processes": 2,
+    "seconds": 1128.4,
+    "shots": 1179648,
+    "shots_per_s": 1045.4,
+    "utilisation": {
+     "cpu_busy_pct_mean": 79.6,
+     "gpu_sm_pct_mean": 27.6,
+     "wall_s": 1129
+    },
+    "what": "e2_ler_fast.py, 2 workers, default threads"
+   }
+  },
+  "vcpus": 8
+ },
+ "verdict": "PASS",
+ "what": "amendment 2 GPU equivalence of e2_ler_fast.py, rerun on NVIDIA L4 (addendum 3 \u00a74)"
+}

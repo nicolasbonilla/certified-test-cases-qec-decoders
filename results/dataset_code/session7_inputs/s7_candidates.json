@@ -1,0 +1,4835 @@
+{
+ "candidates": [
+  {
+   "basis": "X",
+   "distance": 21,
+   "family": "P21-CTRL",
+   "id": "s7:P21-CTRL:X:7848",
+   "n_faults": 6,
+   "note": "the six faults alone: the string left is expected to have 9 edges, lighter than half the path of 21",
+   "positions_on_path_1": [
+    0,
+    1,
+    4,
+    5,
+    7,
+    8
+   ],
+   "prediction": "does not fail",
+   "source": "d17:X:7848"
+  },
+  {
+   "basis": "X",
+   "distance": 21,
+   "family": "P21-E1",
+   "id": "s7:P21-E1:X:7848",
+   "n_faults": 7,
+   "note": "one more fault after a gap of one edge: the string left is expected to be edges 0 to 10 (11 edges)",
+   "positions_on_path_1": [
+    0,
+    1,
+    4,
+    5,
+    7,
+    8,
+    10
+   ],
+   "prediction": "fails",
+   "source": "d17:X:7848"
+  },
+  {
+   "basis": "X",
+   "distance": 21,
+   "family": "P21-E2",
+   "id": "s7:P21-E2:X:7848",
+   "n_faults": 8,
+   "note": "the last run lengthened: the string left is expected to be edges 0 to 10 (11 edges)",
+   "positions_on_path_1": [
+    0,
+    1,
+    4,
+    5,
+    7,
+    8,
+    9,
+    10
+   ],
+   "prediction": "fails",
+   "source": "d17:X:7848"
+  },
+  {
+   "basis": "X",
+   "distance": 17,
+   "family": "T17-SHIFT",
+   "id": "s7:T17-SHIFT:X:7848",
+   "n_faults": 6,
+   "note": "the same six faults 8 rounds later (every mechanism replaced by the one with the same detectors 8 rounds later)",
+   "positions_on_path_1": [
+    0,
+    1,
+    4,
+    5,
+    7,
+    8
+   ],
+   "prediction": "fails",
+   "source": "d17:X:7848"
+  },
+  {
+   "basis": "X",
+   "distance": 21,
+   "family": "P21-CTRL",
+   "id": "s7:P21-CTRL:X:8849",
+   "n_faults": 6,
+   "note": "the six faults alone: the string left is expected to have 9 edges, lighter than half the path of 21",
+   "positions_on_path_1": [
+    0,
+    2,
+    4,
+    5,
+    7,
+    8
+   ],
+   "prediction": "does not fail",
+   "source": "d17:X:8849"
+  },
+  {
+   "basis": "X",
+   "distance": 21,
+   "family": "P21-E1",
+   "id": "s7:P21-E1:X:8849",
+   "n_faults": 7,
+   "note": "one more fault after a gap of one edge: the string left is expected to be edges 0 to 10 (11 edges)",
+   "positions_on_path_1": [
+    0,
+    2,
+    4,
+    5,
+    7,
+    8,
+    10
+   ],
+   "prediction": "fails",
+   "source": "d17:X:8849"
+  },
+  {
+   "basis": "X",
+   "distance": 21,
+   "family": "P21-E2",
+   "id": "s7:P21-E2:X:8849",
+   "n_faults": 8,
+   "note": "the last run lengthened: the string left is expected to be edges 0 to 10 (11 edges)",
+   "positions_on_path_1": [
+    0,
+    2,
+    4,
+    5,
+    7,
+    8,
+    9,
+    10
+   ],
+   "prediction": "fails",
+   "source": "d17:X:8849"
+  },
+  {
+   "basis": "X",
+   "distance": 17,
+   "family": "T17-SHIFT",
+   "id": "s7:T17-SHIFT:X:8849",
+   "n_faults": 6,
+   "note": "the same six faults 8 rounds later (every mechanism replaced by the one with the same detectors 8 rounds later)",
+   "positions_on_path_1": [
+    0,
+    2,
+    4,
+    5,
+    7,
+    8
+   ],
+   "prediction": "fails",
+   "source": "d17:X:8849"
+  },
+  {
+   "basis": "X",
+   "distance": 21,
+   "family": "P21-CTRL",
+   "id": "s7:P21-CTRL:X:8894",
+   "n_faults": 6,
+   "note": "the six faults alone: the string left is expected to have 9 edges, lighter than half the path of 21",
+   "positions_on_path_1": [
+    0,
+    2,
+    4,
+    6,
+    7,
+    8
+   ],
+   "prediction": "does not fail",
+   "source": "d17:X:8894"
+  },
+  {
+   "basis": "X",
+   "distance": 21,
+   "family": "P21-E1",
+   "id": "s7:P21-E1:X:8894",
+   "n_faults": 7,
+   "note": "one more fault after a gap of one edge: the string left is expected to be edges 0 to 10 (11 edges)",
+   "positions_on_path_1": [
+    0,
+    2,
+    4,
+    6,
+    7,
+    8,
+    10
+   ],
+   "prediction": "fails",
+   "source": "d17:X:8894"
+  },
+  {
+   "basis": "X",
+   "distance": 21,
+   "family": "P21-E2",
+   "id": "s7:P21-E2:X:8894",
+   "n_faults": 8,
+   "note": "the last run lengthened: the string left is expected to be edges 0 to 10 (11 edges)",
+   "positions_on_path_1": [
+    0,
+    2,
+    4,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "prediction": "fails",
+   "source": "d17:X:8894"
+  },
+  {
+   "basis": "X",
+   "distance": 17,
+   "family": "T17-SHIFT",
+   "id": "s7:T17-SHIFT:X:8894",
+   "n_faults": 6,
+   "note": "the same six faults 8 rounds later (every mechanism replaced by the one with the same detectors 8 rounds later)",
+   "positions_on_path_1": [
+    0,
+    2,
+    4,
+    6,
+    7,
+    8
+   ],
+   "prediction": "fails",
+   "source": "d17:X:8894"
+  },
+  {
+   "basis": "X",
+   "distance": 21,
+   "family": "P21-CTRL",
+   "id": "s7:P21-CTRL:X:9564",
+   "n_faults": 6,
+   "note": "the six faults alone: the string left is expected to have 9 edges, lighter than half the path of 21",
+   "positions_on_path_1": [
+    0,
+    3,
+    4,
+    5,
+    7,
+    8
+   ],
+   "prediction": "does not fail",
+   "source": "d17:X:9564"
+  },
+  {
+   "basis": "X",
+   "distance": 21,
+   "family": "P21-E1",
+   "id": "s7:P21-E1:X:9564",
+   "n_faults": 7,
+   "note": "one more fault after a gap of one edge: the string left is expected to be edges 0 to 10 (11 edges)",
+   "positions_on_path_1": [
+    0,
+    3,
+    4,
+    5,
+    7,
+    8,
+    10
+   ],
+   "prediction": "fails",
+   "source": "d17:X:9564"
+  },
+  {
+   "basis": "X",
+   "distance": 21,
+   "family": "P21-E2",
+   "id": "s7:P21-E2:X:9564",
+   "n_faults": 8,
+   "note": "the last run lengthened: the string left is expected to be edges 0 to 10 (11 edges)",
+   "positions_on_path_1": [
+    0,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    10
+   ],
+   "prediction": "fails",
+   "source": "d17:X:9564"
+  },
+  {
+   "basis": "X",
+   "distance": 17,
+   "family": "T17-SHIFT",
+   "id": "s7:T17-SHIFT:X:9564",
+   "n_faults": 6,
+   "note": "the same six faults 8 rounds later (every mechanism replaced by the one with the same detectors 8 rounds later)",
+   "positions_on_path_1": [
+    0,
+    3,
+    4,
+    5,
+    7,
+    8
+   ],
+   "prediction": "fails",
+   "source": "d17:X:9564"
+  },
+  {
+   "basis": "X",
+   "distance": 21,
+   "family": "P21-CTRL",
+   "id": "s7:P21-CTRL:X:9609",
+   "n_faults": 6,
+   "note": "the six faults alone: the string left is expected to have 9 edges, lighter than half the path of 21",
+   "positions_on_path_1": [
+    0,
+    3,
+    4,
+    6,
+    7,
+    8
+   ],
+   "prediction": "does not fail",
+   "source": "d17:X:9609"
+  },
+  {
+   "basis": "X",
+   "distance": 21,
+   "family": "P21-E1",
+   "id": "s7:P21-E1:X:9609",
+   "n_faults": 7,
+   "note": "one more fault after a gap of one edge: the string left is expected to be edges 0 to 10 (11 edges)",
+   "positions_on_path_1": [
+    0,
+    3,
+    4,
+    6,
+    7,
+    8,
+    10
+   ],
+   "prediction": "fails",
+   "source": "d17:X:9609"
+  },
+  {
+   "basis": "X",
+   "distance": 21,
+   "family": "P21-E2",
+   "id": "s7:P21-E2:X:9609",
+   "n_faults": 8,
+   "note": "the last run lengthened: the string left is expected to be edges 0 to 10 (11 edges)",
+   "positions_on_path_1": [
+    0,
+    3,
+    4,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "prediction": "fails",
+   "source": "d17:X:9609"
+  },
+  {
+   "basis": "X",
+   "distance": 17,
+   "family": "T17-SHIFT",
+   "id": "s7:T17-SHIFT:X:9609",
+   "n_faults": 6,
+   "note": "the same six faults 8 rounds later (every mechanism replaced by the one with the same detectors 8 rounds later)",
+   "positions_on_path_1": [
+    0,
+    3,
+    4,
+    6,
+    7,
+    8
+   ],
+   "prediction": "fails",
+   "source": "d17:X:9609"
+  },
+  {
+   "basis": "X",
+   "distance": 21,
+   "family": "P21-CTRL",
+   "id": "s7:P21-CTRL:X:11852",
+   "n_faults": 6,
+   "note": "the six faults alone: the string left is expected to have 9 edges, lighter than half the path of 21",
+   "positions_on_path_1": [
+    1,
+    2,
+    4,
+    5,
+    7,
+    8
+   ],
+   "prediction": "does not fail",
+   "source": "d17:X:11852"
+  },
+  {
+   "basis": "X",
+   "distance": 21,
+   "family": "P21-E1",
+   "id": "s7:P21-E1:X:11852",
+   "n_faults": 7,
+   "note": "one more fault after a gap of one edge: the string left is expected to be edges 0 to 10 (11 edges)",
+   "positions_on_path_1": [
+    1,
+    2,
+    4,
+    5,
+    7,
+    8,
+    10
+   ],
+   "prediction": "fails",
+   "source": "d17:X:11852"
+  },
+  {
+   "basis": "X",
+   "distance": 21,
+   "family": "P21-E2",
+   "id": "s7:P21-E2:X:11852",
+   "n_faults": 8,
+   "note": "the last run lengthened: the string left is expected to be edges 0 to 10 (11 edges)",
+   "positions_on_path_1": [
+    1,
+    2,
+    4,
+    5,
+    7,
+    8,
+    9,
+    10
+   ],
+   "prediction": "fails",
+   "source": "d17:X:11852"
+  },
+  {
+   "basis": "X",
+   "distance": 17,
+   "family": "T17-SHIFT",
+   "id": "s7:T17-SHIFT:X:11852",
+   "n_faults": 6,
+   "note": "the same six faults 8 rounds later (every mechanism replaced by the one with the same detectors 8 rounds later)",
+   "positions_on_path_1": [
+    1,
+    2,
+    4,
+    5,
+    7,
+    8
+   ],
+   "prediction": "fails",
+   "source": "d17:X:11852"
+  },
+  {
+   "basis": "X",
+   "distance": 21,
+   "family": "P21-CTRL",
+   "id": "s7:P21-CTRL:X:11897",
+   "n_faults": 6,
+   "note": "the six faults alone: the string left is expected to have 9 edges, lighter than half the path of 21",
+   "positions_on_path_1": [
+    1,
+    2,
+    4,
+    6,
+    7,
+    8
+   ],
+   "prediction": "does not fail",
+   "source": "d17:X:11897"
+  },
+  {
+   "basis": "X",
+   "distance": 21,
+   "family": "P21-E1",
+   "id": "s7:P21-E1:X:11897",
+   "n_faults": 7,
+   "note": "one more fault after a gap of one edge: the string left is expected to be edges 0 to 10 (11 edges)",
+   "positions_on_path_1": [
+    1,
+    2,
+    4,
+    6,
+    7,
+    8,
+    10
+   ],
+   "prediction": "fails",
+   "source": "d17:X:11897"
+  },
+  {
+   "basis": "X",
+   "distance": 21,
+   "family": "P21-E2",
+   "id": "s7:P21-E2:X:11897",
+   "n_faults": 8,
+   "note": "the last run lengthened: the string left is expected to be edges 0 to 10 (11 edges)",
+   "positions_on_path_1": [
+    1,
+    2,
+    4,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "prediction": "fails",
+   "source": "d17:X:11897"
+  },
+  {
+   "basis": "X",
+   "distance": 17,
+   "family": "T17-SHIFT",
+   "id": "s7:T17-SHIFT:X:11897",
+   "n_faults": 6,
+   "note": "the same six faults 8 rounds later (every mechanism replaced by the one with the same detectors 8 rounds later)",
+   "positions_on_path_1": [
+    1,
+    2,
+    4,
+    6,
+    7,
+    8
+   ],
+   "prediction": "fails",
+   "source": "d17:X:11897"
+  },
+  {
+   "basis": "X",
+   "distance": 21,
+   "family": "P21-CTRL",
+   "id": "s7:P21-CTRL:X:12567",
+   "n_faults": 6,
+   "note": "the six faults alone: the string left is expected to have 9 edges, lighter than half the path of 21",
+   "positions_on_path_1": [
+    1,
+    3,
+    4,
+    5,
+    7,
+    8
+   ],
+   "prediction": "does not fail",
+   "source": "d17:X:12567"
+  },
+  {
+   "basis": "X",
+   "distance": 21,
+   "family": "P21-E1",
+   "id": "s7:P21-E1:X:12567",
+   "n_faults": 7,
+   "note": "one more fault after a gap of one edge: the string left is expected to be edges 0 to 10 (11 edges)",
+   "positions_on_path_1": [
+    1,
+    3,
+    4,
+    5,
+    7,
+    8,
+    10
+   ],
+   "prediction": "fails",
+   "source": "d17:X:12567"
+  },
+  {
+   "basis": "X",
+   "distance": 21,
+   "family": "P21-E2",
+   "id": "s7:P21-E2:X:12567",
+   "n_faults": 8,
+   "note": "the last run lengthened: the string left is expected to be edges 0 to 10 (11 edges)",
+   "positions_on_path_1": [
+    1,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    10
+   ],
+   "prediction": "fails",
+   "source": "d17:X:12567"
+  },
+  {
+   "basis": "X",
+   "distance": 17,
+   "family": "T17-SHIFT",
+   "id": "s7:T17-SHIFT:X:12567",
+   "n_faults": 6,
+   "note": "the same six faults 8 rounds later (every mechanism replaced by the one with the same detectors 8 rounds later)",
+   "positions_on_path_1": [
+    1,
+    3,
+    4,
+    5,
+    7,
+    8
+   ],
+   "prediction": "fails",
+   "source": "d17:X:12567"
+  },
+  {
+   "basis": "X",
+   "distance": 21,
+   "family": "P21-CTRL",
+   "id": "s7:P21-CTRL:X:12612",
+   "n_faults": 6,
+   "note": "the six faults alone: the string left is expected to have 9 edges, lighter than half the path of 21",
+   "positions_on_path_1": [
+    1,
+    3,
+    4,
+    6,
+    7,
+    8
+   ],
+   "prediction": "does not fail",
+   "source": "d17:X:12612"
+  },
+  {
+   "basis": "X",
+   "distance": 21,
+   "family": "P21-E1",
+   "id": "s7:P21-E1:X:12612",
+   "n_faults": 7,
+   "note": "one more fault after a gap of one edge: the string left is expected to be edges 0 to 10 (11 edges)",
+   "positions_on_path_1": [
+    1,
+    3,
+    4,
+    6,
+    7,
+    8,
+    10
+   ],
+   "prediction": "fails",
+   "source": "d17:X:12612"
+  },
+  {
+   "basis": "X",
+   "distance": 21,
+   "family": "P21-E2",
+   "id": "s7:P21-E2:X:12612",
+   "n_faults": 8,
+   "note": "the last run lengthened: the string left is expected to be edges 0 to 10 (11 edges)",
+   "positions_on_path_1": [
+    1,
+    3,
+    4,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "prediction": "fails",
+   "source": "d17:X:12612"
+  },
+  {
+   "basis": "X",
+   "distance": 17,
+   "family": "T17-SHIFT",
+   "id": "s7:T17-SHIFT:X:12612",
+   "n_faults": 6,
+   "note": "the same six faults 8 rounds later (every mechanism replaced by the one with the same detectors 8 rounds later)",
+   "positions_on_path_1": [
+    1,
+    3,
+    4,
+    6,
+    7,
+    8
+   ],
+   "prediction": "fails",
+   "source": "d17:X:12612"
+  },
+  {
+   "basis": "X",
+   "distance": 21,
+   "family": "P21-CTRL",
+   "id": "s7:P21-CTRL:X:19491",
+   "n_faults": 6,
+   "note": "the six faults alone: the string left is expected to have 9 edges, lighter than half the path of 21",
+   "positions_on_path_1": [
+    12,
+    13,
+    14,
+    16,
+    17,
+    19
+   ],
+   "prediction": "does not fail",
+   "source": "d17:X:19491"
+  },
+  {
+   "basis": "X",
+   "distance": 21,
+   "family": "P21-E1",
+   "id": "s7:P21-E1:X:19491",
+   "n_faults": 7,
+   "note": "one more fault after a gap of one edge: the string left is expected to be edges 10 to 20 (11 edges)",
+   "positions_on_path_1": [
+    10,
+    12,
+    13,
+    14,
+    16,
+    17,
+    19
+   ],
+   "prediction": "fails",
+   "source": "d17:X:19491"
+  },
+  {
+   "basis": "X",
+   "distance": 21,
+   "family": "P21-E2",
+   "id": "s7:P21-E2:X:19491",
+   "n_faults": 8,
+   "note": "the last run lengthened: the string left is expected to be edges 10 to 20 (11 edges)",
+   "positions_on_path_1": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    16,
+    17,
+    19
+   ],
+   "prediction": "fails",
+   "source": "d17:X:19491"
+  },
+  {
+   "basis": "X",
+   "distance": 17,
+   "family": "T17-SHIFT",
+   "id": "s7:T17-SHIFT:X:19491",
+   "n_faults": 6,
+   "note": "the same six faults 8 rounds later (every mechanism replaced by the one with the same detectors 8 rounds later)",
+   "positions_on_path_1": [
+    8,
+    9,
+    10,
+    12,
+    13,
+    15
+   ],
+   "prediction": "fails",
+   "source": "d17:X:19491"
+  },
+  {
+   "basis": "X",
+   "distance": 21,
+   "family": "P21-CTRL",
+   "id": "s7:P21-CTRL:X:19492",
+   "n_faults": 6,
+   "note": "the six faults alone: the string left is expected to have 9 edges, lighter than half the path of 21",
+   "positions_on_path_1": [
+    12,
+    13,
+    14,
+    16,
+    17,
+    20
+   ],
+   "prediction": "does not fail",
+   "source": "d17:X:19492"
+  },
+  {
+   "basis": "X",
+   "distance": 21,
+   "family": "P21-E1",
+   "id": "s7:P21-E1:X:19492",
+   "n_faults": 7,
+   "note": "one more fault after a gap of one edge: the string left is expected to be edges 10 to 20 (11 edges)",
+   "positions_on_path_1": [
+    10,
+    12,
+    13,
+    14,
+    16,
+    17,
+    20
+   ],
+   "prediction": "fails",
+   "source": "d17:X:19492"
+  },
+  {
+   "basis": "X",
+   "distance": 21,
+   "family": "P21-E2",
+   "id": "s7:P21-E2:X:19492",
+   "n_faults": 8,
+   "note": "the last run lengthened: the string left is expected to be edges 10 to 20 (11 edges)",
+   "positions_on_path_1": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    16,
+    17,
+    20
+   ],
+   "prediction": "fails",
+   "source": "d17:X:19492"
+  },
+  {
+   "basis": "X",
+   "distance": 17,
+   "family": "T17-SHIFT",
+   "id": "s7:T17-SHIFT:X:19492",
+   "n_faults": 6,
+   "note": "the same six faults 8 rounds later (every mechanism replaced by the one with the same detectors 8 rounds later)",
+   "positions_on_path_1": [
+    8,
+    9,
+    10,
+    12,
+    13,
+    16
+   ],
+   "prediction": "fails",
+   "source": "d17:X:19492"
+  },
+  {
+   "basis": "X",
+   "distance": 21,
+   "family": "P21-CTRL",
+   "id": "s7:P21-CTRL:X:19493",
+   "n_faults": 6,
+   "note": "the six faults alone: the string left is expected to have 9 edges, lighter than half the path of 21",
+   "positions_on_path_1": [
+    12,
+    13,
+    14,
+    16,
+    18,
+    19
+   ],
+   "prediction": "does not fail",
+   "source": "d17:X:19493"
+  },
+  {
+   "basis": "X",
+   "distance": 21,
+   "family": "P21-E1",
+   "id": "s7:P21-E1:X:19493",
+   "n_faults": 7,
+   "note": "one more fault after a gap of one edge: the string left is expected to be edges 10 to 20 (11 edges)",
+   "positions_on_path_1": [
+    10,
+    12,
+    13,
+    14,
+    16,
+    18,
+    19
+   ],
+   "prediction": "fails",
+   "source": "d17:X:19493"
+  },
+  {
+   "basis": "X",
+   "distance": 21,
+   "family": "P21-E2",
+   "id": "s7:P21-E2:X:19493",
+   "n_faults": 8,
+   "note": "the last run lengthened: the string left is expected to be edges 10 to 20 (11 edges)",
+   "positions_on_path_1": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    16,
+    18,
+    19
+   ],
+   "prediction": "fails",
+   "source": "d17:X:19493"
+  },
+  {
+   "basis": "X",
+   "distance": 17,
+   "family": "T17-SHIFT",
+   "id": "s7:T17-SHIFT:X:19493",
+   "n_faults": 6,
+   "note": "the same six faults 8 rounds later (every mechanism replaced by the one with the same detectors 8 rounds later)",
+   "positions_on_path_1": [
+    8,
+    9,
+    10,
+    12,
+    14,
+    15
+   ],
+   "prediction": "fails",
+   "source": "d17:X:19493"
+  },
+  {
+   "basis": "X",
+   "distance": 21,
+   "family": "P21-CTRL",
+   "id": "s7:P21-CTRL:X:19494",
+   "n_faults": 6,
+   "note": "the six faults alone: the string left is expected to have 9 edges, lighter than half the path of 21",
+   "positions_on_path_1": [
+    12,
+    13,
+    14,
+    16,
+    18,
+    20
+   ],
+   "prediction": "does not fail",
+   "source": "d17:X:19494"
+  },
+  {
+   "basis": "X",
+   "distance": 21,
+   "family": "P21-E1",
+   "id": "s7:P21-E1:X:19494",
+   "n_faults": 7,
+   "note": "one more fault after a gap of one edge: the string left is expected to be edges 10 to 20 (11 edges)",
+   "positions_on_path_1": [
+    10,
+    12,
+    13,
+    14,
+    16,
+    18,
+    20
+   ],
+   "prediction": "fails",
+   "source": "d17:X:19494"
+  },
+  {
+   "basis": "X",
+   "distance": 21,
+   "family": "P21-E2",
+   "id": "s7:P21-E2:X:19494",
+   "n_faults": 8,
+   "note": "the last run lengthened: the string left is expected to be edges 10 to 20 (11 edges)",
+   "positions_on_path_1": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    16,
+    18,
+    20
+   ],
+   "prediction": "fails",
+   "source": "d17:X:19494"
+  },
+  {
+   "basis": "X",
+   "distance": 17,
+   "family": "T17-SHIFT",
+   "id": "s7:T17-SHIFT:X:19494",
+   "n_faults": 6,
+   "note": "the same six faults 8 rounds later (every mechanism replaced by the one with the same detectors 8 rounds later)",
+   "positions_on_path_1": [
+    8,
+    9,
+    10,
+    12,
+    14,
+    16
+   ],
+   "prediction": "fails",
+   "source": "d17:X:19494"
+  },
+  {
+   "basis": "X",
+   "distance": 21,
+   "family": "P21-CTRL",
+   "id": "s7:P21-CTRL:X:19495",
+   "n_faults": 6,
+   "note": "the six faults alone: the string left is expected to have 9 edges, lighter than half the path of 21",
+   "positions_on_path_1": [
+    12,
+    13,
+    14,
+    16,
+    19,
+    20
+   ],
+   "prediction": "does not fail",
+   "source": "d17:X:19495"
+  },
+  {
+   "basis": "X",
+   "distance": 21,
+   "family": "P21-E1",
+   "id": "s7:P21-E1:X:19495",
+   "n_faults": 7,
+   "note": "one more fault after a gap of one edge: the string left is expected to be edges 10 to 20 (11 edges)",
+   "positions_on_path_1": [
+    10,
+    12,
+    13,
+    14,
+    16,
+    19,
+    20
+   ],
+   "prediction": "fails",
+   "source": "d17:X:19495"
+  },
+  {
+   "basis": "X",
+   "distance": 21,
+   "family": "P21-E2",
+   "id": "s7:P21-E2:X:19495",
+   "n_faults": 8,
+   "note": "the last run lengthened: the string left is expected to be edges 10 to 20 (11 edges)",
+   "positions_on_path_1": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    16,
+    19,
+    20
+   ],
+   "prediction": "fails",
+   "source": "d17:X:19495"
+  },
+  {
+   "basis": "X",
+   "distance": 17,
+   "family": "T17-SHIFT",
+   "id": "s7:T17-SHIFT:X:19495",
+   "n_faults": 6,
+   "note": "the same six faults 8 rounds later (every mechanism replaced by the one with the same detectors 8 rounds later)",
+   "positions_on_path_1": [
+    8,
+    9,
+    10,
+    12,
+    15,
+    16
+   ],
+   "prediction": "fails",
+   "source": "d17:X:19495"
+  },
+  {
+   "basis": "X",
+   "distance": 21,
+   "family": "P21-CTRL",
+   "id": "s7:P21-CTRL:X:19496",
+   "n_faults": 6,
+   "note": "the six faults alone: the string left is expected to have 9 edges, lighter than half the path of 21",
+   "positions_on_path_1": [
+    12,
+    13,
+    14,
+    17,
+    18,
+    19
+   ],
+   "prediction": "does not fail",
+   "source": "d17:X:19496"
+  },
+  {
+   "basis": "X",
+   "distance": 21,
+   "family": "P21-E1",
+   "id": "s7:P21-E1:X:19496",
+   "n_faults": 7,
+   "note": "one more fault after a gap of one edge: the string left is expected to be edges 10 to 20 (11 edges)",
+   "positions_on_path_1": [
+    10,
+    12,
+    13,
+    14,
+    17,
+    18,
+    19
+   ],
+   "prediction": "fails",
+   "source": "d17:X:19496"
+  },
+  {
+   "basis": "X",
+   "distance": 21,
+   "family": "P21-E2",
+   "id": "s7:P21-E2:X:19496",
+   "n_faults": 8,
+   "note": "the last run lengthened: the string left is expected to be edges 10 to 20 (11 edges)",
+   "positions_on_path_1": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    17,
+    18,
+    19
+   ],
+   "prediction": "fails",
+   "source": "d17:X:19496"
+  },
+  {
+   "basis": "X",
+   "distance": 17,
+   "family": "T17-SHIFT",
+   "id": "s7:T17-SHIFT:X:19496",
+   "n_faults": 6,
+   "note": "the same six faults 8 rounds later (every mechanism replaced by the one with the same detectors 8 rounds later)",
+   "positions_on_path_1": [
+    8,
+    9,
+    10,
+    13,
+    14,
+    15
+   ],
+   "prediction": "fails",
+   "source": "d17:X:19496"
+  },
+  {
+   "basis": "X",
+   "distance": 21,
+   "family": "P21-CTRL",
+   "id": "s7:P21-CTRL:X:19497",
+   "n_faults": 6,
+   "note": "the six faults alone: the string left is expected to have 9 edges, lighter than half the path of 21",
+   "positions_on_path_1": [
+    12,
+    13,
+    14,
+    17,
+    18,
+    20
+   ],
+   "prediction": "does not fail",
+   "source": "d17:X:19497"
+  },
+  {
+   "basis": "X",
+   "distance": 21,
+   "family": "P21-E1",
+   "id": "s7:P21-E1:X:19497",
+   "n_faults": 7,
+   "note": "one more fault after a gap of one edge: the string left is expected to be edges 10 to 20 (11 edges)",
+   "positions_on_path_1": [
+    10,
+    12,
+    13,
+    14,
+    17,
+    18,
+    20
+   ],
+   "prediction": "fails",
+   "source": "d17:X:19497"
+  },
+  {
+   "basis": "X",
+   "distance": 21,
+   "family": "P21-E2",
+   "id": "s7:P21-E2:X:19497",
+   "n_faults": 8,
+   "note": "the last run lengthened: the string left is expected to be edges 10 to 20 (11 edges)",
+   "positions_on_path_1": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    17,
+    18,
+    20
+   ],
+   "prediction": "fails",
+   "source": "d17:X:19497"
+  },
+  {
+   "basis": "X",
+   "distance": 17,
+   "family": "T17-SHIFT",
+   "id": "s7:T17-SHIFT:X:19497",
+   "n_faults": 6,
+   "note": "the same six faults 8 rounds later (every mechanism replaced by the one with the same detectors 8 rounds later)",
+   "positions_on_path_1": [
+    8,
+    9,
+    10,
+    13,
+    14,
+    16
+   ],
+   "prediction": "fails",
+   "source": "d17:X:19497"
+  },
+  {
+   "basis": "X",
+   "distance": 21,
+   "family": "P21-CTRL",
+   "id": "s7:P21-CTRL:X:19501",
+   "n_faults": 6,
+   "note": "the six faults alone: the string left is expected to have 9 edges, lighter than half the path of 21",
+   "positions_on_path_1": [
+    12,
+    13,
+    15,
+    16,
+    17,
+    19
+   ],
+   "prediction": "does not fail",
+   "source": "d17:X:19501"
+  },
+  {
+   "basis": "X",
+   "distance": 21,
+   "family": "P21-E1",
+   "id": "s7:P21-E1:X:19501",
+   "n_faults": 7,
+   "note": "one more fault after a gap of one edge: the string left is expected to be edges 10 to 20 (11 edges)",
+   "positions_on_path_1": [
+    10,
+    12,
+    13,
+    15,
+    16,
+    17,
+    19
+   ],
+   "prediction": "fails",
+   "source": "d17:X:19501"
+  },
+  {
+   "basis": "X",
+   "distance": 21,
+   "family": "P21-E2",
+   "id": "s7:P21-E2:X:19501",
+   "n_faults": 8,
+   "note": "the last run lengthened: the string left is expected to be edges 10 to 20 (11 edges)",
+   "positions_on_path_1": [
+    10,
+    11,
+    12,
+    13,
+    15,
+    16,
+    17,
+    19
+   ],
+   "prediction": "fails",
+   "source": "d17:X:19501"
+  },
+  {
+   "basis": "X",
+   "distance": 17,
+   "family": "T17-SHIFT",
+   "id": "s7:T17-SHIFT:X:19501",
+   "n_faults": 6,
+   "note": "the same six faults 8 rounds later (every mechanism replaced by the one with the same detectors 8 rounds later)",
+   "positions_on_path_1": [
+    8,
+    9,
+    11,
+    12,
+    13,
+    15
+   ],
+   "prediction": "fails",
+   "source": "d17:X:19501"
+  },
+  {
+   "basis": "X",
+   "distance": 21,
+   "family": "P21-CTRL",
+   "id": "s7:P21-CTRL:X:19502",
+   "n_faults": 6,
+   "note": "the six faults alone: the string left is expected to have 9 edges, lighter than half the path of 21",
+   "positions_on_path_1": [
+    12,
+    13,
+    15,
+    16,
+    17,
+    20
+   ],
+   "prediction": "does not fail",
+   "source": "d17:X:19502"
+  },
+  {
+   "basis": "X",
+   "distance": 21,
+   "family": "P21-E1",
+   "id": "s7:P21-E1:X:19502",
+   "n_faults": 7,
+   "note": "one more fault after a gap of one edge: the string left is expected to be edges 10 to 20 (11 edges)",
+   "positions_on_path_1": [
+    10,
+    12,
+    13,
+    15,
+    16,
+    17,
+    20
+   ],
+   "prediction": "fails",
+   "source": "d17:X:19502"
+  },
+  {
+   "basis": "X",
+   "distance": 21,
+   "family": "P21-E2",
+   "id": "s7:P21-E2:X:19502",
+   "n_faults": 8,
+   "note": "the last run lengthened: the string left is expected to be edges 10 to 20 (11 edges)",
+   "positions_on_path_1": [
+    10,
+    11,
+    12,
+    13,
+    15,
+    16,
+    17,
+    20
+   ],
+   "prediction": "fails",
+   "source": "d17:X:19502"
+  },
+  {
+   "basis": "X",
+   "distance": 17,
+   "family": "T17-SHIFT",
+   "id": "s7:T17-SHIFT:X:19502",
+   "n_faults": 6,
+   "note": "the same six faults 8 rounds later (every mechanism replaced by the one with the same detectors 8 rounds later)",
+   "positions_on_path_1": [
+    8,
+    9,
+    11,
+    12,
+    13,
+    16
+   ],
+   "prediction": "fails",
+   "source": "d17:X:19502"
+  },
+  {
+   "basis": "X",
+   "distance": 21,
+   "family": "P21-CTRL",
+   "id": "s7:P21-CTRL:X:19503",
+   "n_faults": 6,
+   "note": "the six faults alone: the string left is expected to have 9 edges, lighter than half the path of 21",
+   "positions_on_path_1": [
+    12,
+    13,
+    15,
+    16,
+    18,
+    19
+   ],
+   "prediction": "does not fail",
+   "source": "d17:X:19503"
+  },
+  {
+   "basis": "X",
+   "distance": 21,
+   "family": "P21-E1",
+   "id": "s7:P21-E1:X:19503",
+   "n_faults": 7,
+   "note": "one more fault after a gap of one edge: the string left is expected to be edges 10 to 20 (11 edges)",
+   "positions_on_path_1": [
+    10,
+    12,
+    13,
+    15,
+    16,
+    18,
+    19
+   ],
+   "prediction": "fails",
+   "source": "d17:X:19503"
+  },
+  {
+   "basis": "X",
+   "distance": 21,
+   "family": "P21-E2",
+   "id": "s7:P21-E2:X:19503",
+   "n_faults": 8,
+   "note": "the last run lengthened: the string left is expected to be edges 10 to 20 (11 edges)",
+   "positions_on_path_1": [
+    10,
+    11,
+    12,
+    13,
+    15,
+    16,
+    18,
+    19
+   ],
+   "prediction": "fails",
+   "source": "d17:X:19503"
+  },
+  {
+   "basis": "X",
+   "distance": 17,
+   "family": "T17-SHIFT",
+   "id": "s7:T17-SHIFT:X:19503",
+   "n_faults": 6,
+   "note": "the same six faults 8 rounds later (every mechanism replaced by the one with the same detectors 8 rounds later)",
+   "positions_on_path_1": [
+    8,
+    9,
+    11,
+    12,
+    14,
+    15
+   ],
+   "prediction": "fails",
+   "source": "d17:X:19503"
+  },
+  {
+   "basis": "X",
+   "distance": 21,
+   "family": "P21-CTRL",
+   "id": "s7:P21-CTRL:X:19504",
+   "n_faults": 6,
+   "note": "the six faults alone: the string left is expected to have 9 edges, lighter than half the path of 21",
+   "positions_on_path_1": [
+    12,
+    13,
+    15,
+    16,
+    18,
+    20
+   ],
+   "prediction": "does not fail",
+   "source": "d17:X:19504"
+  },
+  {
+   "basis": "X",
+   "distance": 21,
+   "family": "P21-E1",
+   "id": "s7:P21-E1:X:19504",
+   "n_faults": 7,
+   "note": "one more fault after a gap of one edge: the string left is expected to be edges 10 to 20 (11 edges)",
+   "positions_on_path_1": [
+    10,
+    12,
+    13,
+    15,
+    16,
+    18,
+    20
+   ],
+   "prediction": "fails",
+   "source": "d17:X:19504"
+  },
+  {
+   "basis": "X",
+   "distance": 21,
+   "family": "P21-E2",
+   "id": "s7:P21-E2:X:19504",
+   "n_faults": 8,
+   "note": "the last run lengthened: the string left is expected to be edges 10 to 20 (11 edges)",
+   "positions_on_path_1": [
+    10,
+    11,
+    12,
+    13,
+    15,
+    16,
+    18,
+    20
+   ],
+   "prediction": "fails",
+   "source": "d17:X:19504"
+  },
+  {
+   "basis": "X",
+   "distance": 17,
+   "family": "T17-SHIFT",
+   "id": "s7:T17-SHIFT:X:19504",
+   "n_faults": 6,
+   "note": "the same six faults 8 rounds later (every mechanism replaced by the one with the same detectors 8 rounds later)",
+   "positions_on_path_1": [
+    8,
+    9,
+    11,
+    12,
+    14,
+    16
+   ],
+   "prediction": "fails",
+   "source": "d17:X:19504"
+  },
+  {
+   "basis": "X",
+   "distance": 21,
+   "family": "P21-CTRL",
+   "id": "s7:P21-CTRL:X:19505",
+   "n_faults": 6,
+   "note": "the six faults alone: the string left is expected to have 9 edges, lighter than half the path of 21",
+   "positions_on_path_1": [
+    12,
+    13,
+    15,
+    16,
+    19,
+    20
+   ],
+   "prediction": "does not fail",
+   "source": "d17:X:19505"
+  },
+  {
+   "basis": "X",
+   "distance": 21,
+   "family": "P21-E1",
+   "id": "s7:P21-E1:X:19505",
+   "n_faults": 7,
+   "note": "one more fault after a gap of one edge: the string left is expected to be edges 10 to 20 (11 edges)",
+   "positions_on_path_1": [
+    10,
+    12,
+    13,
+    15,
+    16,
+    19,
+    20
+   ],
+   "prediction": "fails",
+   "source": "d17:X:19505"
+  },
+  {
+   "basis": "X",
+   "distance": 21,
+   "family": "P21-E2",
+   "id": "s7:P21-E2:X:19505",
+   "n_faults": 8,
+   "note": "the last run lengthened: the string left is expected to be edges 10 to 20 (11 edges)",
+   "positions_on_path_1": [
+    10,
+    11,
+    12,
+    13,
+    15,
+    16,
+    19,
+    20
+   ],
+   "prediction": "fails",
+   "source": "d17:X:19505"
+  },
+  {
+   "basis": "X",
+   "distance": 17,
+   "family": "T17-SHIFT",
+   "id": "s7:T17-SHIFT:X:19505",
+   "n_faults": 6,
+   "note": "the same six faults 8 rounds later (every mechanism replaced by the one with the same detectors 8 rounds later)",
+   "positions_on_path_1": [
+    8,
+    9,
+    11,
+    12,
+    15,
+    16
+   ],
+   "prediction": "fails",
+   "source": "d17:X:19505"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-CTRL",
+   "id": "s7:P21-CTRL:Z:7848",
+   "n_faults": 6,
+   "note": "the six faults alone: the string left is expected to have 9 edges, lighter than half the path of 21",
+   "positions_on_path_1": [
+    0,
+    1,
+    4,
+    5,
+    7,
+    8
+   ],
+   "prediction": "does not fail",
+   "source": "d17:Z:7848"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-E1",
+   "id": "s7:P21-E1:Z:7848",
+   "n_faults": 7,
+   "note": "one more fault after a gap of one edge: the string left is expected to be edges 0 to 10 (11 edges)",
+   "positions_on_path_1": [
+    0,
+    1,
+    4,
+    5,
+    7,
+    8,
+    10
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:7848"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-E2",
+   "id": "s7:P21-E2:Z:7848",
+   "n_faults": 8,
+   "note": "the last run lengthened: the string left is expected to be edges 0 to 10 (11 edges)",
+   "positions_on_path_1": [
+    0,
+    1,
+    4,
+    5,
+    7,
+    8,
+    9,
+    10
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:7848"
+  },
+  {
+   "basis": "Z",
+   "distance": 17,
+   "family": "T17-SHIFT",
+   "id": "s7:T17-SHIFT:Z:7848",
+   "n_faults": 6,
+   "note": "the same six faults 8 rounds later (every mechanism replaced by the one with the same detectors 8 rounds later)",
+   "positions_on_path_1": [
+    0,
+    1,
+    4,
+    5,
+    7,
+    8
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:7848"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-CTRL",
+   "id": "s7:P21-CTRL:Z:7893",
+   "n_faults": 6,
+   "note": "the six faults alone: the string left is expected to have 9 edges, lighter than half the path of 21",
+   "positions_on_path_1": [
+    0,
+    1,
+    4,
+    6,
+    7,
+    8
+   ],
+   "prediction": "does not fail",
+   "source": "d17:Z:7893"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-E1",
+   "id": "s7:P21-E1:Z:7893",
+   "n_faults": 7,
+   "note": "one more fault after a gap of one edge: the string left is expected to be edges 0 to 10 (11 edges)",
+   "positions_on_path_1": [
+    0,
+    1,
+    4,
+    6,
+    7,
+    8,
+    10
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:7893"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-E2",
+   "id": "s7:P21-E2:Z:7893",
+   "n_faults": 8,
+   "note": "the last run lengthened: the string left is expected to be edges 0 to 10 (11 edges)",
+   "positions_on_path_1": [
+    0,
+    1,
+    4,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:7893"
+  },
+  {
+   "basis": "Z",
+   "distance": 17,
+   "family": "T17-SHIFT",
+   "id": "s7:T17-SHIFT:Z:7893",
+   "n_faults": 6,
+   "note": "the same six faults 8 rounds later (every mechanism replaced by the one with the same detectors 8 rounds later)",
+   "positions_on_path_1": [
+    0,
+    1,
+    4,
+    6,
+    7,
+    8
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:7893"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-CTRL",
+   "id": "s7:P21-CTRL:Z:8849",
+   "n_faults": 6,
+   "note": "the six faults alone: the string left is expected to have 9 edges, lighter than half the path of 21",
+   "positions_on_path_1": [
+    0,
+    2,
+    4,
+    5,
+    7,
+    8
+   ],
+   "prediction": "does not fail",
+   "source": "d17:Z:8849"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-E1",
+   "id": "s7:P21-E1:Z:8849",
+   "n_faults": 7,
+   "note": "one more fault after a gap of one edge: the string left is expected to be edges 0 to 10 (11 edges)",
+   "positions_on_path_1": [
+    0,
+    2,
+    4,
+    5,
+    7,
+    8,
+    10
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:8849"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-E2",
+   "id": "s7:P21-E2:Z:8849",
+   "n_faults": 8,
+   "note": "the last run lengthened: the string left is expected to be edges 0 to 10 (11 edges)",
+   "positions_on_path_1": [
+    0,
+    2,
+    4,
+    5,
+    7,
+    8,
+    9,
+    10
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:8849"
+  },
+  {
+   "basis": "Z",
+   "distance": 17,
+   "family": "T17-SHIFT",
+   "id": "s7:T17-SHIFT:Z:8849",
+   "n_faults": 6,
+   "note": "the same six faults 8 rounds later (every mechanism replaced by the one with the same detectors 8 rounds later)",
+   "positions_on_path_1": [
+    0,
+    2,
+    4,
+    5,
+    7,
+    8
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:8849"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-CTRL",
+   "id": "s7:P21-CTRL:Z:8894",
+   "n_faults": 6,
+   "note": "the six faults alone: the string left is expected to have 9 edges, lighter than half the path of 21",
+   "positions_on_path_1": [
+    0,
+    2,
+    4,
+    6,
+    7,
+    8
+   ],
+   "prediction": "does not fail",
+   "source": "d17:Z:8894"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-E1",
+   "id": "s7:P21-E1:Z:8894",
+   "n_faults": 7,
+   "note": "one more fault after a gap of one edge: the string left is expected to be edges 0 to 10 (11 edges)",
+   "positions_on_path_1": [
+    0,
+    2,
+    4,
+    6,
+    7,
+    8,
+    10
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:8894"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-E2",
+   "id": "s7:P21-E2:Z:8894",
+   "n_faults": 8,
+   "note": "the last run lengthened: the string left is expected to be edges 0 to 10 (11 edges)",
+   "positions_on_path_1": [
+    0,
+    2,
+    4,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:8894"
+  },
+  {
+   "basis": "Z",
+   "distance": 17,
+   "family": "T17-SHIFT",
+   "id": "s7:T17-SHIFT:Z:8894",
+   "n_faults": 6,
+   "note": "the same six faults 8 rounds later (every mechanism replaced by the one with the same detectors 8 rounds later)",
+   "positions_on_path_1": [
+    0,
+    2,
+    4,
+    6,
+    7,
+    8
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:8894"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-CTRL",
+   "id": "s7:P21-CTRL:Z:9564",
+   "n_faults": 6,
+   "note": "the six faults alone: the string left is expected to have 9 edges, lighter than half the path of 21",
+   "positions_on_path_1": [
+    0,
+    3,
+    4,
+    5,
+    7,
+    8
+   ],
+   "prediction": "does not fail",
+   "source": "d17:Z:9564"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-E1",
+   "id": "s7:P21-E1:Z:9564",
+   "n_faults": 7,
+   "note": "one more fault after a gap of one edge: the string left is expected to be edges 0 to 10 (11 edges)",
+   "positions_on_path_1": [
+    0,
+    3,
+    4,
+    5,
+    7,
+    8,
+    10
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:9564"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-E2",
+   "id": "s7:P21-E2:Z:9564",
+   "n_faults": 8,
+   "note": "the last run lengthened: the string left is expected to be edges 0 to 10 (11 edges)",
+   "positions_on_path_1": [
+    0,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    10
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:9564"
+  },
+  {
+   "basis": "Z",
+   "distance": 17,
+   "family": "T17-SHIFT",
+   "id": "s7:T17-SHIFT:Z:9564",
+   "n_faults": 6,
+   "note": "the same six faults 8 rounds later (every mechanism replaced by the one with the same detectors 8 rounds later)",
+   "positions_on_path_1": [
+    0,
+    3,
+    4,
+    5,
+    7,
+    8
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:9564"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-CTRL",
+   "id": "s7:P21-CTRL:Z:9609",
+   "n_faults": 6,
+   "note": "the six faults alone: the string left is expected to have 9 edges, lighter than half the path of 21",
+   "positions_on_path_1": [
+    0,
+    3,
+    4,
+    6,
+    7,
+    8
+   ],
+   "prediction": "does not fail",
+   "source": "d17:Z:9609"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-E1",
+   "id": "s7:P21-E1:Z:9609",
+   "n_faults": 7,
+   "note": "one more fault after a gap of one edge: the string left is expected to be edges 0 to 10 (11 edges)",
+   "positions_on_path_1": [
+    0,
+    3,
+    4,
+    6,
+    7,
+    8,
+    10
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:9609"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-E2",
+   "id": "s7:P21-E2:Z:9609",
+   "n_faults": 8,
+   "note": "the last run lengthened: the string left is expected to be edges 0 to 10 (11 edges)",
+   "positions_on_path_1": [
+    0,
+    3,
+    4,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:9609"
+  },
+  {
+   "basis": "Z",
+   "distance": 17,
+   "family": "T17-SHIFT",
+   "id": "s7:T17-SHIFT:Z:9609",
+   "n_faults": 6,
+   "note": "the same six faults 8 rounds later (every mechanism replaced by the one with the same detectors 8 rounds later)",
+   "positions_on_path_1": [
+    0,
+    3,
+    4,
+    6,
+    7,
+    8
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:9609"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-CTRL",
+   "id": "s7:P21-CTRL:Z:11852",
+   "n_faults": 6,
+   "note": "the six faults alone: the string left is expected to have 9 edges, lighter than half the path of 21",
+   "positions_on_path_1": [
+    1,
+    2,
+    4,
+    5,
+    7,
+    8
+   ],
+   "prediction": "does not fail",
+   "source": "d17:Z:11852"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-E1",
+   "id": "s7:P21-E1:Z:11852",
+   "n_faults": 7,
+   "note": "one more fault after a gap of one edge: the string left is expected to be edges 0 to 10 (11 edges)",
+   "positions_on_path_1": [
+    1,
+    2,
+    4,
+    5,
+    7,
+    8,
+    10
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:11852"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-E2",
+   "id": "s7:P21-E2:Z:11852",
+   "n_faults": 8,
+   "note": "the last run lengthened: the string left is expected to be edges 0 to 10 (11 edges)",
+   "positions_on_path_1": [
+    1,
+    2,
+    4,
+    5,
+    7,
+    8,
+    9,
+    10
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:11852"
+  },
+  {
+   "basis": "Z",
+   "distance": 17,
+   "family": "T17-SHIFT",
+   "id": "s7:T17-SHIFT:Z:11852",
+   "n_faults": 6,
+   "note": "the same six faults 8 rounds later (every mechanism replaced by the one with the same detectors 8 rounds later)",
+   "positions_on_path_1": [
+    1,
+    2,
+    4,
+    5,
+    7,
+    8
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:11852"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-CTRL",
+   "id": "s7:P21-CTRL:Z:11897",
+   "n_faults": 6,
+   "note": "the six faults alone: the string left is expected to have 9 edges, lighter than half the path of 21",
+   "positions_on_path_1": [
+    1,
+    2,
+    4,
+    6,
+    7,
+    8
+   ],
+   "prediction": "does not fail",
+   "source": "d17:Z:11897"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-E1",
+   "id": "s7:P21-E1:Z:11897",
+   "n_faults": 7,
+   "note": "one more fault after a gap of one edge: the string left is expected to be edges 0 to 10 (11 edges)",
+   "positions_on_path_1": [
+    1,
+    2,
+    4,
+    6,
+    7,
+    8,
+    10
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:11897"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-E2",
+   "id": "s7:P21-E2:Z:11897",
+   "n_faults": 8,
+   "note": "the last run lengthened: the string left is expected to be edges 0 to 10 (11 edges)",
+   "positions_on_path_1": [
+    1,
+    2,
+    4,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:11897"
+  },
+  {
+   "basis": "Z",
+   "distance": 17,
+   "family": "T17-SHIFT",
+   "id": "s7:T17-SHIFT:Z:11897",
+   "n_faults": 6,
+   "note": "the same six faults 8 rounds later (every mechanism replaced by the one with the same detectors 8 rounds later)",
+   "positions_on_path_1": [
+    1,
+    2,
+    4,
+    6,
+    7,
+    8
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:11897"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-CTRL",
+   "id": "s7:P21-CTRL:Z:12567",
+   "n_faults": 6,
+   "note": "the six faults alone: the string left is expected to have 9 edges, lighter than half the path of 21",
+   "positions_on_path_1": [
+    1,
+    3,
+    4,
+    5,
+    7,
+    8
+   ],
+   "prediction": "does not fail",
+   "source": "d17:Z:12567"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-E1",
+   "id": "s7:P21-E1:Z:12567",
+   "n_faults": 7,
+   "note": "one more fault after a gap of one edge: the string left is expected to be edges 0 to 10 (11 edges)",
+   "positions_on_path_1": [
+    1,
+    3,
+    4,
+    5,
+    7,
+    8,
+    10
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:12567"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-E2",
+   "id": "s7:P21-E2:Z:12567",
+   "n_faults": 8,
+   "note": "the last run lengthened: the string left is expected to be edges 0 to 10 (11 edges)",
+   "positions_on_path_1": [
+    1,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    10
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:12567"
+  },
+  {
+   "basis": "Z",
+   "distance": 17,
+   "family": "T17-SHIFT",
+   "id": "s7:T17-SHIFT:Z:12567",
+   "n_faults": 6,
+   "note": "the same six faults 8 rounds later (every mechanism replaced by the one with the same detectors 8 rounds later)",
+   "positions_on_path_1": [
+    1,
+    3,
+    4,
+    5,
+    7,
+    8
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:12567"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-CTRL",
+   "id": "s7:P21-CTRL:Z:12612",
+   "n_faults": 6,
+   "note": "the six faults alone: the string left is expected to have 9 edges, lighter than half the path of 21",
+   "positions_on_path_1": [
+    1,
+    3,
+    4,
+    6,
+    7,
+    8
+   ],
+   "prediction": "does not fail",
+   "source": "d17:Z:12612"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-E1",
+   "id": "s7:P21-E1:Z:12612",
+   "n_faults": 7,
+   "note": "one more fault after a gap of one edge: the string left is expected to be edges 0 to 10 (11 edges)",
+   "positions_on_path_1": [
+    1,
+    3,
+    4,
+    6,
+    7,
+    8,
+    10
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:12612"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-E2",
+   "id": "s7:P21-E2:Z:12612",
+   "n_faults": 8,
+   "note": "the last run lengthened: the string left is expected to be edges 0 to 10 (11 edges)",
+   "positions_on_path_1": [
+    1,
+    3,
+    4,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:12612"
+  },
+  {
+   "basis": "Z",
+   "distance": 17,
+   "family": "T17-SHIFT",
+   "id": "s7:T17-SHIFT:Z:12612",
+   "n_faults": 6,
+   "note": "the same six faults 8 rounds later (every mechanism replaced by the one with the same detectors 8 rounds later)",
+   "positions_on_path_1": [
+    1,
+    3,
+    4,
+    6,
+    7,
+    8
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:12612"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-CTRL",
+   "id": "s7:P21-CTRL:Z:19491",
+   "n_faults": 6,
+   "note": "the six faults alone: the string left is expected to have 9 edges, lighter than half the path of 21",
+   "positions_on_path_1": [
+    12,
+    13,
+    14,
+    16,
+    17,
+    19
+   ],
+   "prediction": "does not fail",
+   "source": "d17:Z:19491"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-E1",
+   "id": "s7:P21-E1:Z:19491",
+   "n_faults": 7,
+   "note": "one more fault after a gap of one edge: the string left is expected to be edges 10 to 20 (11 edges)",
+   "positions_on_path_1": [
+    10,
+    12,
+    13,
+    14,
+    16,
+    17,
+    19
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:19491"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-E2",
+   "id": "s7:P21-E2:Z:19491",
+   "n_faults": 8,
+   "note": "the last run lengthened: the string left is expected to be edges 10 to 20 (11 edges)",
+   "positions_on_path_1": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    16,
+    17,
+    19
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:19491"
+  },
+  {
+   "basis": "Z",
+   "distance": 17,
+   "family": "T17-SHIFT",
+   "id": "s7:T17-SHIFT:Z:19491",
+   "n_faults": 6,
+   "note": "the same six faults 8 rounds later (every mechanism replaced by the one with the same detectors 8 rounds later)",
+   "positions_on_path_1": [
+    8,
+    9,
+    10,
+    12,
+    13,
+    15
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:19491"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-CTRL",
+   "id": "s7:P21-CTRL:Z:19492",
+   "n_faults": 6,
+   "note": "the six faults alone: the string left is expected to have 9 edges, lighter than half the path of 21",
+   "positions_on_path_1": [
+    12,
+    13,
+    14,
+    16,
+    17,
+    20
+   ],
+   "prediction": "does not fail",
+   "source": "d17:Z:19492"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-E1",
+   "id": "s7:P21-E1:Z:19492",
+   "n_faults": 7,
+   "note": "one more fault after a gap of one edge: the string left is expected to be edges 10 to 20 (11 edges)",
+   "positions_on_path_1": [
+    10,
+    12,
+    13,
+    14,
+    16,
+    17,
+    20
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:19492"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-E2",
+   "id": "s7:P21-E2:Z:19492",
+   "n_faults": 8,
+   "note": "the last run lengthened: the string left is expected to be edges 10 to 20 (11 edges)",
+   "positions_on_path_1": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    16,
+    17,
+    20
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:19492"
+  },
+  {
+   "basis": "Z",
+   "distance": 17,
+   "family": "T17-SHIFT",
+   "id": "s7:T17-SHIFT:Z:19492",
+   "n_faults": 6,
+   "note": "the same six faults 8 rounds later (every mechanism replaced by the one with the same detectors 8 rounds later)",
+   "positions_on_path_1": [
+    8,
+    9,
+    10,
+    12,
+    13,
+    16
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:19492"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-CTRL",
+   "id": "s7:P21-CTRL:Z:19493",
+   "n_faults": 6,
+   "note": "the six faults alone: the string left is expected to have 9 edges, lighter than half the path of 21",
+   "positions_on_path_1": [
+    12,
+    13,
+    14,
+    16,
+    18,
+    19
+   ],
+   "prediction": "does not fail",
+   "source": "d17:Z:19493"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-E1",
+   "id": "s7:P21-E1:Z:19493",
+   "n_faults": 7,
+   "note": "one more fault after a gap of one edge: the string left is expected to be edges 10 to 20 (11 edges)",
+   "positions_on_path_1": [
+    10,
+    12,
+    13,
+    14,
+    16,
+    18,
+    19
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:19493"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-E2",
+   "id": "s7:P21-E2:Z:19493",
+   "n_faults": 8,
+   "note": "the last run lengthened: the string left is expected to be edges 10 to 20 (11 edges)",
+   "positions_on_path_1": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    16,
+    18,
+    19
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:19493"
+  },
+  {
+   "basis": "Z",
+   "distance": 17,
+   "family": "T17-SHIFT",
+   "id": "s7:T17-SHIFT:Z:19493",
+   "n_faults": 6,
+   "note": "the same six faults 8 rounds later (every mechanism replaced by the one with the same detectors 8 rounds later)",
+   "positions_on_path_1": [
+    8,
+    9,
+    10,
+    12,
+    14,
+    15
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:19493"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-CTRL",
+   "id": "s7:P21-CTRL:Z:19494",
+   "n_faults": 6,
+   "note": "the six faults alone: the string left is expected to have 9 edges, lighter than half the path of 21",
+   "positions_on_path_1": [
+    12,
+    13,
+    14,
+    16,
+    18,
+    20
+   ],
+   "prediction": "does not fail",
+   "source": "d17:Z:19494"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-E1",
+   "id": "s7:P21-E1:Z:19494",
+   "n_faults": 7,
+   "note": "one more fault after a gap of one edge: the string left is expected to be edges 10 to 20 (11 edges)",
+   "positions_on_path_1": [
+    10,
+    12,
+    13,
+    14,
+    16,
+    18,
+    20
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:19494"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-E2",
+   "id": "s7:P21-E2:Z:19494",
+   "n_faults": 8,
+   "note": "the last run lengthened: the string left is expected to be edges 10 to 20 (11 edges)",
+   "positions_on_path_1": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    16,
+    18,
+    20
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:19494"
+  },
+  {
+   "basis": "Z",
+   "distance": 17,
+   "family": "T17-SHIFT",
+   "id": "s7:T17-SHIFT:Z:19494",
+   "n_faults": 6,
+   "note": "the same six faults 8 rounds later (every mechanism replaced by the one with the same detectors 8 rounds later)",
+   "positions_on_path_1": [
+    8,
+    9,
+    10,
+    12,
+    14,
+    16
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:19494"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-CTRL",
+   "id": "s7:P21-CTRL:Z:19495",
+   "n_faults": 6,
+   "note": "the six faults alone: the string left is expected to have 9 edges, lighter than half the path of 21",
+   "positions_on_path_1": [
+    12,
+    13,
+    14,
+    16,
+    19,
+    20
+   ],
+   "prediction": "does not fail",
+   "source": "d17:Z:19495"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-E1",
+   "id": "s7:P21-E1:Z:19495",
+   "n_faults": 7,
+   "note": "one more fault after a gap of one edge: the string left is expected to be edges 10 to 20 (11 edges)",
+   "positions_on_path_1": [
+    10,
+    12,
+    13,
+    14,
+    16,
+    19,
+    20
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:19495"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-E2",
+   "id": "s7:P21-E2:Z:19495",
+   "n_faults": 8,
+   "note": "the last run lengthened: the string left is expected to be edges 10 to 20 (11 edges)",
+   "positions_on_path_1": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    16,
+    19,
+    20
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:19495"
+  },
+  {
+   "basis": "Z",
+   "distance": 17,
+   "family": "T17-SHIFT",
+   "id": "s7:T17-SHIFT:Z:19495",
+   "n_faults": 6,
+   "note": "the same six faults 8 rounds later (every mechanism replaced by the one with the same detectors 8 rounds later)",
+   "positions_on_path_1": [
+    8,
+    9,
+    10,
+    12,
+    15,
+    16
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:19495"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-CTRL",
+   "id": "s7:P21-CTRL:Z:19501",
+   "n_faults": 6,
+   "note": "the six faults alone: the string left is expected to have 9 edges, lighter than half the path of 21",
+   "positions_on_path_1": [
+    12,
+    13,
+    15,
+    16,
+    17,
+    19
+   ],
+   "prediction": "does not fail",
+   "source": "d17:Z:19501"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-E1",
+   "id": "s7:P21-E1:Z:19501",
+   "n_faults": 7,
+   "note": "one more fault after a gap of one edge: the string left is expected to be edges 10 to 20 (11 edges)",
+   "positions_on_path_1": [
+    10,
+    12,
+    13,
+    15,
+    16,
+    17,
+    19
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:19501"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-E2",
+   "id": "s7:P21-E2:Z:19501",
+   "n_faults": 8,
+   "note": "the last run lengthened: the string left is expected to be edges 10 to 20 (11 edges)",
+   "positions_on_path_1": [
+    10,
+    11,
+    12,
+    13,
+    15,
+    16,
+    17,
+    19
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:19501"
+  },
+  {
+   "basis": "Z",
+   "distance": 17,
+   "family": "T17-SHIFT",
+   "id": "s7:T17-SHIFT:Z:19501",
+   "n_faults": 6,
+   "note": "the same six faults 8 rounds later (every mechanism replaced by the one with the same detectors 8 rounds later)",
+   "positions_on_path_1": [
+    8,
+    9,
+    11,
+    12,
+    13,
+    15
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:19501"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-CTRL",
+   "id": "s7:P21-CTRL:Z:19502",
+   "n_faults": 6,
+   "note": "the six faults alone: the string left is expected to have 9 edges, lighter than half the path of 21",
+   "positions_on_path_1": [
+    12,
+    13,
+    15,
+    16,
+    17,
+    20
+   ],
+   "prediction": "does not fail",
+   "source": "d17:Z:19502"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-E1",
+   "id": "s7:P21-E1:Z:19502",
+   "n_faults": 7,
+   "note": "one more fault after a gap of one edge: the string left is expected to be edges 10 to 20 (11 edges)",
+   "positions_on_path_1": [
+    10,
+    12,
+    13,
+    15,
+    16,
+    17,
+    20
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:19502"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-E2",
+   "id": "s7:P21-E2:Z:19502",
+   "n_faults": 8,
+   "note": "the last run lengthened: the string left is expected to be edges 10 to 20 (11 edges)",
+   "positions_on_path_1": [
+    10,
+    11,
+    12,
+    13,
+    15,
+    16,
+    17,
+    20
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:19502"
+  },
+  {
+   "basis": "Z",
+   "distance": 17,
+   "family": "T17-SHIFT",
+   "id": "s7:T17-SHIFT:Z:19502",
+   "n_faults": 6,
+   "note": "the same six faults 8 rounds later (every mechanism replaced by the one with the same detectors 8 rounds later)",
+   "positions_on_path_1": [
+    8,
+    9,
+    11,
+    12,
+    13,
+    16
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:19502"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-CTRL",
+   "id": "s7:P21-CTRL:Z:19503",
+   "n_faults": 6,
+   "note": "the six faults alone: the string left is expected to have 9 edges, lighter than half the path of 21",
+   "positions_on_path_1": [
+    12,
+    13,
+    15,
+    16,
+    18,
+    19
+   ],
+   "prediction": "does not fail",
+   "source": "d17:Z:19503"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-E1",
+   "id": "s7:P21-E1:Z:19503",
+   "n_faults": 7,
+   "note": "one more fault after a gap of one edge: the string left is expected to be edges 10 to 20 (11 edges)",
+   "positions_on_path_1": [
+    10,
+    12,
+    13,
+    15,
+    16,
+    18,
+    19
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:19503"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-E2",
+   "id": "s7:P21-E2:Z:19503",
+   "n_faults": 8,
+   "note": "the last run lengthened: the string left is expected to be edges 10 to 20 (11 edges)",
+   "positions_on_path_1": [
+    10,
+    11,
+    12,
+    13,
+    15,
+    16,
+    18,
+    19
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:19503"
+  },
+  {
+   "basis": "Z",
+   "distance": 17,
+   "family": "T17-SHIFT",
+   "id": "s7:T17-SHIFT:Z:19503",
+   "n_faults": 6,
+   "note": "the same six faults 8 rounds later (every mechanism replaced by the one with the same detectors 8 rounds later)",
+   "positions_on_path_1": [
+    8,
+    9,
+    11,
+    12,
+    14,
+    15
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:19503"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-CTRL",
+   "id": "s7:P21-CTRL:Z:19504",
+   "n_faults": 6,
+   "note": "the six faults alone: the string left is expected to have 9 edges, lighter than half the path of 21",
+   "positions_on_path_1": [
+    12,
+    13,
+    15,
+    16,
+    18,
+    20
+   ],
+   "prediction": "does not fail",
+   "source": "d17:Z:19504"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-E1",
+   "id": "s7:P21-E1:Z:19504",
+   "n_faults": 7,
+   "note": "one more fault after a gap of one edge: the string left is expected to be edges 10 to 20 (11 edges)",
+   "positions_on_path_1": [
+    10,
+    12,
+    13,
+    15,
+    16,
+    18,
+    20
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:19504"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-E2",
+   "id": "s7:P21-E2:Z:19504",
+   "n_faults": 8,
+   "note": "the last run lengthened: the string left is expected to be edges 10 to 20 (11 edges)",
+   "positions_on_path_1": [
+    10,
+    11,
+    12,
+    13,
+    15,
+    16,
+    18,
+    20
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:19504"
+  },
+  {
+   "basis": "Z",
+   "distance": 17,
+   "family": "T17-SHIFT",
+   "id": "s7:T17-SHIFT:Z:19504",
+   "n_faults": 6,
+   "note": "the same six faults 8 rounds later (every mechanism replaced by the one with the same detectors 8 rounds later)",
+   "positions_on_path_1": [
+    8,
+    9,
+    11,
+    12,
+    14,
+    16
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:19504"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-CTRL",
+   "id": "s7:P21-CTRL:Z:19505",
+   "n_faults": 6,
+   "note": "the six faults alone: the string left is expected to have 9 edges, lighter than half the path of 21",
+   "positions_on_path_1": [
+    12,
+    13,
+    15,
+    16,
+    19,
+    20
+   ],
+   "prediction": "does not fail",
+   "source": "d17:Z:19505"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-E1",
+   "id": "s7:P21-E1:Z:19505",
+   "n_faults": 7,
+   "note": "one more fault after a gap of one edge: the string left is expected to be edges 10 to 20 (11 edges)",
+   "positions_on_path_1": [
+    10,
+    12,
+    13,
+    15,
+    16,
+    19,
+    20
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:19505"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-E2",
+   "id": "s7:P21-E2:Z:19505",
+   "n_faults": 8,
+   "note": "the last run lengthened: the string left is expected to be edges 10 to 20 (11 edges)",
+   "positions_on_path_1": [
+    10,
+    11,
+    12,
+    13,
+    15,
+    16,
+    19,
+    20
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:19505"
+  },
+  {
+   "basis": "Z",
+   "distance": 17,
+   "family": "T17-SHIFT",
+   "id": "s7:T17-SHIFT:Z:19505",
+   "n_faults": 6,
+   "note": "the same six faults 8 rounds later (every mechanism replaced by the one with the same detectors 8 rounds later)",
+   "positions_on_path_1": [
+    8,
+    9,
+    11,
+    12,
+    15,
+    16
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:19505"
+  },
+  {
+   "basis": "X",
+   "distance": 21,
+   "family": "P21-T",
+   "id": "s7:P21-T:X:189",
+   "n_faults": 7,
+   "note": "a failing set of d = 17 whose string left has 11 edges from a boundary, at the same distance from that boundary",
+   "positions_on_path_1": [
+    10,
+    11,
+    12,
+    15,
+    16,
+    17,
+    19
+   ],
+   "prediction": "fails",
+   "source": "d17:X:189"
+  },
+  {
+   "basis": "X",
+   "distance": 21,
+   "family": "P21-T",
+   "id": "s7:P21-T:X:480",
+   "n_faults": 8,
+   "note": "a failing set of d = 17 whose string left has 11 edges from a boundary, at the same distance from that boundary",
+   "positions_on_path_1": [
+    6,
+    10,
+    11,
+    12,
+    15,
+    16,
+    17,
+    20
+   ],
+   "prediction": "fails",
+   "source": "d17:X:480"
+  },
+  {
+   "basis": "X",
+   "distance": 21,
+   "family": "P21-T",
+   "id": "s7:P21-T:X:551",
+   "n_faults": 8,
+   "note": "a failing set of d = 17 whose string left has 11 edges from a boundary, at the same distance from that boundary",
+   "positions_on_path_1": [
+    4,
+    10,
+    11,
+    13,
+    14,
+    16,
+    17,
+    20
+   ],
+   "prediction": "fails",
+   "source": "d17:X:551"
+  },
+  {
+   "basis": "X",
+   "distance": 21,
+   "family": "P21-T",
+   "id": "s7:P21-T:X:568",
+   "n_faults": 8,
+   "note": "a failing set of d = 17 whose string left has 11 edges from a boundary, at the same distance from that boundary",
+   "positions_on_path_1": [
+    0,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    11
+   ],
+   "prediction": "fails",
+   "source": "d17:X:568"
+  },
+  {
+   "basis": "X",
+   "distance": 21,
+   "family": "P21-T",
+   "id": "s7:P21-T:X:585",
+   "n_faults": 8,
+   "note": "a failing set of d = 17 whose string left has 11 edges from a boundary, at the same distance from that boundary",
+   "positions_on_path_1": [
+    0,
+    1,
+    3,
+    6,
+    7,
+    8,
+    9,
+    11
+   ],
+   "prediction": "fails",
+   "source": "d17:X:585"
+  },
+  {
+   "basis": "X",
+   "distance": 21,
+   "family": "P21-T",
+   "id": "s7:P21-T:X:590",
+   "n_faults": 8,
+   "note": "a failing set of d = 17 whose string left has 12 edges from a boundary, at the same distance from that boundary",
+   "positions_on_path_1": [
+    9,
+    10,
+    11,
+    13,
+    15,
+    16,
+    17,
+    20
+   ],
+   "prediction": "fails",
+   "source": "d17:X:590"
+  },
+  {
+   "basis": "X",
+   "distance": 21,
+   "family": "P21-T",
+   "id": "s7:P21-T:X:602",
+   "n_faults": 8,
+   "note": "a failing set of d = 17 whose string left has 13 edges from a boundary, at the same distance from that boundary",
+   "positions_on_path_1": [
+    8,
+    9,
+    11,
+    12,
+    15,
+    16,
+    17,
+    19
+   ],
+   "prediction": "fails",
+   "source": "d17:X:602"
+  },
+  {
+   "basis": "X",
+   "distance": 21,
+   "family": "P21-T",
+   "id": "s7:P21-T:X:621",
+   "n_faults": 8,
+   "note": "a failing set of d = 17 whose string left has 11 edges from a boundary, at the same distance from that boundary",
+   "positions_on_path_1": [
+    9,
+    11,
+    12,
+    14,
+    15,
+    16,
+    18,
+    19
+   ],
+   "prediction": "fails",
+   "source": "d17:X:621"
+  },
+  {
+   "basis": "X",
+   "distance": 21,
+   "family": "P21-T",
+   "id": "s7:P21-T:X:636",
+   "n_faults": 8,
+   "note": "a failing set of d = 17 whose string left has 11 edges from a boundary, at the same distance from that boundary",
+   "positions_on_path_1": [
+    8,
+    10,
+    12,
+    14,
+    15,
+    16,
+    17,
+    20
+   ],
+   "prediction": "fails",
+   "source": "d17:X:636"
+  },
+  {
+   "basis": "X",
+   "distance": 21,
+   "family": "P21-T",
+   "id": "s7:P21-T:X:870",
+   "n_faults": 7,
+   "note": "a failing set of d = 17 whose string left has 11 edges from a boundary, at the same distance from that boundary",
+   "positions_on_path_1": [
+    10,
+    11,
+    12,
+    15,
+    16,
+    17,
+    20
+   ],
+   "prediction": "fails",
+   "source": "d17:X:870"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-T",
+   "id": "s7:P21-T:Z:110",
+   "n_faults": 7,
+   "note": "a failing set of d = 17 whose string left has 11 edges from a boundary, at the same distance from that boundary",
+   "positions_on_path_1": [
+    0,
+    2,
+    3,
+    6,
+    8,
+    9,
+    10
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:110"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-T",
+   "id": "s7:P21-T:Z:211",
+   "n_faults": 7,
+   "note": "a failing set of d = 17 whose string left has 11 edges from a boundary, at the same distance from that boundary",
+   "positions_on_path_1": [
+    10,
+    11,
+    12,
+    14,
+    16,
+    17,
+    20
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:211"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-T",
+   "id": "s7:P21-T:Z:455",
+   "n_faults": 8,
+   "note": "a failing set of d = 17 whose string left has 12 edges from a boundary, at the same distance from that boundary",
+   "positions_on_path_1": [
+    8,
+    10,
+    11,
+    13,
+    14,
+    16,
+    18,
+    19
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:455"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-T",
+   "id": "s7:P21-T:Z:483",
+   "n_faults": 8,
+   "note": "a failing set of d = 17 whose string left has 11 edges from a boundary, at the same distance from that boundary",
+   "positions_on_path_1": [
+    7,
+    10,
+    11,
+    12,
+    15,
+    17,
+    18,
+    20
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:483"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-T",
+   "id": "s7:P21-T:Z:513",
+   "n_faults": 8,
+   "note": "a failing set of d = 17 whose string left has 11 edges from a boundary, at the same distance from that boundary",
+   "positions_on_path_1": [
+    9,
+    11,
+    12,
+    14,
+    15,
+    16,
+    18,
+    20
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:513"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-T",
+   "id": "s7:P21-T:Z:523",
+   "n_faults": 8,
+   "note": "a failing set of d = 17 whose string left has 11 edges from a boundary, at the same distance from that boundary",
+   "positions_on_path_1": [
+    7,
+    10,
+    11,
+    13,
+    14,
+    16,
+    17,
+    19
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:523"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-T",
+   "id": "s7:P21-T:Z:532",
+   "n_faults": 8,
+   "note": "a failing set of d = 17 whose string left has 11 edges from a boundary, at the same distance from that boundary",
+   "positions_on_path_1": [
+    0,
+    3,
+    4,
+    6,
+    7,
+    9,
+    12,
+    13
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:532"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-T",
+   "id": "s7:P21-T:Z:536",
+   "n_faults": 8,
+   "note": "a failing set of d = 17 whose string left has 11 edges from a boundary, at the same distance from that boundary",
+   "positions_on_path_1": [
+    0,
+    2,
+    4,
+    6,
+    7,
+    8,
+    9,
+    11
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:536"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-T",
+   "id": "s7:P21-T:Z:542",
+   "n_faults": 8,
+   "note": "a failing set of d = 17 whose string left has 11 edges from a boundary, at the same distance from that boundary",
+   "positions_on_path_1": [
+    0,
+    2,
+    3,
+    5,
+    6,
+    8,
+    9,
+    11
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:542"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-T",
+   "id": "s7:P21-T:Z:543",
+   "n_faults": 8,
+   "note": "a failing set of d = 17 whose string left has 11 edges from a boundary, at the same distance from that boundary",
+   "positions_on_path_1": [
+    1,
+    3,
+    4,
+    6,
+    7,
+    8,
+    9,
+    11
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:543"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-T",
+   "id": "s7:P21-T:Z:579",
+   "n_faults": 8,
+   "note": "a failing set of d = 17 whose string left has 11 edges from a boundary, at the same distance from that boundary",
+   "positions_on_path_1": [
+    0,
+    3,
+    4,
+    6,
+    7,
+    9,
+    10,
+    15
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:579"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-T",
+   "id": "s7:P21-T:Z:645",
+   "n_faults": 8,
+   "note": "a failing set of d = 17 whose string left has 11 edges from a boundary, at the same distance from that boundary",
+   "positions_on_path_1": [
+    0,
+    1,
+    3,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:645"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-T",
+   "id": "s7:P21-T:Z:698",
+   "n_faults": 8,
+   "note": "a failing set of d = 17 whose string left has 11 edges from a boundary, at the same distance from that boundary",
+   "positions_on_path_1": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    11
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:698"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-T",
+   "id": "s7:P21-T:Z:779",
+   "n_faults": 7,
+   "note": "a failing set of d = 17 whose string left has 11 edges from a boundary, at the same distance from that boundary",
+   "positions_on_path_1": [
+    10,
+    11,
+    13,
+    14,
+    16,
+    18,
+    19
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:779"
+  },
+  {
+   "basis": "Z",
+   "distance": 21,
+   "family": "P21-T",
+   "id": "s7:P21-T:Z:933",
+   "n_faults": 7,
+   "note": "a failing set of d = 17 whose string left has 11 edges from a boundary, at the same distance from that boundary",
+   "positions_on_path_1": [
+    10,
+    11,
+    13,
+    14,
+    16,
+    17,
+    19
+   ],
+   "prediction": "fails",
+   "source": "d17:Z:933"
+  }
+ ],
+ "counts": {
+  "P21-CTRL X, 6 faults": 21,
+  "P21-CTRL Z, 6 faults": 20,
+  "P21-E1 X, 7 faults": 21,
+  "P21-E1 Z, 7 faults": 20,
+  "P21-E2 X, 8 faults": 21,
+  "P21-E2 Z, 8 faults": 20,
+  "P21-T X, 7 faults": 2,
+  "P21-T X, 8 faults": 8,
+  "P21-T Z, 7 faults": 4,
+  "P21-T Z, 8 faults": 11,
+  "T17-SHIFT X, 6 faults": 21,
+  "T17-SHIFT Z, 6 faults": 20
+ },
+ "made_from": "kaggle/resultados/2026-11-25_195109_analisis_c_v2/mechanism_c/mechanism_c_s6_d17_candidates.csv",
+ "made_from_sha256": "19023581a635c24dd0abbf20e4a9bbfdbc05decadfc3a52c02ad4f14e3536598",
+ "not_used": {
+  "a fault lies outside the string left": 18,
+  "not consistent": 11,
+  "string left is not one run from a boundary": 4
+ },
+ "same_positions_listed_twice": {},
+ "shift_rounds_of_family_T17": 8,
+ "six_fault_candidates_of_session_6_on_which_the_pipeline_is_wrong": 74,
+ "sources": [
+  {
+   "F17": [
+    0,
+    1,
+    4,
+    5,
+    7,
+    8
+   ],
+   "R17": [
+    0,
+    8
+   ],
+   "basis": "X",
+   "m": 9,
+   "side": "start",
+   "source": "d17:X:7848"
+  },
+  {
+   "F17": [
+    0,
+    2,
+    4,
+    5,
+    7,
+    8
+   ],
+   "R17": [
+    0,
+    8
+   ],
+   "basis": "X",
+   "m": 9,
+   "side": "start",
+   "source": "d17:X:8849"
+  },
+  {
+   "F17": [
+    0,
+    2,
+    4,
+    6,
+    7,
+    8
+   ],
+   "R17": [
+    0,
+    8
+   ],
+   "basis": "X",
+   "m": 9,
+   "side": "start",
+   "source": "d17:X:8894"
+  },
+  {
+   "F17": [
+    0,
+    3,
+    4,
+    5,
+    7,
+    8
+   ],
+   "R17": [
+    0,
+    8
+   ],
+   "basis": "X",
+   "m": 9,
+   "side": "start",
+   "source": "d17:X:9564"
+  },
+  {
+   "F17": [
+    0,
+    3,
+    4,
+    6,
+    7,
+    8
+   ],
+   "R17": [
+    0,
+    8
+   ],
+   "basis": "X",
+   "m": 9,
+   "side": "start",
+   "source": "d17:X:9609"
+  },
+  {
+   "F17": [
+    1,
+    2,
+    4,
+    5,
+    7,
+    8
+   ],
+   "R17": [
+    0,
+    8
+   ],
+   "basis": "X",
+   "m": 9,
+   "side": "start",
+   "source": "d17:X:11852"
+  },
+  {
+   "F17": [
+    1,
+    2,
+    4,
+    6,
+    7,
+    8
+   ],
+   "R17": [
+    0,
+    8
+   ],
+   "basis": "X",
+   "m": 9,
+   "side": "start",
+   "source": "d17:X:11897"
+  },
+  {
+   "F17": [
+    1,
+    3,
+    4,
+    5,
+    7,
+    8
+   ],
+   "R17": [
+    0,
+    8
+   ],
+   "basis": "X",
+   "m": 9,
+   "side": "start",
+   "source": "d17:X:12567"
+  },
+  {
+   "F17": [
+    1,
+    3,
+    4,
+    6,
+    7,
+    8
+   ],
+   "R17": [
+    0,
+    8
+   ],
+   "basis": "X",
+   "m": 9,
+   "side": "start",
+   "source": "d17:X:12612"
+  },
+  {
+   "F17": [
+    8,
+    9,
+    10,
+    12,
+    13,
+    15
+   ],
+   "R17": [
+    8,
+    16
+   ],
+   "basis": "X",
+   "m": 9,
+   "side": "end",
+   "source": "d17:X:19491"
+  },
+  {
+   "F17": [
+    8,
+    9,
+    10,
+    12,
+    13,
+    16
+   ],
+   "R17": [
+    8,
+    16
+   ],
+   "basis": "X",
+   "m": 9,
+   "side": "end",
+   "source": "d17:X:19492"
+  },
+  {
+   "F17": [
+    8,
+    9,
+    10,
+    12,
+    14,
+    15
+   ],
+   "R17": [
+    8,
+    16
+   ],
+   "basis": "X",
+   "m": 9,
+   "side": "end",
+   "source": "d17:X:19493"
+  },
+  {
+   "F17": [
+    8,
+    9,
+    10,
+    12,
+    14,
+    16
+   ],
+   "R17": [
+    8,
+    16
+   ],
+   "basis": "X",
+   "m": 9,
+   "side": "end",
+   "source": "d17:X:19494"
+  },
+  {
+   "F17": [
+    8,
+    9,
+    10,
+    12,
+    15,
+    16
+   ],
+   "R17": [
+    8,
+    16
+   ],
+   "basis": "X",
+   "m": 9,
+   "side": "end",
+   "source": "d17:X:19495"
+  },
+  {
+   "F17": [
+    8,
+    9,
+    10,
+    13,
+    14,
+    15
+   ],
+   "R17": [
+    8,
+    16
+   ],
+   "basis": "X",
+   "m": 9,
+   "side": "end",
+   "source": "d17:X:19496"
+  },
+  {
+   "F17": [
+    8,
+    9,
+    10,
+    13,
+    14,
+    16
+   ],
+   "R17": [
+    8,
+    16
+   ],
+   "basis": "X",
+   "m": 9,
+   "side": "end",
+   "source": "d17:X:19497"
+  },
+  {
+   "F17": [
+    8,
+    9,
+    11,
+    12,
+    13,
+    15
+   ],
+   "R17": [
+    8,
+    16
+   ],
+   "basis": "X",
+   "m": 9,
+   "side": "end",
+   "source": "d17:X:19501"
+  },
+  {
+   "F17": [
+    8,
+    9,
+    11,
+    12,
+    13,
+    16
+   ],
+   "R17": [
+    8,
+    16
+   ],
+   "basis": "X",
+   "m": 9,
+   "side": "end",
+   "source": "d17:X:19502"
+  },
+  {
+   "F17": [
+    8,
+    9,
+    11,
+    12,
+    14,
+    15
+   ],
+   "R17": [
+    8,
+    16
+   ],
+   "basis": "X",
+   "m": 9,
+   "side": "end",
+   "source": "d17:X:19503"
+  },
+  {
+   "F17": [
+    8,
+    9,
+    11,
+    12,
+    14,
+    16
+   ],
+   "R17": [
+    8,
+    16
+   ],
+   "basis": "X",
+   "m": 9,
+   "side": "end",
+   "source": "d17:X:19504"
+  },
+  {
+   "F17": [
+    8,
+    9,
+    11,
+    12,
+    15,
+    16
+   ],
+   "R17": [
+    8,
+    16
+   ],
+   "basis": "X",
+   "m": 9,
+   "side": "end",
+   "source": "d17:X:19505"
+  },
+  {
+   "F17": [
+    0,
+    1,
+    4,
+    5,
+    7,
+    8
+   ],
+   "R17": [
+    0,
+    8
+   ],
+   "basis": "Z",
+   "m": 9,
+   "side": "start",
+   "source": "d17:Z:7848"
+  },
+  {
+   "F17": [
+    0,
+    1,
+    4,
+    6,
+    7,
+    8
+   ],
+   "R17": [
+    0,
+    8
+   ],
+   "basis": "Z",
+   "m": 9,
+   "side": "start",
+   "source": "d17:Z:7893"
+  },
+  {
+   "F17": [
+    0,
+    2,
+    4,
+    5,
+    7,
+    8
+   ],
+   "R17": [
+    0,
+    8
+   ],
+   "basis": "Z",
+   "m": 9,
+   "side": "start",
+   "source": "d17:Z:8849"
+  },
+  {
+   "F17": [
+    0,
+    2,
+    4,
+    6,
+    7,
+    8
+   ],
+   "R17": [
+    0,
+    8
+   ],
+   "basis": "Z",
+   "m": 9,
+   "side": "start",
+   "source": "d17:Z:8894"
+  },
+  {
+   "F17": [
+    0,
+    3,
+    4,
+    5,
+    7,
+    8
+   ],
+   "R17": [
+    0,
+    8
+   ],
+   "basis": "Z",
+   "m": 9,
+   "side": "start",
+   "source": "d17:Z:9564"
+  },
+  {
+   "F17": [
+    0,
+    3,
+    4,
+    6,
+    7,
+    8
+   ],
+   "R17": [
+    0,
+    8
+   ],
+   "basis": "Z",
+   "m": 9,
+   "side": "start",
+   "source": "d17:Z:9609"
+  },
+  {
+   "F17": [
+    1,
+    2,
+    4,
+    5,
+    7,
+    8
+   ],
+   "R17": [
+    0,
+    8
+   ],
+   "basis": "Z",
+   "m": 9,
+   "side": "start",
+   "source": "d17:Z:11852"
+  },
+  {
+   "F17": [
+    1,
+    2,
+    4,
+    6,
+    7,
+    8
+   ],
+   "R17": [
+    0,
+    8
+   ],
+   "basis": "Z",
+   "m": 9,
+   "side": "start",
+   "source": "d17:Z:11897"
+  },
+  {
+   "F17": [
+    1,
+    3,
+    4,
+    5,
+    7,
+    8
+   ],
+   "R17": [
+    0,
+    8
+   ],
+   "basis": "Z",
+   "m": 9,
+   "side": "start",
+   "source": "d17:Z:12567"
+  },
+  {
+   "F17": [
+    1,
+    3,
+    4,
+    6,
+    7,
+    8
+   ],
+   "R17": [
+    0,
+    8
+   ],
+   "basis": "Z",
+   "m": 9,
+   "side": "start",
+   "source": "d17:Z:12612"
+  },
+  {
+   "F17": [
+    8,
+    9,
+    10,
+    12,
+    13,
+    15
+   ],
+   "R17": [
+    8,
+    16
+   ],
+   "basis": "Z",
+   "m": 9,
+   "side": "end",
+   "source": "d17:Z:19491"
+  },
+  {
+   "F17": [
+    8,
+    9,
+    10,
+    12,
+    13,
+    16
+   ],
+   "R17": [
+    8,
+    16
+   ],
+   "basis": "Z",
+   "m": 9,
+   "side": "end",
+   "source": "d17:Z:19492"
+  },
+  {
+   "F17": [
+    8,
+    9,
+    10,
+    12,
+    14,
+    15
+   ],
+   "R17": [
+    8,
+    16
+   ],
+   "basis": "Z",
+   "m": 9,
+   "side": "end",
+   "source": "d17:Z:19493"
+  },
+  {
+   "F17": [
+    8,
+    9,
+    10,
+    12,
+    14,
+    16
+   ],
+   "R17": [
+    8,
+    16
+   ],
+   "basis": "Z",
+   "m": 9,
+   "side": "end",
+   "source": "d17:Z:19494"
+  },
+  {
+   "F17": [
+    8,
+    9,
+    10,
+    12,
+    15,
+    16
+   ],
+   "R17": [
+    8,
+    16
+   ],
+   "basis": "Z",
+   "m": 9,
+   "side": "end",
+   "source": "d17:Z:19495"
+  },
+  {
+   "F17": [
+    8,
+    9,
+    11,
+    12,
+    13,
+    15
+   ],
+   "R17": [
+    8,
+    16
+   ],
+   "basis": "Z",
+   "m": 9,
+   "side": "end",
+   "source": "d17:Z:19501"
+  },
+  {
+   "F17": [
+    8,
+    9,
+    11,
+    12,
+    13,
+    16
+   ],
+   "R17": [
+    8,
+    16
+   ],
+   "basis": "Z",
+   "m": 9,
+   "side": "end",
+   "source": "d17:Z:19502"
+  },
+  {
+   "F17": [
+    8,
+    9,
+    11,
+    12,
+    14,
+    15
+   ],
+   "R17": [
+    8,
+    16
+   ],
+   "basis": "Z",
+   "m": 9,
+   "side": "end",
+   "source": "d17:Z:19503"
+  },
+  {
+   "F17": [
+    8,
+    9,
+    11,
+    12,
+    14,
+    16
+   ],
+   "R17": [
+    8,
+    16
+   ],
+   "basis": "Z",
+   "m": 9,
+   "side": "end",
+   "source": "d17:Z:19504"
+  },
+  {
+   "F17": [
+    8,
+    9,
+    11,
+    12,
+    15,
+    16
+   ],
+   "R17": [
+    8,
+    16
+   ],
+   "basis": "Z",
+   "m": 9,
+   "side": "end",
+   "source": "d17:Z:19505"
+  }
+ ],
+ "sources_of_family_P21_T": [
+  {
+   "F17": [
+    6,
+    7,
+    8,
+    11,
+    12,
+    13,
+    15
+   ],
+   "R17": [
+    6,
+    16
+   ],
+   "basis": "X",
+   "m": 11,
+   "side": "end",
+   "source": "d17:X:189"
+  },
+  {
+   "F17": [
+    2,
+    6,
+    7,
+    8,
+    11,
+    12,
+    13,
+    16
+   ],
+   "R17": [
+    6,
+    16
+   ],
+   "basis": "X",
+   "m": 11,
+   "side": "end",
+   "source": "d17:X:480"
+  },
+  {
+   "F17": [
+    0,
+    6,
+    7,
+    9,
+    10,
+    12,
+    13,
+    16
+   ],
+   "R17": [
+    6,
+    16
+   ],
+   "basis": "X",
+   "m": 11,
+   "side": "end",
+   "source": "d17:X:551"
+  },
+  {
+   "F17": [
+    0,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    11
+   ],
+   "R17": [
+    0,
+    10
+   ],
+   "basis": "X",
+   "m": 11,
+   "side": "start",
+   "source": "d17:X:568"
+  },
+  {
+   "F17": [
+    0,
+    1,
+    3,
+    6,
+    7,
+    8,
+    9,
+    11
+   ],
+   "R17": [
+    0,
+    10
+   ],
+   "basis": "X",
+   "m": 11,
+   "side": "start",
+   "source": "d17:X:585"
+  },
+  {
+   "F17": [
+    5,
+    6,
+    7,
+    9,
+    11,
+    12,
+    13,
+    16
+   ],
+   "R17": [
+    5,
+    16
+   ],
+   "basis": "X",
+   "m": 12,
+   "side": "end",
+   "source": "d17:X:590"
+  },
+  {
+   "F17": [
+    4,
+    5,
+    7,
+    8,
+    11,
+    12,
+    13,
+    15
+   ],
+   "R17": [
+    4,
+    16
+   ],
+   "basis": "X",
+   "m": 13,
+   "side": "end",
+   "source": "d17:X:602"
+  },
+  {
+   "F17": [
+    5,
+    7,
+    8,
+    10,
+    11,
+    12,
+    14,
+    15
+   ],
+   "R17": [
+    6,
+    16
+   ],
+   "basis": "X",
+   "m": 11,
+   "side": "end",
+   "source": "d17:X:621"
+  },
+  {
+   "F17": [
+    4,
+    6,
+    8,
+    10,
+    11,
+    12,
+    13,
+    16
+   ],
+   "R17": [
+    6,
+    16
+   ],
+   "basis": "X",
+   "m": 11,
+   "side": "end",
+   "source": "d17:X:636"
+  },
+  {
+   "F17": [
+    6,
+    7,
+    8,
+    11,
+    12,
+    13,
+    16
+   ],
+   "R17": [
+    6,
+    16
+   ],
+   "basis": "X",
+   "m": 11,
+   "side": "end",
+   "source": "d17:X:870"
+  },
+  {
+   "F17": [
+    0,
+    2,
+    3,
+    6,
+    8,
+    9,
+    10
+   ],
+   "R17": [
+    0,
+    10
+   ],
+   "basis": "Z",
+   "m": 11,
+   "side": "start",
+   "source": "d17:Z:110"
+  },
+  {
+   "F17": [
+    6,
+    7,
+    8,
+    10,
+    12,
+    13,
+    16
+   ],
+   "R17": [
+    6,
+    16
+   ],
+   "basis": "Z",
+   "m": 11,
+   "side": "end",
+   "source": "d17:Z:211"
+  },
+  {
+   "F17": [
+    4,
+    6,
+    7,
+    9,
+    10,
+    12,
+    14,
+    15
+   ],
+   "R17": [
+    5,
+    16
+   ],
+   "basis": "Z",
+   "m": 12,
+   "side": "end",
+   "source": "d17:Z:455"
+  },
+  {
+   "F17": [
+    3,
+    6,
+    7,
+    8,
+    11,
+    13,
+    14,
+    16
+   ],
+   "R17": [
+    6,
+    16
+   ],
+   "basis": "Z",
+   "m": 11,
+   "side": "end",
+   "source": "d17:Z:483"
+  },
+  {
+   "F17": [
+    5,
+    7,
+    8,
+    10,
+    11,
+    12,
+    14,
+    16
+   ],
+   "R17": [
+    6,
+    16
+   ],
+   "basis": "Z",
+   "m": 11,
+   "side": "end",
+   "source": "d17:Z:513"
+  },
+  {
+   "F17": [
+    3,
+    6,
+    7,
+    9,
+    10,
+    12,
+    13,
+    15
+   ],
+   "R17": [
+    6,
+    16
+   ],
+   "basis": "Z",
+   "m": 11,
+   "side": "end",
+   "source": "d17:Z:523"
+  },
+  {
+   "F17": [
+    0,
+    3,
+    4,
+    6,
+    7,
+    9,
+    12,
+    13
+   ],
+   "R17": [
+    0,
+    10
+   ],
+   "basis": "Z",
+   "m": 11,
+   "side": "start",
+   "source": "d17:Z:532"
+  },
+  {
+   "F17": [
+    0,
+    2,
+    4,
+    6,
+    7,
+    8,
+    9,
+    11
+   ],
+   "R17": [
+    0,
+    10
+   ],
+   "basis": "Z",
+   "m": 11,
+   "side": "start",
+   "source": "d17:Z:536"
+  },
+  {
+   "F17": [
+    0,
+    2,
+    3,
+    5,
+    6,
+    8,
+    9,
+    11
+   ],
+   "R17": [
+    0,
+    10
+   ],
+   "basis": "Z",
+   "m": 11,
+   "side": "start",
+   "source": "d17:Z:542"
+  },
+  {
+   "F17": [
+    1,
+    3,
+    4,
+    6,
+    7,
+    8,
+    9,
+    11
+   ],
+   "R17": [
+    0,
+    10
+   ],
+   "basis": "Z",
+   "m": 11,
+   "side": "start",
+   "source": "d17:Z:543"
+  },
+  {
+   "F17": [
+    0,
+    3,
+    4,
+    6,
+    7,
+    9,
+    10,
+    15
+   ],
+   "R17": [
+    0,
+    10
+   ],
+   "basis": "Z",
+   "m": 11,
+   "side": "start",
+   "source": "d17:Z:579"
+  },
+  {
+   "F17": [
+    0,
+    1,
+    3,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "R17": [
+    0,
+    10
+   ],
+   "basis": "Z",
+   "m": 11,
+   "side": "start",
+   "source": "d17:Z:645"
+  },
+  {
+   "F17": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    11
+   ],
+   "R17": [
+    0,
+    10
+   ],
+   "basis": "Z",
+   "m": 11,
+   "side": "start",
+   "source": "d17:Z:698"
+  },
+  {
+   "F17": [
+    6,
+    7,
+    9,
+    10,
+    12,
+    14,
+    15
+   ],
+   "R17": [
+    6,
+    16
+   ],
+   "basis": "Z",
+   "m": 11,
+   "side": "end",
+   "source": "d17:Z:779"
+  },
+  {
+   "F17": [
+    6,
+    7,
+    9,
+    10,
+    12,
+    13,
+    15
+   ],
+   "R17": [
+    6,
+    16
+   ],
+   "basis": "Z",
+   "m": 11,
+   "side": "end",
+   "source": "d17:Z:933"
+  }
+ ],
+ "used_as_sources": 41,
+ "what": "the candidates of session 7 with the prediction made for each BEFORE the session ran"
+}

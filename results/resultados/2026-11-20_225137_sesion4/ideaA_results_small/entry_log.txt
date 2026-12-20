@@ -1,0 +1,264 @@
+[entry 2026-11-20T17:59:59Z +   0.0 min] Idea A, session 4: entry file of the private Kaggle notebook
+[entry 2026-11-20T17:59:59Z +   0.0 min] ===== the machine =====
+[entry 2026-11-20T17:59:59Z +   0.0 min] graphics card (nvidia-smi): 0, Tesla T4, 15360 MiB, 580.178.04
+[entry 2026-11-20T17:59:59Z +   0.0 min] graphics card (nvidia-smi): 1, Tesla T4, 15360 MiB, 580.178.04
+[entry 2026-11-20T17:59:59Z +   0.0 min] Python 3.13.16; Linux-6.18.55+-x86_64-with-glibc2.39; 4 logical CPUs
+[entry 2026-11-20T18:00:10Z +   0.2 min] PyTorch 2.11.0+cu130; a graphics card is visible to PyTorch: True
+[entry 2026-11-20T18:00:10Z +   0.2 min] graphics card 0: Tesla T4, capability 7.5, 14.6 GB
+[entry 2026-11-20T18:00:10Z +   0.2 min] graphics card 1: Tesla T4, capability 7.5, 14.6 GB
+[entry 2026-11-20T18:00:10Z +   0.2 min] free disk space in /kaggle/working: 19.5 GB
+[entry 2026-11-20T18:00:10Z +   0.2 min] free disk space in /tmp: 2514.6 GB
+[entry 2026-11-20T18:00:10Z +   0.2 min] ===== the code dataset under /kaggle/input =====
+[entry 2026-11-20T18:00:11Z +   0.2 min] code found in /kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-decoder-audit-code (folders)
+[entry 2026-11-20T18:00:22Z +   0.4 min] code copied to /kaggle/working/ideaA_code (70 files); PLAN_SESION_4.md SHA-256 0ef808920f5d2e307fedbc7c8e38d9a4b3ce55e2554a10010ccd63655e786305 (pinned in src/session4.py: 0ef808920f5d2e307fedbc7c8e38d9a4b3ce55e2554a10010ccd63655e786305)
+[entry 2026-11-20T18:00:22Z +   0.4 min] ===== the author's acceptance of stop rule 1 (REGLAS_DE_PARADA.md of the code dataset) =====
+[entry 2026-11-20T18:00:22Z +   0.4 min] RULES GATE: file /kaggle/working/ideaA_code/REGLAS_DE_PARADA.md
+[entry 2026-11-20T18:00:22Z +   0.4 min] RULES GATE: SHA-256 e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a (11544 bytes)
+[entry 2026-11-20T18:00:22Z +   0.4 min] RULES GATE: text of the 'Segundo cambio' block without its last line (lines 37-109): SHA-256 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d; pinned in rules_gate.py: 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d; identical: yes
+[entry 2026-11-20T18:00:22Z +   0.4 min] RULES GATE: ACCEPTED: line 111 of the rules file is the last line of the 'Segundo cambio' block and reads '> **Aceptación:** ACEPTADO por el autor el 16-11-2026'; the text of the block without that line is the pinned text (SHA-256 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d) (date 2026-11-16)
+[entry 2026-11-20T18:00:22Z +   0.4 min] ===== the weights dataset under /kaggle/input =====
+[entry 2026-11-20T18:00:22Z +   0.4 min] weight file (accurate): /kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-nvidia-ising-weights/ising_decoder_surface_code_1_accurate_r13_v1.0.86_fp16.safetensors, 3596688 bytes
+[entry 2026-11-20T18:00:22Z +   0.4 min] work folder candidate /kaggle/temp/ideaA_work: 2514.6 GB free
+[entry 2026-11-20T18:00:22Z +   0.4 min] START vm/setup.sh (Kaggle mode, part base): bash /kaggle/working/ideaA_code/vm/setup.sh  (stopped at the latest 15 min after the start of this file)
+[entry 2026-11-20T18:00:42Z +   0.7 min] END   vm/setup.sh (Kaggle mode, part base): exit code 0
+[entry 2026-11-20T18:00:42Z +   0.7 min] START vm/run_session4.sh: bash /kaggle/working/ideaA_code/vm/run_session4.sh  (stopped at the latest 540 min after the start of this file)
+[entry 2026-11-20T21:47:18Z + 227.3 min] END   vm/run_session4.sh: exit code 21
+[entry 2026-11-20T21:47:22Z + 227.4 min] [collect] collected work: 111 small files copied (88563775 bytes), 241 other files listed with their SHA-256 (1555676630 bytes)
+[entry 2026-11-20T21:47:22Z + 227.4 min] [collect] small results in /kaggle/working/ideaA_results_small: 111 files, 88563775 bytes; 241 other files (1555676630 bytes) listed in LARGE_FILES_NOT_COPIED.tsv
+[entry 2026-11-20T21:47:43Z + 227.7 min] for a later run: /kaggle/working/ideaA_session4_prior.tar.gz (10.4 MB): s4_rule3_ledger_accurate.json, s4_accurate_d13_checkpoint.npz, s4_passes_not_candidates.json, r43_checkpoint.json, r44_checkpoint.json
+[entry 2026-11-20T21:47:43Z + 227.7 min] ===== SESSION4_SUMMARY.txt =====
+[entry 2026-11-20T21:47:43Z + 227.7 min] IDEA A -- SESSION 4 SUMMARY (PLAN_SESION_4.md: the Accurate model's own search at d = 13, T = 13; rule 4 on its hits; rule 5(a))
+[entry 2026-11-20T21:47:43Z + 227.7 min] written (UTC): 2026-11-20T21:47:16Z
+[entry 2026-11-20T21:47:43Z + 227.7 min] status       : THE STEPS ENDED; SOME DID NOT COMPLETE (read the flags)
+[entry 2026-11-20T21:47:43Z + 227.7 min] reason       : verdicts that depend on an incomplete step are 'not decided'
+[entry 2026-11-20T21:47:43Z + 227.7 min] minutes used : 227 of 540; graphics card: Tesla T4 (CUDA compute capability 7.5)
+[entry 2026-11-20T21:47:43Z + 227.7 min] REGLAS_DE_PARADA.md SHA-256: e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a
+[entry 2026-11-20T21:47:43Z + 227.7 min] PLAN_SESION_4.md    SHA-256: 0ef808920f5d2e307fedbc7c8e38d9a4b3ce55e2554a10010ccd63655e786305 (pinned in src/session4.py: 0ef808920f5d2e307fedbc7c8e38d9a4b3ce55e2554a10010ccd63655e786305)
+[entry 2026-11-20T21:47:43Z + 227.7 min] code: hash of src/ and vm/ 52f84a9b0479799e2e45869f1d51b3118e8943c4953ffcf69652f1ad5306412b; fingerprint of the search's code 24d36d38aa257f7729ae44e64f8c97727c7a18a7a1d07e1c91fb1c500ba7e2b8
+[entry 2026-11-20T21:47:43Z + 227.7 min] earlier runs of session 4 declared by the run script: 1
+[entry 2026-11-20T21:47:43Z + 227.7 min] 
+[entry 2026-11-20T21:47:43Z + 227.7 min] STEPS (name, exit code, seconds; 124 = the step's time limit fired (a search that then ended on its own is said in the FLAGS, with its own exit code), 137 = killed after it, 125 = not started: the session cap of 540 min; several rows 04_r43 = R4.3 started again inside its limit after its memory guard stopped it with exit code 6, each start in rule4/r43_starts.json)
+[entry 2026-11-20T21:47:43Z + 227.7 min]   00_gmpy2    0    3
+[entry 2026-11-20T21:47:43Z + 227.7 min]   00_weights_accurate    0    0
+[entry 2026-11-20T21:47:43Z + 227.7 min]   00_model_accurate    0    0
+[entry 2026-11-20T21:47:43Z + 227.7 min]   01_selfcheck    0    87
+[entry 2026-11-20T21:47:43Z + 227.7 min]   01_port_check    0    404
+[entry 2026-11-20T21:47:43Z + 227.7 min]   02_search    8    354
+[entry 2026-11-20T21:47:43Z + 227.7 min]   03a_nvidia_rows    0    1
+[entry 2026-11-20T21:47:43Z + 227.7 min]   03b_setup_nvidia    0    45
+[entry 2026-11-20T21:47:43Z + 227.7 min]   03c_dump_nvidia    0    520
+[entry 2026-11-20T21:47:43Z + 227.7 min]   03d_confirm_nvidia    30    800
+[entry 2026-11-20T21:47:43Z + 227.7 min]   03e_nvidia_passes    0    1
+[entry 2026-11-20T21:47:43Z + 227.7 min]   04_r43    6    900
+[entry 2026-11-20T21:47:43Z + 227.7 min]   04_r43    6    905
+[entry 2026-11-20T21:47:43Z + 227.7 min]   04_r43    6    924
+[entry 2026-11-20T21:47:43Z + 227.7 min]   04_r43    6    902
+[entry 2026-11-20T21:47:43Z + 227.7 min]   04_r43    6    855
+[entry 2026-11-20T21:47:43Z + 227.7 min]   04_r43    6    879
+[entry 2026-11-20T21:47:43Z + 227.7 min]   04_r43    6    886
+[entry 2026-11-20T21:47:43Z + 227.7 min]   04_r43    6    924
+[entry 2026-11-20T21:47:43Z + 227.7 min]   04_r43    6    891
+[entry 2026-11-20T21:47:43Z + 227.7 min]   04_r43    6    881
+[entry 2026-11-20T21:47:43Z + 227.7 min]   04_r43    6    914
+[entry 2026-11-20T21:47:43Z + 227.7 min]   04_r43    0    434
+[entry 2026-11-20T21:47:43Z + 227.7 min]   05_r44    0    1065
+[entry 2026-11-20T21:47:43Z + 227.7 min] 
+[entry 2026-11-20T21:47:43Z + 227.7 min] RULE 5(a): a demonstrated case in the Accurate model (d = 13): YES
+[entry 2026-11-20T21:47:43Z + 227.7 min]   demonstrated cases: 584 (at both p: 584); smallest number of faults of a demonstrated case: 4
+[entry 2026-11-20T21:47:43Z + 227.7 min]   rule 5(b) and 5(c): not re-evaluated in session 4 (decided in session 3 for the Fast model; plan section 4)
+[entry 2026-11-20T21:47:43Z + 227.7 min] RULE 3: THE LEDGER OF RULE 3 REACHED THE CAP OF 500000 exactly as every family ended on its own (budget used, candidates exhausted or steps made; 500000 counted in all: the prior 500000 and 0 in this run's folder; no family was stopped by the guard): rule 3 stops the search in the Accurate model as it says
+[entry 2026-11-20T21:47:43Z + 227.7 min] INCOMPLETE: R4.2: hits beyond the first 2,000 of a basis were not sent to NVIDIA's module (plan section 3); R4.3 did not reach every hit (less than 3 min were left of the step's time limit (10 min) after 9768 s of certificates); R4.4 did not reach every (hit, p) (less than 0.5 min were left of the step's time limit (18 min))
+[entry 2026-11-20T21:47:43Z + 227.7 min] 
+[entry 2026-11-20T21:47:43Z + 227.7 min] THE SEARCH (plan sections 1-2)
+[entry 2026-11-20T21:47:43Z + 227.7 min]   exit code 8; finished True; stop reason None; cap reached True (a family stopped by its guard False); all families ended True; start: the earlier run's checkpoint (/kaggle/working/ideaA_code/session4_prior/s4_accurate_d13_checkpoint.npz, SHA-256 8ea341fb1208c0cb58bd0791790feafce41e0a4a4a58339dcaa3bb2158eedc84)
+[entry 2026-11-20T21:47:43Z + 227.7 min]   numbers as the plan fixes them: True; weights a78bc059543aca37a56ca6c7c4ebb791df7830f274a3bfc773e6605ce07e925b; margin 0.014029439426623824
+[entry 2026-11-20T21:47:43Z + 227.7 min]   stop rule 2, basis X: decisions equal to 1 on the zero syndrome: my copy 0, the port 0
+[entry 2026-11-20T21:47:43Z + 227.7 min]   stop rule 2, basis Z: decisions equal to 1 on the zero syndrome: my copy 0, the port 0
+[entry 2026-11-20T21:47:43Z + 227.7 min]   family S basis X: 40073 evaluated of budget 40073 (budget used); hits 0; demonstrated 0 (both p 0); not demonstrated 0; not decided 0
+[entry 2026-11-20T21:47:43Z + 227.7 min]   family S basis Z: 40072 evaluated of budget 40072 (budget used); hits 0; demonstrated 0 (both p 0); not demonstrated 0; not decided 0
+[entry 2026-11-20T21:47:43Z + 227.7 min]   family T basis X: 283 evaluated of budget 283 (budget used); hits 0; demonstrated 0 (both p 0); not demonstrated 0; not decided 0
+[entry 2026-11-20T21:47:43Z + 227.7 min]       images possible 283 of 283; not possible by reason {}
+[entry 2026-11-20T21:47:43Z + 227.7 min]   family T basis Z: 207 evaluated of budget 207 (budget used); hits 0; demonstrated 0 (both p 0); not demonstrated 0; not decided 0
+[entry 2026-11-20T21:47:43Z + 227.7 min]       images possible 207 of 207; not possible by reason {}
+[entry 2026-11-20T21:47:43Z + 227.7 min]   family D basis X: 55000 evaluated of budget 55000 (budget used); hits 150; demonstrated 150 (both p 150); not demonstrated 0; not decided 0
+[entry 2026-11-20T21:47:43Z + 227.7 min]       cases reached 132 of 283 (not reached 151, completed 131); placements in the domains reached 70094, looked at 69466, possible 62095, family T's own skipped 132; generation 98 s
+[entry 2026-11-20T21:47:43Z + 227.7 min]       placements not possible, by reason: {"not in the explanation table": 175, "outside the patch": 7196}
+[entry 2026-11-20T21:47:43Z + 227.7 min]   family D basis Z: 55000 evaluated of budget 55000 (budget used); hits 181; demonstrated 181 (both p 181); not demonstrated 0; not decided 0
+[entry 2026-11-20T21:47:43Z + 227.7 min]       cases reached 121 of 207 (not reached 86, completed 120); placements in the domains reached 63933, looked at 63421, possible 58169, family T's own skipped 121; generation 88 s
+[entry 2026-11-20T21:47:43Z + 227.7 min]       placements not possible, by reason: {"not in the explanation table": 50, "outside the patch": 5202}
+[entry 2026-11-20T21:47:43Z + 227.7 min]   family A basis X: 90000 evaluated of budget 90000 (budget used); hits 10510; demonstrated 150 (both p 150); not demonstrated 2; not decided 10358
+[entry 2026-11-20T21:47:43Z + 227.7 min]       failing steps: {"R4.2 (NVIDIA's module as shipped) at p=0.003": 2, "R4.2 (NVIDIA's module as shipped) at p=0.006": 2}
+[entry 2026-11-20T21:47:43Z + 227.7 min]       steps not decided: {"R4.2 (NVIDIA's module as shipped) at p=0.003": 8660, "R4.2 (NVIDIA's module as shipped) at p=0.006": 8660, "R4.3 at p=0.003": 9711, "R4.3 at p=0.006": 9711, "R4.4 at p=0.003": 1890, "R4.4 at p=0.006": 1890}
+[entry 2026-11-20T21:47:43Z + 227.7 min]   family A basis Z: 90000 evaluated of budget 90000 (budget used); hits 10638; demonstrated 103 (both p 103); not demonstrated 0; not decided 10535
+[entry 2026-11-20T21:47:43Z + 227.7 min]       steps not decided: {"R4.2 (NVIDIA's module as shipped) at p=0.003": 8819, "R4.2 (NVIDIA's module as shipped) at p=0.006": 8819, "R4.3 at p=0.003": 9974, "R4.3 at p=0.006": 9974, "R4.4 at p=0.003": 9974, "R4.4 at p=0.006": 9974}
+[entry 2026-11-20T21:47:43Z + 227.7 min]   family B basis X: 64659 evaluated of budget 64659 (budget used); hits 401; demonstrated 0 (both p 0); not demonstrated 0; not decided 401
+[entry 2026-11-20T21:47:43Z + 227.7 min]       failing steps: {"R4.4 at p=0.003": 12, "a hit at this p in my copy (double precision) at p=0.003": 14, "a hit at this p in my copy (double precision) at p=0.006": 2}
+[entry 2026-11-20T21:47:43Z + 227.7 min]       steps not decided: {"R4.2 (NVIDIA's module as shipped) at p=0.003": 401, "R4.2 (NVIDIA's module as shipped) at p=0.006": 401, "R4.3 at p=0.003": 266, "R4.3 at p=0.006": 266, "R4.4 at p=0.003": 187, "R4.4 at p=0.006": 187}
+[entry 2026-11-20T21:47:43Z + 227.7 min]       steps made 193 of at most 1000; seeds 500; budget 64659 (the plan's 64659 + moved in {"A": 0, "D": 0, "T": 0}); kept moves 1701
+[entry 2026-11-20T21:47:43Z + 227.7 min]   family B basis Z: 64658 evaluated of budget 64658 (budget used); hits 145; demonstrated 0 (both p 0); not demonstrated 0; not decided 145
+[entry 2026-11-20T21:47:43Z + 227.7 min]       failing steps: {"a hit at this p in my copy (double precision) at p=0.003": 1, "a hit at this p in my copy (double precision) at p=0.006": 1}
+[entry 2026-11-20T21:47:43Z + 227.7 min]       steps not decided: {"R4.2 (NVIDIA's module as shipped) at p=0.003": 145, "R4.2 (NVIDIA's module as shipped) at p=0.006": 145, "R4.3 at p=0.003": 145, "R4.3 at p=0.006": 145, "R4.4 at p=0.003": 56, "R4.4 at p=0.006": 56}
+[entry 2026-11-20T21:47:43Z + 227.7 min]       steps made 195 of at most 1000; seeds 500; budget 64658 (the plan's 64658 + moved in {"A": 0, "D": 0, "T": 0}); kept moves 1101
+[entry 2026-11-20T21:47:43Z + 227.7 min]   basis X: 250015 evaluated; hits 11061; both fail 4; a decision inside the margin 8475; per p {"0.003": {"HITS (pipeline fails, PyMatching alone succeeds)": 11047, "both_fail": 2, "pipeline_failures": 11049, "pymatching_alone_failures": 7}, "0.006": {"HITS (pipeline fails, PyMatching alone succeeds)": 11059, "both_fail": 4, "pipeline_failures": 11063, "pymatching_alone_failures": 11}}
+[entry 2026-11-20T21:47:43Z + 227.7 min]     family D hits by size: {"1": 0, "2": 0, "3": 0, "4": 150, "5": 0, "6": 0}
+[entry 2026-11-20T21:47:43Z + 227.7 min]     family A hits by size: {"1": 0, "2": 0, "3": 0, "4": 0, "5": 799, "6": 9711}
+[entry 2026-11-20T21:47:43Z + 227.7 min]     family B hits by size: {"1": 0, "2": 0, "3": 0, "4": 2, "5": 212, "6": 187}
+[entry 2026-11-20T21:47:43Z + 227.7 min]   basis Z: 249937 evaluated; hits 10964; both fail 1; a decision inside the margin 7951; per p {"0.003": {"HITS (pipeline fails, PyMatching alone succeeds)": 10963, "both_fail": 0, "pipeline_failures": 10963, "pymatching_alone_failures": 0}, "0.006": {"HITS (pipeline fails, PyMatching alone succeeds)": 10963, "both_fail": 1, "pipeline_failures": 10964, "pymatching_alone_failures": 5}}
+[entry 2026-11-20T21:47:43Z + 227.7 min]     family D hits by size: {"1": 0, "2": 0, "3": 0, "4": 181, "5": 0, "6": 0}
+[entry 2026-11-20T21:47:43Z + 227.7 min]     family A hits by size: {"1": 0, "2": 0, "3": 0, "4": 0, "5": 664, "6": 9974}
+[entry 2026-11-20T21:47:43Z + 227.7 min]     family B hits by size: {"1": 0, "2": 0, "3": 0, "4": 0, "5": 89, "6": 56}
+[entry 2026-11-20T21:47:43Z + 227.7 min] 
+[entry 2026-11-20T21:47:43Z + 227.7 min] THE 32-BIT SCREEN (plan section 2)
+[entry 2026-11-20T21:47:43Z + 227.7 min]   a candidate decided by the screen alone has every decision with |logit_32| > the margin; that it is not a hit in double precision rests on the measured Delta (limits 1e-3 near the threshold, 0.01 over all decisions, checked on every re-evaluated candidate), not on a proof (PLAN_SESION_4.md section 2)
+[entry 2026-11-20T21:47:43Z + 227.7 min]   re-evaluated in double precision 42591: screen hits 22025, a screen decision inside the margin 16426, the 1 % sample 5028; screen hits that are not hits in double precision 0
+[entry 2026-11-20T21:47:43Z + 227.7 min]   Delta_near (|logit_64| < 1; limit 1e-3): n 42591, largest 2.97e-05, 99.9% 2.23e-05, median 4.85e-06
+[entry 2026-11-20T21:47:43Z + 227.7 min]   Delta_all (all decisions; limit 0.01): n 42591, largest 6.1e-05, 99.9% 4.74e-05, median 3.33e-05
+[entry 2026-11-20T21:47:43Z + 227.7 min]     basis X family S: re-evaluated 391; Delta_near n 391, largest 2.36e-06, 99.9% 2.32e-06, median 0; Delta_all n 391, largest 5.63e-05, 99.9% 5.13e-05, median 3.14e-05
+[entry 2026-11-20T21:47:43Z + 227.7 min]     basis X family T: re-evaluated 20; Delta_near n 20, largest 1.45e-05, 99.9% 1.44e-05, median 6.25e-06; Delta_all n 20, largest 3.96e-05, 99.9% 3.96e-05, median 3.12e-05
+[entry 2026-11-20T21:47:43Z + 227.7 min]     basis X family D: re-evaluated 2840; Delta_near n 2840, largest 2.55e-05, 99.9% 2.12e-05, median 5.97e-06; Delta_all n 2840, largest 4.83e-05, 99.9% 4.58e-05, median 3.15e-05
+[entry 2026-11-20T21:47:43Z + 227.7 min]     basis X family A: re-evaluated 12647; Delta_near n 12647, largest 2.86e-05, 99.9% 2.14e-05, median 3.4e-06; Delta_all n 12647, largest 4.95e-05, 99.9% 4.75e-05, median 3.17e-05
+[entry 2026-11-20T21:47:43Z + 227.7 min]     basis X family B: re-evaluated 5678; Delta_near n 5678, largest 2.97e-05, 99.9% 2.36e-05, median 6.89e-06; Delta_all n 5678, largest 5.4e-05, 99.9% 5.23e-05, median 3.17e-05
+[entry 2026-11-20T21:47:43Z + 227.7 min]     basis Z family S: re-evaluated 378; Delta_near n 378, largest 2.97e-06, 99.9% 2.97e-06, median 0; Delta_all n 378, largest 4.62e-05, 99.9% 4.56e-05, median 3.42e-05
+[entry 2026-11-20T21:47:43Z + 227.7 min]     basis Z family T: re-evaluated 14; Delta_near n 14, largest 1.14e-05, 99.9% 1.14e-05, median 5.3e-06; Delta_all n 14, largest 3.71e-05, 99.9% 3.71e-05, median 3.42e-05
+[entry 2026-11-20T21:47:43Z + 227.7 min]     basis Z family D: re-evaluated 2588; Delta_near n 2588, largest 2.67e-05, 99.9% 2.07e-05, median 5.61e-06; Delta_all n 2588, largest 4.74e-05, 99.9% 4.45e-05, median 3.42e-05
+[entry 2026-11-20T21:47:43Z + 227.7 min]     basis Z family A: re-evaluated 12466; Delta_near n 12466, largest 2.53e-05, 99.9% 2.23e-05, median 3.94e-06; Delta_all n 12466, largest 4.69e-05, 99.9% 4.12e-05, median 3.41e-05
+[entry 2026-11-20T21:47:43Z + 227.7 min]     basis Z family B: re-evaluated 5569; Delta_near n 5569, largest 2.71e-05, 99.9% 2.19e-05, median 6.6e-06; Delta_all n 5569, largest 6.1e-05, 99.9% 4.65e-05, median 3.42e-05
+[entry 2026-11-20T21:47:43Z + 227.7 min]   the screen: PyTorch port of src/model.py (im2col + torch.matmul per block, bias added after, GELU tanh), written from model.py, not from NVIDIA's code; its decisions decide nothing by themselves, float32, on the graphics card True (Tesla T4); TensorFloat-32 probe exact True
+[entry 2026-11-20T21:47:43Z + 227.7 min]   step 01's port check: passed True; basis X: 1000 inputs, Delta_near largest 1.675014690039056e-05, Delta_all largest 4.876972043632577e-05, 0 violating a limit; basis Z: 1000 inputs, Delta_near largest 1.8787737016134898e-05, Delta_all largest 6.306300116776242e-05, 0 violating a limit
+[entry 2026-11-20T21:47:43Z + 227.7 min] 
+[entry 2026-11-20T21:47:43Z + 227.7 min] RULE 4 ON THE HITS (plan section 3)
+[entry 2026-11-20T21:47:43Z + 227.7 min]   R4.2: file for NVIDIA's module s4_accurate_d13_hits_for_nvidia.npz (SHA-256 3feeab68aca401517d25fdc6c5a4640dcb77fdd253198985952aa9fd7e7fe07a): bases ['X', 'Z'], 2000 rows, hits {"X": 11061, "Z": 10964}, sent {"X": 2000, "Z": 2000}, truncated {"X": true, "Z": true}
+[entry 2026-11-20T21:47:43Z + 227.7 min]         NVIDIA's dump: deployed tier complete, compiled mode confirmed True, exact tier complete True, no zero row True, commit 12bbeb13c5cfc1a064171ac91b07aea61f2eaae8
+[entry 2026-11-20T21:47:43Z + 227.7 min]         comparison: exit code 30; AT LEAST ONE HIT HOLDS IN ALL FOUR OF NVIDIA'S AS-SHIPPED RUNS: still only a candidate for a case (rule 4 asks for steps 3 and 4 of the plan); confirmed as shipped 3998 of 4000; zero-syndrome row: not asked: NVIDIA's code ran on the hits only (PLAN_SESION_4.md section 3); stop rule 2 on NVIDIA's module stands from session 1
+[entry 2026-11-20T21:47:43Z + 227.7 min]   R4.3: 22025 hits; certified 1929, failed 0, not decided 20096 (not reached 20096); 9768 s of certificates of the 180.0 min budget; CUT: less than 3 min were left of the step's time limit (10 min) after 9768 s of certificates
+[entry 2026-11-20T21:47:43Z + 227.7 min]         order: fewest faults first, then evaluation order (family S, T, D, A, B; inside a family basis X then Z; inside a basis the search's record)
+[entry 2026-11-20T21:47:43Z + 227.7 min]         rigorous library: gmpy2 2.2.1 (MPFR MPFR 4.2.1); gmpy2 pinned 2.2.1 (installed version is the pin: True); the fallback: False
+[entry 2026-11-20T21:47:43Z + 227.7 min]         information (the version that assumes 1e-13 for numpy's tanh and exp): {"fails_with_it": 0, "holds_with_it": 1929, "rigorous_fails_1e13_holds": 0, "rigorous_holds_1e13_fails": 0}
+[entry 2026-11-20T21:47:43Z + 227.7 min]         two paths: basis X: the search checked 2000 of 11061 hits; the rest are checked here; basis Z: the search checked 2000 of 10964 hits; the rest are checked here; checked in the R4.3 step: 1392
+[entry 2026-11-20T21:47:43Z + 227.7 min]         family D's fault injection on the D hits the search did not check (plan section 1): {"needed": false, "note": "the search's own check covered every hit of family D, or there is none"}
+[entry 2026-11-20T21:47:43Z + 227.7 min]         the re-evaluation differs from the search's record (information): {}
+[entry 2026-11-20T21:47:43Z + 227.7 min]   R4.4: max events 24 (memory available 32011464704 bytes, needed 2800000000: condition holds True); 44050 (hit, p): holds 19824, does not hold 12, not decided 24214 (more events 0, not reached 24214); CUT: less than 0.5 min were left of the step's time limit (18 min)
+[entry 2026-11-20T21:47:43Z + 227.7 min]   the hits (evaluation order; the first 60):
+[entry 2026-11-20T21:47:43Z + 227.7 min]     X:49571 DEMONSTRATED at 0.006,0.003 family D, 4 faults, members [3078, 5454, 5694, 6174] (case X:123, placement {"a": -2, "b": 2, "dt": 1}): p=0.003 demonstrated; p=0.006 demonstrated
+[entry 2026-11-20T21:47:43Z + 227.7 min]     X:49603 DEMONSTRATED at 0.006,0.003 family D, 4 faults, members [6680, 8886, 9126, 9606] (case X:123, placement {"a": -2, "b": 2, "dt": 2}): p=0.003 demonstrated; p=0.006 demonstrated
+[entry 2026-11-20T21:47:43Z + 227.7 min]     X:49628 DEMONSTRATED at 0.006,0.003 family D, 4 faults, members [3040, 5418, 5658, 6138] (case X:123, placement {"a": -2, "b": 0, "dt": 1}): p=0.003 demonstrated; p=0.006 demonstrated
+[entry 2026-11-20T21:47:43Z + 227.7 min]     X:49635 DEMONSTRATED at 0.006,0.003 family D, 4 faults, members [10112, 12318, 12558, 13038] (case X:123, placement {"a": -2, "b": 2, "dt": 3}): p=0.003 demonstrated; p=0.006 demonstrated
+[entry 2026-11-20T21:47:43Z + 227.7 min]     X:49665 DEMONSTRATED at 0.006,0.003 family D, 4 faults, members [6644, 8850, 9090, 9570] (case X:123, placement {"a": -2, "b": 0, "dt": 2}): p=0.003 demonstrated; p=0.006 demonstrated
+[entry 2026-11-20T21:47:43Z + 227.7 min]     X:49672 DEMONSTRATED at 0.006,0.003 family D, 4 faults, members [13544, 15750, 15990, 16470] (case X:123, placement {"a": -2, "b": 2, "dt": 4}): p=0.003 demonstrated; p=0.006 demonstrated
+[entry 2026-11-20T21:47:43Z + 227.7 min]     X:49696 DEMONSTRATED at 0.006,0.003 family D, 4 faults, members [3000, 5382, 5622, 6102] (case X:123, placement {"a": -2, "b": -2, "dt": 1}): p=0.003 demonstrated; p=0.006 demonstrated
+[entry 2026-11-20T21:47:43Z + 227.7 min]     X:49701 DEMONSTRATED at 0.006,0.003 family D, 4 faults, members [10076, 12282, 12522, 13002] (case X:123, placement {"a": -2, "b": 0, "dt": 3}): p=0.003 demonstrated; p=0.006 demonstrated
+[entry 2026-11-20T21:47:43Z + 227.7 min]     X:49708 DEMONSTRATED at 0.006,0.003 family D, 4 faults, members [16976, 19182, 19422, 19902] (case X:123, placement {"a": -2, "b": 2, "dt": 5}): p=0.003 demonstrated; p=0.006 demonstrated
+[entry 2026-11-20T21:47:43Z + 227.7 min]     X:49735 DEMONSTRATED at 0.006,0.003 family D, 4 faults, members [6608, 8814, 9054, 9534] (case X:123, placement {"a": -2, "b": -2, "dt": 2}): p=0.003 demonstrated; p=0.006 demonstrated
+[entry 2026-11-20T21:47:43Z + 227.7 min]     X:49740 DEMONSTRATED at 0.006,0.003 family D, 4 faults, members [13508, 15714, 15954, 16434] (case X:123, placement {"a": -2, "b": 0, "dt": 4}): p=0.003 demonstrated; p=0.006 demonstrated
+[entry 2026-11-20T21:47:43Z + 227.7 min]     X:49747 DEMONSTRATED at 0.006,0.003 family D, 4 faults, members [20408, 22614, 22854, 23334] (case X:123, placement {"a": -2, "b": 2, "dt": 6}): p=0.003 demonstrated; p=0.006 demonstrated
+[entry 2026-11-20T21:47:43Z + 227.7 min]     X:49771 DEMONSTRATED at 0.006,0.003 family D, 4 faults, members [10040, 12246, 12486, 12966] (case X:123, placement {"a": -2, "b": -2, "dt": 3}): p=0.003 demonstrated; p=0.006 demonstrated
+[entry 2026-11-20T21:47:43Z + 227.7 min]     X:49776 DEMONSTRATED at 0.006,0.003 family D, 4 faults, members [16940, 19146, 19386, 19866] (case X:123, placement {"a": -2, "b": 0, "dt": 5}): p=0.003 demonstrated; p=0.006 demonstrated
+[entry 2026-11-20T21:47:43Z + 227.7 min]     X:49783 DEMONSTRATED at 0.006,0.003 family D, 4 faults, members [23840, 26046, 26286, 26766] (case X:123, placement {"a": -2, "b": 2, "dt": 7}): p=0.003 demonstrated; p=0.006 demonstrated
+[entry 2026-11-20T21:47:43Z + 227.7 min]     X:49808 DEMONSTRATED at 0.006,0.003 family D, 4 faults, members [13472, 15678, 15918, 16398] (case X:123, placement {"a": -2, "b": -2, "dt": 4}): p=0.003 demonstrated; p=0.006 demonstrated
+[entry 2026-11-20T21:47:43Z + 227.7 min]     X:49813 DEMONSTRATED at 0.006,0.003 family D, 4 faults, members [20372, 22578, 22818, 23298] (case X:123, placement {"a": -2, "b": 0, "dt": 6}): p=0.003 demonstrated; p=0.006 demonstrated
+[entry 2026-11-20T21:47:43Z + 227.7 min]     X:49820 DEMONSTRATED at 0.006,0.003 family D, 4 faults, members [27272, 29478, 29718, 30198] (case X:123, placement {"a": -2, "b": 2, "dt": 8}): p=0.003 demonstrated; p=0.006 demonstrated
+[entry 2026-11-20T21:47:43Z + 227.7 min]     X:49840 DEMONSTRATED at 0.006,0.003 family D, 4 faults, members [16904, 19110, 19350, 19830] (case X:123, placement {"a": -2, "b": -2, "dt": 5}): p=0.003 demonstrated; p=0.006 demonstrated
+[entry 2026-11-20T21:47:43Z + 227.7 min]     X:49845 DEMONSTRATED at 0.006,0.003 family D, 4 faults, members [23804, 26010, 26250, 26730] (case X:123, placement {"a": -2, "b": 0, "dt": 7}): p=0.003 demonstrated; p=0.006 demonstrated
+[entry 2026-11-20T21:47:43Z + 227.7 min]     X:49852 DEMONSTRATED at 0.006,0.003 family D, 4 faults, members [30704, 32910, 33150, 33630] (case X:123, placement {"a": -2, "b": 2, "dt": 9}): p=0.003 demonstrated; p=0.006 demonstrated
+[entry 2026-11-20T21:47:43Z + 227.7 min]     X:49872 DEMONSTRATED at 0.006,0.003 family D, 4 faults, members [20336, 22542, 22782, 23262] (case X:123, placement {"a": -2, "b": -2, "dt": 6}): p=0.003 demonstrated; p=0.006 demonstrated
+[entry 2026-11-20T21:47:43Z + 227.7 min]     X:49877 DEMONSTRATED at 0.006,0.003 family D, 4 faults, members [27236, 29442, 29682, 30162] (case X:123, placement {"a": -2, "b": 0, "dt": 8}): p=0.003 demonstrated; p=0.006 demonstrated
+[entry 2026-11-20T21:47:43Z + 227.7 min]     X:49884 DEMONSTRATED at 0.006,0.003 family D, 4 faults, members [34136, 36342, 36582, 37062] (case X:123, placement {"a": -2, "b": 2, "dt": 10}): p=0.003 demonstrated; p=0.006 demonstrated
+[entry 2026-11-20T21:47:43Z + 227.7 min]     X:49897 DEMONSTRATED at 0.006,0.003 family D, 4 faults, members [23768, 25974, 26214, 26694] (case X:123, placement {"a": -2, "b": -2, "dt": 7}): p=0.003 demonstrated; p=0.006 demonstrated
+[entry 2026-11-20T21:47:43Z + 227.7 min]     X:49902 DEMONSTRATED at 0.006,0.003 family D, 4 faults, members [30668, 32874, 33114, 33594] (case X:123, placement {"a": -2, "b": 0, "dt": 9}): p=0.003 demonstrated; p=0.006 demonstrated
+[entry 2026-11-20T21:47:43Z + 227.7 min]     X:49922 DEMONSTRATED at 0.006,0.003 family D, 4 faults, members [27200, 29406, 29646, 30126] (case X:123, placement {"a": -2, "b": -2, "dt": 8}): p=0.003 demonstrated; p=0.006 demonstrated
+[entry 2026-11-20T21:47:43Z + 227.7 min]     X:49927 DEMONSTRATED at 0.006,0.003 family D, 4 faults, members [34100, 36306, 36546, 37026] (case X:123, placement {"a": -2, "b": 0, "dt": 10}): p=0.003 demonstrated; p=0.006 demonstrated
+[entry 2026-11-20T21:47:43Z + 227.7 min]     X:49938 DEMONSTRATED at 0.006,0.003 family D, 4 faults, members [30632, 32838, 33078, 33558] (case X:123, placement {"a": -2, "b": -2, "dt": 9}): p=0.003 demonstrated; p=0.006 demonstrated
+[entry 2026-11-20T21:47:43Z + 227.7 min]     X:49954 DEMONSTRATED at 0.006,0.003 family D, 4 faults, members [34064, 36270, 36510, 36990] (case X:123, placement {"a": -2, "b": -2, "dt": 10}): p=0.003 demonstrated; p=0.006 demonstrated
+[entry 2026-11-20T21:47:43Z + 227.7 min]     X:54412 DEMONSTRATED at 0.006,0.003 family D, 4 faults, members [36786, 36799, 37026, 37266] (case X:419, placement {"a": -1, "b": 1, "dt": 10}): p=0.003 demonstrated; p=0.006 demonstrated
+[entry 2026-11-20T21:47:43Z + 227.7 min]     X:54438 DEMONSTRATED at 0.006,0.003 family D, 4 faults, members [36750, 36763, 36990, 37230] (case X:419, placement {"a": -1, "b": -1, "dt": 10}): p=0.003 demonstrated; p=0.006 demonstrated
+[entry 2026-11-20T21:47:43Z + 227.7 min]     X:58834 DEMONSTRATED at 0.006,0.003 family D, 4 faults, members [1176, 2618, 2861, 3126] (case X:899, placement {"a": 2, "b": -4, "dt": 0}): p=0.003 demonstrated; p=0.006 demonstrated
+[entry 2026-11-20T21:47:43Z + 227.7 min]     X:67024 DEMONSTRATED at 0.006,0.003 family D, 4 faults, members [1890, 2141, 2404, 2667] (case X:1622, placement {"a": 1, "b": -1, "dt": 0}): p=0.003 demonstrated; p=0.006 demonstrated
+[entry 2026-11-20T21:47:43Z + 227.7 min]     X:67032 DEMONSTRATED at 0.006,0.003 family D, 4 faults, members [5597, 5826, 6066, 6306] (case X:1622, placement {"a": 1, "b": -1, "dt": 1}): p=0.003 demonstrated; p=0.006 demonstrated
+[entry 2026-11-20T21:47:43Z + 227.7 min]     X:67048 DEMONSTRATED at 0.006,0.003 family D, 4 faults, members [9029, 9258, 9498, 9738] (case X:1622, placement {"a": 1, "b": -1, "dt": 2}): p=0.003 demonstrated; p=0.006 demonstrated
+[entry 2026-11-20T21:47:43Z + 227.7 min]     X:67064 DEMONSTRATED at 0.006,0.003 family D, 4 faults, members [12461, 12690, 12930, 13170] (case X:1622, placement {"a": 1, "b": -1, "dt": 3}): p=0.003 demonstrated; p=0.006 demonstrated
+[entry 2026-11-20T21:47:43Z + 227.7 min]     X:67090 DEMONSTRATED at 0.006,0.003 family D, 4 faults, members [15893, 16122, 16362, 16602] (case X:1622, placement {"a": 1, "b": -1, "dt": 4}): p=0.003 demonstrated; p=0.006 demonstrated
+[entry 2026-11-20T21:47:43Z + 227.7 min]     X:67116 DEMONSTRATED at 0.006,0.003 family D, 4 faults, members [19325, 19554, 19794, 20034] (case X:1622, placement {"a": 1, "b": -1, "dt": 5}): p=0.003 demonstrated; p=0.006 demonstrated
+[entry 2026-11-20T21:47:43Z + 227.7 min]     X:67150 DEMONSTRATED at 0.006,0.003 family D, 4 faults, members [22757, 22986, 23226, 23466] (case X:1622, placement {"a": 1, "b": -1, "dt": 6}): p=0.003 demonstrated; p=0.006 demonstrated
+[entry 2026-11-20T21:47:43Z + 227.7 min]     X:67174 DEMONSTRATED at 0.006,0.003 family D, 4 faults, members [19389, 19626, 19866, 20106] (case X:1622, placement {"a": 1, "b": 3, "dt": 5}): p=0.003 demonstrated; p=0.006 demonstrated
+[entry 2026-11-20T21:47:43Z + 227.7 min]     X:67184 DEMONSTRATED at 0.006,0.003 family D, 4 faults, members [26189, 26418, 26658, 26898] (case X:1622, placement {"a": 1, "b": -1, "dt": 7}): p=0.003 demonstrated; p=0.006 demonstrated
+[entry 2026-11-20T21:47:43Z + 227.7 min]     X:67212 DEMONSTRATED at 0.006,0.003 family D, 4 faults, members [22821, 23058, 23298, 23538] (case X:1622, placement {"a": 1, "b": 3, "dt": 6}): p=0.003 demonstrated; p=0.006 demonstrated
+[entry 2026-11-20T21:47:43Z + 227.7 min]     X:67222 DEMONSTRATED at 0.006,0.003 family D, 4 faults, members [29621, 29850, 30090, 30330] (case X:1622, placement {"a": 1, "b": -1, "dt": 8}): p=0.003 demonstrated; p=0.006 demonstrated
+[entry 2026-11-20T21:47:43Z + 227.7 min]     X:67260 DEMONSTRATED at 0.006,0.003 family D, 4 faults, members [33053, 33282, 33522, 33762] (case X:1622, placement {"a": 1, "b": -1, "dt": 9}): p=0.003 demonstrated; p=0.006 demonstrated
+[entry 2026-11-20T21:47:43Z + 227.7 min]     X:67261 DEMONSTRATED at 0.006,0.003 family D, 4 faults, members [33081, 33318, 33558, 33798] (case X:1622, placement {"a": 1, "b": 1, "dt": 9}): p=0.003 demonstrated; p=0.006 demonstrated
+[entry 2026-11-20T21:47:43Z + 227.7 min]     X:67299 DEMONSTRATED at 0.006,0.003 family D, 4 faults, members [36485, 36714, 36954, 37194] (case X:1622, placement {"a": 1, "b": -1, "dt": 10}): p=0.003 demonstrated; p=0.006 demonstrated
+[entry 2026-11-20T21:47:43Z + 227.7 min]     X:67300 DEMONSTRATED at 0.006,0.003 family D, 4 faults, members [36513, 36750, 36990, 37230] (case X:1622, placement {"a": 1, "b": 1, "dt": 10}): p=0.003 demonstrated; p=0.006 demonstrated
+[entry 2026-11-20T21:47:43Z + 227.7 min]     X:67328 DEMONSTRATED at 0.006,0.003 family D, 4 faults, members [33117, 33354, 33594, 33834] (case X:1622, placement {"a": 1, "b": 3, "dt": 9}): p=0.003 demonstrated; p=0.006 demonstrated
+[entry 2026-11-20T21:47:43Z + 227.7 min]     X:67360 DEMONSTRATED at 0.006,0.003 family D, 4 faults, members [36549, 36786, 37026, 37266] (case X:1622, placement {"a": 1, "b": 3, "dt": 10}): p=0.003 demonstrated; p=0.006 demonstrated
+[entry 2026-11-20T21:47:43Z + 227.7 min]     X:67382 DEMONSTRATED at 0.006,0.003 family D, 4 faults, members [33153, 33390, 33630, 33870] (case X:1622, placement {"a": 1, "b": 5, "dt": 9}): p=0.003 demonstrated; p=0.006 demonstrated
+[entry 2026-11-20T21:47:43Z + 227.7 min]     X:67406 DEMONSTRATED at 0.006,0.003 family D, 4 faults, members [36585, 36822, 37062, 37302] (case X:1622, placement {"a": 1, "b": 5, "dt": 10}): p=0.003 demonstrated; p=0.006 demonstrated
+[entry 2026-11-20T21:47:43Z + 227.7 min]     X:67435 DEMONSTRATED at 0.006,0.003 family D, 4 faults, members [36621, 36858, 37098, 37338] (case X:1622, placement {"a": 1, "b": 7, "dt": 10}): p=0.003 demonstrated; p=0.006 demonstrated
+[entry 2026-11-20T21:47:43Z + 227.7 min]     X:92051 DEMONSTRATED at 0.006,0.003 family D, 4 faults, members [130, 1908, 2631, 2651] (case X:6504, placement {"a": 2, "b": 0, "dt": 0}): p=0.003 demonstrated; p=0.006 demonstrated
+[entry 2026-11-20T21:47:43Z + 227.7 min]     X:92055 DEMONSTRATED at 0.006,0.003 family D, 4 faults, members [1691, 5612, 6274, 6290] (case X:6504, placement {"a": 2, "b": 0, "dt": 1}): p=0.003 demonstrated; p=0.006 demonstrated
+[entry 2026-11-20T21:47:43Z + 227.7 min]     X:92059 DEMONSTRATED at 0.006,0.003 family D, 4 faults, members [149, 1946, 2671, 2692] (case X:6504, placement {"a": 2, "b": 2, "dt": 0}): p=0.003 demonstrated; p=0.006 demonstrated
+[entry 2026-11-20T21:47:43Z + 227.7 min]     X:92064 DEMONSTRATED at 0.006,0.003 family D, 4 faults, members [5414, 9044, 9706, 9722] (case X:6504, placement {"a": 2, "b": 0, "dt": 2}): p=0.003 demonstrated; p=0.006 demonstrated
+[entry 2026-11-20T21:47:43Z + 227.7 min]     X:92068 DEMONSTRATED at 0.006,0.003 family D, 4 faults, members [1731, 5646, 6310, 6327] (case X:6504, placement {"a": 2, "b": 2, "dt": 1}): p=0.003 demonstrated; p=0.006 demonstrated
+[entry 2026-11-20T21:47:43Z + 227.7 min]     X:92073 DEMONSTRATED at 0.006,0.003 family D, 4 faults, members [8846, 12476, 13138, 13154] (case X:6504, placement {"a": 2, "b": 0, "dt": 3}): p=0.003 demonstrated; p=0.006 demonstrated
+[entry 2026-11-20T21:47:43Z + 227.7 min]     X:92077 DEMONSTRATED at 0.006,0.003 family D, 4 faults, members [168, 1986, 2711, 2732] (case X:6504, placement {"a": 2, "b": 4, "dt": 0}): p=0.003 demonstrated; p=0.006 demonstrated
+[entry 2026-11-20T21:47:43Z + 227.7 min] 
+[entry 2026-11-20T21:47:43Z + 227.7 min] RULE 3 LEDGER OF THE ACCURATE MODEL (cap 500,000)
+[entry 2026-11-20T21:47:43Z + 227.7 min]   prior 500000 (session 3: 48; earlier runs of session 4: 499952) + started in this run's folder 0 = 500000 of 500000
+[entry 2026-11-20T21:47:43Z + 227.7 min]   earlier session-4 ledger: s4_rule3_ledger_accurate.json (SHA-256 49ce89bd7ea2a77179a087a292aa6e8eb8c9386669dc036e2d2cea16f5b272cc): prior 48 + started 499952
+[entry 2026-11-20T21:47:43Z + 227.7 min]   passes that are not candidates (counted apart, never in the ledger): {"confirm_hits_my_copy_f64": 4000, "nvidia_compile_warmup_rows": 8, "nvidia_hooked_rows": 24000, "nvidia_unmodified_program_rows": 16000, "port_check_f64": 2000, "port_check_screen": 2000, "r43_passes": 3246, "rule2_zero_syndrome_f64": 2, "rule2_zero_syndrome_port": 2, "rule4_reevaluation": 6576}
+[entry 2026-11-20T21:47:43Z + 227.7 min] 
+[entry 2026-11-20T21:47:43Z + 227.7 min] INPUTS AND TIMES
+[entry 2026-11-20T21:47:43Z + 227.7 min]   input compare_accurate_d13_summary.json: SHA-256 cb993891657342a98a568525c0992813fcb87a601eeede091967b1c908c06690
+[entry 2026-11-20T21:47:43Z + 227.7 min]   input compare_fast_d9_summary.json: SHA-256 cca2a5a4c20ae082ad5f8e79b165b16d475931e0a2128425267d0de9b52c0433
+[entry 2026-11-20T21:47:43Z + 227.7 min]   input confirm_hits.csv: SHA-256 f3cef411d21cc5ff931c4759ba04ff5ee6a502e1e378234e48832f0981f013b0
+[entry 2026-11-20T21:47:43Z + 227.7 min]   input confirm_summary.json: SHA-256 f8f554b1cbc849f5bbbf2b500b26b9e9d3a5d00c7ec3ebadcd63e2ade3ab25b7
+[entry 2026-11-20T21:47:43Z + 227.7 min]   input fast_d9_T9_multi_X_paths.json: SHA-256 7d35aa17eea3ff6c2af2c6f25b4ad213859e8911ad2fa0b181d60c112913e3a8
+[entry 2026-11-20T21:47:43Z + 227.7 min]   input fast_d9_T9_multi_Z_paths.json: SHA-256 d71b86e433531db78044ddc3e1b2daa660f59aacdf2ff52b1488aa7057b082f5
+[entry 2026-11-20T21:47:43Z + 227.7 min]   input fast_d9_T9_multi_flagged.csv: SHA-256 06d31384be5cb4ccc230967f3dd677b26f9458241d91072b0a67b6805351558a
+[entry 2026-11-20T21:47:43Z + 227.7 min]   input fast_d9_T9_multi_hits_for_nvidia.json: SHA-256 e4556317981bf42bda2961729ebdf5264ad793da14ff1f34b7978993afaab4c1
+[entry 2026-11-20T21:47:43Z + 227.7 min]   input fast_d9_T9_multi_rule3_ledger.json: SHA-256 19e9014da2b3c98b1b9621987c5eee42142ec922672d118412b512120bc737f6
+[entry 2026-11-20T21:47:43Z + 227.7 min]   input fast_d9_T9_multi_summary.json: SHA-256 7a2b5ed6822cf152bd92d77dfaf121d8b35561527d077b671e7bf2e2a2d66775
+[entry 2026-11-20T21:47:43Z + 227.7 min]   input s3_rule3_ledger_accurate.json: SHA-256 91e410f7ca53d96bbd42ab2f63fcd46314f7d64177690c3161f14312cc021656
+[entry 2026-11-20T21:47:43Z + 227.7 min]   input s3_rule3_ledger_fast.json: SHA-256 8e51bbe50ba2acad89f8c07e705b1856a8297c6023e40d63074bb9aa44dcbde5
+[entry 2026-11-20T21:47:43Z + 227.7 min]   input section1_results.json: SHA-256 843b3f74f5682663cb951c5c3c0b5b91cb5b5186b22c093ea2ee9ebacb9eebb3
+[entry 2026-11-20T21:47:43Z + 227.7 min]   input session3_summary.json: SHA-256 3a084b1e512ba1672cb0667b11aa17e4324b8942377a458977d32c586fa32b07
+[entry 2026-11-20T21:47:43Z + 227.7 min]   input transfer_results.json: SHA-256 e32e5a511cfef57564027a13add4e06b54c59b9394253075f24680487483847d
+[entry 2026-11-20T21:47:43Z + 227.7 min]   set-up of the search (s): {"family_t_X": 25.5, "family_t_Z": 19.3, "frames_X": 1.5, "frames_Z": 1.3, "state_X": 1.7, "state_Z": 1.6, "table_X": 2.7, "table_Z": 2.7}
+[entry 2026-11-20T21:47:43Z + 227.7 min]   explanation table basis X: 121239 locations, 0 ambiguous, 2 s
+[entry 2026-11-20T21:47:43Z + 227.7 min]   explanation table basis Z: 121240 locations, 0 ambiguous, 2 s
+[entry 2026-11-20T21:47:43Z + 227.7 min]   the search step in all: 345.0320334434509 s
+[entry 2026-11-20T21:47:43Z + 227.7 min] 
+[entry 2026-11-20T21:47:43Z + 227.7 min] FLAGS
+[entry 2026-11-20T21:47:43Z + 227.7 min]   the run script declares 1 earlier run(s) of session 4: the ledger of the last one (session4_prior/) is added to the prior of rule 3; the program refuses to search if it is absent (plan section 1)
+[entry 2026-11-20T21:47:43Z + 227.7 min]   the ledger of rule 3 reached the cap of 500,000 exactly as every family ended on its own (no family was stopped by the guard): rule 3 stops the search in the Accurate model (unless the session stops or the checks after the search did not pass: the summary says so)
+[entry 2026-11-20T21:47:43Z + 227.7 min]   the search's start: the earlier run's checkpoint (/kaggle/working/ideaA_code/session4_prior/s4_accurate_d13_checkpoint.npz, SHA-256 8ea341fb1208c0cb58bd0791790feafce41e0a4a4a58339dcaa3bb2158eedc84)
+[entry 2026-11-20T21:47:43Z + 227.7 min]   more than 2,000 hits in a basis: only the first 2,000 in evaluation order were sent to NVIDIA's module; the others are 'not decided' for R4.2 (plan section 3)
+[entry 2026-11-20T21:47:43Z + 227.7 min]   NVIDIA's repository was cloned at the pinned commit because the search found hits; NVIDIA's code runs on the hit rows only (no zero-syndrome row, no calibration row), with the machine's own cuBLAS setting (CUBLAS_WORKSPACE_CONFIG not set), as in sessions 1-3
+[entry 2026-11-20T21:47:43Z + 227.7 min]   confirm_hits.py skipped my 16-bit emulation (information only) because of the number of hits
+[entry 2026-11-20T21:47:43Z + 227.7 min]   R4.3 ran in 12 starts inside its 180 min (171 min used): its memory guard (src/session4.py) stopped the process 11 times; no finished certificate was made twice, a certificate cut by the guard was made again from its start (its partial pass is counted); each start is in rule4/r43_starts.json, and the limits named in R4.3's cut texts are those of its last start
+[entry 2026-11-20T21:47:43Z + 227.7 min]   R4.3 did not reach every hit: less than 3 min were left of the step's time limit (10 min) after 9768 s of certificates; the hits not reached are 'not decided' (counted)
+[entry 2026-11-20T21:47:43Z + 227.7 min]   R4.4 did not reach every (hit, p): less than 0.5 min were left of the step's time limit (18 min); those not reached are 'not decided' (counted)
+[entry 2026-11-20T21:47:43Z + 227.7 min] 
+[entry 2026-11-20T21:47:43Z + 227.7 min] Exit code of this summary: 21 (RULE 5(a) HOLDS: a demonstrated case in the Accurate model).  0 no hit; 14 incomplete (no hit file after the search had started counting, so whether there are hits is not known; or the search's step limit was reached); 20 hits, none demonstrated; 21 rule 5(a) holds; 11 a real difference or stop rule 2; 13 a defect; 15 the 32-bit screen disagrees with my copy
+[entry 2026-11-20T21:47:43Z + 227.7 min] Nothing was shut down or deleted by the session.  Nothing was published.
+[entry 2026-11-20T21:47:43Z + 227.7 min] ===== STATUS =====
+[entry 2026-11-20T21:47:43Z + 227.7 min] IDEA A, SESSION 4 ON KAGGLE -- STATUS
+[entry 2026-11-20T21:47:43Z + 227.7 min] status            : SESSION FINISHED: RULE 5(a) HOLDS: A DEMONSTRATED CASE IN THE ACCURATE MODEL (read SESSION4_SUMMARY.txt)
+[entry 2026-11-20T21:47:43Z + 227.7 min] reason            : -
+[entry 2026-11-20T21:47:43Z + 227.7 min] session exit code : 21   (0 = SESSION FINISHED: all steps ran; the search ended (exhausted or at the cap of rule 3) and found no hit; 10 = SESSION STOPPED: a refused start, a failed self-check, or the port check or the search could not run (on Kaggle a new push does NOT resume); 11 = SESSION STOPPED BY RULE 1 OR 2: a correction on the zero syndrome (my copy or the port) or a real difference on NVIDIA's module; REGLAS_DE_PARADA.md: everything stops; 13 = SESSION STOPPED: A DEFECT (a check of the search, a certificate module or the two paths; read the DEFECT files); 14 = SESSION ENDED WITH INCOMPLETE STEPS: the search was cut by its time limit, or R4.2 / R4.3 / R4.4 did not complete; some verdicts are 'not decided' (read the flags in SESSION4_SUMMARY.txt); 15 = SESSION STOPPED: THE 32-BIT SCREEN DISAGREES WITH MY COPY (step 01's port check or the search); 20 = SESSION FINISHED: hits, none of them a demonstrated case (read SESSION4_SUMMARY.txt); 21 = SESSION FINISHED: RULE 5(a) HOLDS: A DEMONSTRATED CASE IN THE ACCURATE MODEL (read SESSION4_SUMMARY.txt); None = the session did not run)
+[entry 2026-11-20T21:47:43Z + 227.7 min] set-up exit code  : 0
+[entry 2026-11-20T21:47:43Z + 227.7 min] minutes           : 227.7
+[entry 2026-11-20T21:47:43Z + 227.7 min] graphics card     : Tesla T4 (CUDA compute capability 7.5)
+[entry 2026-11-20T21:47:43Z + 227.7 min] Python / PyTorch  : 3.13.16 / 2.11.0+cu130
+[entry 2026-11-20T21:47:43Z + 227.7 min] rules file SHA-256: e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a
+[entry 2026-11-20T21:47:43Z + 227.7 min] rules accepted    : yes   (> **Aceptación:** ACEPTADO por el autor el 16-11-2026)
+[entry 2026-11-20T21:47:43Z + 227.7 min] rule text (block) : SHA-256 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d; identical to the text pinned in the code: yes
+[entry 2026-11-20T21:47:43Z + 227.7 min] plan file SHA-256 : 0ef808920f5d2e307fedbc7c8e38d9a4b3ce55e2554a10010ccd63655e786305   (PLAN_SESION_4.md of the code dataset; pinned in src/session4.py: 0ef808920f5d2e307fedbc7c8e38d9a4b3ce55e2554a10010ccd63655e786305; equal: yes)
+[entry 2026-11-20T21:47:43Z + 227.7 min] rule 3, Accurate  : prior of session 3 48, cap 500000 (src/search4.py; checked there against session 3's ledger)
+[entry 2026-11-20T21:47:43Z + 227.7 min] earlier runs      : declared in SESSION4_EARLIER_RUNS.txt: earlier_runs_of_session4: 1
+[entry 2026-11-20T21:47:43Z + 227.7 min] earlier session 4 : r43_checkpoint.json: SHA-256 e510e16fc59175b7afc3aa0e481d7ddd2bbb54fdb5550cecbd9acf1ede700858; r44_checkpoint.json: SHA-256 f9a4c5ad2af2ebcfe5435c0f4b8415c8d42167c89ebc985658afdd38669e1fc5; s4_accurate_d13_checkpoint.npz: SHA-256 8ea341fb1208c0cb58bd0791790feafce41e0a4a4a58339dcaa3bb2158eedc84; s4_rule3_ledger_accurate.json: prior 48 + started 499952, SHA-256 49ce89bd7ea2a77179a087a292aa6e8eb8c9386669dc036e2d2cea16f5b272cc
+[entry 2026-11-20T21:47:43Z + 227.7 min] for a later run   : /kaggle/working/ideaA_session4_prior.tar.gz (10.4 MB): s4_rule3_ledger_accurate.json, s4_accurate_d13_checkpoint.npz, s4_passes_not_candidates.json, r43_checkpoint.json, r44_checkpoint.json
+[entry 2026-11-20T21:47:43Z + 227.7 min] large outputs     : written to /kaggle/temp/ideaA_work; in the notebook output: None
+[entry 2026-11-20T21:47:43Z + 227.7 min] 
+[entry 2026-11-20T21:47:43Z + 227.7 min] Kaggle's own status 'complete' only says that the notebook ended.  What the session found is in
+[entry 2026-11-20T21:47:43Z + 227.7 min] SESSION4_SUMMARY.txt (in this folder, when the session ran).
+[entry 2026-11-20T21:47:43Z + 227.7 min] Nothing was shut down or deleted.
+[entry 2026-11-20T21:47:48Z + 227.8 min] large outputs: wrote /kaggle/working/ideaA_large_outputs/session4.tar (1.53 GB)

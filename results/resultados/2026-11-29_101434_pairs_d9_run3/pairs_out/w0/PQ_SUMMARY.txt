@@ -1,0 +1,8 @@
+PAIRS AT d = 9 (PLAN_ESTUDIO_PAREJAS_D9.md) -- full run
+status: ended normally (exit 0)
+case (c): the enumeration is incomplete: 90750000 of 141562404 pairs evaluated (fraction 0.641060; X 0.932373, Z 0.349699) and none of them is a failing set in double precision; no claim of exhaustiveness is made
+X: 264 of 284 blocks, Z: 99 of 284 blocks
+throughput: {"pairs_this_run": 30000000, "seconds_screening_this_run": 25736.930894851685, "pairs_per_second": 1165.640150434607}
+double precision: 338994 passes, 0.0847 s per pass per worker
+ledger (own; never added to rule 3's): {"f64:crosscheck": 5158, "f64:pairs": 985285, "f64:port_check": 1536, "f64:rule2": 12, "f64:selfcheck": 0, "interval": 0, "screen:crosscheck": 500000, "screen:pairs": 91250000, "screen:port_check": 1536, "screen:rule2": 12, "screen:selfcheck": 2376}
+timing (s): {"units": 431.2, "encode": 0.0, "launch": 19878.3, "wait": 156.8, "postprocess": 4768.0, "matching": 361.0, "sample_hash": 120.4, "bookkeeping": 19.5, "close": 63.1}

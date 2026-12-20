@@ -1,0 +1,33 @@
+{
+ "jobs": [
+  "train-a3-s1100-f1-ws2s",
+  "train-a3-s1100-f5-ws2s"
+ ],
+ "rule_input": "A3 training-split fix rate (fp16 EMA, E1 definition), preregistration Section 4.3",
+ "status": "DONE",
+ "train-a3-s1100-f1-ws2s": {
+  "fixed": 291,
+  "job": "train-a3-s1100-f1-ws2s",
+  "listed_in_FINAL": true,
+  "n": 294,
+  "proof_not_concluded": 0,
+  "rc": 0,
+  "weights_sha256": "cd044a1694f454b66688dd6e233ed8db2c8bb6fe99cdea133556e5040f5b6412"
+ },
+ "train-a3-s1100-f5-ws2s": {
+  "fixed": 293,
+  "job": "train-a3-s1100-f5-ws2s",
+  "listed_in_FINAL": true,
+  "n": 294,
+  "proof_not_concluded": 0,
+  "rc": 0,
+  "weights_sha256": "d49941bd031000664cf55e35ffac5424cb6dec84c9e4dfc87de2a075fb622f27"
+ },
+ "versions": {
+  "PyMatching": "2.4.0",
+  "gmpy2": "2.2.1",
+  "numpy": "2.1.3",
+  "stim": "1.16.0",
+  "torch": "2.11.0+cu128"
+ }
+}

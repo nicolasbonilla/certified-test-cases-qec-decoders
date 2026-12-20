@@ -1,0 +1,292 @@
+{
+ "block_pairs": 250000,
+ "blocks": [],
+ "created_utc": "2026-11-28T10:02:59Z",
+ "f64": {
+  "info": [
+   {
+    "fallback": null,
+    "mode": "worker",
+    "passes": 2654,
+    "process": {
+     "pid": 118,
+     "threads": {
+      "MKL_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+     },
+     "weights_sha256": "22db7ad25b584d7588493d6ef815381c8d1263cfb29f212391a591b285ad0a05"
+    },
+    "seconds_computing": 172.38873529434204,
+    "threads_of_the_process": 1,
+    "what": "pipeline.run_network(net, dets, d, T, basis, mode='f64') -- my copy in double precision",
+    "workers_asked": 1
+   },
+   {
+    "fallback": null,
+    "mode": "worker",
+    "passes": 2688,
+    "process": {
+     "pid": 119,
+     "threads": {
+      "MKL_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+     },
+     "weights_sha256": "22db7ad25b584d7588493d6ef815381c8d1263cfb29f212391a591b285ad0a05"
+    },
+    "seconds_computing": 172.4204134941101,
+    "threads_of_the_process": 1,
+    "what": "pipeline.run_network(net, dets, d, T, basis, mode='f64') -- my copy in double precision",
+    "workers_asked": 1
+   }
+  ],
+  "passes": 5342,
+  "seconds": 344.80914878845215,
+  "seconds_per_pass": 0.06454682680427783,
+  "workers": 2
+ },
+ "failing_pairs_f64": [],
+ "mode": "timing",
+ "n_mech": {
+  "X": 11899,
+  "Z": 11898
+ },
+ "pins_hold": true,
+ "plan_sha256": "e0b713bf2db563de1df56429123fafd0671dee76faea522c712206ab28554788",
+ "port_check": [
+  {
+   "bases": {
+    "X": {
+     "delta_all_max": 4.187193844629178e-05,
+     "delta_near_max": 3.842444929347266e-06,
+     "flips_inside": 0,
+     "flips_outside": 0,
+     "non_finite": 0,
+     "pairs": 128,
+     "seconds_f64": 4.45047664642334,
+     "seconds_screen": 0.0907905101776123,
+     "violations": 0
+    },
+    "Z": {
+     "delta_all_max": 4.874519014208545e-05,
+     "delta_near_max": 3.29579505420341e-06,
+     "flips_inside": 0,
+     "flips_outside": 0,
+     "non_finite": 0,
+     "pairs": 128,
+     "seconds_f64": 4.455570697784424,
+     "seconds_screen": 0.122589111328125,
+     "violations": 0
+    }
+   },
+   "passed": true
+  }
+ ],
+ "rule2": [
+  {
+   "X": {
+    "my_copy_f64": {
+     "largest_decision_logit": -4.6952834305319815,
+     "largest_logit_any_voxel": -4.6952834305319815,
+     "n_decisions_on": 0,
+     "n_never_read_cells_on": 0,
+     "n_read_only_cells_on": 0,
+     "pre_L": 0,
+     "read_voxels_on": [],
+     "residual_weight": 0,
+     "smallest_abs_decision_logit": 4.6952834305319815
+    },
+    "screen": {
+     "largest_decision_logit": -4.695282936096191,
+     "n_decisions_on": 0,
+     "non_finite": 0,
+     "non_finite_decisions": 0,
+     "smallest_abs_decision_logit": 4.695282936096191
+    }
+   },
+   "Z": {
+    "my_copy_f64": {
+     "largest_decision_logit": -4.7544271347371305,
+     "largest_logit_any_voxel": -4.7544271347371305,
+     "n_decisions_on": 0,
+     "n_never_read_cells_on": 0,
+     "n_read_only_cells_on": 0,
+     "pre_L": 0,
+     "read_voxels_on": [],
+     "residual_weight": 0,
+     "smallest_abs_decision_logit": 4.7544271347371305
+    },
+    "screen": {
+     "largest_decision_logit": -4.754426956176758,
+     "n_decisions_on": 0,
+     "non_finite": 0,
+     "non_finite_decisions": 0,
+     "smallest_abs_decision_logit": 4.754426956176758
+    }
+   }
+  }
+ ],
+ "runs": [
+  {
+   "ended_utc": "2026-11-28T10:12:56Z",
+   "exit_code": 0,
+   "mode": "timing",
+   "notebook": "ideaa-pairs-d9-timing",
+   "started_utc": "2026-11-28T10:02:59Z",
+   "status": "ended normally"
+  }
+ ],
+ "screen": {
+  "block_shots_fixed": null,
+  "calls": 0,
+  "cols_bytes": 2000000000.0,
+  "cpu_fallback": false,
+  "device": "cuda",
+  "dtype": "float32",
+  "gpu_capability": [
+   7,
+   5
+  ],
+  "gpu_name": "Tesla T4",
+  "layers": 4,
+  "max_block_shots": 64,
+  "on_gpu": true,
+  "seconds_launching_and_waiting": 0.0,
+  "settings": {
+   "allow_tf32_cudnn": false,
+   "allow_tf32_matmul": false,
+   "cublas_workspace_config": ":4096:8",
+   "cuda_available": true,
+   "cuda_runtime": "13.0",
+   "cudnn_benchmark": false,
+   "cudnn_deterministic": true,
+   "cudnn_version": 92700,
+   "deterministic_algorithms": true,
+   "errors_while_setting": {},
+   "float32_matmul_precision": "highest",
+   "torch": "2.11.0+cu130"
+  },
+  "shots": 0,
+  "tf32_probe_exact": true,
+  "weights_sha256": "22db7ad25b584d7588493d6ef815381c8d1263cfb29f212391a591b285ad0a05",
+  "what": "PyTorch port of src/model.py (im2col + torch.matmul per block, bias added after, GELU tanh), written from model.py, not from NVIDIA's code; its decisions decide nothing by themselves"
+ },
+ "selfcheck": [
+  {
+   "bases": {
+    "X": {
+     "empty_syndrome_pairs_among_them": 0,
+     "pairs_checked": 67,
+     "screen_largest_change_with_the_batch": 0.0,
+     "two_path_pairs": 14,
+     "two_path_seconds": 0.780031681060791
+    },
+    "Z": {
+     "empty_syndrome_pairs_among_them": 0,
+     "pairs_checked": 67,
+     "screen_largest_change_with_the_batch": 0.0,
+     "two_path_pairs": 14,
+     "two_path_seconds": 0.6325335502624512
+    }
+   }
+  }
+ ],
+ "stopped": null,
+ "study": "PLAN_ESTUDIO_PAREJAS_D9.md",
+ "timing_blocks": [
+  {
+   "basis": "X",
+   "counts": {
+    "0.003": {
+     "final_both_wrong": 0,
+     "final_failing": 0,
+     "matcher_wrong": 0,
+     "outcome_changed_by_f64": 0,
+     "screen_both_wrong": 0,
+     "screen_failing": 0
+    },
+    "0.006": {
+     "final_both_wrong": 0,
+     "final_failing": 0,
+     "matcher_wrong": 0,
+     "outcome_changed_by_f64": 0,
+     "screen_both_wrong": 0,
+     "screen_failing": 0
+    },
+    "decisions_differing_inside_the_margin": 0,
+    "decisions_differing_outside_the_margin": 0,
+    "delta_all_max": 4.4269899539983726e-05,
+    "delta_near_max": 6.40381791483513e-06,
+    "empty_syndrome": 0,
+    "in_margin": 110,
+    "nonzero_residual_screen": 15752,
+    "pairs": 250000,
+    "reevaluated": 2579,
+    "sample": 2470
+   },
+   "file": "blocks/X-0000.npz",
+   "file_sha256": "745eddf9acb93eee9634a3f6b8ac72e45123a1c57eeae9483325bb8a88736576",
+   "hi": 250000,
+   "k": 0,
+   "lo": 0,
+   "pairs": 250000,
+   "run": 1,
+   "seconds_screening": 242.379900932312,
+   "seconds_until_closed": 501.38855743408203,
+   "utc": "2026-11-28T10:11:39Z"
+  },
+  {
+   "basis": "Z",
+   "counts": {
+    "0.003": {
+     "final_both_wrong": 0,
+     "final_failing": 0,
+     "matcher_wrong": 0,
+     "outcome_changed_by_f64": 0,
+     "screen_both_wrong": 0,
+     "screen_failing": 0
+    },
+    "0.006": {
+     "final_both_wrong": 0,
+     "final_failing": 0,
+     "matcher_wrong": 0,
+     "outcome_changed_by_f64": 0,
+     "screen_both_wrong": 0,
+     "screen_failing": 0
+    },
+    "decisions_differing_inside_the_margin": 0,
+    "decisions_differing_outside_the_margin": 0,
+    "delta_all_max": 5.260287293751276e-05,
+    "delta_near_max": 9.199144985982954e-06,
+    "empty_syndrome": 0,
+    "in_margin": 172,
+    "nonzero_residual_screen": 16021,
+    "pairs": 250000,
+    "reevaluated": 2763,
+    "sample": 2591
+   },
+   "file": "blocks/Z-0000.npz",
+   "file_sha256": "20db94166491c5d65e6255f358f74dcd67d185daee453a5fe17ac76cb33c9495",
+   "hi": 250000,
+   "k": 0,
+   "lo": 0,
+   "pairs": 250000,
+   "run": 1,
+   "seconds_screening": 256.4648621082306,
+   "seconds_until_closed": 335.5784945487976,
+   "utc": "2026-11-28T10:12:56Z"
+  }
+ ],
+ "timing_seconds": {
+  "bookkeeping": 0.17763471603393555,
+  "close": 0.4169929027557373,
+  "encode": 0.0,
+  "launch": 443.8512454032898,
+  "matching": 2.701594352722168,
+  "postprocess": 44.149500608444214,
+  "sample_hash": 1.025334119796753,
+  "units": 4.884809255599976,
+  "wait": 2.02217435836792
+ }
+}

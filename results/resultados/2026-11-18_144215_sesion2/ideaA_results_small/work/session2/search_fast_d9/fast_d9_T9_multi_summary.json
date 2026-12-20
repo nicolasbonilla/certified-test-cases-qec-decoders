@@ -1,0 +1,644 @@
+{
+  "T": 9,
+  "argv": [
+    "/kaggle/working/ideaA_code/src/search_multi.py",
+    "--weights",
+    "/kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-nvidia-ising-weights/ising_decoder_surface_code_1_fast_r9_v1.0.77_fp16.safetensors",
+    "--expect-sha256",
+    "22db7ad25b584d7588493d6ef815381c8d1263cfb29f212391a591b285ad0a05",
+    "--out",
+    "/kaggle/temp/ideaA_work/session2/search_fast_d9",
+    "--tag",
+    "fast_d9_T9_multi",
+    "--compare-summary",
+    "/kaggle/working/ideaA_code/session1_inputs/compare_fast_d9_summary.json",
+    "--session1-scan-summary",
+    "/kaggle/working/ideaA_code/session1_inputs/fast_d9_T9_scan_summary.json",
+    "--margin",
+    "0.014380839148401492",
+    "--time-limit-min",
+    "412",
+    "--prior-evaluations",
+    "24152"
+  ],
+  "bases": {
+    "X": {
+      "both_fail_any_p": 10,
+      "circuit_sha256": {
+        "0.003": "0fa86bd7b534da215f58cb4611236db52d60ddc588da819b0d547a91026195e2",
+        "0.006": "2f0e9b8d357fd57b289185ce23ecf4550e66f399354cc35ea26865df8cf939fe"
+      },
+      "emulation": {
+        "bias_mode": "separate",
+        "candidates": 1842,
+        "decisions_differ_from_f64": 43,
+        "mode": "fp16",
+        "per_p": {
+          "0.003": {
+            "emulated_pipeline_fails_where_pymatching_alone_succeeds": 281,
+            "of_which_not_a_hit_in_double_precision": 0
+          },
+          "0.006": {
+            "emulated_pipeline_fails_where_pymatching_alone_succeeds": 280,
+            "of_which_not_a_hit_in_double_precision": 0
+          }
+        },
+        "residual_weight_or_pre_L_differs_from_f64": 29,
+        "seconds": 101.51266741752625,
+        "source": "from /kaggle/working/ideaA_code/session1_inputs/compare_fast_d9_summary.json"
+      },
+      "evaluated": 48249,
+      "hits_any_p": 283,
+      "inside_margin": 1563,
+      "num_detectors": 720,
+      "num_mechanisms": 11899,
+      "per_family": {
+        "A": {
+          "both_fail": 0,
+          "by_size": {
+            "2": 36,
+            "3": 84,
+            "4": 126
+          },
+          "evaluated": 246,
+          "hits": 26,
+          "inside_margin": 8
+        },
+        "B": {
+          "both_fail": 10,
+          "by_size": {
+            "2": 2490,
+            "3": 7465,
+            "4": 13048
+          },
+          "evaluated": 23003,
+          "hits": 257,
+          "inside_margin": 1188
+        },
+        "C": {
+          "both_fail": 0,
+          "by_size": {
+            "2": 25000,
+            "3": 0,
+            "4": 0
+          },
+          "evaluated": 25000,
+          "hits": 0,
+          "inside_margin": 367
+        }
+      },
+      "per_p": {
+        "0.003": {
+          "HITS_f64 (pipeline fails, PyMatching alone succeeds)": 281,
+          "both_fail_f64": 7,
+          "pipeline_failures_f64": 288,
+          "pymatching_alone_failures": 7
+        },
+        "0.006": {
+          "HITS_f64 (pipeline fails, PyMatching alone succeeds)": 280,
+          "both_fail_f64": 10,
+          "pipeline_failures_f64": 290,
+          "pymatching_alone_failures": 11
+        }
+      },
+      "residual_weight_max": 10,
+      "score_s": {
+        "max": 17,
+        "mean": -1.1166449045576075,
+        "min": -11
+      },
+      "smallest_margin_f64": 5.0129947946064846e-06,
+      "two_path_check": {
+        "checked": 481,
+        "passed": true,
+        "sample": "200 drawn with numpy default_rng(20261199) + every hit (at most 2000)",
+        "seconds": 8.752426862716675
+      }
+    },
+    "Z": {
+      "both_fail_any_p": 7,
+      "circuit_sha256": {
+        "0.003": "08fadb55e9b763334da2373c9e09baa95f5f1ce0d2f9558e9f72970387bc8bc6",
+        "0.006": "31630d37b979a95bf322970d5bb05975b5248c649269d42683a07d8965b77fda"
+      },
+      "emulation": {
+        "bias_mode": "separate",
+        "candidates": 1503,
+        "decisions_differ_from_f64": 42,
+        "mode": "fp16",
+        "per_p": {
+          "0.003": {
+            "emulated_pipeline_fails_where_pymatching_alone_succeeds": 207,
+            "of_which_not_a_hit_in_double_precision": 0
+          },
+          "0.006": {
+            "emulated_pipeline_fails_where_pymatching_alone_succeeds": 202,
+            "of_which_not_a_hit_in_double_precision": 0
+          }
+        },
+        "residual_weight_or_pre_L_differs_from_f64": 24,
+        "seconds": 84.15763688087463,
+        "source": "from /kaggle/working/ideaA_code/session1_inputs/compare_fast_d9_summary.json"
+      },
+      "evaluated": 49507,
+      "hits_any_p": 207,
+      "inside_margin": 1301,
+      "num_detectors": 720,
+      "num_mechanisms": 11898,
+      "per_family": {
+        "A": {
+          "both_fail": 0,
+          "by_size": {
+            "2": 36,
+            "3": 84,
+            "4": 126
+          },
+          "evaluated": 246,
+          "hits": 26,
+          "inside_margin": 9
+        },
+        "B": {
+          "both_fail": 7,
+          "by_size": {
+            "2": 2754,
+            "3": 8225,
+            "4": 13282
+          },
+          "evaluated": 24261,
+          "hits": 181,
+          "inside_margin": 956
+        },
+        "C": {
+          "both_fail": 0,
+          "by_size": {
+            "2": 25000,
+            "3": 0,
+            "4": 0
+          },
+          "evaluated": 25000,
+          "hits": 0,
+          "inside_margin": 336
+        }
+      },
+      "per_p": {
+        "0.003": {
+          "HITS_f64 (pipeline fails, PyMatching alone succeeds)": 207,
+          "both_fail_f64": 2,
+          "pipeline_failures_f64": 209,
+          "pymatching_alone_failures": 2
+        },
+        "0.006": {
+          "HITS_f64 (pipeline fails, PyMatching alone succeeds)": 202,
+          "both_fail_f64": 7,
+          "pipeline_failures_f64": 209,
+          "pymatching_alone_failures": 7
+        }
+      },
+      "residual_weight_max": 11,
+      "score_s": {
+        "max": 15,
+        "mean": -0.7986345365301877,
+        "min": -10
+      },
+      "smallest_margin_f64": 9.127127216457254e-06,
+      "two_path_check": {
+        "checked": 407,
+        "passed": true,
+        "sample": "200 drawn with numpy default_rng(20261200) + every hit (at most 2000)",
+        "seconds": 7.475862979888916
+      }
+    }
+  },
+  "budget_total": 500000,
+  "cap_reached": false,
+  "checkpoint_fingerprint": "1dfbbbadc66a3c208103384aa483a4ec9adbc9d36b0b526c52a3e0e5380400de",
+  "code_fingerprint": "bf2beeb0de02170b114ed593f13341a77c7b444445a2cda7e13ac7fc6d444e22",
+  "configuration": {
+    "T": 9,
+    "a_graph_p": 0.006,
+    "a_max_paths": 2000,
+    "a_max_runs": 20000,
+    "a_perturbation": 0.05,
+    "a_rel_tol": 1e-09,
+    "b_seeds": 500,
+    "b_steps": 150,
+    "bases": [
+      "X",
+      "Z"
+    ],
+    "budgets": {
+      "A": {
+        "X": 150000,
+        "Z": 150000
+      },
+      "B": {
+        "X": 75000,
+        "Z": 75000
+      },
+      "C": {
+        "X": 25000,
+        "Z": 25000
+      }
+    },
+    "cap": 500000,
+    "d": 9,
+    "nvidia_max_hits": 2000,
+    "nvidia_min_rows": 256,
+    "prior_evaluations": 24152,
+    "ps": [
+      0.006,
+      0.003
+    ],
+    "seed_base": 20261117,
+    "seed_offsets": {
+      "A": {
+        "X": 0,
+        "Z": 1
+      },
+      "B": {
+        "X": 10,
+        "Z": 11
+      },
+      "C": {
+        "X": 20,
+        "Z": 21
+      }
+    }
+  },
+  "d": 9,
+  "differences_from_plan": [],
+  "evaluated_in_this_run": 97756,
+  "evaluated_total": 97756,
+  "extra": {
+    "compare_summary": "/kaggle/working/ideaA_code/session1_inputs/compare_fast_d9_summary.json",
+    "compare_summary_rule1": "PASS",
+    "compare_summary_sha256": "cca2a5a4c20ae082ad5f8e79b165b16d475931e0a2128425267d0de9b52c0433",
+    "session1_scan_summary": "/kaggle/working/ideaA_code/session1_inputs/fast_d9_T9_scan_summary.json",
+    "session1_scan_summary_sha256": "8153a68765eef0cc20dea67d3583f30f3d9b8617ab5411642fcae02d758aaba3",
+    "weights_file": "/kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-nvidia-ising-weights/ising_decoder_surface_code_1_fast_r9_v1.0.77_fp16.safetensors"
+  },
+  "families": {
+    "A": {
+      "X": {
+        "budget": 150000,
+        "done": true,
+        "end": "candidates exhausted",
+        "evaluated": 246,
+        "seed": 20261117,
+        "stats": {
+          "duplicates_skipped": 0,
+          "kept_paths_available": 1,
+          "paths_reached": 1,
+          "subsets_enumerated_size_2": 36,
+          "subsets_enumerated_size_3": 84,
+          "subsets_enumerated_size_4": 126
+        },
+        "unused": 149754
+      },
+      "Z": {
+        "budget": 150000,
+        "done": true,
+        "end": "candidates exhausted",
+        "evaluated": 246,
+        "seed": 20261118,
+        "stats": {
+          "duplicates_skipped": 0,
+          "kept_paths_available": 1,
+          "paths_reached": 1,
+          "subsets_enumerated_size_2": 36,
+          "subsets_enumerated_size_3": 84,
+          "subsets_enumerated_size_4": 126
+        },
+        "unused": 149754
+      }
+    },
+    "B": {
+      "X": {
+        "budget": 75000,
+        "done": true,
+        "end": "steps done",
+        "evaluated": 23003,
+        "seed": 20261127,
+        "stats": {
+          "chain_generator": "numpy default_rng([20261127, chain index])",
+          "duplicates_skipped": 13897,
+          "final_scores": {
+            "max": 17,
+            "mean": 7.109756097560975,
+            "min": 2
+          },
+          "kept_moves": 2159,
+          "moves_proposed": {
+            "add": 7083,
+            "remove": 13165,
+            "replace": 16652
+          },
+          "no_move_drawn": 0,
+          "proposals": 36900,
+          "seed_scores": {
+            "max": 5,
+            "min": -8
+          },
+          "seeds": 246,
+          "steps": 150
+        },
+        "unused": 51997
+      },
+      "Z": {
+        "budget": 75000,
+        "done": true,
+        "end": "steps done",
+        "evaluated": 24261,
+        "seed": 20261128,
+        "stats": {
+          "chain_generator": "numpy default_rng([20261128, chain index])",
+          "duplicates_skipped": 12639,
+          "final_scores": {
+            "max": 15,
+            "mean": 7.8861788617886175,
+            "min": 1
+          },
+          "kept_moves": 2247,
+          "moves_proposed": {
+            "add": 6906,
+            "remove": 13933,
+            "replace": 16061
+          },
+          "no_move_drawn": 0,
+          "proposals": 36900,
+          "seed_scores": {
+            "max": 3,
+            "min": -5
+          },
+          "seeds": 246,
+          "steps": 150
+        },
+        "unused": 50739
+      }
+    },
+    "C": {
+      "X": {
+        "budget": 25000,
+        "done": true,
+        "end": "budget used",
+        "evaluated": 25000,
+        "seed": 20261137,
+        "stats": {
+          "duplicates_skipped": 30,
+          "fraction_of_pairs_evaluated": 0.024041397362947206,
+          "fraction_of_pairs_looked_at": 0.024070247039782743,
+          "pairs_sharing_a_detector": 1039873
+        },
+        "unused": 0
+      },
+      "Z": {
+        "budget": 25000,
+        "done": true,
+        "end": "budget used",
+        "evaluated": 25000,
+        "seed": 20261138,
+        "stats": {
+          "duplicates_skipped": 44,
+          "fraction_of_pairs_evaluated": 0.024039316783385563,
+          "fraction_of_pairs_looked_at": 0.02408162598092432,
+          "pairs_sharing_a_detector": 1039963
+        },
+        "unused": 0
+      }
+    }
+  },
+  "files": {
+    "checkpoint": "fast_d9_T9_multi_checkpoint.npz",
+    "flagged_csv": "fast_d9_T9_multi_flagged.csv",
+    "hits_json": "fast_d9_T9_multi_hits.json",
+    "ledger": "fast_d9_T9_multi_rule3_ledger.json"
+  },
+  "finished": true,
+  "finished_utc": "2026-11-18T05:57:52Z",
+  "hits_per_basis_counted_before_the_report": {
+    "X": 283,
+    "Z": 207
+  },
+  "hits_total": 490,
+  "ledger": {
+    "allowance_left": 378092,
+    "cap": 500000,
+    "created_utc": "2026-11-18T04:45:20Z",
+    "evaluations_started": 97756,
+    "meaning": "candidate evaluations started in this output folder, counted before each evaluation; never reset; the program starts no evaluation that would take evaluations_started above cap - prior_evaluations",
+    "prior_evaluations": 24152,
+    "updated_utc": "2026-11-18T05:54:08Z",
+    "weights_sha256": "22db7ad25b584d7588493d6ef815381c8d1263cfb29f212391a591b285ad0a05",
+    "writes": 947
+  },
+  "lp_bias": "separate",
+  "lp_mode": "fp16",
+  "lp_source": "from /kaggle/working/ideaA_code/session1_inputs/compare_fast_d9_summary.json",
+  "margin": 0.014380839148401492,
+  "margin_source": "stop rule 1b margin from /kaggle/working/ideaA_code/session1_inputs/compare_fast_d9_summary.json",
+  "numbers_as_planned": true,
+  "nvidia_shots": {
+    "bases": [
+      "X",
+      "Z"
+    ],
+    "file": "fast_d9_T9_multi_hits_for_nvidia.npz",
+    "file_sha256": "6433dfaffd3d6ca7957795a64ffda286aadc74210a3d7408fe118ba090790a94",
+    "hits_per_basis": {
+      "X": 283,
+      "Z": 207
+    },
+    "hits_sent_per_basis": {
+      "X": 283,
+      "Z": 207
+    },
+    "n_rows": 283,
+    "truncated": {
+      "X": false,
+      "Z": false
+    }
+  },
+  "path_finder": {
+    "X": {
+      "distinct_min_paths": 1,
+      "edges_with_a_mechanism": 3296,
+      "edges_without_a_mechanism": 0,
+      "exact_path_edges": 9,
+      "exact_path_mechanisms": [
+        631,
+        602,
+        803,
+        986,
+        1169,
+        1352,
+        1535,
+        1718,
+        1874
+      ],
+      "kept_path_lengths": {
+        "9": 1
+      },
+      "kept_paths": 1,
+      "n_edges": 3296,
+      "params": {
+        "graph_p": 0.006,
+        "max_paths": 2000,
+        "max_runs": 20000,
+        "perturbation": 0.05,
+        "rel_tol": 1e-09,
+        "seed": 20261117
+      },
+      "path_1_is_the_exact_path": true,
+      "paths_dropped_no_mechanism": 0,
+      "paths_dropped_repeated_edge": 0,
+      "runs": 20000,
+      "runs_heavier_than_w_min": 17119,
+      "runs_repeating_a_path": 2881,
+      "runs_returning_the_exact_path": 2881,
+      "seconds": 52.43682646751404,
+      "stopped_because": "max_runs",
+      "w_min": 33.069227932385864
+    },
+    "Z": {
+      "distinct_min_paths": 1,
+      "edges_with_a_mechanism": 3296,
+      "edges_without_a_mechanism": 0,
+      "exact_path_edges": 9,
+      "exact_path_mechanisms": [
+        2283,
+        2241,
+        2187,
+        2138,
+        2084,
+        2035,
+        1980,
+        1941,
+        1950
+      ],
+      "kept_path_lengths": {
+        "9": 1
+      },
+      "kept_paths": 1,
+      "n_edges": 3296,
+      "params": {
+        "graph_p": 0.006,
+        "max_paths": 2000,
+        "max_runs": 20000,
+        "perturbation": 0.05,
+        "rel_tol": 1e-09,
+        "seed": 20261118
+      },
+      "path_1_is_the_exact_path": true,
+      "paths_dropped_no_mechanism": 0,
+      "paths_dropped_repeated_edge": 0,
+      "runs": 20000,
+      "runs_heavier_than_w_min": 19529,
+      "runs_repeating_a_path": 471,
+      "runs_returning_the_exact_path": 471,
+      "seconds": 51.57734799385071,
+      "stopped_because": "max_runs",
+      "w_min": 33.59485394744581
+    }
+  },
+  "plan": "PLAN_SESION_2.md",
+  "prior_evaluations": 24152,
+  "ps": [
+    0.006,
+    0.003
+  ],
+  "readings_and_precisions": "fixed in PLAN_SESION_2.md section 5 (2026-11-17, evening, before session 2 ran) and followed by the code: D1, rule 3 and session 1: 24,152 prior evaluations (session 1's 23,797 single faults at d = 9 and the 355 of its d = 3 code exercise), the search stops when the total reaches 500,000; D2, section 0: session 1's large outputs are not attached (its two small files travel SHA-256 pinned; the mechanism lists are rebuilt and checked); family A: the exact path is path 1, then the distinct paths of the randomised runs; family B: the chains advance together, the voxels of the score, the mutation draw, duplicate steps, integer acceptance; generators and order; hits and confirmation: the 16-bit emulation inside the search step, NVIDIA's module on at least 256 rows and at most 2,000 distinct hits per basis; section 4, the case below the cap",
+  "report_done": true,
+  "rule2_violated": false,
+  "seconds": 4353.819016218185,
+  "seconds_per_candidate_this_run": 0.04106191435638341,
+  "seeds": {
+    "A": {
+      "X": 20261117,
+      "Z": 20261118
+    },
+    "B": {
+      "X": 20261127,
+      "Z": 20261128
+    },
+    "C": {
+      "X": 20261137,
+      "Z": 20261138
+    }
+  },
+  "session1_consistency": {
+    "checked": true,
+    "problems": []
+  },
+  "setup_seconds": 1.1135447025299072,
+  "started_utc": "2026-11-18T04:45:18Z",
+  "stop_reason": null,
+  "tag": "fast_d9_T9_multi",
+  "versions": {
+    "machine": "x86_64",
+    "mpmath": "1.3.0",
+    "numpy": "2.1.3",
+    "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+    "pymatching": "2.4.0",
+    "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+    "stim": "1.16.0"
+  },
+  "weights_metadata": {
+    "kernel_size": "[3, 3, 3, 3]",
+    "model_id": "1",
+    "model_version": "predecoder_memory_v1",
+    "num_filters": "[128, 128, 128, 4]",
+    "quant_format": "fp16",
+    "receptive_field": "9"
+  },
+  "weights_sha256": "22db7ad25b584d7588493d6ef815381c8d1263cfb29f212391a591b285ad0a05",
+  "zero_syndrome": {
+    "X": {
+      "f64": {
+        "largest_decision_logit": -4.6952834305319815,
+        "largest_logit_any_voxel": -4.6952834305319815,
+        "n_decisions_on": 0,
+        "n_never_read_cells_on": 0,
+        "n_read_only_cells_on": 0,
+        "pre_L": 0,
+        "read_voxels_on": [],
+        "residual_weight": 0,
+        "smallest_abs_decision_logit": 4.6952834305319815
+      },
+      "fp16": {
+        "largest_decision_logit": -4.6953125,
+        "largest_logit_any_voxel": -4.6953125,
+        "n_decisions_on": 0,
+        "n_never_read_cells_on": 0,
+        "n_read_only_cells_on": 0,
+        "pre_L": 0,
+        "read_voxels_on": [],
+        "residual_weight": 0,
+        "smallest_abs_decision_logit": 4.6953125
+      }
+    },
+    "Z": {
+      "f64": {
+        "largest_decision_logit": -4.7544271347371305,
+        "largest_logit_any_voxel": -4.7544271347371305,
+        "n_decisions_on": 0,
+        "n_never_read_cells_on": 0,
+        "n_read_only_cells_on": 0,
+        "pre_L": 0,
+        "read_voxels_on": [],
+        "residual_weight": 0,
+        "smallest_abs_decision_logit": 4.7544271347371305
+      },
+      "fp16": {
+        "largest_decision_logit": -4.75390625,
+        "largest_logit_any_voxel": -4.75390625,
+        "n_decisions_on": 0,
+        "n_never_read_cells_on": 0,
+        "n_read_only_cells_on": 0,
+        "pre_L": 0,
+        "read_voxels_on": [],
+        "residual_weight": 0,
+        "smallest_abs_decision_logit": 4.75390625
+      }
+    }
+  }
+}

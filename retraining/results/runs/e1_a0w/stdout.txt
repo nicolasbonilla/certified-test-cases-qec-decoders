@@ -1,0 +1,101 @@
+d=9 X: 583 sets, 26.2 s
+d=9 Z: 507 sets, 20.4 s
+d=11 X: 8 sets, 1.1 s
+d=11 Z: 3 sets, 0.9 s
+d=13 X: 73 sets, 11.2 s
+d=13 Z: 110 sets, 18.2 s
+d=17 X: 128 sets, 36.9 s
+d=17 Z: 128 sets, 36.9 s
+d=21 X: 31 sets, 19.8 s
+d=21 Z: 35 sets, 28.0 s
+{
+ "collections": {
+  "d11": {
+   "n": 11,
+   "fixed": 11
+  },
+  "d13_c": {
+   "n": 13,
+   "fixed": 6
+  },
+  "d13_heldout": {
+   "n": 24,
+   "fixed": 16
+  },
+  "d13_seen": {
+   "n": 146,
+   "fixed": 131
+  },
+  "d17": {
+   "n": 256,
+   "fixed": 165
+  },
+  "d21": {
+   "n": 66,
+   "fixed": 66
+  },
+  "d9_combined (self-check)": {
+   "n": 490,
+   "fixed": 321
+  },
+  "d9_test": {
+   "n": 97,
+   "fixed": 57
+  },
+  "d9_test|stratum 0-1": {
+   "n": 28,
+   "fixed": 15
+  },
+  "d9_test|stratum 2": {
+   "n": 69,
+   "fixed": 42
+  },
+  "d9_train": {
+   "n": 294,
+   "fixed": 208
+  },
+  "d9_val": {
+   "n": 99,
+   "fixed": 56
+  },
+  "d9_val|stratum 0-1": {
+   "n": 18,
+   "fixed": 7
+  },
+  "d9_val|stratum 2": {
+   "n": 81,
+   "fixed": 49
+  },
+  "h1": {
+   "n": 600,
+   "fixed": 332
+  },
+  "h1|without the overlap sets": {
+   "n": 570,
+   "fixed": 309
+  }
+ },
+ "self_check": {
+  "expected": {
+   "fixed": 321,
+   "fixed_X": 195,
+   "fixed_Z": 126,
+   "n": 490
+  },
+  "got": {
+   "n": 490,
+   "fixed": 321,
+   "fixed_X": 195,
+   "fixed_Z": 126
+  },
+  "ok": true
+ },
+ "stored_value_check": {
+  "residual_compared": 1006,
+  "residual_differs": 0,
+  "pre_L_compared": 1606,
+  "pre_L_differs": 0,
+  "fixed_by_stored_residual_differs": 0
+ },
+ "seconds": 200.0
+}

@@ -1,0 +1,142 @@
+{
+ "amendment": "PLAN_ESTUDIO_PAREJAS_D9_ENMIENDA_1.md",
+ "blocks_recorded": 568,
+ "blocks_without_record": {
+  "card 0": 0,
+  "card 1": 0
+ },
+ "cards": "two cards (amendment 1)",
+ "exit_code": 0,
+ "failing_pairs_f64": 0,
+ "ledger": {
+  "interrupted_not_recorded": [],
+  "runs": 16,
+  "uses": {
+   "f64:crosscheck": 20784,
+   "f64:pairs": 1587537,
+   "f64:port_check": 4352,
+   "f64:rule2": 34,
+   "f64:selfcheck": 0,
+   "interval": 0,
+   "screen:crosscheck": 2000000,
+   "screen:pairs": 142062404,
+   "screen:port_check": 4352,
+   "screen:rule2": 34,
+   "screen:selfcheck": 6732
+  }
+ },
+ "study": "PLAN_ESTUDIO_PAREJAS_D9.md",
+ "utc": "2026-12-19T03:53:46Z",
+ "verdict": {
+  "case": "a",
+  "complete": true,
+  "counts": {
+   "0.003": {
+    "final_both_wrong": 0,
+    "final_failing": 0,
+    "matcher_wrong": 0,
+    "outcome_changed_by_f64": 0,
+    "screen_both_wrong": 0,
+    "screen_failing": 0
+   },
+   "0.006": {
+    "final_both_wrong": 0,
+    "final_failing": 0,
+    "matcher_wrong": 0,
+    "outcome_changed_by_f64": 0,
+    "screen_both_wrong": 0,
+    "screen_failing": 0
+   },
+   "decisions_differing_inside_the_margin": 7,
+   "decisions_differing_outside_the_margin": 0,
+   "delta_all_max": 8.812836642135835e-05,
+   "delta_near_max": 2.521048166359563e-05,
+   "empty_syndrome": 0,
+   "in_margin": 167902,
+   "nonzero_residual_screen": 17221864,
+   "pairs": 141562404,
+   "reevaluated": 1582177,
+   "sample": 1415966
+  },
+  "failing_pairs_f64": 0,
+  "mode": "full",
+  "note": "the enumeration of plan section 1",
+  "per_basis": {
+   "X": {
+    "blocks_done": 284,
+    "blocks_in_all": 284,
+    "counts": {
+     "0.003": {
+      "final_both_wrong": 0,
+      "final_failing": 0,
+      "matcher_wrong": 0,
+      "outcome_changed_by_f64": 0,
+      "screen_both_wrong": 0,
+      "screen_failing": 0
+     },
+     "0.006": {
+      "final_both_wrong": 0,
+      "final_failing": 0,
+      "matcher_wrong": 0,
+      "outcome_changed_by_f64": 0,
+      "screen_both_wrong": 0,
+      "screen_failing": 0
+     },
+     "decisions_differing_inside_the_margin": 1,
+     "decisions_differing_outside_the_margin": 0,
+     "delta_all_max": 6.552286308192379e-05,
+     "delta_near_max": 2.521048166359563e-05,
+     "empty_syndrome": 0,
+     "in_margin": 82759,
+     "nonzero_residual_screen": 8528662,
+     "pairs": 70787151,
+     "reevaluated": 789563,
+     "sample": 707637
+    },
+    "fraction_evaluated": 1.0,
+    "pairs_evaluated": 70787151,
+    "pairs_in_all": 70787151
+   },
+   "Z": {
+    "blocks_done": 284,
+    "blocks_in_all": 284,
+    "counts": {
+     "0.003": {
+      "final_both_wrong": 0,
+      "final_failing": 0,
+      "matcher_wrong": 0,
+      "outcome_changed_by_f64": 0,
+      "screen_both_wrong": 0,
+      "screen_failing": 0
+     },
+     "0.006": {
+      "final_both_wrong": 0,
+      "final_failing": 0,
+      "matcher_wrong": 0,
+      "outcome_changed_by_f64": 0,
+      "screen_both_wrong": 0,
+      "screen_failing": 0
+     },
+     "decisions_differing_inside_the_margin": 6,
+     "decisions_differing_outside_the_margin": 0,
+     "delta_all_max": 8.812836642135835e-05,
+     "delta_near_max": 2.228182938823764e-05,
+     "empty_syndrome": 0,
+     "in_margin": 85143,
+     "nonzero_residual_screen": 8693202,
+     "pairs": 70775253,
+     "reevaluated": 792614,
+     "sample": 708329
+    },
+    "fraction_evaluated": 1.0,
+    "pairs_evaluated": 70775253,
+    "pairs_in_all": 70775253
+   }
+  },
+  "sentence": "every pair of mechanisms at d=9 was evaluated at p=0.003 and 0.006 and none is a failing set; with the single mechanisms, also all evaluated, the smallest failing weight of the Fast pipeline at d=9 is three at both values of p, in the detector error model; that a screened pair is not a failing set rests on the measured agreement of the screen with double precision, not on a proof"
+ },
+ "worker_exit_codes": [
+  0,
+  0
+ ]
+}

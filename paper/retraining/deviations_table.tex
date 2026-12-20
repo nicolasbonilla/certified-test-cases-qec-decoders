@@ -1,0 +1,35 @@
+\section{Changes from the registration of the fine-tuning study}
+\label{app:rt_deviations}
+Table~\ref{tab:rt_deviations} lists the changes from the registration of the fine-tuning study that concern how a quantity was computed, what was run again, what was known before unblinding, or when these notes were registered, one row per dated note and in the order of the notes. Seven further notes concern logistics only (the hosting of the jobs, communication, comment lines of one file). All notes are registered on OSF~\cite{p6notes,p6notesfinal} and are part of the deposit.
+\begin{table*}[t]
+\caption{\textbf{Changes from the registration of the fine-tuning study.} The last column gives the effect on the tests, the data and the analysis.}
+\label{tab:rt_deviations}
+\begin{ruledtabular}
+\begin{tabular}{llp{3.9cm}p{6.0cm}p{3.9cm}}
+No. & Date & Registered plan & What was done & Effect \\
+\hline
+1 & 2026-12-06 & The evaluation programs are frozen before any fine-tuned model exists. & The frozen loader asks for a label in the metadata of a weight file, which the fine-tuned files do not carry. A wrapper supplies the label in memory; the programs, the weight files and every tensor are unchanged. & None. \\
+2 & 2026-12-06 & The pilot evaluation E1 is rerun only after an infrastructure or tooling cause is fixed and written down, never because of its numbers. & Its first run reached its time limit before the program ended and wrote no output. It was rerun with a longer limit. & None (same program and inputs). \\
+3 & 2026-12-08 & Outputs of fine-tuned models stay sealed until unblinding, and the run times of evaluation jobs are hidden by padding. & The E1 evaluations of two models (arms A3 and A4, seed 1101) reached the time limit of their job, which became known before unblinding; no output existed or was opened. They were rerun in three parts with the same program and inputs, and the other main models of those arms were run in the same three parts from the start. & None on the computation; the analysis decisions had been fixed before. \\
+4 & 2026-12-09 & An evaluation job on Kaggle ends at a fixed time after its start, so that its length says nothing about an outcome. & One job that held 14 tasks ran longer than that fixed time. Only its total length became visible: no time per task or per model, and no outcome. & None. \\
+5 & 2026-12-11 & The evaluation E2 runs with fixed settings, one pair of model and shot list at a time; any further speed-up must reproduce the frozen outputs on the released model and be registered before it evaluates a fine-tuned model. & At $d=9$ two pairs are evaluated at the same time on the one GPU. Before use, the outputs on the released model were reproduced bit for bit on four registered lists. & None: the outputs are identical shot by shot. \\
+6 & 2026-12-12 & Each note is registered on OSF before the step it concerns. & The notes were written in a dated log. The log was registered on OSF as a whole on 2026-12-12 and, complete, on the day this paper was posted; most notes were therefore registered after the step they concern. & None. \\
+\end{tabular}
+\end{ruledtabular}
+\end{table*}
+\begin{table*}[t]
+\addtocounter{table}{-1}
+\caption{\textbf{Changes from the registration} (continued).}
+\begin{ruledtabular}
+\begin{tabular}{llp{3.9cm}p{6.0cm}p{3.9cm}}
+No. & Date & Registered plan & What was done & Effect \\
+\hline
+7 & 2026-12-13 & The exploratory comparison on public hardware data starts with a check that the hardware detectors, reordered to NVIDIA's input, have exactly the detector graph of the reference circuit; otherwise it is dropped. The registered program holds the check, and no reader of the datasets. & A program written after registration reads the circuits of the two datasets and calls the registered check unchanged, also on a copy with the coordinates turned by $45^\circ$. No experiment passed, and the comparison was dropped as registered. & None (the comparison is exploratory and outside the tests). \\
+8 & 2026-12-13 & New failures are reported with their weights and certificates. The evaluation programs are frozen before any fine-tuned model exists. & No frozen program certifies a failing set of a fine-tuned model. A program written before unblinding, and tested on the released model only, applies the two proofs of the audit with the fine-tuned model's network to the sets of the registered list that fail for that model and not for the released one. & None on the tests; the counts are descriptive. \\
+9 & 2026-12-13 & All pairs of faults at $d=9$ are evaluated for A3 and A2 of seed 1101. The 32-bit weights are a secondary column. & The pairs are evaluated last, after every registered test, with the audit's pair program and the model's weight file. The 32-bit column was not produced: the frozen programs round every weight file to 16 bits. & None on the tests. \\
+10 & 2026-12-14 & As above: an evaluation job on Kaggle ends at a fixed time after its start. & A second job that held 14 tasks ran longer than that fixed time (4.5 h instead of 4.0 h). Again only its total length became visible: no time per task or per model, and no outcome. & None. \\
+11 & 2026-12-14 & The fine-tuned model is compared with the released model under the fallback rule on the certified sets and on sampled shots. The frozen programs cover the sampled shots only. & A program written before unblinding, with the definition fixed then, says which certified sets the fallback rule fixes for the released model. It was run after unblinding, and the table program was changed to read its output. & None on the tests; the comparison is descriptive. \\
+12 & 2026-12-14 & Fallback rule defined for A0 only; variants measured at p = 0.003 and 0.006. & Added after unblinding, with the results known: the fallback rule read for the fine-tuned models, and A3-L2SP measured at p = 0.001 and 0.0015. Both are reported as exploratory. & None on the tests or the registered tables. \\
+\end{tabular}
+\end{ruledtabular}
+\end{table*}

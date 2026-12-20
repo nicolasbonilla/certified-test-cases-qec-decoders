@@ -1,0 +1,25 @@
+
+\begin{table*}[tbp]
+\caption{\textbf{E1: certified failing sets fixed, by collection and arm.} Per cent of the collection's sets that are fixed (the pipeline is right at every $p$ at which the set is certified for A0, and both proofs certify it; a proof that does not conclude counts as not fixed), mean over the six seeds, with the smallest and largest seed in parentheses. A0 fixes none in any collection. New families: failing sets that share at most one fault with any training case. Held-out $d=9$ cases are held-out variants of the trained motifs; in stratum 2 the oracle shared-fault baseline fixes every case (69/69 test, 81/81 validation). n.m.: not measured. $^{*}$Fewer than six seeds. Per-seed values with Wilson $95\%$ intervals: data/e1\_per\_seed.csv.}
+\label{tab:rt_e1}
+\footnotesize\setlength{\tabcolsep}{1pt}
+\begin{ruledtabular}
+\begin{tabular}{lrccccc}
+Collection & Sets & A1 & A2 & A3 & A4 & A5 \\
+\hline
+H1 set (new families) & 600 & 17.7 (16.3--18.8) & 27.1 (25.5--28.7) & 47.4 (46.2--48.2) & 35.8 (35.3--36.3) & 35.6 (34.3--36.5) \\
+H1 set without the 30 overlap sets & 570 & 18.0 (16.5--19.1) & 27.6 (25.8--29.1) & 46.6 (45.4--47.5) & 35.2 (34.6--35.8) & 34.9 (33.9--35.4) \\
+$d=9$ training split & 294 & 8.8 (8.5--9.5) & 13.7 (12.2--14.6) & 99.7 (99.7--99.7) & 99.7 (99.7--99.7) & 62.9 (61.2--65.0) \\
+$d=9$ held-out test, stratum 1 & 28 & 23.8 (17.9--28.6) & 25.6 (21.4--32.1) & 91.1 (89.3--92.9) & 83.3 (82.1--85.7) & 60.1 (57.1--60.7) \\
+$d=9$ held-out test, stratum 2 & 69 & 8.9 (7.2--10.1) & 13.5 (11.6--14.5) & 90.1 (89.9--91.3) & 85.0 (84.1--85.5) & 51.4 (50.7--53.6) \\
+$d=9$ held-out validation, stratum 1 & 18 & 5.6 (0.0--11.1) & 11.1 (5.6--16.7) & 94.4 (94.4--94.4) & 90.7 (83.3--94.4) & 32.4 (27.8--38.9) \\
+$d=9$ held-out validation, stratum 2 & 81 & 11.7 (9.9--13.6) & 21.6 (18.5--23.5) & 98.4 (96.3--100.0) & 89.1 (87.7--90.1) & 65.2 (64.2--65.4) \\
+$d=13$, no $d=9$ image & 13 & 53.8 (23.1--69.2) & 51.3 (30.8--69.2) & 94.9 (84.6--100.0) & 55.1 (53.8--61.5) & 92.3 (84.6--100.0) \\
+$d=11$ & 11 & 7.6 (0.0--9.1) & 9.1 (9.1--9.1) & 100.0 (100.0--100.0) & 100.0 (100.0--100.0) & 93.9 (90.9--100.0) \\
+$d=13$, seen pattern & 146 & 6.5 (4.8--8.9) & 19.5 (16.4--23.3) & 85.2 (84.2--86.3) & 82.0 (81.5--82.2) & 36.6 (32.2--43.2) \\
+$d=13$, image of a held-out case & 24 & 45.8 (16.7--62.5) & 34.0 (25.0--50.0) & 63.9 (41.7--75.0) & 55.6 (54.2--58.3) & 30.6 (29.2--33.3) \\
+$d=17$ & 256 & 7.0 (6.2--8.6) & 12.1 (12.1--12.1) & 98.6 (98.0--98.8) & 98.8 (98.4--98.8) & 64.6 (64.5--64.8) \\
+$d=21$ & 66 & 3.3 (3.0--4.5) & 7.6 (7.6--7.6) & 93.7 (92.4--93.9) & 90.4 (89.4--90.9) & 37.9 (37.9--37.9) \\
+\end{tabular}
+\end{ruledtabular}
+\end{table*}

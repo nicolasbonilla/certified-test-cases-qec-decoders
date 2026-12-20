@@ -1,0 +1,144 @@
+[2026-11-18T04:45:18Z +     0.1s] search fast_d9_T9_multi: /kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-nvidia-ising-weights/ising_decoder_surface_code_1_fast_r9_v1.0.77_fp16.safetensors (sha256 22db7ad25b584d7588493d6ef815381c8d1263cfb29f212391a591b285ad0a05); margin 0.0143808391 (stop rule 1b margin from /kaggle/working/ideaA_code/session1_inputs/compare_fast_d9_summary.json); emulation fp16/separate (from /kaggle/working/ideaA_code/session1_inputs/compare_fast_d9_summary.json); prior evaluations 24152
+[2026-11-18T04:45:18Z +     0.4s] basis X: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -4.69528
+[2026-11-18T04:45:18Z +     0.5s] basis X: zero syndrome, mode fp16: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -4.69531
+[2026-11-18T04:45:18Z +     0.5s] basis Z: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -4.75443
+[2026-11-18T04:45:19Z +     0.6s] basis Z: zero syndrome, mode fp16: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -4.75391
+[2026-11-18T04:45:20Z +     1.7s] basis X: 720 detectors, 11899 mechanisms (undecomposed model at p=0.006); circuits {"0.003": "0fa86bd7b534da215f58cb4611236db52d60ddc588da819b0d547a91026195e2", "0.006": "2f0e9b8d357fd57b289185ce23ecf4550e66f399354cc35ea26865df8cf939fe"}
+[2026-11-18T04:45:20Z +     1.7s] basis Z: 720 detectors, 11898 mechanisms (undecomposed model at p=0.006); circuits {"0.003": "08fadb55e9b763334da2373c9e09baa95f5f1ce0d2f9558e9f72970387bc8bc6", "0.006": "31630d37b979a95bf322970d5bb05975b5248c649269d42683a07d8965b77fda"}
+[2026-11-18T04:45:20Z +     1.7s] search: batch 133; ledger: 0 started, 475848 allowed; checkpoint every 3 min; time limit 412 min
+[2026-11-18T04:45:20Z +     1.7s] family A basis X: start (budget 150000; 0 already evaluated)
+[2026-11-18T04:45:20Z +     1.7s] basis X: family A: 3296 edges in the matcher's graph at p=0.006; exact Dijkstra, then up to 20000 runs
+[2026-11-18T04:46:12Z +    54.2s] basis X: family A: W_min 33.069228 (9 edges in the exact path, path 1); 20000 runs; 1 distinct minimum-weight paths (path 1 included); 1 kept, 0 dropped (no mechanism), 0 dropped (repeated edge)
+[2026-11-18T04:46:22Z +    64.3s] family A basis X: 246 evaluated in this family; 246 stored in all; ledger 246; 0.0410 s per candidate in this run
+[2026-11-18T04:46:22Z +    64.3s] family A basis X: candidates exhausted; 246 evaluated
+[2026-11-18T04:46:22Z +    64.3s] family A basis Z: start (budget 150000; 0 already evaluated)
+[2026-11-18T04:46:22Z +    64.3s] basis Z: family A: 3296 edges in the matcher's graph at p=0.006; exact Dijkstra, then up to 20000 runs
+[2026-11-18T04:47:14Z +   115.9s] basis Z: family A: W_min 33.594854 (9 edges in the exact path, path 1); 20000 runs; 1 distinct minimum-weight paths (path 1 included); 1 kept, 0 dropped (no mechanism), 0 dropped (repeated edge)
+[2026-11-18T04:47:24Z +   126.3s] family A basis Z: 246 evaluated in this family; 492 stored in all; ledger 492; 0.0415 s per candidate in this run
+[2026-11-18T04:47:24Z +   126.3s] family A basis Z: candidates exhausted; 246 evaluated
+[2026-11-18T04:47:24Z +   126.3s] family B basis X: start (budget 75000; 0 already evaluated)
+[2026-11-18T04:48:26Z +   188.5s] family B basis X: 1501 evaluated in this family; 1993 stored in all; ledger 1993; 0.0414 s per candidate in this run
+[2026-11-18T04:49:28Z +   249.8s] family B basis X: 2976 evaluated in this family; 3468 stored in all; ledger 3468; 0.0414 s per candidate in this run
+[2026-11-18T04:50:28Z +   310.5s] family B basis X: 4439 evaluated in this family; 4931 stored in all; ledger 4931; 0.0414 s per candidate in this run
+[2026-11-18T04:50:28Z +   310.5s] checkpoint written (X 4685, Z 246)
+[2026-11-18T04:51:29Z +   371.1s] family B basis X: 5913 evaluated in this family; 6405 stored in all; ledger 6405; 0.0413 s per candidate in this run
+[2026-11-18T04:52:31Z +   433.4s] family B basis X: 7443 evaluated in this family; 7935 stored in all; ledger 7935; 0.0411 s per candidate in this run
+[2026-11-18T04:53:30Z +   492.0s] checkpoint written (X 9103, Z 246)
+[2026-11-18T04:53:36Z +   498.2s] family B basis X: 9013 evaluated in this family; 9505 stored in all; ledger 9505; 0.0411 s per candidate in this run
+[2026-11-18T04:54:39Z +   560.9s] family B basis X: 10531 evaluated in this family; 11023 stored in all; ledger 11023; 0.0411 s per candidate in this run
+[2026-11-18T04:55:41Z +   623.0s] family B basis X: 12035 evaluated in this family; 12527 stored in all; ledger 12527; 0.0411 s per candidate in this run
+[2026-11-18T04:56:34Z +   676.4s] checkpoint written (X 13568, Z 246)
+[2026-11-18T04:56:41Z +   683.1s] family B basis X: 13482 evaluated in this family; 13974 stored in all; ledger 13974; 0.0411 s per candidate in this run
+[2026-11-18T04:57:41Z +   743.5s] family B basis X: 14961 evaluated in this family; 15453 stored in all; ledger 15453; 0.0411 s per candidate in this run
+[2026-11-18T04:58:44Z +   806.0s] family B basis X: 16447 evaluated in this family; 16939 stored in all; ledger 16939; 0.0412 s per candidate in this run
+[2026-11-18T04:59:34Z +   856.5s] checkpoint written (X 17926, Z 246)
+[2026-11-18T04:59:46Z +   868.3s] family B basis X: 17964 evaluated in this family; 18456 stored in all; ledger 18456; 0.0411 s per candidate in this run
+[2026-11-18T05:00:48Z +   930.2s] family B basis X: 19454 evaluated in this family; 19946 stored in all; ledger 19946; 0.0412 s per candidate in this run
+[2026-11-18T05:01:50Z +   992.2s] family B basis X: 20948 evaluated in this family; 21440 stored in all; ledger 21440; 0.0412 s per candidate in this run
+[2026-11-18T05:02:38Z +  1040.5s] checkpoint written (X 22354, Z 246)
+[2026-11-18T05:02:55Z +  1056.8s] family B basis X: 22502 evaluated in this family; 22994 stored in all; ledger 22994; 0.0412 s per candidate in this run
+[2026-11-18T05:03:16Z +  1077.7s] family B basis X: steps done; 23003 evaluated
+[2026-11-18T05:03:16Z +  1077.7s] family B basis Z: start (budget 75000; 0 already evaluated)
+[2026-11-18T05:03:55Z +  1116.9s] family B basis Z: 932 evaluated in this family; 24427 stored in all; ledger 24427; 0.0412 s per candidate in this run
+[2026-11-18T05:05:00Z +  1182.4s] family B basis Z: 2490 evaluated in this family; 25985 stored in all; ledger 25985; 0.0413 s per candidate in this run
+[2026-11-18T05:06:01Z +  1242.9s] family B basis Z: 3929 evaluated in this family; 27424 stored in all; ledger 27424; 0.0413 s per candidate in this run
+[2026-11-18T05:06:17Z +  1259.2s] checkpoint written (X 23249, Z 4558)
+[2026-11-18T05:07:02Z +  1304.4s] family B basis Z: 5387 evaluated in this family; 28882 stored in all; ledger 28882; 0.0413 s per candidate in this run
+[2026-11-18T05:08:05Z +  1366.7s] family B basis Z: 6844 evaluated in this family; 30339 stored in all; ledger 30339; 0.0414 s per candidate in this run
+[2026-11-18T05:09:09Z +  1430.8s] family B basis Z: 8386 evaluated in this family; 31881 stored in all; ledger 31881; 0.0414 s per candidate in this run
+[2026-11-18T05:09:23Z +  1444.7s] checkpoint written (X 23249, Z 8970)
+[2026-11-18T05:10:10Z +  1492.0s] family B basis Z: 9855 evaluated in this family; 33350 stored in all; ledger 33350; 0.0414 s per candidate in this run
+[2026-11-18T05:11:10Z +  1552.5s] family B basis Z: 11320 evaluated in this family; 34815 stored in all; ledger 34815; 0.0414 s per candidate in this run
+[2026-11-18T05:12:15Z +  1617.3s] family B basis Z: 12881 evaluated in this family; 36376 stored in all; ledger 36376; 0.0414 s per candidate in this run
+[2026-11-18T05:12:23Z +  1625.2s] checkpoint written (X 23249, Z 13318)
+[2026-11-18T05:13:21Z +  1682.9s] family B basis Z: 14476 evaluated in this family; 37971 stored in all; ledger 37971; 0.0414 s per candidate in this run
+[2026-11-18T05:14:24Z +  1745.9s] family B basis Z: 16017 evaluated in this family; 39512 stored in all; ledger 39512; 0.0413 s per candidate in this run
+[2026-11-18T05:15:26Z +  1808.3s] family B basis Z: 17527 evaluated in this family; 41022 stored in all; ledger 41022; 0.0413 s per candidate in this run
+[2026-11-18T05:15:26Z +  1808.4s] checkpoint written (X 23249, Z 17773)
+[2026-11-18T05:16:29Z +  1870.9s] family B basis Z: 19026 evaluated in this family; 42521 stored in all; ledger 42521; 0.0413 s per candidate in this run
+[2026-11-18T05:17:29Z +  1931.4s] family B basis Z: 20477 evaluated in this family; 43972 stored in all; ledger 43972; 0.0413 s per candidate in this run
+[2026-11-18T05:18:30Z +  1991.7s] family B basis Z: 21912 evaluated in this family; 45407 stored in all; ledger 45407; 0.0414 s per candidate in this run
+[2026-11-18T05:18:30Z +  1991.7s] checkpoint written (X 23249, Z 22158)
+[2026-11-18T05:19:33Z +  2055.1s] family B basis Z: 23432 evaluated in this family; 46927 stored in all; ledger 46927; 0.0414 s per candidate in this run
+[2026-11-18T05:20:08Z +  2089.8s] family B basis Z: steps done; 24261 evaluated
+[2026-11-18T05:20:08Z +  2089.8s] family C basis X: start (budget 25000; 0 already evaluated)
+[2026-11-18T05:20:08Z +  2090.0s] basis X: family C: 1039873 pairs of mechanisms share a detector (budget 25000)
+[2026-11-18T05:20:36Z +  2118.1s] family C basis X: 665 evaluated in this family; 48421 stored in all; ledger 48421; 0.0414 s per candidate in this run
+[2026-11-18T05:21:36Z +  2178.5s] family C basis X: 2128 evaluated in this family; 49884 stored in all; ledger 49884; 0.0414 s per candidate in this run
+[2026-11-18T05:22:41Z +  2243.4s] family C basis X: 3724 evaluated in this family; 51480 stored in all; ledger 51480; 0.0413 s per candidate in this run
+[2026-11-18T05:23:08Z +  2270.4s] checkpoint written (X 27638, Z 24507)
+[2026-11-18T05:23:47Z +  2308.6s] family C basis X: 5320 evaluated in this family; 53076 stored in all; ledger 53076; 0.0413 s per candidate in this run
+[2026-11-18T05:24:52Z +  2373.7s] family C basis X: 6916 evaluated in this family; 54672 stored in all; ledger 54672; 0.0413 s per candidate in this run
+[2026-11-18T05:25:57Z +  2438.6s] family C basis X: 8512 evaluated in this family; 56268 stored in all; ledger 56268; 0.0413 s per candidate in this run
+[2026-11-18T05:26:13Z +  2454.9s] checkpoint written (X 32160, Z 24507)
+[2026-11-18T05:27:01Z +  2503.3s] family C basis X: 10108 evaluated in this family; 57864 stored in all; ledger 57864; 0.0413 s per candidate in this run
+[2026-11-18T05:28:06Z +  2567.9s] family C basis X: 11704 evaluated in this family; 59460 stored in all; ledger 59460; 0.0412 s per candidate in this run
+[2026-11-18T05:29:11Z +  2633.1s] family C basis X: 13300 evaluated in this family; 61056 stored in all; ledger 61056; 0.0412 s per candidate in this run
+[2026-11-18T05:29:16Z +  2638.6s] checkpoint written (X 36682, Z 24507)
+[2026-11-18T05:30:16Z +  2698.4s] family C basis X: 14896 evaluated in this family; 62652 stored in all; ledger 62652; 0.0412 s per candidate in this run
+[2026-11-18T05:31:17Z +  2759.3s] family C basis X: 16359 evaluated in this family; 64115 stored in all; ledger 64115; 0.0412 s per candidate in this run
+[2026-11-18T05:32:21Z +  2823.2s] family C basis X: 17955 evaluated in this family; 65711 stored in all; ledger 65711; 0.0412 s per candidate in this run
+[2026-11-18T05:32:21Z +  2823.3s] checkpoint written (X 41204, Z 24507)
+[2026-11-18T05:33:21Z +  2883.4s] family C basis X: 19418 evaluated in this family; 67174 stored in all; ledger 67174; 0.0412 s per candidate in this run
+[2026-11-18T05:34:26Z +  2948.4s] family C basis X: 21014 evaluated in this family; 68770 stored in all; ledger 68770; 0.0412 s per candidate in this run
+[2026-11-18T05:35:26Z +  3008.5s] family C basis X: 22477 evaluated in this family; 70233 stored in all; ledger 70233; 0.0412 s per candidate in this run
+[2026-11-18T05:35:27Z +  3008.6s] checkpoint written (X 45726, Z 24507)
+[2026-11-18T05:36:32Z +  3073.8s] family C basis X: 24073 evaluated in this family; 71829 stored in all; ledger 71829; 0.0412 s per candidate in this run
+[2026-11-18T05:37:10Z +  3111.7s] family C basis X: budget used; 25000 evaluated
+[2026-11-18T05:37:10Z +  3111.8s] family C basis Z: start (budget 25000; 0 already evaluated)
+[2026-11-18T05:37:10Z +  3111.9s] basis Z: family C: 1039963 pairs of mechanisms share a detector (budget 25000)
+[2026-11-18T05:37:32Z +  3134.1s] family C basis Z: 532 evaluated in this family; 73288 stored in all; ledger 73288; 0.0412 s per candidate in this run
+[2026-11-18T05:38:32Z +  3194.2s] family C basis Z: 1995 evaluated in this family; 74751 stored in all; ledger 74751; 0.0412 s per candidate in this run
+[2026-11-18T05:39:32Z +  3254.3s] family C basis Z: 3458 evaluated in this family; 76214 stored in all; ledger 76214; 0.0412 s per candidate in this run
+[2026-11-18T05:40:10Z +  3292.1s] checkpoint written (X 48249, Z 28896)
+[2026-11-18T05:40:37Z +  3319.3s] family C basis Z: 5054 evaluated in this family; 77810 stored in all; ledger 77810; 0.0411 s per candidate in this run
+[2026-11-18T05:41:39Z +  3380.9s] family C basis Z: 6517 evaluated in this family; 79273 stored in all; ledger 79273; 0.0412 s per candidate in this run
+[2026-11-18T05:42:40Z +  3442.1s] family C basis Z: 7980 evaluated in this family; 80736 stored in all; ledger 80736; 0.0412 s per candidate in this run
+[2026-11-18T05:43:13Z +  3474.8s] checkpoint written (X 48249, Z 33285)
+[2026-11-18T05:43:45Z +  3507.0s] family C basis Z: 9576 evaluated in this family; 82332 stored in all; ledger 82332; 0.0411 s per candidate in this run
+[2026-11-18T05:44:45Z +  3567.1s] family C basis Z: 11039 evaluated in this family; 83795 stored in all; ledger 83795; 0.0411 s per candidate in this run
+[2026-11-18T05:45:45Z +  3627.2s] family C basis Z: 12502 evaluated in this family; 85258 stored in all; ledger 85258; 0.0411 s per candidate in this run
+[2026-11-18T05:46:18Z +  3660.2s] checkpoint written (X 48249, Z 37807)
+[2026-11-18T05:46:51Z +  3692.6s] family C basis Z: 14098 evaluated in this family; 86854 stored in all; ledger 86854; 0.0411 s per candidate in this run
+[2026-11-18T05:47:56Z +  3757.6s] family C basis Z: 15694 evaluated in this family; 88450 stored in all; ledger 88450; 0.0411 s per candidate in this run
+[2026-11-18T05:48:56Z +  3817.8s] family C basis Z: 17157 evaluated in this family; 89913 stored in all; ledger 89913; 0.0411 s per candidate in this run
+[2026-11-18T05:49:23Z +  3845.1s] checkpoint written (X 48249, Z 42329)
+[2026-11-18T05:50:01Z +  3883.0s] family C basis Z: 18753 evaluated in this family; 91509 stored in all; ledger 91509; 0.0411 s per candidate in this run
+[2026-11-18T05:51:02Z +  3944.2s] family C basis Z: 20216 evaluated in this family; 92972 stored in all; ledger 92972; 0.0411 s per candidate in this run
+[2026-11-18T05:52:07Z +  4009.1s] family C basis Z: 21812 evaluated in this family; 94568 stored in all; ledger 94568; 0.0411 s per candidate in this run
+[2026-11-18T05:52:23Z +  4025.2s] checkpoint written (X 48249, Z 46718)
+[2026-11-18T05:53:09Z +  4071.1s] family C basis Z: 23408 evaluated in this family; 96164 stored in all; ledger 96164; 0.0411 s per candidate in this run
+[2026-11-18T05:54:13Z +  4135.0s] family C basis Z: 25000 evaluated in this family; 97756 stored in all; ledger 97756; 0.0411 s per candidate in this run
+[2026-11-18T05:54:13Z +  4135.0s] family C basis Z: budget used; 25000 evaluated
+SEARCH WITH 2 TO 4 FAULTS (PLAN_SESION_2.md) -- fast_d9_T9_multi
+finished: True   stop reason: None   cap of rule 3 reached: False
+numbers as PLAN_SESION_2.md fixes them: True
+readings and precisions: fixed in PLAN_SESION_2.md section 5 (2026-11-17, evening, before session 2 ran) and followed by the code: D1, rule 3 and session 1: 24,152 prior evaluations (session 1's 23,797 single faults at d = 9 and the 355 of its d = 3 code exercise), the search stops when the total reaches 500,000; D2, section 0: session 1's large outputs are not attached (its two small files travel SHA-256 pinned; the mechanism lists are rebuilt and checked); family A: the exact path is path 1, then the distinct paths of the randomised runs; family B: the chains advance together, the voxels of the score, the mutation draw, duplicate steps, integer acceptance; generators and order; hits and confirmation: the 16-bit emulation inside the search step, NVIDIA's module on at least 256 rows and at most 2,000 distinct hits per basis; section 4, the case below the cap
+weights SHA-256: 22db7ad25b584d7588493d6ef815381c8d1263cfb29f212391a591b285ad0a05
+margin of rule 1b: 0.014380839148401492 (stop rule 1b margin from /kaggle/working/ideaA_code/session1_inputs/compare_fast_d9_summary.json); emulation fp16/separate (from /kaggle/working/ideaA_code/session1_inputs/compare_fast_d9_summary.json)
+evaluated and stored: 97756; evaluations started (ledger): 97756; cap 500000 minus prior evaluations 24152
+stop rule 2, basis X: decisions equal to 1 on the zero syndrome: 0
+stop rule 2, basis Z: decisions equal to 1 on the zero syndrome: 0
+family A basis X: 246 of budget 150000 evaluated (candidates exhausted); unused 149754
+family A basis Z: 246 of budget 150000 evaluated (candidates exhausted); unused 149754
+family B basis X: 23003 of budget 75000 evaluated (steps done); unused 51997
+family B basis Z: 24261 of budget 75000 evaluated (steps done); unused 50739
+family C basis X: 25000 of budget 25000 evaluated (budget used); unused 0
+family C basis Z: 25000 of budget 25000 evaluated (budget used); unused 0
+family C basis X: 1039873 pairs of mechanisms share a detector; fraction evaluated 0.024041397362947206, looked at 0.024070247039782743
+family C basis Z: 1039963 pairs of mechanisms share a detector; fraction evaluated 0.024039316783385563, looked at 0.02408162598092432
+family A basis X: W_min 33.069227932385864 (9 edges); path 1 is the exact path: True; 20000 runs; 1 distinct minimum-weight paths; kept 1; dropped 0 (no mechanism) and 0 (repeated edge)
+family A basis Z: W_min 33.59485394744581 (9 edges); path 1 is the exact path: True; 20000 runs; 1 distinct minimum-weight paths; kept 1; dropped 0 (no mechanism) and 0 (repeated edge)
+basis X: 48249 evaluated; HITS 283; both fail 10; inside the margin 1563; largest s 17
+    p=0.003: PyMatching alone fails 7 | pipeline fails 288 | HITS 281 | both fail 7
+    p=0.006: PyMatching alone fails 11 | pipeline fails 290 | HITS 280 | both fail 10
+    emulation fp16/separate on 1842 candidates: decisions differ on 43; emulated pipeline fails where PyMatching alone succeeds: p=0.003: 281 (not a hit in f64: 0), p=0.006: 280 (not a hit in f64: 0)
+    two-path check: {"checked": 481, "passed": true, "sample": "200 drawn with numpy default_rng(20261199) + every hit (at most 2000)", "seconds": 8.752426862716675}
+basis Z: 49507 evaluated; HITS 207; both fail 7; inside the margin 1301; largest s 15
+    p=0.003: PyMatching alone fails 2 | pipeline fails 209 | HITS 207 | both fail 2
+    p=0.006: PyMatching alone fails 7 | pipeline fails 209 | HITS 202 | both fail 7
+    emulation fp16/separate on 1503 candidates: decisions differ on 42; emulated pipeline fails where PyMatching alone succeeds: p=0.003: 207 (not a hit in f64: 0), p=0.006: 202 (not a hit in f64: 0)
+    two-path check: {"checked": 407, "passed": true, "sample": "200 drawn with numpy default_rng(20261200) + every hit (at most 2000)", "seconds": 7.475862979888916}
+HITS IN ALL: 490  (each is only a candidate for a case: rule 4 asks for the confirmation)
+file for NVIDIA's module: {"bases": ["X", "Z"], "file": "fast_d9_T9_multi_hits_for_nvidia.npz", "file_sha256": "6433dfaffd3d6ca7957795a64ffda286aadc74210a3d7408fe118ba090790a94", "hits_per_basis": {"X": 283, "Z": 207}, "hits_sent_per_basis": {"X": 283, "Z": 207}, "n_rows": 283, "truncated": {"X": false, "Z": false}}
+RESULT: exit code 8; hits 490; finished True; stop reason None

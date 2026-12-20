@@ -1,0 +1,14 @@
+[   0.00 min] GPUs ['0, Tesla T4, 580.178.04', '1, Tesla T4, 580.178.04']; python 3.13.16
+[   5.93 min] EXCEPTION:
+Traceback (most recent call last):
+  File "/kaggle/src/script.py", line 219, in <module>
+    main()
+    ~~~~^^
+  File "/kaggle/src/script.py", line 184, in main
+    install_pins()
+    ~~~~~~~~~~~~^^
+  File "/kaggle/src/script.py", line 170, in install_pins
+    raise RuntimeError("training-relevant pins not met: %s" % critical)
+RuntimeError: training-relevant pins not met: ['numpy']
+
+[   5.93 min] END

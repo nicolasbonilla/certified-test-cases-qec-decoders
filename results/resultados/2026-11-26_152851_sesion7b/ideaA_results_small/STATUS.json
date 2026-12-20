@@ -1,0 +1,68 @@
+{
+  "code_source": "/kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-decoder-audit-code",
+  "collector_exit_code": 0,
+  "gpu_text": "Tesla T4 (CUDA compute capability 7.5)",
+  "machine": {
+    "cuda_available": true,
+    "gpus": [
+      {
+        "capability": [
+          7,
+          5
+        ],
+        "index": 0,
+        "memory_gb": 14.6,
+        "name": "Tesla T4"
+      },
+      {
+        "capability": [
+          7,
+          5
+        ],
+        "index": 1,
+        "memory_gb": 14.6,
+        "name": "Tesla T4"
+      }
+    ],
+    "logical_cpus": 4,
+    "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130"
+  },
+  "part": "B",
+  "plan_sha256": "a295bb3e406f9fc7173ba363591e71b8500560e17c02cc50c369a0080745d1ac",
+  "prior_archive": "the ledger of part B is in the small results: ledger_of_part_B/s7_rule3_ledger_fast.json (SHA-256 8fac02f244780b856f2d0e7bb4f68e1fc9a50acbb23baa89b3f90586cc5b4675; prior 493513 + started 2630; by use {\"confirm_hits_my_copy\": 66, \"nvidia_rows\": 2560, \"nvidia_warmup_rows\": 4}; records ['part_b', 'r42_outcome'])",
+  "priors": {
+    "PLAN7_SHA256": "a295bb3e406f9fc7173ba363591e71b8500560e17c02cc50c369a0080745d1ac",
+    "declaration": "earlier_runs_of_session7: 1",
+    "prior": 493165,
+    "session7_prior": [
+      "README.txt: SHA-256 ee536018c9f8f759fb7f9e945c3acef00be179fe6e6381d2939f644b06c20419",
+      "SESSION7A_SUMMARY.txt: SHA-256 da92a016a42236d0badc92b5ae68acbb50731f187db270250e18ee11758f8ae6",
+      "SHA256SUMS.txt: SHA-256 366ac821ced82ee82caaa106c178f10ee91a61f15022eb2786e6670e85777b08",
+      "r43_results.json: SHA-256 8a3c2184ade5d2aea9c144561140e583b0ecd17d3a22376f99086ca25001ab27",
+      "r44_results.json: SHA-256 46a63d8eaa56d4a81767d1673465849b24cb936e1d3d3bc394e1a91ac279ebac",
+      "s7_candidates_results.json: SHA-256 6a53cd4744aa391b6b2db7997dd223599cdc04ca16cb7fc801369cb8810a3bce",
+      "s7_gate.json: SHA-256 9c704cafcbdb3464b8bee4834b929176ad66d0f0f806b8e103faf915409269b5",
+      "s7_hits.json: SHA-256 d04dd65b31c436a91b64b5f4bc1662809a77cb43b5a971e8d5b186e6e497462d",
+      "s7_rule3_ledger_fast.json: prior 493165 + started 348, SHA-256 aeb027e8b68723cb74dd59d5f65b733529369fe5de65f8f938b5b3fa1f1585cc",
+      "session7a_summary.json: SHA-256 b146d4215850d79d725b6ffd74c92c359914820f5060dcfd1e4106b1d01435d5"
+    ]
+  },
+  "python_version": "3.13.16",
+  "reason": null,
+  "rules_acceptance_line": "> **Aceptaci\u00f3n:** ACEPTADO por el autor el 16-11-2026",
+  "rules_accepted": true,
+  "rules_sha256": "e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a",
+  "seconds_total": 390.060742855072,
+  "session_exit_code": 21,
+  "setup_exit_code": 0,
+  "started_utc": "2026-11-26T14:20:32Z",
+  "status": "PART B FINISHED: AT LEAST ONE FAILING SET CERTIFIED AT p = 0.006 (R4.2, R4.3 and R4.4 hold; read SESSION7B_SUMMARY.txt)",
+  "torch_version": "2.11.0+cu130",
+  "weights": {
+    "fast": "/kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-nvidia-ising-weights/ising_decoder_surface_code_1_fast_r9_v1.0.77_fp16.safetensors"
+  },
+  "work": "/kaggle/temp/ideaA_work",
+  "written_utc": "2026-11-26T14:27:02Z"
+}

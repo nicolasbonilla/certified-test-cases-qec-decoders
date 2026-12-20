@@ -1,0 +1,28 @@
+{
+  "bases": "X,Z",
+  "distance": 13,
+  "distinct_hits_sent": 184,
+  "file": "/kaggle/temp/ideaA_work/session5b/search_d13/s5b_fast_d13_hits_for_nvidia.npz",
+  "file_sha256": "0ca7cce7cd74ef53e7443d77db3f43b80758d56a403fb99fad915a3fb1676bb1",
+  "hits_per_basis": {
+    "X": 74,
+    "Z": 110
+  },
+  "ledger_passes_meaning": "rows x bases x 2 p x 5 (fp64, asshipped, asshipped_nocompile, the unmodified program with and without torch.compile), reserved in the ledger of rule 3 BEFORE the dump is launched, as session3.py counted it (PLAN_SESION_5.md section 2)",
+  "ledger_passes_to_reserve": 5120,
+  "ledger_reserved": 5120,
+  "meta": "/kaggle/temp/ideaA_work/session5b/search_d13/s5b_fast_d13_hits_for_nvidia.json",
+  "n_rows": 256,
+  "passes_counted_apart": {
+    "confirm_hits_emulation_fp16": 0,
+    "confirm_hits_my_copy_f64": 184,
+    "nvidia_compile_warmup_rows": 8,
+    "nvidia_hooked_rows": 3072,
+    "nvidia_runs_not_finished": 0,
+    "nvidia_unmodified_program_rows": 2048
+  },
+  "passes_notes": [],
+  "reserved_for_sha256": "0ca7cce7cd74ef53e7443d77db3f43b80758d56a403fb99fad915a3fb1676bb1",
+  "reserved_utc": "2026-11-21T22:18:18Z",
+  "run": true
+}

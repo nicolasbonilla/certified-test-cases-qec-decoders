@@ -1,0 +1,2039 @@
+{
+ "complete": true,
+ "counts": {
+  "DEFECT": 0,
+  "accurate": {
+   "DEFECT": 0,
+   "does not hold": 0,
+   "holds": 12,
+   "not done": 0,
+   "not reached": 0
+  },
+  "adopted": 0,
+  "does not hold": 0,
+  "fast": {
+   "DEFECT": 0,
+   "does not hold": 0,
+   "holds": 20,
+   "not done": 0,
+   "not reached": 0
+  },
+  "holds": 32,
+  "not done": 0,
+  "not reached": 0
+ },
+ "cut": null,
+ "defect": null,
+ "done": true,
+ "fingerprint": "a850d215828f258c072fe04ef12c5f44a3216d764dd9cd6803df65db1f73c752",
+ "items": {
+  "accurate_d13:X:101187": {
+   "ball": {
+    "first_layer_sums_are_exact_balls": true,
+    "largest_logit_radius": 2.902106162407895e-30,
+    "seconds_activations": 3.800200939178467,
+    "seconds_products": 26.424661874771118
+   },
+   "basis": "X",
+   "check": {
+    "defect": false,
+    "holds": true,
+    "largest_abs_midpoint_minus_f64": 6.394884621840902e-14,
+    "largest_radius": 1.2872688231352683e-30,
+    "listed": [],
+    "n_contains_zero": 0,
+    "n_decisions": 6409,
+    "n_disjoint": 0,
+    "n_side_ok": 6409,
+    "n_wrong_side": 0,
+    "smallest_abs_midpoint": 0.1937689015663775,
+    "smallest_abs_midpoint_over_radius": 2.0876173655985053e+29
+   },
+   "class": "certified",
+   "d": 13,
+   "defect": false,
+   "group": "accurate_d13: drawn (position 366 of the 580 others in R4.3's order)",
+   "holds": true,
+   "id": "accurate_d13:X:101187",
+   "interval": {
+    "decisions": 6409,
+    "decisions_certified_by_the_interval": 6409,
+    "f64_logits_inside": true,
+    "largest_radius": 1.0311399023542308e-05,
+    "min_abs_centre": 0.19376890229781343,
+    "recomputed_r43_holds": true,
+    "stored_min_abs_centre": 0.19376890229781346
+   },
+   "model": "accurate",
+   "my_copy": {
+    "decision_margin_f64": 0.19376890156638163,
+    "decisions_on": 2,
+    "stored_decision_margin_f64": 0.19376890156638055
+   },
+   "n_faults": 5,
+   "passes_counted": 3,
+   "position": 25,
+   "seconds": {
+    "ball": 36.77157783508301,
+    "interval": 6.329416036605835,
+    "my_copy": 0.32580018043518066
+   },
+   "status": "holds",
+   "text": "every decision ball excludes zero on the side of the double-precision decision and overlaps R4.3's interval"
+  },
+  "accurate_d13:X:109599": {
+   "ball": {
+    "first_layer_sums_are_exact_balls": true,
+    "largest_logit_radius": 2.985358081266747e-30,
+    "seconds_activations": 3.787039041519165,
+    "seconds_products": 26.296600341796875
+   },
+   "basis": "X",
+   "check": {
+    "defect": false,
+    "holds": true,
+    "largest_abs_midpoint_minus_f64": 6.394884621840902e-14,
+    "largest_radius": 1.2896530166135877e-30,
+    "listed": [],
+    "n_contains_zero": 0,
+    "n_decisions": 6409,
+    "n_disjoint": 0,
+    "n_side_ok": 6409,
+    "n_wrong_side": 0,
+    "smallest_abs_midpoint": 1.2079348486941426,
+    "smallest_abs_midpoint_over_radius": 1.0343774712924235e+30
+   },
+   "class": "certified",
+   "d": 13,
+   "defect": false,
+   "group": "accurate_d13: drawn (position 450 of the 580 others in R4.3's order)",
+   "holds": true,
+   "id": "accurate_d13:X:109599",
+   "interval": {
+    "decisions": 6409,
+    "decisions_certified_by_the_interval": 6409,
+    "f64_logits_inside": true,
+    "largest_radius": 1.145454875163498e-05,
+    "min_abs_centre": 1.2079348406146049,
+    "recomputed_r43_holds": true,
+    "stored_min_abs_centre": 1.2079348406146073
+   },
+   "model": "accurate",
+   "my_copy": {
+    "decision_margin_f64": 1.207934848694147,
+    "decisions_on": 3,
+    "stored_decision_margin_f64": 1.2079348486941455
+   },
+   "n_faults": 5,
+   "passes_counted": 3,
+   "position": 26,
+   "seconds": {
+    "ball": 36.62998342514038,
+    "interval": 6.425751686096191,
+    "my_copy": 0.31934261322021484
+   },
+   "status": "holds",
+   "text": "every decision ball excludes zero on the side of the double-precision decision and overlaps R4.3's interval"
+  },
+  "accurate_d13:X:110138": {
+   "ball": {
+    "first_layer_sums_are_exact_balls": true,
+    "largest_logit_radius": 2.939966278747668e-30,
+    "seconds_activations": 3.8123626708984375,
+    "seconds_products": 26.7175350189209
+   },
+   "basis": "X",
+   "check": {
+    "defect": false,
+    "holds": true,
+    "largest_abs_midpoint_minus_f64": 5.684341886080802e-14,
+    "largest_radius": 1.242511320306629e-30,
+    "listed": [],
+    "n_contains_zero": 0,
+    "n_decisions": 6409,
+    "n_disjoint": 0,
+    "n_side_ok": 6409,
+    "n_wrong_side": 0,
+    "smallest_abs_midpoint": 0.25056801257308936,
+    "smallest_abs_midpoint_over_radius": 2.6048699637535754e+29
+   },
+   "class": "certified",
+   "d": 13,
+   "defect": false,
+   "group": "accurate_d13: drawn (position 467 of the 580 others in R4.3's order)",
+   "holds": true,
+   "id": "accurate_d13:X:110138",
+   "interval": {
+    "decisions": 6409,
+    "decisions_certified_by_the_interval": 6409,
+    "f64_logits_inside": true,
+    "largest_radius": 1.08940646795389e-05,
+    "min_abs_centre": 0.25056801850437516,
+    "recomputed_r43_holds": true,
+    "stored_min_abs_centre": 0.25056801850436966
+   },
+   "model": "accurate",
+   "my_copy": {
+    "decision_margin_f64": 0.25056801257308636,
+    "decisions_on": 4,
+    "stored_decision_margin_f64": 0.25056801257309247
+   },
+   "n_faults": 5,
+   "passes_counted": 3,
+   "position": 29,
+   "seconds": {
+    "ball": 37.102017879486084,
+    "interval": 6.674873352050781,
+    "my_copy": 0.32056379318237305
+   },
+   "status": "holds",
+   "text": "every decision ball excludes zero on the side of the double-precision decision and overlaps R4.3's interval"
+  },
+  "accurate_d13:X:54412": {
+   "ball": {
+    "first_layer_sums_are_exact_balls": true,
+    "largest_logit_radius": 2.817792889699686e-30,
+    "seconds_activations": 3.840259313583374,
+    "seconds_products": 27.266942501068115
+   },
+   "basis": "X",
+   "check": {
+    "defect": false,
+    "holds": true,
+    "largest_abs_midpoint_minus_f64": 6.394884621840902e-14,
+    "largest_radius": 1.238717318249802e-30,
+    "listed": [],
+    "n_contains_zero": 0,
+    "n_decisions": 6409,
+    "n_disjoint": 0,
+    "n_side_ok": 6409,
+    "n_wrong_side": 0,
+    "smallest_abs_midpoint": 0.0017400522599695396,
+    "smallest_abs_midpoint_over_radius": 5.140238101297835e+27
+   },
+   "class": "certified",
+   "d": 13,
+   "defect": false,
+   "group": "accurate_d13: one of the four smallest min_abs_centre",
+   "holds": true,
+   "id": "accurate_d13:X:54412",
+   "interval": {
+    "decisions": 6409,
+    "decisions_certified_by_the_interval": 6409,
+    "f64_logits_inside": true,
+    "largest_radius": 1.0304696685323164e-05,
+    "min_abs_centre": 0.0017400512098966203,
+    "recomputed_r43_holds": true,
+    "stored_min_abs_centre": 0.001740051209899729
+   },
+   "model": "accurate",
+   "my_copy": {
+    "decision_margin_f64": 0.0017400522599701485,
+    "decisions_on": 4,
+    "stored_decision_margin_f64": 0.0017400522599675394
+   },
+   "n_faults": 4,
+   "passes_counted": 3,
+   "position": 20,
+   "seconds": {
+    "ball": 37.702762842178345,
+    "interval": 6.3455376625061035,
+    "my_copy": 0.32804322242736816
+   },
+   "status": "holds",
+   "text": "every decision ball excludes zero on the side of the double-precision decision and overlaps R4.3's interval"
+  },
+  "accurate_d13:X:98108": {
+   "ball": {
+    "first_layer_sums_are_exact_balls": true,
+    "largest_logit_radius": 2.8495189473784498e-30,
+    "seconds_activations": 3.802706003189087,
+    "seconds_products": 26.407925128936768
+   },
+   "basis": "X",
+   "check": {
+    "defect": false,
+    "holds": true,
+    "largest_abs_midpoint_minus_f64": 5.684341886080802e-14,
+    "largest_radius": 1.2363683073174026e-30,
+    "listed": [],
+    "n_contains_zero": 0,
+    "n_decisions": 6409,
+    "n_disjoint": 0,
+    "n_side_ok": 6409,
+    "n_wrong_side": 0,
+    "smallest_abs_midpoint": 0.0011409960282700252,
+    "smallest_abs_midpoint_over_radius": 1.6144475337476256e+27
+   },
+   "class": "two_proofs",
+   "d": 13,
+   "defect": false,
+   "group": "accurate_d13: the set X:98108 (both proofs, not confirmed by NVIDIA's compiled run)",
+   "holds": true,
+   "id": "accurate_d13:X:98108",
+   "interval": {
+    "decisions": 6409,
+    "decisions_certified_by_the_interval": 6409,
+    "f64_logits_inside": true,
+    "largest_radius": 1.0369410558703464e-05,
+    "min_abs_centre": 0.0011410061817471728,
+    "recomputed_r43_holds": true,
+    "stored_min_abs_centre": 0.0011410061817550554
+   },
+   "model": "accurate",
+   "my_copy": {
+    "decision_margin_f64": 0.001140996028266672,
+    "decisions_on": 4,
+    "stored_decision_margin_f64": 0.0011409960282702802
+   },
+   "n_faults": 5,
+   "passes_counted": 3,
+   "position": 24,
+   "seconds": {
+    "ball": 36.73451042175293,
+    "interval": 6.372905969619751,
+    "my_copy": 0.3376474380493164
+   },
+   "status": "holds",
+   "text": "every decision ball excludes zero on the side of the double-precision decision and overlaps R4.3's interval"
+  },
+  "accurate_d13:Z:104010": {
+   "ball": {
+    "first_layer_sums_are_exact_balls": true,
+    "largest_logit_radius": 2.8432886216075803e-30,
+    "seconds_activations": 3.8036515712738037,
+    "seconds_products": 26.3612060546875
+   },
+   "basis": "Z",
+   "check": {
+    "defect": false,
+    "holds": true,
+    "largest_abs_midpoint_minus_f64": 6.039613253960852e-14,
+    "largest_radius": 1.2488193051117855e-30,
+    "listed": [],
+    "n_contains_zero": 0,
+    "n_decisions": 6409,
+    "n_disjoint": 0,
+    "n_side_ok": 6409,
+    "n_wrong_side": 0,
+    "smallest_abs_midpoint": 0.01021515671003204,
+    "smallest_abs_midpoint_over_radius": 1.23959632240367e+28
+   },
+   "class": "certified",
+   "d": 13,
+   "defect": false,
+   "group": "accurate_d13: drawn (position 524 of the 580 others in R4.3's order)",
+   "holds": true,
+   "id": "accurate_d13:Z:104010",
+   "interval": {
+    "decisions": 6409,
+    "decisions_certified_by_the_interval": 6409,
+    "f64_logits_inside": true,
+    "largest_radius": 1.0772359307669675e-05,
+    "min_abs_centre": 0.01021516941845213,
+    "recomputed_r43_holds": true,
+    "stored_min_abs_centre": 0.010215169418455516
+   },
+   "model": "accurate",
+   "my_copy": {
+    "decision_margin_f64": 0.01021515671002382,
+    "decisions_on": 4,
+    "stored_decision_margin_f64": 0.010215156710029816
+   },
+   "n_faults": 5,
+   "passes_counted": 3,
+   "position": 31,
+   "seconds": {
+    "ball": 36.694873571395874,
+    "interval": 6.201363563537598,
+    "my_copy": 0.31341028213500977
+   },
+   "status": "holds",
+   "text": "every decision ball excludes zero on the side of the double-precision decision and overlaps R4.3's interval"
+  },
+  "accurate_d13:Z:110693": {
+   "ball": {
+    "first_layer_sums_are_exact_balls": true,
+    "largest_logit_radius": 2.835377838500134e-30,
+    "seconds_activations": 3.831117630004883,
+    "seconds_products": 26.425832271575928
+   },
+   "basis": "Z",
+   "check": {
+    "defect": false,
+    "holds": true,
+    "largest_abs_midpoint_minus_f64": 5.684341886080802e-14,
+    "largest_radius": 1.2487600572577682e-30,
+    "listed": [],
+    "n_contains_zero": 0,
+    "n_decisions": 6409,
+    "n_disjoint": 0,
+    "n_side_ok": 6409,
+    "n_wrong_side": 0,
+    "smallest_abs_midpoint": 0.21447267003379653,
+    "smallest_abs_midpoint_over_radius": 2.4734969658027874e+29
+   },
+   "class": "certified",
+   "d": 13,
+   "defect": false,
+   "group": "accurate_d13: drawn (position 557 of the 580 others in R4.3's order)",
+   "holds": true,
+   "id": "accurate_d13:Z:110693",
+   "interval": {
+    "decisions": 6409,
+    "decisions_certified_by_the_interval": 6409,
+    "f64_logits_inside": true,
+    "largest_radius": 1.0516266173612779e-05,
+    "min_abs_centre": 0.2144726742260258,
+    "recomputed_r43_holds": true,
+    "stored_min_abs_centre": 0.21447267422602773
+   },
+   "model": "accurate",
+   "my_copy": {
+    "decision_margin_f64": 0.2144726700337946,
+    "decisions_on": 5,
+    "stored_decision_margin_f64": 0.21447267003379114
+   },
+   "n_faults": 5,
+   "passes_counted": 3,
+   "position": 27,
+   "seconds": {
+    "ball": 36.77106714248657,
+    "interval": 6.428725957870483,
+    "my_copy": 0.33458471298217773
+   },
+   "status": "holds",
+   "text": "every decision ball excludes zero on the side of the double-precision decision and overlaps R4.3's interval"
+  },
+  "accurate_d13:Z:110986": {
+   "ball": {
+    "first_layer_sums_are_exact_balls": true,
+    "largest_logit_radius": 2.8441589223600986e-30,
+    "seconds_activations": 3.840519428253174,
+    "seconds_products": 26.39638614654541
+   },
+   "basis": "Z",
+   "check": {
+    "defect": false,
+    "holds": true,
+    "largest_abs_midpoint_minus_f64": 6.394884621840902e-14,
+    "largest_radius": 1.250834696053742e-30,
+    "listed": [],
+    "n_contains_zero": 0,
+    "n_decisions": 6409,
+    "n_disjoint": 0,
+    "n_side_ok": 6409,
+    "n_wrong_side": 0,
+    "smallest_abs_midpoint": 0.002636737046940427,
+    "smallest_abs_midpoint_over_radius": 2.857272041221109e+27
+   },
+   "class": "certified",
+   "d": 13,
+   "defect": false,
+   "group": "accurate_d13: one of the four smallest min_abs_centre",
+   "holds": true,
+   "id": "accurate_d13:Z:110986",
+   "interval": {
+    "decisions": 6409,
+    "decisions_certified_by_the_interval": 6409,
+    "f64_logits_inside": true,
+    "largest_radius": 1.0708097429930561e-05,
+    "min_abs_centre": 0.0026367497704369303,
+    "recomputed_r43_holds": true,
+    "stored_min_abs_centre": 0.002636749770440594
+   },
+   "model": "accurate",
+   "my_copy": {
+    "decision_margin_f64": 0.002636737046938009,
+    "decisions_on": 4,
+    "stored_decision_margin_f64": 0.0026367370469395635
+   },
+   "n_faults": 5,
+   "passes_counted": 3,
+   "position": 21,
+   "seconds": {
+    "ball": 36.86184024810791,
+    "interval": 6.494884014129639,
+    "my_copy": 0.32864856719970703
+   },
+   "status": "holds",
+   "text": "every decision ball excludes zero on the side of the double-precision decision and overlaps R4.3's interval"
+  },
+  "accurate_d13:Z:111010": {
+   "ball": {
+    "first_layer_sums_are_exact_balls": true,
+    "largest_logit_radius": 2.8581783910829913e-30,
+    "seconds_activations": 3.804056167602539,
+    "seconds_products": 26.181255340576172
+   },
+   "basis": "Z",
+   "check": {
+    "defect": false,
+    "holds": true,
+    "largest_abs_midpoint_minus_f64": 5.684341886080802e-14,
+    "largest_radius": 1.2535723724382973e-30,
+    "listed": [],
+    "n_contains_zero": 0,
+    "n_decisions": 6409,
+    "n_disjoint": 0,
+    "n_side_ok": 6409,
+    "n_wrong_side": 0,
+    "smallest_abs_midpoint": 0.5693541366249244,
+    "smallest_abs_midpoint_over_radius": 6.072779087330982e+29
+   },
+   "class": "certified",
+   "d": 13,
+   "defect": false,
+   "group": "accurate_d13: drawn (position 569 of the 580 others in R4.3's order)",
+   "holds": true,
+   "id": "accurate_d13:Z:111010",
+   "interval": {
+    "decisions": 6409,
+    "decisions_certified_by_the_interval": 6409,
+    "f64_logits_inside": true,
+    "largest_radius": 1.0787195727803621e-05,
+    "min_abs_centre": 0.5693541096439187,
+    "recomputed_r43_holds": true,
+    "stored_min_abs_centre": 0.5693541096439138
+   },
+   "model": "accurate",
+   "my_copy": {
+    "decision_margin_f64": 0.5693541366249131,
+    "decisions_on": 3,
+    "stored_decision_margin_f64": 0.569354136624916
+   },
+   "n_faults": 5,
+   "passes_counted": 3,
+   "position": 30,
+   "seconds": {
+    "ball": 36.504019260406494,
+    "interval": 6.236161231994629,
+    "my_copy": 0.31812596321105957
+   },
+   "status": "holds",
+   "text": "every decision ball excludes zero on the side of the double-precision decision and overlaps R4.3's interval"
+  },
+  "accurate_d13:Z:53929": {
+   "ball": {
+    "first_layer_sums_are_exact_balls": true,
+    "largest_logit_radius": 2.9475821714647952e-30,
+    "seconds_activations": 3.8073902130126953,
+    "seconds_products": 26.284966945648193
+   },
+   "basis": "Z",
+   "check": {
+    "defect": false,
+    "holds": true,
+    "largest_abs_midpoint_minus_f64": 6.394884621840902e-14,
+    "largest_radius": 1.2852493032694044e-30,
+    "listed": [],
+    "n_contains_zero": 0,
+    "n_decisions": 6409,
+    "n_disjoint": 0,
+    "n_side_ok": 6409,
+    "n_wrong_side": 0,
+    "smallest_abs_midpoint": 0.3901249170173621,
+    "smallest_abs_midpoint_over_radius": 5.6815039910646455e+29
+   },
+   "class": "certified",
+   "d": 13,
+   "defect": false,
+   "group": "accurate_d13: drawn (position 210 of the 580 others in R4.3's order)",
+   "holds": true,
+   "id": "accurate_d13:Z:53929",
+   "interval": {
+    "decisions": 6409,
+    "decisions_certified_by_the_interval": 6409,
+    "f64_logits_inside": true,
+    "largest_radius": 1.093192119242594e-05,
+    "min_abs_centre": 0.3901249203024161,
+    "recomputed_r43_holds": true,
+    "stored_min_abs_centre": 0.39012492030241286
+   },
+   "model": "accurate",
+   "my_copy": {
+    "decision_margin_f64": 0.3901249170173613,
+    "decisions_on": 4,
+    "stored_decision_margin_f64": 0.39012491701735885
+   },
+   "n_faults": 4,
+   "passes_counted": 3,
+   "position": 28,
+   "seconds": {
+    "ball": 36.61600995063782,
+    "interval": 6.257004022598267,
+    "my_copy": 0.3205990791320801
+   },
+   "status": "holds",
+   "text": "every decision ball excludes zero on the side of the double-precision decision and overlaps R4.3's interval"
+  },
+  "accurate_d13:Z:54298": {
+   "ball": {
+    "first_layer_sums_are_exact_balls": true,
+    "largest_logit_radius": 2.912232094089805e-30,
+    "seconds_activations": 3.815329074859619,
+    "seconds_products": 26.273266315460205
+   },
+   "basis": "Z",
+   "check": {
+    "defect": false,
+    "holds": true,
+    "largest_abs_midpoint_minus_f64": 7.460698725481052e-14,
+    "largest_radius": 1.3297992813866138e-30,
+    "listed": [],
+    "n_contains_zero": 0,
+    "n_decisions": 6409,
+    "n_disjoint": 0,
+    "n_side_ok": 6409,
+    "n_wrong_side": 0,
+    "smallest_abs_midpoint": 0.0043924833211860395,
+    "smallest_abs_midpoint_over_radius": 1.2656408230732569e+28
+   },
+   "class": "certified",
+   "d": 13,
+   "defect": false,
+   "group": "accurate_d13: one of the four smallest min_abs_centre",
+   "holds": true,
+   "id": "accurate_d13:Z:54298",
+   "interval": {
+    "decisions": 6409,
+    "decisions_certified_by_the_interval": 6409,
+    "f64_logits_inside": true,
+    "largest_radius": 1.1595024036418143e-05,
+    "min_abs_centre": 0.004392485287099401,
+    "recomputed_r43_holds": true,
+    "stored_min_abs_centre": 0.004392485287099124
+   },
+   "model": "accurate",
+   "my_copy": {
+    "decision_margin_f64": 0.004392483321183915,
+    "decisions_on": 4,
+    "stored_decision_margin_f64": 0.0043924833211842484
+   },
+   "n_faults": 4,
+   "passes_counted": 3,
+   "position": 23,
+   "seconds": {
+    "ball": 36.658220291137695,
+    "interval": 6.300682783126831,
+    "my_copy": 0.3129415512084961
+   },
+   "status": "holds",
+   "text": "every decision ball excludes zero on the side of the double-precision decision and overlaps R4.3's interval"
+  },
+  "accurate_d13:Z:97828": {
+   "ball": {
+    "first_layer_sums_are_exact_balls": true,
+    "largest_logit_radius": 2.8585618079528708e-30,
+    "seconds_activations": 3.7955574989318848,
+    "seconds_products": 26.198907136917114
+   },
+   "basis": "Z",
+   "check": {
+    "defect": false,
+    "holds": true,
+    "largest_abs_midpoint_minus_f64": 5.684341886080802e-14,
+    "largest_radius": 1.2593159142435478e-30,
+    "listed": [],
+    "n_contains_zero": 0,
+    "n_decisions": 6409,
+    "n_disjoint": 0,
+    "n_side_ok": 6409,
+    "n_wrong_side": 0,
+    "smallest_abs_midpoint": 0.0031103680061292482,
+    "smallest_abs_midpoint_over_radius": 5.995067611975581e+27
+   },
+   "class": "certified",
+   "d": 13,
+   "defect": false,
+   "group": "accurate_d13: one of the four smallest min_abs_centre",
+   "holds": true,
+   "id": "accurate_d13:Z:97828",
+   "interval": {
+    "decisions": 6409,
+    "decisions_certified_by_the_interval": 6409,
+    "f64_logits_inside": true,
+    "largest_radius": 1.0655401518397053e-05,
+    "min_abs_centre": 0.003110365517786484,
+    "recomputed_r43_holds": true,
+    "stored_min_abs_centre": 0.003110365517786151
+   },
+   "model": "accurate",
+   "my_copy": {
+    "decision_margin_f64": 0.0031103680061226324,
+    "decisions_on": 4,
+    "stored_decision_margin_f64": 0.003110368006124742
+   },
+   "n_faults": 5,
+   "passes_counted": 3,
+   "position": 22,
+   "seconds": {
+    "ball": 36.488627433776855,
+    "interval": 6.450110197067261,
+    "my_copy": 0.3403778076171875
+   },
+   "status": "holds",
+   "text": "every decision ball excludes zero on the side of the double-precision decision and overlaps R4.3's interval"
+  },
+  "fast_d11:X:112": {
+   "ball": {
+    "first_layer_sums_are_exact_balls": true,
+    "largest_logit_radius": 3.8482913106264534e-33,
+    "seconds_activations": 1.2943270206451416,
+    "seconds_products": 7.952467441558838
+   },
+   "basis": "X",
+   "check": {
+    "defect": false,
+    "holds": true,
+    "largest_abs_midpoint_minus_f64": 1.2434497875801753e-13,
+    "largest_radius": 2.0706487904737176e-33,
+    "listed": [],
+    "n_contains_zero": 0,
+    "n_decisions": 3861,
+    "n_disjoint": 0,
+    "n_side_ok": 3861,
+    "n_wrong_side": 0,
+    "smallest_abs_midpoint": 1.3148174973069486,
+    "smallest_abs_midpoint_over_radius": 1.1940011053994888e+33
+   },
+   "class": "certified",
+   "d": 11,
+   "defect": false,
+   "group": "fast_d11",
+   "holds": true,
+   "id": "fast_d11:X:112",
+   "interval": {
+    "decisions": 3861,
+    "decisions_certified_by_the_interval": 3861,
+    "f64_logits_inside": true,
+    "largest_radius": 7.051746612809588e-08,
+    "min_abs_centre": 1.314817497245587,
+    "recomputed_r43_holds": true,
+    "stored_min_abs_centre": 1.3148174972455837
+   },
+   "model": "fast",
+   "my_copy": {
+    "decision_margin_f64": 1.314817497306959,
+    "decisions_on": 2,
+    "stored_decision_margin_f64": 1.3148174973069582
+   },
+   "n_faults": 4,
+   "passes_counted": 3,
+   "position": 14,
+   "seconds": {
+    "ball": 11.6032133102417,
+    "interval": 2.1220951080322266,
+    "my_copy": 0.12487912178039551
+   },
+   "status": "holds",
+   "text": "every decision ball excludes zero on the side of the double-precision decision and overlaps R4.3's interval"
+  },
+  "fast_d11:X:113": {
+   "ball": {
+    "first_layer_sums_are_exact_balls": true,
+    "largest_logit_radius": 3.7985561905609105e-33,
+    "seconds_activations": 1.2982122898101807,
+    "seconds_products": 7.9844183921813965
+   },
+   "basis": "X",
+   "check": {
+    "defect": false,
+    "holds": true,
+    "largest_abs_midpoint_minus_f64": 1.2434497875801753e-13,
+    "largest_radius": 1.9542995190524666e-33,
+    "listed": [],
+    "n_contains_zero": 0,
+    "n_decisions": 3861,
+    "n_disjoint": 0,
+    "n_side_ok": 3861,
+    "n_wrong_side": 0,
+    "smallest_abs_midpoint": 0.5240665063168758,
+    "smallest_abs_midpoint_over_radius": 3.968593935867635e+32
+   },
+   "class": "certified",
+   "d": 11,
+   "defect": false,
+   "group": "fast_d11",
+   "holds": true,
+   "id": "fast_d11:X:113",
+   "interval": {
+    "decisions": 3861,
+    "decisions_certified_by_the_interval": 3861,
+    "f64_logits_inside": true,
+    "largest_radius": 6.591546856850598e-08,
+    "min_abs_centre": 0.5240665062990555,
+    "recomputed_r43_holds": true,
+    "stored_min_abs_centre": 0.5240665062990597
+   },
+   "model": "fast",
+   "my_copy": {
+    "decision_margin_f64": 0.5240665063168799,
+    "decisions_on": 2,
+    "stored_decision_margin_f64": 0.5240665063168803
+   },
+   "n_faults": 4,
+   "passes_counted": 3,
+   "position": 15,
+   "seconds": {
+    "ball": 11.711830615997314,
+    "interval": 2.064490556716919,
+    "my_copy": 0.12892675399780273
+   },
+   "status": "holds",
+   "text": "every decision ball excludes zero on the side of the double-precision decision and overlaps R4.3's interval"
+  },
+  "fast_d11:X:114": {
+   "ball": {
+    "first_layer_sums_are_exact_balls": true,
+    "largest_logit_radius": 4.0448993644366414e-33,
+    "seconds_activations": 1.287470817565918,
+    "seconds_products": 8.014854907989502
+   },
+   "basis": "X",
+   "check": {
+    "defect": false,
+    "holds": true,
+    "largest_abs_midpoint_minus_f64": 1.2434497875801753e-13,
+    "largest_radius": 2.1122412990532567e-33,
+    "listed": [],
+    "n_contains_zero": 0,
+    "n_decisions": 3861,
+    "n_disjoint": 0,
+    "n_side_ok": 3861,
+    "n_wrong_side": 0,
+    "smallest_abs_midpoint": 1.7686047493970882,
+    "smallest_abs_midpoint_over_radius": 1.2541434679300818e+33
+   },
+   "class": "certified",
+   "d": 11,
+   "defect": false,
+   "group": "fast_d11",
+   "holds": true,
+   "id": "fast_d11:X:114",
+   "interval": {
+    "decisions": 3861,
+    "decisions_certified_by_the_interval": 3861,
+    "f64_logits_inside": true,
+    "largest_radius": 6.983145156563331e-08,
+    "min_abs_centre": 1.768604749382981,
+    "recomputed_r43_holds": true,
+    "stored_min_abs_centre": 1.768604749382986
+   },
+   "model": "fast",
+   "my_copy": {
+    "decision_margin_f64": 1.76860474939709,
+    "decisions_on": 2,
+    "stored_decision_margin_f64": 1.76860474939709
+   },
+   "n_faults": 4,
+   "passes_counted": 3,
+   "position": 16,
+   "seconds": {
+    "ball": 11.668214321136475,
+    "interval": 2.108354330062866,
+    "my_copy": 0.12199807167053223
+   },
+   "status": "holds",
+   "text": "every decision ball excludes zero on the side of the double-precision decision and overlaps R4.3's interval"
+  },
+  "fast_d11:X:61": {
+   "ball": {
+    "first_layer_sums_are_exact_balls": true,
+    "largest_logit_radius": 3.981390366356464e-33,
+    "seconds_activations": 1.2902836799621582,
+    "seconds_products": 7.705800294876099
+   },
+   "basis": "X",
+   "check": {
+    "defect": false,
+    "holds": true,
+    "largest_abs_midpoint_minus_f64": 1.2789769243681803e-13,
+    "largest_radius": 2.07916064379118e-33,
+    "listed": [],
+    "n_contains_zero": 0,
+    "n_decisions": 3861,
+    "n_disjoint": 0,
+    "n_side_ok": 3861,
+    "n_wrong_side": 0,
+    "smallest_abs_midpoint": 1.3824089573811105,
+    "smallest_abs_midpoint_over_radius": 9.797674827979785e+32
+   },
+   "class": "certified",
+   "d": 11,
+   "defect": false,
+   "group": "fast_d11",
+   "holds": true,
+   "id": "fast_d11:X:61",
+   "interval": {
+    "decisions": 3861,
+    "decisions_certified_by_the_interval": 3861,
+    "f64_logits_inside": true,
+    "largest_radius": 7.124192590289911e-08,
+    "min_abs_centre": 1.3824089573803473,
+    "recomputed_r43_holds": true,
+    "stored_min_abs_centre": 1.382408957380349
+   },
+   "model": "fast",
+   "my_copy": {
+    "decision_margin_f64": 1.3824089573811027,
+    "decisions_on": 2,
+    "stored_decision_margin_f64": 1.3824089573811027
+   },
+   "n_faults": 4,
+   "passes_counted": 3,
+   "position": 9,
+   "seconds": {
+    "ball": 11.306469678878784,
+    "interval": 2.046321392059326,
+    "my_copy": 0.1420753002166748
+   },
+   "status": "holds",
+   "text": "every decision ball excludes zero on the side of the double-precision decision and overlaps R4.3's interval"
+  },
+  "fast_d11:X:71": {
+   "ball": {
+    "first_layer_sums_are_exact_balls": true,
+    "largest_logit_radius": 3.818054037297828e-33,
+    "seconds_activations": 1.3314781188964844,
+    "seconds_products": 7.916682720184326
+   },
+   "basis": "X",
+   "check": {
+    "defect": false,
+    "holds": true,
+    "largest_abs_midpoint_minus_f64": 1.2079226507921703e-13,
+    "largest_radius": 1.963413727128948e-33,
+    "listed": [],
+    "n_contains_zero": 0,
+    "n_decisions": 3861,
+    "n_disjoint": 0,
+    "n_side_ok": 3861,
+    "n_wrong_side": 0,
+    "smallest_abs_midpoint": 1.3025552189339675,
+    "smallest_abs_midpoint_over_radius": 1.1892559812979382e+33
+   },
+   "class": "certified",
+   "d": 11,
+   "defect": false,
+   "group": "fast_d11",
+   "holds": true,
+   "id": "fast_d11:X:71",
+   "interval": {
+    "decisions": 3861,
+    "decisions_certified_by_the_interval": 3861,
+    "f64_logits_inside": true,
+    "largest_radius": 6.80922149151611e-08,
+    "min_abs_centre": 1.302555218893791,
+    "recomputed_r43_holds": true,
+    "stored_min_abs_centre": 1.3025552188937886
+   },
+   "model": "fast",
+   "my_copy": {
+    "decision_margin_f64": 1.3025552189339729,
+    "decisions_on": 2,
+    "stored_decision_margin_f64": 1.30255521893397
+   },
+   "n_faults": 4,
+   "passes_counted": 3,
+   "position": 10,
+   "seconds": {
+    "ball": 11.614158868789673,
+    "interval": 2.045020341873169,
+    "my_copy": 0.1219167709350586
+   },
+   "status": "holds",
+   "text": "every decision ball excludes zero on the side of the double-precision decision and overlaps R4.3's interval"
+  },
+  "fast_d11:X:91": {
+   "ball": {
+    "first_layer_sums_are_exact_balls": true,
+    "largest_logit_radius": 3.7980568465299885e-33,
+    "seconds_activations": 1.290637731552124,
+    "seconds_products": 8.010045289993286
+   },
+   "basis": "X",
+   "check": {
+    "defect": false,
+    "holds": true,
+    "largest_abs_midpoint_minus_f64": 1.2789769243681803e-13,
+    "largest_radius": 1.959833095572059e-33,
+    "listed": [],
+    "n_contains_zero": 0,
+    "n_decisions": 3861,
+    "n_disjoint": 0,
+    "n_side_ok": 3861,
+    "n_wrong_side": 0,
+    "smallest_abs_midpoint": 0.8042433612772517,
+    "smallest_abs_midpoint_over_radius": 9.286985577615108e+32
+   },
+   "class": "certified",
+   "d": 11,
+   "defect": false,
+   "group": "fast_d11",
+   "holds": true,
+   "id": "fast_d11:X:91",
+   "interval": {
+    "decisions": 3861,
+    "decisions_certified_by_the_interval": 3861,
+    "f64_logits_inside": true,
+    "largest_radius": 6.577200339605402e-08,
+    "min_abs_centre": 0.8042433612830047,
+    "recomputed_r43_holds": true,
+    "stored_min_abs_centre": 0.8042433612830063
+   },
+   "model": "fast",
+   "my_copy": {
+    "decision_margin_f64": 0.8042433612772533,
+    "decisions_on": 2,
+    "stored_decision_margin_f64": 0.8042433612772508
+   },
+   "n_faults": 4,
+   "passes_counted": 3,
+   "position": 11,
+   "seconds": {
+    "ball": 11.701494932174683,
+    "interval": 2.027491807937622,
+    "my_copy": 0.12534189224243164
+   },
+   "status": "holds",
+   "text": "every decision ball excludes zero on the side of the double-precision decision and overlaps R4.3's interval"
+  },
+  "fast_d11:X:92": {
+   "ball": {
+    "first_layer_sums_are_exact_balls": true,
+    "largest_logit_radius": 3.967945247938639e-33,
+    "seconds_activations": 1.2852962017059326,
+    "seconds_products": 7.967718839645386
+   },
+   "basis": "X",
+   "check": {
+    "defect": false,
+    "holds": true,
+    "largest_abs_midpoint_minus_f64": 1.2434497875801753e-13,
+    "largest_radius": 2.1712218715987277e-33,
+    "listed": [],
+    "n_contains_zero": 0,
+    "n_decisions": 3861,
+    "n_disjoint": 0,
+    "n_side_ok": 3861,
+    "n_wrong_side": 0,
+    "smallest_abs_midpoint": 0.7921028361026493,
+    "smallest_abs_midpoint_over_radius": 8.916158578462393e+32
+   },
+   "class": "certified",
+   "d": 11,
+   "defect": false,
+   "group": "fast_d11",
+   "holds": true,
+   "id": "fast_d11:X:92",
+   "interval": {
+    "decisions": 3861,
+    "decisions_certified_by_the_interval": 3861,
+    "f64_logits_inside": true,
+    "largest_radius": 7.271175784292443e-08,
+    "min_abs_centre": 0.7921028361038323,
+    "recomputed_r43_holds": true,
+    "stored_min_abs_centre": 0.7921028361038307
+   },
+   "model": "fast",
+   "my_copy": {
+    "decision_margin_f64": 0.7921028361026605,
+    "decisions_on": 4,
+    "stored_decision_margin_f64": 0.792102836102657
+   },
+   "n_faults": 4,
+   "passes_counted": 3,
+   "position": 12,
+   "seconds": {
+    "ball": 11.60402774810791,
+    "interval": 2.101609468460083,
+    "my_copy": 0.1255350112915039
+   },
+   "status": "holds",
+   "text": "every decision ball excludes zero on the side of the double-precision decision and overlaps R4.3's interval"
+  },
+  "fast_d11:X:95": {
+   "ball": {
+    "first_layer_sums_are_exact_balls": true,
+    "largest_logit_radius": 4.013228722683982e-33,
+    "seconds_activations": 1.2909269332885742,
+    "seconds_products": 7.930788278579712
+   },
+   "basis": "X",
+   "check": {
+    "defect": false,
+    "holds": true,
+    "largest_abs_midpoint_minus_f64": 1.2079226507921703e-13,
+    "largest_radius": 2.054677788391533e-33,
+    "listed": [],
+    "n_contains_zero": 0,
+    "n_decisions": 3861,
+    "n_disjoint": 0,
+    "n_side_ok": 3861,
+    "n_wrong_side": 0,
+    "smallest_abs_midpoint": 0.3888120754804045,
+    "smallest_abs_midpoint_over_radius": 3.510989386596628e+32
+   },
+   "class": "certified",
+   "d": 11,
+   "defect": false,
+   "group": "fast_d11",
+   "holds": true,
+   "id": "fast_d11:X:95",
+   "interval": {
+    "decisions": 3861,
+    "decisions_certified_by_the_interval": 3861,
+    "f64_logits_inside": true,
+    "largest_radius": 7.066449709586648e-08,
+    "min_abs_centre": 0.3888120754766744,
+    "recomputed_r43_holds": true,
+    "stored_min_abs_centre": 0.3888120754766766
+   },
+   "model": "fast",
+   "my_copy": {
+    "decision_margin_f64": 0.3888120754804052,
+    "decisions_on": 3,
+    "stored_decision_margin_f64": 0.3888120754804043
+   },
+   "n_faults": 4,
+   "passes_counted": 3,
+   "position": 13,
+   "seconds": {
+    "ball": 11.57155156135559,
+    "interval": 2.07482647895813,
+    "my_copy": 0.12728571891784668
+   },
+   "status": "holds",
+   "text": "every decision ball excludes zero on the side of the double-precision decision and overlaps R4.3's interval"
+  },
+  "fast_d11:Z:61": {
+   "ball": {
+    "first_layer_sums_are_exact_balls": true,
+    "largest_logit_radius": 3.865025999475532e-33,
+    "seconds_activations": 1.282383680343628,
+    "seconds_products": 7.9182212352752686
+   },
+   "basis": "Z",
+   "check": {
+    "defect": false,
+    "holds": true,
+    "largest_abs_midpoint_minus_f64": 1.3145040611561853e-13,
+    "largest_radius": 1.9682505133008785e-33,
+    "listed": [],
+    "n_contains_zero": 0,
+    "n_decisions": 3861,
+    "n_disjoint": 0,
+    "n_side_ok": 3861,
+    "n_wrong_side": 0,
+    "smallest_abs_midpoint": 2.12081038298378,
+    "smallest_abs_midpoint_over_radius": 1.5362604442662903e+33
+   },
+   "class": "certified",
+   "d": 11,
+   "defect": false,
+   "group": "fast_d11",
+   "holds": true,
+   "id": "fast_d11:Z:61",
+   "interval": {
+    "decisions": 3861,
+    "decisions_certified_by_the_interval": 3861,
+    "f64_logits_inside": true,
+    "largest_radius": 6.61511904006444e-08,
+    "min_abs_centre": 2.1208103829299385,
+    "recomputed_r43_holds": true,
+    "stored_min_abs_centre": 2.1208103829299407
+   },
+   "model": "fast",
+   "my_copy": {
+    "decision_margin_f64": 2.120810382983789,
+    "decisions_on": 2,
+    "stored_decision_margin_f64": 2.1208103829837857
+   },
+   "n_faults": 4,
+   "passes_counted": 3,
+   "position": 17,
+   "seconds": {
+    "ball": 11.557686567306519,
+    "interval": 2.0509140491485596,
+    "my_copy": 0.12344694137573242
+   },
+   "status": "holds",
+   "text": "every decision ball excludes zero on the side of the double-precision decision and overlaps R4.3's interval"
+  },
+  "fast_d11:Z:71": {
+   "ball": {
+    "first_layer_sums_are_exact_balls": true,
+    "largest_logit_radius": 3.805475811525423e-33,
+    "seconds_activations": 1.2835657596588135,
+    "seconds_products": 7.912458181381226
+   },
+   "basis": "Z",
+   "check": {
+    "defect": false,
+    "holds": true,
+    "largest_abs_midpoint_minus_f64": 1.3145040611561853e-13,
+    "largest_radius": 1.9784090172424834e-33,
+    "listed": [],
+    "n_contains_zero": 0,
+    "n_decisions": 3861,
+    "n_disjoint": 0,
+    "n_side_ok": 3861,
+    "n_wrong_side": 0,
+    "smallest_abs_midpoint": 1.2227711584610241,
+    "smallest_abs_midpoint_over_radius": 8.493623288071702e+32
+   },
+   "class": "certified",
+   "d": 11,
+   "defect": false,
+   "group": "fast_d11",
+   "holds": true,
+   "id": "fast_d11:Z:71",
+   "interval": {
+    "decisions": 3861,
+    "decisions_certified_by_the_interval": 3861,
+    "f64_logits_inside": true,
+    "largest_radius": 6.488113979777192e-08,
+    "min_abs_centre": 1.2227711584909806,
+    "recomputed_r43_holds": true,
+    "stored_min_abs_centre": 1.2227711584909793
+   },
+   "model": "fast",
+   "my_copy": {
+    "decision_margin_f64": 1.2227711584610277,
+    "decisions_on": 2,
+    "stored_decision_margin_f64": 1.2227711584610308
+   },
+   "n_faults": 4,
+   "passes_counted": 3,
+   "position": 18,
+   "seconds": {
+    "ball": 11.525858879089355,
+    "interval": 2.038424253463745,
+    "my_copy": 0.12479257583618164
+   },
+   "status": "holds",
+   "text": "every decision ball excludes zero on the side of the double-precision decision and overlaps R4.3's interval"
+  },
+  "fast_d11:Z:91": {
+   "ball": {
+    "first_layer_sums_are_exact_balls": true,
+    "largest_logit_radius": 3.801472702247896e-33,
+    "seconds_activations": 1.355466604232788,
+    "seconds_products": 7.965094089508057
+   },
+   "basis": "Z",
+   "check": {
+    "defect": false,
+    "holds": true,
+    "largest_abs_midpoint_minus_f64": 1.3145040611561853e-13,
+    "largest_radius": 1.9301876962764533e-33,
+    "listed": [],
+    "n_contains_zero": 0,
+    "n_decisions": 3861,
+    "n_disjoint": 0,
+    "n_side_ok": 3861,
+    "n_wrong_side": 0,
+    "smallest_abs_midpoint": 0.05882671046368381,
+    "smallest_abs_midpoint_over_radius": 5.08298380997533e+31
+   },
+   "class": "certified",
+   "d": 11,
+   "defect": false,
+   "group": "fast_d11",
+   "holds": true,
+   "id": "fast_d11:Z:91",
+   "interval": {
+    "decisions": 3861,
+    "decisions_certified_by_the_interval": 3861,
+    "f64_logits_inside": true,
+    "largest_radius": 6.318105706112176e-08,
+    "min_abs_centre": 0.05882671050146038,
+    "recomputed_r43_holds": true,
+    "stored_min_abs_centre": 0.05882671050145816
+   },
+   "model": "fast",
+   "my_copy": {
+    "decision_margin_f64": 0.05882671046368593,
+    "decisions_on": 2,
+    "stored_decision_margin_f64": 0.05882671046368615
+   },
+   "n_faults": 4,
+   "passes_counted": 3,
+   "position": 19,
+   "seconds": {
+    "ball": 11.678735733032227,
+    "interval": 2.0086476802825928,
+    "my_copy": 0.12086153030395508
+   },
+   "status": "holds",
+   "text": "every decision ball excludes zero on the side of the double-precision decision and overlaps R4.3's interval"
+  },
+  "fast_d13:X:95": {
+   "ball": {
+    "first_layer_sums_are_exact_balls": true,
+    "largest_logit_radius": 4.013228722683982e-33,
+    "seconds_activations": 2.261814832687378,
+    "seconds_products": 13.724721193313599
+   },
+   "basis": "X",
+   "check": {
+    "defect": false,
+    "holds": true,
+    "largest_abs_midpoint_minus_f64": 1.2789769243681803e-13,
+    "largest_radius": 2.054677788391533e-33,
+    "listed": [],
+    "n_contains_zero": 0,
+    "n_decisions": 6409,
+    "n_disjoint": 0,
+    "n_side_ok": 6409,
+    "n_wrong_side": 0,
+    "smallest_abs_midpoint": 0.3888120754804045,
+    "smallest_abs_midpoint_over_radius": 3.510989386596628e+32
+   },
+   "class": "certified",
+   "d": 13,
+   "defect": false,
+   "group": "fast_d13",
+   "holds": true,
+   "id": "fast_d13:X:95",
+   "interval": {
+    "decisions": 6409,
+    "decisions_certified_by_the_interval": 6409,
+    "f64_logits_inside": true,
+    "largest_radius": 7.06644962268221e-08,
+    "min_abs_centre": 0.38881207547667396,
+    "recomputed_r43_holds": true,
+    "stored_min_abs_centre": 0.3888120754766766
+   },
+   "model": "fast",
+   "my_copy": {
+    "decision_margin_f64": 0.38881207548040564,
+    "decisions_on": 3,
+    "stored_decision_margin_f64": 0.3888120754804043
+   },
+   "n_faults": 4,
+   "passes_counted": 3,
+   "position": 8,
+   "seconds": {
+    "ball": 20.026087760925293,
+    "interval": 2.6951165199279785,
+    "my_copy": 0.21521258354187012
+   },
+   "status": "holds",
+   "text": "every decision ball excludes zero on the side of the double-precision decision and overlaps R4.3's interval"
+  },
+  "fast_d9:X:10072": {
+   "ball": {
+    "first_layer_sums_are_exact_balls": true,
+    "largest_logit_radius": 3.8144817283327784e-33,
+    "seconds_activations": 0.7308034896850586,
+    "seconds_products": 4.204834222793579
+   },
+   "basis": "X",
+   "check": {
+    "defect": false,
+    "holds": true,
+    "largest_abs_midpoint_minus_f64": 1.0658141036401503e-13,
+    "largest_radius": 1.9694119453413516e-33,
+    "listed": [],
+    "n_contains_zero": 0,
+    "n_decisions": 2097,
+    "n_disjoint": 0,
+    "n_side_ok": 2097,
+    "n_wrong_side": 0,
+    "smallest_abs_midpoint": 0.3528334063241703,
+    "smallest_abs_midpoint_over_radius": 2.3922115382611688e+32
+   },
+   "class": "certified",
+   "d": 9,
+   "defect": false,
+   "group": "fast_d9",
+   "holds": true,
+   "id": "fast_d9:X:10072",
+   "interval": {
+    "decisions": 2097,
+    "decisions_certified_by_the_interval": 2097,
+    "f64_logits_inside": true,
+    "largest_radius": 6.833036408789059e-08,
+    "min_abs_centre": 0.3528334062811529,
+    "recomputed_r43_holds": true,
+    "stored_min_abs_centre": 0.3528334062811529
+   },
+   "model": "fast",
+   "my_copy": {
+    "decision_margin_f64": 0.3528334063241727,
+    "decisions_on": 6,
+    "stored_decision_margin_f64": 0.3528334063241716
+   },
+   "n_faults": 3,
+   "passes_counted": 3,
+   "position": 3,
+   "seconds": {
+    "ball": 6.237276554107666,
+    "interval": 1.5621004104614258,
+    "my_copy": 0.06714844703674316
+   },
+   "status": "holds",
+   "text": "every decision ball excludes zero on the side of the double-precision decision and overlaps R4.3's interval"
+  },
+  "fast_d9:X:10985": {
+   "ball": {
+    "first_layer_sums_are_exact_balls": true,
+    "largest_logit_radius": 3.790704026050662e-33,
+    "seconds_activations": 0.7206234931945801,
+    "seconds_products": 4.24686861038208
+   },
+   "basis": "X",
+   "check": {
+    "defect": false,
+    "holds": true,
+    "largest_abs_midpoint_minus_f64": 1.1013412404281553e-13,
+    "largest_radius": 2.0098812254468193e-33,
+    "listed": [],
+    "n_contains_zero": 0,
+    "n_decisions": 2097,
+    "n_disjoint": 0,
+    "n_side_ok": 2097,
+    "n_wrong_side": 0,
+    "smallest_abs_midpoint": 0.043471824326771255,
+    "smallest_abs_midpoint_over_radius": 3.927859304412886e+31
+   },
+   "class": "certified",
+   "d": 9,
+   "defect": false,
+   "group": "fast_d9",
+   "holds": true,
+   "id": "fast_d9:X:10985",
+   "interval": {
+    "decisions": 2097,
+    "decisions_certified_by_the_interval": 2097,
+    "f64_logits_inside": true,
+    "largest_radius": 6.82842208337479e-08,
+    "min_abs_centre": 0.043471824326332786,
+    "recomputed_r43_holds": true,
+    "stored_min_abs_centre": 0.043471824326332564
+   },
+   "model": "fast",
+   "my_copy": {
+    "decision_margin_f64": 0.04347182432676,
+    "decisions_on": 4,
+    "stored_decision_margin_f64": 0.043471824326759556
+   },
+   "n_faults": 3,
+   "passes_counted": 3,
+   "position": 4,
+   "seconds": {
+    "ball": 6.252784252166748,
+    "interval": 1.5498595237731934,
+    "my_copy": 0.07195281982421875
+   },
+   "status": "holds",
+   "text": "every decision ball excludes zero on the side of the double-precision decision and overlaps R4.3's interval"
+  },
+  "fast_d9:X:1847": {
+   "ball": {
+    "first_layer_sums_are_exact_balls": true,
+    "largest_logit_radius": 3.7704954529295406e-33,
+    "seconds_activations": 0.7243878841400146,
+    "seconds_products": 4.565568447113037
+   },
+   "basis": "X",
+   "check": {
+    "defect": false,
+    "holds": true,
+    "largest_abs_midpoint_minus_f64": 1.0302869668521453e-13,
+    "largest_radius": 1.954932546867202e-33,
+    "listed": [],
+    "n_contains_zero": 0,
+    "n_decisions": 2097,
+    "n_disjoint": 0,
+    "n_side_ok": 2097,
+    "n_wrong_side": 0,
+    "smallest_abs_midpoint": 0.4024559059151583,
+    "smallest_abs_midpoint_over_radius": 3.2194344586589376e+32
+   },
+   "class": "certified",
+   "d": 9,
+   "defect": false,
+   "group": "fast_d9",
+   "holds": true,
+   "id": "fast_d9:X:1847",
+   "interval": {
+    "decisions": 2097,
+    "decisions_certified_by_the_interval": 2097,
+    "f64_logits_inside": true,
+    "largest_radius": 6.73603722401166e-08,
+    "min_abs_centre": 0.40245590589066826,
+    "recomputed_r43_holds": true,
+    "stored_min_abs_centre": 0.4024559058906645
+   },
+   "model": "fast",
+   "my_copy": {
+    "decision_margin_f64": 0.4024559059151689,
+    "decisions_on": 3,
+    "stored_decision_margin_f64": 0.40245590591516645
+   },
+   "n_faults": 3,
+   "passes_counted": 3,
+   "position": 0,
+   "seconds": {
+    "ball": 6.507324457168579,
+    "interval": 1.586409568786621,
+    "my_copy": 0.08351588249206543
+   },
+   "status": "holds",
+   "text": "every decision ball excludes zero on the side of the double-precision decision and overlaps R4.3's interval"
+  },
+  "fast_d9:X:2032": {
+   "ball": {
+    "first_layer_sums_are_exact_balls": true,
+    "largest_logit_radius": 3.8223202552718475e-33,
+    "seconds_activations": 0.7253012657165527,
+    "seconds_products": 4.143806219100952
+   },
+   "basis": "X",
+   "check": {
+    "defect": false,
+    "holds": true,
+    "largest_abs_midpoint_minus_f64": 1.1368683772161603e-13,
+    "largest_radius": 2.0763781660108373e-33,
+    "listed": [],
+    "n_contains_zero": 0,
+    "n_decisions": 2097,
+    "n_disjoint": 0,
+    "n_side_ok": 2097,
+    "n_wrong_side": 0,
+    "smallest_abs_midpoint": 0.021412867991326363,
+    "smallest_abs_midpoint_over_radius": 1.6406709812290848e+31
+   },
+   "class": "certified",
+   "d": 9,
+   "defect": false,
+   "group": "fast_d9",
+   "holds": true,
+   "id": "fast_d9:X:2032",
+   "interval": {
+    "decisions": 2097,
+    "decisions_certified_by_the_interval": 2097,
+    "f64_logits_inside": true,
+    "largest_radius": 6.98509464033069e-08,
+    "min_abs_centre": 0.021412867995881824,
+    "recomputed_r43_holds": true,
+    "stored_min_abs_centre": 0.021412867995881157
+   },
+   "model": "fast",
+   "my_copy": {
+    "decision_margin_f64": 0.021412867991333018,
+    "decisions_on": 5,
+    "stored_decision_margin_f64": 0.021412867991329243
+   },
+   "n_faults": 3,
+   "passes_counted": 3,
+   "position": 1,
+   "seconds": {
+    "ball": 6.0801897048950195,
+    "interval": 1.5466604232788086,
+    "my_copy": 0.11114168167114258
+   },
+   "status": "holds",
+   "text": "every decision ball excludes zero on the side of the double-precision decision and overlaps R4.3's interval"
+  },
+  "fast_d9:X:3111": {
+   "ball": {
+    "first_layer_sums_are_exact_balls": true,
+    "largest_logit_radius": 3.7666496693363694e-33,
+    "seconds_activations": 0.7204716205596924,
+    "seconds_products": 4.206427574157715
+   },
+   "basis": "X",
+   "check": {
+    "defect": false,
+    "holds": true,
+    "largest_abs_midpoint_minus_f64": 1.1013412404281553e-13,
+    "largest_radius": 1.929951518339209e-33,
+    "listed": [],
+    "n_contains_zero": 0,
+    "n_decisions": 2097,
+    "n_disjoint": 0,
+    "n_side_ok": 2097,
+    "n_wrong_side": 0,
+    "smallest_abs_midpoint": 0.21049436653225115,
+    "smallest_abs_midpoint_over_radius": 1.8684965717190995e+32
+   },
+   "class": "certified",
+   "d": 9,
+   "defect": false,
+   "group": "fast_d9",
+   "holds": true,
+   "id": "fast_d9:X:3111",
+   "interval": {
+    "decisions": 2097,
+    "decisions_certified_by_the_interval": 2097,
+    "f64_logits_inside": true,
+    "largest_radius": 6.564033595591381e-08,
+    "min_abs_centre": 0.2104943665374468,
+    "recomputed_r43_holds": true,
+    "stored_min_abs_centre": 0.21049436653744746
+   },
+   "model": "fast",
+   "my_copy": {
+    "decision_margin_f64": 0.21049436653225229,
+    "decisions_on": 4,
+    "stored_decision_margin_f64": 0.21049436653225095
+   },
+   "n_faults": 3,
+   "passes_counted": 3,
+   "position": 2,
+   "seconds": {
+    "ball": 6.1590962409973145,
+    "interval": 1.5106110572814941,
+    "my_copy": 0.07620739936828613
+   },
+   "status": "holds",
+   "text": "every decision ball excludes zero on the side of the double-precision decision and overlaps R4.3's interval"
+  },
+  "fast_d9:Z:11602": {
+   "ball": {
+    "first_layer_sums_are_exact_balls": true,
+    "largest_logit_radius": 4.129826110656978e-33,
+    "seconds_activations": 0.721672773361206,
+    "seconds_products": 4.2657434940338135
+   },
+   "basis": "Z",
+   "check": {
+    "defect": false,
+    "holds": true,
+    "largest_abs_midpoint_minus_f64": 1.3145040611561853e-13,
+    "largest_radius": 2.2910356428522575e-33,
+    "listed": [],
+    "n_contains_zero": 0,
+    "n_decisions": 2097,
+    "n_disjoint": 0,
+    "n_side_ok": 2097,
+    "n_wrong_side": 0,
+    "smallest_abs_midpoint": 0.5665627332721586,
+    "smallest_abs_midpoint_over_radius": 3.473824667107274e+32
+   },
+   "class": "certified",
+   "d": 9,
+   "defect": false,
+   "group": "fast_d9",
+   "holds": true,
+   "id": "fast_d9:Z:11602",
+   "interval": {
+    "decisions": 2097,
+    "decisions_certified_by_the_interval": 2097,
+    "f64_logits_inside": true,
+    "largest_radius": 7.664875868575542e-08,
+    "min_abs_centre": 0.566562733286812,
+    "recomputed_r43_holds": true,
+    "stored_min_abs_centre": 0.5665627332868135
+   },
+   "model": "fast",
+   "my_copy": {
+    "decision_margin_f64": 0.5665627332721537,
+    "decisions_on": 4,
+    "stored_decision_margin_f64": 0.5665627332721561
+   },
+   "n_faults": 3,
+   "passes_counted": 3,
+   "position": 5,
+   "seconds": {
+    "ball": 6.282239675521851,
+    "interval": 1.5791082382202148,
+    "my_copy": 0.07851648330688477
+   },
+   "status": "holds",
+   "text": "every decision ball excludes zero on the side of the double-precision decision and overlaps R4.3's interval"
+  },
+  "fast_d9:Z:16744": {
+   "ball": {
+    "first_layer_sums_are_exact_balls": true,
+    "largest_logit_radius": 3.933369286950088e-33,
+    "seconds_activations": 0.7239835262298584,
+    "seconds_products": 4.27245020866394
+   },
+   "basis": "Z",
+   "check": {
+    "defect": false,
+    "holds": true,
+    "largest_abs_midpoint_minus_f64": 1.2434497875801753e-13,
+    "largest_radius": 2.053804639452937e-33,
+    "listed": [],
+    "n_contains_zero": 0,
+    "n_decisions": 2097,
+    "n_disjoint": 0,
+    "n_side_ok": 2097,
+    "n_wrong_side": 0,
+    "smallest_abs_midpoint": 0.021144128816236795,
+    "smallest_abs_midpoint_over_radius": 1.4709714200716955e+31
+   },
+   "class": "certified",
+   "d": 9,
+   "defect": false,
+   "group": "fast_d9",
+   "holds": true,
+   "id": "fast_d9:Z:16744",
+   "interval": {
+    "decisions": 2097,
+    "decisions_certified_by_the_interval": 2097,
+    "f64_logits_inside": true,
+    "largest_radius": 6.837731951379896e-08,
+    "min_abs_centre": 0.02114412869805582,
+    "recomputed_r43_holds": true,
+    "stored_min_abs_centre": 0.0211441286980536
+   },
+   "model": "fast",
+   "my_copy": {
+    "decision_margin_f64": 0.02114412881624128,
+    "decisions_on": 6,
+    "stored_decision_margin_f64": 0.021144128816240615
+   },
+   "n_faults": 3,
+   "passes_counted": 3,
+   "position": 6,
+   "seconds": {
+    "ball": 6.285379648208618,
+    "interval": 1.6097474098205566,
+    "my_copy": 0.07927703857421875
+   },
+   "status": "holds",
+   "text": "every decision ball excludes zero on the side of the double-precision decision and overlaps R4.3's interval"
+  },
+  "fast_d9:Z:19028": {
+   "ball": {
+    "first_layer_sums_are_exact_balls": true,
+    "largest_logit_radius": 3.9828058038998734e-33,
+    "seconds_activations": 0.7295877933502197,
+    "seconds_products": 4.31112003326416
+   },
+   "basis": "Z",
+   "check": {
+    "defect": false,
+    "holds": true,
+    "largest_abs_midpoint_minus_f64": 1.2434497875801753e-13,
+    "largest_radius": 1.996044824678457e-33,
+    "listed": [],
+    "n_contains_zero": 0,
+    "n_decisions": 2097,
+    "n_disjoint": 0,
+    "n_side_ok": 2097,
+    "n_wrong_side": 0,
+    "smallest_abs_midpoint": 0.43319525321794594,
+    "smallest_abs_midpoint_over_radius": 3.326353516239621e+32
+   },
+   "class": "certified",
+   "d": 9,
+   "defect": false,
+   "group": "fast_d9",
+   "holds": true,
+   "id": "fast_d9:Z:19028",
+   "interval": {
+    "decisions": 2097,
+    "decisions_certified_by_the_interval": 2097,
+    "f64_logits_inside": true,
+    "largest_radius": 6.478704435577213e-08,
+    "min_abs_centre": 0.43319525323267283,
+    "recomputed_r43_holds": true,
+    "stored_min_abs_centre": 0.4331952532326764
+   },
+   "model": "fast",
+   "my_copy": {
+    "decision_margin_f64": 0.43319525321794705,
+    "decisions_on": 7,
+    "stored_decision_margin_f64": 0.4331952532179477
+   },
+   "n_faults": 3,
+   "passes_counted": 3,
+   "position": 7,
+   "seconds": {
+    "ball": 6.328017234802246,
+    "interval": 1.6130774021148682,
+    "my_copy": 0.07806873321533203
+   },
+   "status": "holds",
+   "text": "every decision ball excludes zero on the side of the double-precision decision and overlaps R4.3's interval"
+  }
+ },
+ "ledger": {
+  "accurate_apart_all_runs": {
+   "A4": 36,
+   "A5": 0
+  },
+  "accurate_apart_this_run": {
+   "A4": 36,
+   "A5": 0
+  },
+  "cap": 500000,
+  "earlier_runs_of_part_a": 0,
+  "fast_all_runs": {
+   "A4": 60,
+   "A5": 0
+  },
+  "fast_earlier_runs": {
+   "A4": 0,
+   "A5": 0
+  },
+  "fast_this_run": {
+   "A4": 60,
+   "A5": 0
+  },
+  "ledger_file": "s5a_rule3_ledger_fast.json",
+  "left": {
+   "A4": 0,
+   "A5": 1506
+  },
+  "meaning": "passes of the Fast network counted before they are made; part A never passes its reservation; the passes on sets of the Accurate model are counted apart, in no ledger",
+  "part_a_all_runs": 60,
+  "prior_of_part_b_whatever_part_a_did": 132857,
+  "prior_of_plan_section_0": 131291,
+  "prior_of_this_run": 131291,
+  "reserved": {
+   "A4": 60,
+   "A5": 1506
+  },
+  "reserved_total": 1566,
+  "started_in_this_run": 60,
+  "total_of_the_fast_model": 131351,
+  "unattributed": 0,
+  "weights_sha256": "22db7ad25b584d7588493d6ef815381c8d1263cfb29f212391a591b285ad0a05"
+ },
+ "not_reached": [],
+ "order": [
+  {
+   "group": "fast_d9",
+   "id": "fast_d9:X:1847",
+   "position": 0
+  },
+  {
+   "group": "fast_d9",
+   "id": "fast_d9:X:2032",
+   "position": 1
+  },
+  {
+   "group": "fast_d9",
+   "id": "fast_d9:X:3111",
+   "position": 2
+  },
+  {
+   "group": "fast_d9",
+   "id": "fast_d9:X:10072",
+   "position": 3
+  },
+  {
+   "group": "fast_d9",
+   "id": "fast_d9:X:10985",
+   "position": 4
+  },
+  {
+   "group": "fast_d9",
+   "id": "fast_d9:Z:11602",
+   "position": 5
+  },
+  {
+   "group": "fast_d9",
+   "id": "fast_d9:Z:16744",
+   "position": 6
+  },
+  {
+   "group": "fast_d9",
+   "id": "fast_d9:Z:19028",
+   "position": 7
+  },
+  {
+   "group": "fast_d13",
+   "id": "fast_d13:X:95",
+   "position": 8
+  },
+  {
+   "group": "fast_d11",
+   "id": "fast_d11:X:61",
+   "position": 9
+  },
+  {
+   "group": "fast_d11",
+   "id": "fast_d11:X:71",
+   "position": 10
+  },
+  {
+   "group": "fast_d11",
+   "id": "fast_d11:X:91",
+   "position": 11
+  },
+  {
+   "group": "fast_d11",
+   "id": "fast_d11:X:92",
+   "position": 12
+  },
+  {
+   "group": "fast_d11",
+   "id": "fast_d11:X:95",
+   "position": 13
+  },
+  {
+   "group": "fast_d11",
+   "id": "fast_d11:X:112",
+   "position": 14
+  },
+  {
+   "group": "fast_d11",
+   "id": "fast_d11:X:113",
+   "position": 15
+  },
+  {
+   "group": "fast_d11",
+   "id": "fast_d11:X:114",
+   "position": 16
+  },
+  {
+   "group": "fast_d11",
+   "id": "fast_d11:Z:61",
+   "position": 17
+  },
+  {
+   "group": "fast_d11",
+   "id": "fast_d11:Z:71",
+   "position": 18
+  },
+  {
+   "group": "fast_d11",
+   "id": "fast_d11:Z:91",
+   "position": 19
+  },
+  {
+   "group": "accurate_d13: one of the four smallest min_abs_centre",
+   "id": "accurate_d13:X:54412",
+   "position": 20
+  },
+  {
+   "group": "accurate_d13: one of the four smallest min_abs_centre",
+   "id": "accurate_d13:Z:110986",
+   "position": 21
+  },
+  {
+   "group": "accurate_d13: one of the four smallest min_abs_centre",
+   "id": "accurate_d13:Z:97828",
+   "position": 22
+  },
+  {
+   "group": "accurate_d13: one of the four smallest min_abs_centre",
+   "id": "accurate_d13:Z:54298",
+   "position": 23
+  },
+  {
+   "group": "accurate_d13: the set X:98108 (both proofs, not confirmed by NVIDIA's compiled run)",
+   "id": "accurate_d13:X:98108",
+   "position": 24
+  },
+  {
+   "group": "accurate_d13: drawn (position 366 of the 580 others in R4.3's order)",
+   "id": "accurate_d13:X:101187",
+   "position": 25
+  },
+  {
+   "group": "accurate_d13: drawn (position 450 of the 580 others in R4.3's order)",
+   "id": "accurate_d13:X:109599",
+   "position": 26
+  },
+  {
+   "group": "accurate_d13: drawn (position 557 of the 580 others in R4.3's order)",
+   "id": "accurate_d13:Z:110693",
+   "position": 27
+  },
+  {
+   "group": "accurate_d13: drawn (position 210 of the 580 others in R4.3's order)",
+   "id": "accurate_d13:Z:53929",
+   "position": 28
+  },
+  {
+   "group": "accurate_d13: drawn (position 467 of the 580 others in R4.3's order)",
+   "id": "accurate_d13:X:110138",
+   "position": 29
+  },
+  {
+   "group": "accurate_d13: drawn (position 569 of the 580 others in R4.3's order)",
+   "id": "accurate_d13:Z:111010",
+   "position": 30
+  },
+  {
+   "group": "accurate_d13: drawn (position 524 of the 580 others in R4.3's order)",
+   "id": "accurate_d13:Z:104010",
+   "position": 31
+  }
+ ],
+ "plan": "PLAN_SESION_5.md section 1, A4",
+ "python_flint": {
+  "checks": [
+   "1/3 is a ball of radius 1.47e-39",
+   "comparisons of balls are True only when certain",
+   "tanh(1) = (e^2 - 1)/(e^2 + 1), sqrt(2)^2 = 2, pi between its known digits",
+   "arb_mat products: whole numbers exact, balls tight"
+  ],
+  "dyadic_balls_are_exact": true,
+  "pi_from": "arb.pi()",
+  "prec_bits": 128,
+  "python_flint": "0.9.0",
+  "tiny_self_test": {
+   "first_layer_sums_are_exact_balls": true,
+   "largest_abs_logit": 20.35468785559644,
+   "largest_first_layer_sum_radius": 0.0,
+   "largest_logit_radius": 5.293193767703229e-36,
+   "largest_relative_difference_from_the_f64_copy": 4.261842667431856e-15,
+   "logits": 144,
+   "seconds": 0.005286216735839844
+  },
+  "whole_number_products_are_exact": true
+ },
+ "r43_backend": {
+  "exact_rounding": true,
+  "fallback": false,
+  "gmpy2_pin": "2.2.1",
+  "library_calls_so_far": 70,
+  "mpfr_version": "MPFR 4.2.1",
+  "name": "gmpy2",
+  "note": null,
+  "selftest": {
+   "arguments": 35,
+   "ok": true,
+   "widest_enclosure_in_ulps": 1
+  },
+  "version": "2.2.1"
+ },
+ "selection": {
+  "accurate_sets": 12,
+  "drawn_positions": [
+   366,
+   450,
+   557,
+   210,
+   467,
+   569,
+   524
+  ],
+  "fast_sets": 20,
+  "numpy_version": "2.1.3",
+  "rule": "numpy.random.default_rng(20261121).choice(580, 7, replace=False)",
+  "seed": 20261121,
+  "smallest_min_abs_centre": [
+   [
+    "accurate_d13:X:54412",
+    0.001740051209899729
+   ],
+   [
+    "accurate_d13:Z:110986",
+    0.002636749770440594
+   ],
+   [
+    "accurate_d13:Z:97828",
+    0.003110365517786151
+   ],
+   [
+    "accurate_d13:Z:54298",
+    0.004392485287099124
+   ]
+  ]
+ },
+ "time_limit_min": 145.0,
+ "written_utc": "2026-11-21T16:08:28Z"
+}

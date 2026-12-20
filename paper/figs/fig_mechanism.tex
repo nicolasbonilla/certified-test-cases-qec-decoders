@@ -1,0 +1,65 @@
+\makeatletter
+\ifx\documentclass\@twoclasseserror\def\PsixAlone{0}\else\def\PsixAlone{1}\fi
+\makeatother
+\ifnum\PsixAlone=1
+\documentclass[10pt,border=1pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{amsmath,amssymb}\usepackage{xcolor}
+\usepackage{tikz}\usepackage{pgfplots}\pgfplotsset{compat=1.17}
+\input{figstyle}
+\begin{document}
+\fi
+\ifdefined\PsixStyleLoaded\else\errmessage{fig_mechanism.tex: put \string\input{figs/figstyle} in the preamble}\fi
+\begin{tikzpicture}[x=0.865cm, y=1cm, line cap=round]
+  \def\PmRow#1{%
+    \draw[draw=black!36, line width=0.35pt] (0,#1) -- (17,#1);
+    \foreach \PmK in {1,...,16}{\filldraw[fill=white, draw=black!50, line width=0.35pt] (\PmK,#1) circle[radius=1.55pt];}%
+    \foreach \PmK in {0,17}{\draw[p6ink, line width=1.1pt, line cap=butt] (\PmK,#1-0.21) -- (\PmK,#1+0.21);}}%
+  \def\PmSeg#1#2#3{\foreach \PmE in {#2}{\draw[#3] (\PmE+0.10,#1) -- (\PmE+0.90,#1);}}%
+  \def\PmEv#1#2{\foreach \PmK in {#2}{\fill[p6fault] (\PmK,#1) circle[radius=2.5pt];}}%
+  \def\PmRing#1#2{\filldraw[fill=white, draw=p6ink, line width=1.1pt] (#2,#1) circle[radius=2.6pt];}%
+  \tikzset{PmFault/.style={p6fault, line width=2.6pt}, PmFaint/.style={p6fault!38, line width=2.6pt},
+           PmNet/.style={p6net, line width=2.6pt}, PmMatch/.style={p6match, line width=2.6pt}}
+  \def\PmYA{0}\def\PmYB{-1.42}\def\PmYC{-2.84}\def\PmYD{-4.26}
+  \draw[p6mute, line width=0.4pt, dash pattern=on 2.2pt off 1.8pt] (8.5,0.34) -- (8.5,-4.56);
+  \node[p6/M, text=p6mute, anchor=west, inner sep=2.2pt] at (8.5,-0.56) {half the path};
+  \PmRow{\PmYA}
+  \PmSeg{\PmYA}{0,1,4,5,7,8}{PmFault}
+  \PmEv{\PmYA}{2,4,6,7,9}
+  \foreach \PmE in {1,...,17}{\node[p6/S, text=p6mute, anchor=south, inner sep=2.2pt] at (\PmE-0.5,\PmYA) {\PmE};}
+  \node[p6/L, anchor=south west, inner sep=1.2pt, fill=white] at (0,\PmYA+0.50)
+    {\textbf{Six faults} on a logical path of seventeen edges, and their five detection events};
+  \node[p6/M, anchor=east, inner sep=2.5pt] at (0,\PmYA) {boundary};
+  \node[p6/M, anchor=west, inner sep=2.5pt] at (17,\PmYA) {boundary};
+  \PmRow{\PmYB}
+  \PmSeg{\PmYB}{0,1,4,5,7,8}{PmMatch}
+  \PmEv{\PmYB}{2,4,6,7,9}
+  \node[p6/L, anchor=south west, inner sep=1.2pt, fill=white] at (0,\PmYB+0.30)
+    {\textbf{(a)\; PyMatching alone} joins the events along the faults: six edges, weight 22.3; the other class needs eleven, 41.7};
+  \node[anchor=west, inner sep=2.5pt] at (17,\PmYB) {\PsixYes};
+  \PmRow{\PmYC}
+  \PmSeg{\PmYC}{0,1,4,5,7,8}{PmFaint}
+  \PmSeg{\PmYC}{2,3,6}{PmNet}
+  \PmRing{\PmYC}{9}
+  \node[p6/L, anchor=south west, inner sep=1.2pt, fill=white] at (0,\PmYC+0.30)
+    {\textbf{(b)\; The pre-decoder} corrects edges 3, 4 and 7, which join neighbouring events, and leaves one event};
+  \draw[p6net, line width=0.5pt, line cap=butt] (0.05,\PmYC-0.30) -- (0.05,\PmYC-0.38) -- (8.95,\PmYC-0.38) -- (8.95,\PmYC-0.30);
+  \node[p6/M, text=p6net, anchor=north, inner sep=1.8pt, fill=white] at (4.5,\PmYC-0.38) {string left: nine edges, weight 34.0};
+  \PmRow{\PmYD}
+  \PmSeg{\PmYD}{0,1,4,5,7,8}{PmFaint}
+  \PmSeg{\PmYD}{2,3,6}{PmNet}
+  \PmSeg{\PmYD}{9,10,11,12,13,14,15,16}{PmMatch}
+  \PmRing{\PmYD}{9}
+  \node[p6/L, anchor=south west, inner sep=1.2pt, fill=white] at (0,\PmYD+0.30)
+    {\textbf{(c)\; PyMatching then} sends that event to the nearer boundary: eight edges, weight 30.1, against 34.0 back along the string};
+  \node[anchor=west, inner sep=2.5pt] at (17,\PmYD) {\PsixNo};
+  \begin{scope}[shift={(0,\PmYD-0.62)}]
+    \draw[PmFault] (0.10,0) -- (0.75,0);   \node[p6/M, anchor=west, inner sep=2pt] at (0.80,0) {fault};
+    \fill[p6fault] (2.25,0) circle[radius=2.5pt]; \node[p6/M, anchor=west, inner sep=3pt] at (2.30,0) {detection event};
+    \draw[PmNet] (5.10,0) -- (5.75,0);     \node[p6/M, anchor=west, inner sep=2pt] at (5.80,0) {correction of the pre-decoder};
+    \filldraw[fill=white, draw=p6ink, line width=1.1pt] (10.55,0) circle[radius=2.6pt];
+    \node[p6/M, anchor=west, inner sep=3.4pt] at (10.60,0) {residual event};
+    \draw[PmMatch] (12.75,0) -- (13.40,0); \node[p6/M, anchor=west, inner sep=2pt] at (13.45,0) {correction of the matcher};
+  \end{scope}
+\end{tikzpicture}%
+\ifnum\PsixAlone=1 \def\PsixEnd{\end{document}}\else\let\PsixEnd\relax\fi
+\PsixEnd

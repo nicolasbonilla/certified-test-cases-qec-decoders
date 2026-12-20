@@ -1,0 +1,10 @@
+{
+  "lifecycle": {
+    "rule": [
+      {"action": {"type": "Delete"}, "condition": {"age": 3, "matchesPrefix": ["tmp/"]}},
+      {"action": {"type": "Delete"}, "condition": {"age": 30, "matchesPrefix": ["logs/"]}},
+      {"action": {"type": "Delete"}, "condition": {"age": 60, "matchesPrefix": ["jobs/"], "matchesSuffix": [".ckpt", ".pt.tmp"]}},
+      {"action": {"type": "AbortIncompleteMultipartUpload"}, "condition": {"age": 1}}
+    ]
+  }
+}

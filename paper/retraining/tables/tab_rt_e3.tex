@@ -1,0 +1,24 @@
+
+\begin{table*}[tbp]
+\caption{\textbf{E3a and E5: failing local sets on the registered list} ($10^{6}$ local sets of weight 3 or 4 per basis, the same list for every model; a set fails when the pipeline is wrong and PyMatching alone right at $p=0.003$ or $0.006$, f64-exact decisions). Counts summed over the models of an arm (one per seed); fraction of the sum, with the smallest and largest model in parentheses. E5: each model's failing fraction per basis and weight with its Clopper--Pearson $95\%$ interval, as computed by the frozen program, is in data/e3a\_per\_model.csv. New: sets failing for the model but not for A0; fixed: the reverse. The counts are of f64 decisions; the certificates of the new failures are reported in the text. Descriptive.}
+\label{tab:rt_e3}
+\footnotesize
+\begin{ruledtabular}
+\begin{tabular}{llrrrlrrr}
+Model & Basis & Models & Sets & Failing & Fraction (range) & Weight 3 / 4 & New & Fixed \\
+\hline
+A0 & X & 1 & $1\,000\,000$ & 219 & $2.2\times10^{-4}$ & 15 / 204 & -- & -- \\
+A0 & Z & 1 & $1\,000\,000$ & 215 & $2.1\times10^{-4}$ & 20 / 195 & -- & -- \\
+A1 & X & 6 & $6\,000\,000$ & $1\,278$ & $2.1\times10^{-4}$ ($2.1\times10^{-4}$--$2.2\times10^{-4}$) & 74 / $1\,204$ & 243 & 279 \\
+A1 & Z & 6 & $6\,000\,000$ & $1\,287$ & $2.1\times10^{-4}$ ($2.1\times10^{-4}$--$2.2\times10^{-4}$) & 105 / $1\,182$ & 271 & 274 \\
+A2 & X & 6 & $6\,000\,000$ & $1\,112$ & $1.9\times10^{-4}$ ($1.8\times10^{-4}$--$1.9\times10^{-4}$) & 38 / $1\,074$ & 204 & 406 \\
+A2 & Z & 6 & $6\,000\,000$ & $1\,099$ & $1.8\times10^{-4}$ ($1.8\times10^{-4}$--$1.9\times10^{-4}$) & 87 / $1\,012$ & 182 & 373 \\
+A3 & X & 6 & $6\,000\,000$ & $1\,088$ & $1.8\times10^{-4}$ ($1.8\times10^{-4}$--$1.8\times10^{-4}$) & 84 / $1\,004$ & 397 & 623 \\
+A3 & Z & 6 & $6\,000\,000$ & $1\,057$ & $1.8\times10^{-4}$ ($1.7\times10^{-4}$--$1.8\times10^{-4}$) & 97 / 960 & 318 & 551 \\
+A4 & X & 6 & $6\,000\,000$ & $1\,318$ & $2.2\times10^{-4}$ ($2.1\times10^{-4}$--$2.2\times10^{-4}$) & 119 / $1\,199$ & 477 & 473 \\
+A4 & Z & 6 & $6\,000\,000$ & $1\,114$ & $1.9\times10^{-4}$ ($1.8\times10^{-4}$--$1.9\times10^{-4}$) & 79 / $1\,035$ & 321 & 497 \\
+A5 & X & 6 & $6\,000\,000$ & $1\,161$ & $1.9\times10^{-4}$ ($1.9\times10^{-4}$--$2.1\times10^{-4}$) & 77 / $1\,084$ & 368 & 521 \\
+A5 & Z & 6 & $6\,000\,000$ & 985 & $1.6\times10^{-4}$ ($1.6\times10^{-4}$--$1.7\times10^{-4}$) & 72 / 913 & 193 & 498 \\
+\end{tabular}
+\end{ruledtabular}
+\end{table*}

@@ -1,0 +1,4 @@
+[2026-11-21T19:52:08Z +   173.4s] port check d'=21 basis X: 300 inputs; largest Delta_near 2.0401894523125463e-05, Delta_all 9.725049187281343e-05; 0 inputs violate a limit; 0 screen logits not finite
+[2026-11-21T19:54:34Z +   319.7s] port check d'=21 basis Z: 300 inputs; largest Delta_near 2.0528207092196382e-05, Delta_all 6.439471591690449e-05; 0 inputs violate a limit; 0 screen logits not finite
+port check d' = 21: passed True; screen {'device': 'cuda', 'dtype': 'float32', 'gpu_name': 'Tesla T4', 'tf32_probe_exact': True}; zero syndrome (decisions equal to 1): {'X': {'screen': 0, 'my_copy_f64': 0}, 'Z': {'screen': 0, 'my_copy_f64': 0}}; screen logits not finite: {'X': 0, 'Z': 0}
+RESULT: PORT CHECK PASSED

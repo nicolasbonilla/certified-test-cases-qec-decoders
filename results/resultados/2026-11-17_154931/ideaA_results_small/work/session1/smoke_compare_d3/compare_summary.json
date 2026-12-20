@@ -1,0 +1,1629 @@
+{
+  "all_cases_finished": true,
+  "cap_exceeded": [],
+  "cap_one_in": 10000,
+  "cases": [
+    "fast_d3_T3_p0.0060",
+    "fast_d3_T3_p0.0030"
+  ],
+  "code_fingerprint": "2405cfc5997ce56edd383b94708451478c0fa73a62f284634b80532670be574c",
+  "compiled_mode": {
+    "fast_d3_T3_p0.0030 unmodified program (compile0)": {
+      "inside_nvidia_process": "NOT CHECKED (the program runs unmodified; its log line is printed when torch.compile is called, not when a graph is compiled)",
+      "nvidia_log_line_says_on": "no",
+      "torch_compile_expected": "off"
+    },
+    "fast_d3_T3_p0.0030 unmodified program (compile1)": {
+      "inside_nvidia_process": "NOT CHECKED (the program runs unmodified; its log line is printed when torch.compile is called, not when a graph is compiled)",
+      "nvidia_log_line_says_on": "yes",
+      "torch_compile_expected": "on"
+    },
+    "fast_d3_T3_p0.0030/X hooked run 'asshipped'": {
+      "class_after_the_warm_up": "torch._dynamo.eval_frame.OptimizedModule",
+      "graphs_compiled_during_the_warm_up (information)": 0,
+      "module_wrapped_after_the_warm_up": "CONFIRMED",
+      "torch_compile_called": true
+    },
+    "fast_d3_T3_p0.0030/Z hooked run 'asshipped'": {
+      "class_after_the_warm_up": "torch._dynamo.eval_frame.OptimizedModule",
+      "graphs_compiled_during_the_warm_up (information)": 0,
+      "module_wrapped_after_the_warm_up": "CONFIRMED",
+      "torch_compile_called": true
+    },
+    "fast_d3_T3_p0.0060 unmodified program (compile0)": {
+      "inside_nvidia_process": "NOT CHECKED (the program runs unmodified; its log line is printed when torch.compile is called, not when a graph is compiled)",
+      "nvidia_log_line_says_on": "no",
+      "torch_compile_expected": "off"
+    },
+    "fast_d3_T3_p0.0060 unmodified program (compile1)": {
+      "inside_nvidia_process": "NOT CHECKED (the program runs unmodified; its log line is printed when torch.compile is called, not when a graph is compiled)",
+      "nvidia_log_line_says_on": "yes",
+      "torch_compile_expected": "on"
+    },
+    "fast_d3_T3_p0.0060/X hooked run 'asshipped'": {
+      "class_after_the_warm_up": "torch._dynamo.eval_frame.OptimizedModule",
+      "graphs_compiled_during_the_warm_up (information)": 1,
+      "module_wrapped_after_the_warm_up": "CONFIRMED",
+      "torch_compile_called": true
+    },
+    "fast_d3_T3_p0.0060/Z hooked run 'asshipped'": {
+      "class_after_the_warm_up": "torch._dynamo.eval_frame.OptimizedModule",
+      "graphs_compiled_during_the_warm_up (information)": 0,
+      "module_wrapped_after_the_warm_up": "CONFIRMED",
+      "torch_compile_called": true
+    }
+  },
+  "decisions_per_shot": {
+    "fast_d3_T3_p0.0030/X": {
+      "all_voxels": 108,
+      "decisions": 69,
+      "declared_in_the_rules": null,
+      "read_in_total": 78,
+      "read_without_effect": 9
+    },
+    "fast_d3_T3_p0.0030/Z": {
+      "all_voxels": 108,
+      "decisions": 69,
+      "declared_in_the_rules": null,
+      "read_in_total": 78,
+      "read_without_effect": 9
+    },
+    "fast_d3_T3_p0.0060/X": {
+      "all_voxels": 108,
+      "decisions": 69,
+      "declared_in_the_rules": null,
+      "read_in_total": 78,
+      "read_without_effect": 9
+    },
+    "fast_d3_T3_p0.0060/Z": {
+      "all_voxels": 108,
+      "decisions": 69,
+      "declared_in_the_rules": null,
+      "read_in_total": 78,
+      "read_without_effect": 9
+    }
+  },
+  "dump": "/kaggle/temp/ideaA_work/session1/smoke_ref_d3",
+  "emulation": {
+    "fast": {
+      "bias_mode": "separate",
+      "mode": "fp16",
+      "not_bit_identical_logits": {
+        "fused": 16158,
+        "separate": 5771
+      }
+    }
+  },
+  "exit_code": 3,
+  "flags": [
+    "fast_d3_T3_p0.0060/Z asshipped: PyTorch's own counters show no frame and no graph compiled during the warm-up call, although the module is wrapped by torch.compile (information)",
+    "fast_d3_T3_p0.0030/X asshipped: PyTorch's own counters show no frame and no graph compiled during the warm-up call, although the module is wrapped by torch.compile (information)",
+    "fast_d3_T3_p0.0030/Z asshipped: PyTorch's own counters show no frame and no graph compiled during the warm-up call, although the module is wrapped by torch.compile (information)"
+  ],
+  "hard_failure": null,
+  "largest_calibration_difference": {
+    "fast_d3_T3": 0.033162555263025695
+  },
+  "logit_tolerance": {
+    "atol": 1e-06,
+    "rtol": 1e-06,
+    "tie_eps_used_only_in_messages": 1e-09
+  },
+  "margin_safety": 2.0,
+  "margins": {
+    "fast_d3_T3": 0.003445972939016606
+  },
+  "max_diff_limit": 0.5,
+  "min_exact_shots": 0,
+  "near_threshold": 1.0,
+  "notes": [
+    "fast_d3_T3_p0.0060/X: REGLAS_DE_PARADA.md declares the number of decisions per shot only for d = T = 9 (2,097) and d = T = 13 (6,409); at d=3 T=3 the same definition gives 69 decisions and 9 cells read without effect",
+    "fast_d3_T3_p0.0060/X calibration, asshipped: 64 shots, 4416 decisions, 31 of them within 1 of the threshold in my copy; |NVIDIA 16-bit - my double|: largest within 1 of the threshold 0.001038, largest over all decisions 0.01639, median 0.00233, 99.9% 0.0151; 0 decisions flip, the farthest at |logit| = 0; cells read without effect (reported only): largest difference 0.01026, 0 threshold flips",
+    "fast_d3_T3_p0.0060/X calibration, asshipped_nocompile: 64 shots, 4416 decisions, 31 of them within 1 of the threshold in my copy; |NVIDIA 16-bit - my double|: largest within 1 of the threshold 0.001489, largest over all decisions 0.0181, median 0.00243, 99.9% 0.0156; 0 decisions flip, the farthest at |logit| = 0; cells read without effect (reported only): largest difference 0.0102, 0 threshold flips",
+    "fast_d3_T3_p0.0060/X asshipped: my fp16 emulation (fused bias) on 64 calibration shots: 1991 of 6912 logits not bit-identical, 0 thresholded outputs differ",
+    "fast_d3_T3_p0.0060/X asshipped: my fp16 emulation (separate bias) on 64 calibration shots: 1096 of 6912 logits not bit-identical, 0 thresholded outputs differ",
+    "fast_d3_T3_p0.0060/X asshipped_nocompile: my fp16 emulation (fused bias) on 64 calibration shots: 2021 of 6912 logits not bit-identical, 0 thresholded outputs differ",
+    "fast_d3_T3_p0.0060/X asshipped_nocompile: my fp16 emulation (separate bias) on 64 calibration shots: 136 of 6912 logits not bit-identical, 0 thresholded outputs differ",
+    "fast_d3_T3_p0.0060/Z: REGLAS_DE_PARADA.md declares the number of decisions per shot only for d = T = 9 (2,097) and d = T = 13 (6,409); at d=3 T=3 the same definition gives 69 decisions and 9 cells read without effect",
+    "fast_d3_T3_p0.0060/Z calibration, asshipped: 64 shots, 4416 decisions, 38 of them within 1 of the threshold in my copy; |NVIDIA 16-bit - my double|: largest within 1 of the threshold 0.001305, largest over all decisions 0.03316, median 0.00262, 99.9% 0.0271; 0 decisions flip, the farthest at |logit| = 0; cells read without effect (reported only): largest difference 0.008424, 0 threshold flips",
+    "fast_d3_T3_p0.0060/Z calibration, asshipped_nocompile: 64 shots, 4416 decisions, 38 of them within 1 of the threshold in my copy; |NVIDIA 16-bit - my double|: largest within 1 of the threshold 0.001723, largest over all decisions 0.0271, median 0.00263, 99.9% 0.026; 0 decisions flip, the farthest at |logit| = 0; cells read without effect (reported only): largest difference 0.007308, 0 threshold flips",
+    "fast_d3_T3_p0.0060/Z asshipped: my fp16 emulation (fused bias) on 64 calibration shots: 2106 of 6912 logits not bit-identical, 0 thresholded outputs differ",
+    "fast_d3_T3_p0.0060/Z asshipped: my fp16 emulation (separate bias) on 64 calibration shots: 1456 of 6912 logits not bit-identical, 0 thresholded outputs differ",
+    "fast_d3_T3_p0.0060/Z asshipped_nocompile: my fp16 emulation (fused bias) on 64 calibration shots: 2158 of 6912 logits not bit-identical, 0 thresholded outputs differ",
+    "fast_d3_T3_p0.0060/Z asshipped_nocompile: my fp16 emulation (separate bias) on 64 calibration shots: 198 of 6912 logits not bit-identical, 0 thresholded outputs differ",
+    "fast_d3_T3_p0.0030/X: REGLAS_DE_PARADA.md declares the number of decisions per shot only for d = T = 9 (2,097) and d = T = 13 (6,409); at d=3 T=3 the same definition gives 69 decisions and 9 cells read without effect",
+    "fast_d3_T3_p0.0030/X calibration, asshipped: 64 shots, 4416 decisions, 16 of them within 1 of the threshold in my copy; |NVIDIA 16-bit - my double|: largest within 1 of the threshold 0.0008766, largest over all decisions 0.01675, median 0.00252, 99.9% 0.0164; 0 decisions flip, the farthest at |logit| = 0; cells read without effect (reported only): largest difference 0.008927, 0 threshold flips",
+    "fast_d3_T3_p0.0030/X calibration, asshipped_nocompile: 64 shots, 4416 decisions, 16 of them within 1 of the threshold in my copy; |NVIDIA 16-bit - my double|: largest within 1 of the threshold 0.0009257, largest over all decisions 0.0181, median 0.00274, 99.9% 0.0162; 0 decisions flip, the farthest at |logit| = 0; cells read without effect (reported only): largest difference 0.01115, 0 threshold flips",
+    "fast_d3_T3_p0.0030/X asshipped: my fp16 emulation (fused bias) on 64 calibration shots: 1963 of 6912 logits not bit-identical, 0 thresholded outputs differ",
+    "fast_d3_T3_p0.0030/X asshipped: my fp16 emulation (separate bias) on 64 calibration shots: 1009 of 6912 logits not bit-identical, 0 thresholded outputs differ",
+    "fast_d3_T3_p0.0030/X asshipped_nocompile: my fp16 emulation (fused bias) on 64 calibration shots: 2016 of 6912 logits not bit-identical, 0 thresholded outputs differ",
+    "fast_d3_T3_p0.0030/X asshipped_nocompile: my fp16 emulation (separate bias) on 64 calibration shots: 153 of 6912 logits not bit-identical, 0 thresholded outputs differ",
+    "fast_d3_T3_p0.0030/Z: REGLAS_DE_PARADA.md declares the number of decisions per shot only for d = T = 9 (2,097) and d = T = 13 (6,409); at d=3 T=3 the same definition gives 69 decisions and 9 cells read without effect",
+    "fast_d3_T3_p0.0030/Z calibration, asshipped: 64 shots, 4416 decisions, 11 of them within 1 of the threshold in my copy; |NVIDIA 16-bit - my double|: largest within 1 of the threshold 0.001024, largest over all decisions 0.03316, median 0.00286, 99.9% 0.0135; 0 decisions flip, the farthest at |logit| = 0; cells read without effect (reported only): largest difference 0.006498, 0 threshold flips",
+    "fast_d3_T3_p0.0030/Z calibration, asshipped_nocompile: 64 shots, 4416 decisions, 11 of them within 1 of the threshold in my copy; |NVIDIA 16-bit - my double|: largest within 1 of the threshold 0.001024, largest over all decisions 0.0271, median 0.00277, 99.9% 0.0151; 0 decisions flip, the farthest at |logit| = 0; cells read without effect (reported only): largest difference 0.007308, 0 threshold flips",
+    "fast_d3_T3_p0.0030/Z asshipped: my fp16 emulation (fused bias) on 64 calibration shots: 1923 of 6912 logits not bit-identical, 0 thresholded outputs differ",
+    "fast_d3_T3_p0.0030/Z asshipped: my fp16 emulation (separate bias) on 64 calibration shots: 1500 of 6912 logits not bit-identical, 0 thresholded outputs differ",
+    "fast_d3_T3_p0.0030/Z asshipped_nocompile: my fp16 emulation (fused bias) on 64 calibration shots: 1980 of 6912 logits not bit-identical, 0 thresholded outputs differ",
+    "fast_d3_T3_p0.0030/Z asshipped_nocompile: my fp16 emulation (separate bias) on 64 calibration shots: 223 of 6912 logits not bit-identical, 0 thresholded outputs differ",
+    "fast_d3_T3_p0.0060/X: my double-precision pipeline on 256 test shots: smallest |logit| of a decision = 5.823e-03; shots with a decision within 1e-3 / 1e-2 / 1e-1 of the threshold: 0 / 1 / 4; largest |logit| = 59.43; logical errors: my pipeline 4, PyMatching alone 5",
+    "fast_d3_T3_p0.0060/Z: my double-precision pipeline on 256 test shots: smallest |logit| of a decision = 1.698e-02; shots with a decision within 1e-3 / 1e-2 / 1e-1 of the threshold: 0 / 0 / 15; largest |logit| = 55.92; logical errors: my pipeline 7, PyMatching alone 8",
+    "fast_d3_T3_p0.0030/X: my double-precision pipeline on 256 test shots: smallest |logit| of a decision = 4.865e-02; shots with a decision within 1e-3 / 1e-2 / 1e-1 of the threshold: 0 / 0 / 1; largest |logit| = 59.43; logical errors: my pipeline 5, PyMatching alone 3",
+    "fast_d3_T3_p0.0030/Z: my double-precision pipeline on 256 test shots: smallest |logit| of a decision = 2.907e-03; shots with a decision within 1e-3 / 1e-2 / 1e-1 of the threshold: 0 / 1 / 9; largest |logit| = 55.92; logical errors: my pipeline 1, PyMatching alone 0"
+  ],
+  "per_model": {
+    "fast": {
+      "baseline_logical_errors": 16,
+      "cap_allows": 7,
+      "decisions": 70656,
+      "deployed_decisions": 70656,
+      "deployed_shots": 1024,
+      "exact_shots": 1024,
+      "explained_differences": 0,
+      "fraction_inside_weights_only_bound": 1.0,
+      "in_margin_decisions": 1,
+      "in_margin_fraction": 1.4153079710144928e-05,
+      "in_margin_shots": 1,
+      "inside_weights_only_bound": 70656,
+      "my_logical_errors": 17,
+      "never_read_differences": 0,
+      "read_only_cells": 9216,
+      "read_only_differences": 0,
+      "run_shots": {
+        "asshipped": 1024,
+        "asshipped_nocompile": 1024,
+        "runner_compile0": 1024,
+        "runner_compile1": 1024
+      },
+      "shots": 1024,
+      "weights_only_bound": 71414783.68039043
+    }
+  },
+  "rows": [
+    {
+      "basis": "X",
+      "case": "fast_d3_T3_p0.0060",
+      "check": "decisions per shot (voxels that change NVIDIA's result)",
+      "detail": "read without effect: 9; read in total: 78; all voxels: 108; number declared in the rules: none for this size",
+      "mismatches": 0,
+      "n": 69,
+      "tier": "struct",
+      "verdict": "INFORMATION"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d3_T3_p0.0060",
+      "check": "circuit",
+      "detail": "detectors=24",
+      "mismatches": 0,
+      "n": 24,
+      "tier": "struct",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d3_T3_p0.0060",
+      "check": "error model",
+      "detail": "bitwise=True cross-type components=0 readout components=0",
+      "mismatches": 0,
+      "n": 229,
+      "tier": "struct",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d3_T3_p0.0060",
+      "check": "maps",
+      "detail": "parity, cells, weights, logicals",
+      "mismatches": 0,
+      "n": 10,
+      "tier": "struct",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d3_T3_p0.0060",
+      "check": "network inputs, every test shot",
+      "detail": "values [0.0, 0.5, 1.0]; saved from NVIDIA's variant 'fp64'",
+      "mismatches": 0,
+      "n": 256,
+      "tier": "struct",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d3_T3_p0.0060",
+      "check": "network inputs, every auxiliary shot",
+      "detail": "values [0.0, 0.5, 1.0]; saved from NVIDIA's variant 'fp64'",
+      "mismatches": 0,
+      "n": 65,
+      "tier": "struct",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d3_T3_p0.0060",
+      "check": "PyMatching alone (test shots)",
+      "detail": "logical errors=5",
+      "mismatches": 0,
+      "n": 256,
+      "tier": "struct",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d3_T3_p0.0060",
+      "check": "PyMatching alone (auxiliary shots)",
+      "detail": "logical errors=0",
+      "mismatches": 0,
+      "n": 65,
+      "tier": "struct",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d3_T3_p0.0060",
+      "check": "my post-processing + matcher on NVIDIA's decisions; decisions = (logits >= 0)",
+      "detail": "pipeline logical errors=4 of 256 test shots",
+      "mismatches": 0,
+      "n": 321,
+      "tier": "asshipped",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d3_T3_p0.0060",
+      "check": "my post-processing + matcher on NVIDIA's decisions; decisions = (logits >= 0)",
+      "detail": "pipeline logical errors=4 of 256 test shots",
+      "mismatches": 0,
+      "n": 321,
+      "tier": "asshipped_nocompile",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d3_T3_p0.0060",
+      "check": "my post-processing + matcher on NVIDIA's decisions; decisions = (logits >= 0)",
+      "detail": "pipeline logical errors=4 of 256 test shots",
+      "mismatches": 0,
+      "n": 321,
+      "tier": "fp32",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d3_T3_p0.0060",
+      "check": "my post-processing + matcher on NVIDIA's decisions; decisions = (logits >= 0)",
+      "detail": "pipeline logical errors=4 of 256 test shots",
+      "mismatches": 0,
+      "n": 321,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d3_T3_p0.0060",
+      "check": "zero syndrome through NVIDIA's module",
+      "detail": "decisions equal to 1: 0; cells read without effect equal to 1: 0; largest decision logit -4.5; residual weight 0; pre_L 0",
+      "mismatches": 0,
+      "n": 1,
+      "tier": "asshipped",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d3_T3_p0.0060",
+      "check": "zero syndrome through NVIDIA's module",
+      "detail": "decisions equal to 1: 0; cells read without effect equal to 1: 0; largest decision logit -4.5; residual weight 0; pre_L 0",
+      "mismatches": 0,
+      "n": 1,
+      "tier": "asshipped_nocompile",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d3_T3_p0.0060",
+      "check": "zero syndrome through NVIDIA's module",
+      "detail": "decisions equal to 1: 0; cells read without effect equal to 1: 0; largest decision logit -4.49779; residual weight 0; pre_L 0",
+      "mismatches": 0,
+      "n": 1,
+      "tier": "fp32",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d3_T3_p0.0060",
+      "check": "zero syndrome through NVIDIA's module",
+      "detail": "decisions equal to 1: 0; cells read without effect equal to 1: 0; largest decision logit -4.49779; residual weight 0; pre_L 0",
+      "mismatches": 0,
+      "n": 1,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d3_T3_p0.0060",
+      "check": "zero syndrome through my copy (double precision)",
+      "detail": "cells read without effect equal to 1: 0; largest decision logit -4.49779; residual weight 0",
+      "mismatches": 0,
+      "n": 1,
+      "tier": "mine",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d3_T3_p0.0060",
+      "check": "auxiliary: logits (tolerance 1e-06 + 1e-06*|x|)",
+      "detail": "max |difference| = 3.268e-13 over 65 shots",
+      "mismatches": 0,
+      "n": 7020,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d3_T3_p0.0060",
+      "check": "auxiliary: every decision",
+      "detail": "65 shots x 69 decisions; voxels that are not decisions: 0 differences at cells read without effect, 0 at cells never read (reported, they neither count nor stop)",
+      "mismatches": 0,
+      "n": 4485,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d3_T3_p0.0060",
+      "check": "auxiliary: residual syndromes",
+      "detail": "",
+      "mismatches": 0,
+      "n": 65,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d3_T3_p0.0060",
+      "check": "auxiliary: pre_L",
+      "detail": "",
+      "mismatches": 0,
+      "n": 65,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d3_T3_p0.0060",
+      "check": "auxiliary: final predictions",
+      "detail": "",
+      "mismatches": 0,
+      "n": 65,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d3_T3_p0.0060",
+      "check": "decisions per shot (voxels that change NVIDIA's result)",
+      "detail": "read without effect: 9; read in total: 78; all voxels: 108; number declared in the rules: none for this size",
+      "mismatches": 0,
+      "n": 69,
+      "tier": "struct",
+      "verdict": "INFORMATION"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d3_T3_p0.0060",
+      "check": "circuit",
+      "detail": "detectors=24",
+      "mismatches": 0,
+      "n": 24,
+      "tier": "struct",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d3_T3_p0.0060",
+      "check": "error model",
+      "detail": "bitwise=True cross-type components=0 readout components=0",
+      "mismatches": 0,
+      "n": 232,
+      "tier": "struct",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d3_T3_p0.0060",
+      "check": "maps",
+      "detail": "parity, cells, weights, logicals",
+      "mismatches": 0,
+      "n": 10,
+      "tier": "struct",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d3_T3_p0.0060",
+      "check": "network inputs, every test shot",
+      "detail": "values [0.0, 0.5, 1.0]; saved from NVIDIA's variant 'fp64'",
+      "mismatches": 0,
+      "n": 256,
+      "tier": "struct",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d3_T3_p0.0060",
+      "check": "network inputs, every auxiliary shot",
+      "detail": "values [0.0, 0.5, 1.0]; saved from NVIDIA's variant 'fp64'",
+      "mismatches": 0,
+      "n": 65,
+      "tier": "struct",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d3_T3_p0.0060",
+      "check": "PyMatching alone (test shots)",
+      "detail": "logical errors=8",
+      "mismatches": 0,
+      "n": 256,
+      "tier": "struct",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d3_T3_p0.0060",
+      "check": "PyMatching alone (auxiliary shots)",
+      "detail": "logical errors=3",
+      "mismatches": 0,
+      "n": 65,
+      "tier": "struct",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d3_T3_p0.0060",
+      "check": "my post-processing + matcher on NVIDIA's decisions; decisions = (logits >= 0)",
+      "detail": "pipeline logical errors=7 of 256 test shots",
+      "mismatches": 0,
+      "n": 321,
+      "tier": "asshipped",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d3_T3_p0.0060",
+      "check": "my post-processing + matcher on NVIDIA's decisions; decisions = (logits >= 0)",
+      "detail": "pipeline logical errors=7 of 256 test shots",
+      "mismatches": 0,
+      "n": 321,
+      "tier": "asshipped_nocompile",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d3_T3_p0.0060",
+      "check": "my post-processing + matcher on NVIDIA's decisions; decisions = (logits >= 0)",
+      "detail": "pipeline logical errors=7 of 256 test shots",
+      "mismatches": 0,
+      "n": 321,
+      "tier": "fp32",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d3_T3_p0.0060",
+      "check": "my post-processing + matcher on NVIDIA's decisions; decisions = (logits >= 0)",
+      "detail": "pipeline logical errors=7 of 256 test shots",
+      "mismatches": 0,
+      "n": 321,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d3_T3_p0.0060",
+      "check": "zero syndrome through NVIDIA's module",
+      "detail": "decisions equal to 1: 0; cells read without effect equal to 1: 0; largest decision logit -4.70312; residual weight 0; pre_L 0",
+      "mismatches": 0,
+      "n": 1,
+      "tier": "asshipped",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d3_T3_p0.0060",
+      "check": "zero syndrome through NVIDIA's module",
+      "detail": "decisions equal to 1: 0; cells read without effect equal to 1: 0; largest decision logit -4.70312; residual weight 0; pre_L 0",
+      "mismatches": 0,
+      "n": 1,
+      "tier": "asshipped_nocompile",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d3_T3_p0.0060",
+      "check": "zero syndrome through NVIDIA's module",
+      "detail": "decisions equal to 1: 0; cells read without effect equal to 1: 0; largest decision logit -4.70454; residual weight 0; pre_L 0",
+      "mismatches": 0,
+      "n": 1,
+      "tier": "fp32",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d3_T3_p0.0060",
+      "check": "zero syndrome through NVIDIA's module",
+      "detail": "decisions equal to 1: 0; cells read without effect equal to 1: 0; largest decision logit -4.70454; residual weight 0; pre_L 0",
+      "mismatches": 0,
+      "n": 1,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d3_T3_p0.0060",
+      "check": "zero syndrome through my copy (double precision)",
+      "detail": "cells read without effect equal to 1: 0; largest decision logit -4.70454; residual weight 0",
+      "mismatches": 0,
+      "n": 1,
+      "tier": "mine",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d3_T3_p0.0060",
+      "check": "auxiliary: logits (tolerance 1e-06 + 1e-06*|x|)",
+      "detail": "max |difference| = 3.340e-13 over 65 shots",
+      "mismatches": 0,
+      "n": 7020,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d3_T3_p0.0060",
+      "check": "auxiliary: every decision",
+      "detail": "65 shots x 69 decisions; voxels that are not decisions: 0 differences at cells read without effect, 0 at cells never read (reported, they neither count nor stop)",
+      "mismatches": 0,
+      "n": 4485,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d3_T3_p0.0060",
+      "check": "auxiliary: residual syndromes",
+      "detail": "",
+      "mismatches": 0,
+      "n": 65,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d3_T3_p0.0060",
+      "check": "auxiliary: pre_L",
+      "detail": "",
+      "mismatches": 0,
+      "n": 65,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d3_T3_p0.0060",
+      "check": "auxiliary: final predictions",
+      "detail": "",
+      "mismatches": 0,
+      "n": 65,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d3_T3_p0.0030",
+      "check": "decisions per shot (voxels that change NVIDIA's result)",
+      "detail": "read without effect: 9; read in total: 78; all voxels: 108; number declared in the rules: none for this size",
+      "mismatches": 0,
+      "n": 69,
+      "tier": "struct",
+      "verdict": "INFORMATION"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d3_T3_p0.0030",
+      "check": "circuit",
+      "detail": "detectors=24",
+      "mismatches": 0,
+      "n": 24,
+      "tier": "struct",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d3_T3_p0.0030",
+      "check": "error model",
+      "detail": "bitwise=True cross-type components=0 readout components=0",
+      "mismatches": 0,
+      "n": 229,
+      "tier": "struct",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d3_T3_p0.0030",
+      "check": "maps",
+      "detail": "parity, cells, weights, logicals",
+      "mismatches": 0,
+      "n": 10,
+      "tier": "struct",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d3_T3_p0.0030",
+      "check": "network inputs, every test shot",
+      "detail": "values [0.0, 0.5, 1.0]; saved from NVIDIA's variant 'fp64'",
+      "mismatches": 0,
+      "n": 256,
+      "tier": "struct",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d3_T3_p0.0030",
+      "check": "network inputs, every auxiliary shot",
+      "detail": "values [0.0, 0.5, 1.0]; saved from NVIDIA's variant 'fp64'",
+      "mismatches": 0,
+      "n": 65,
+      "tier": "struct",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d3_T3_p0.0030",
+      "check": "PyMatching alone (test shots)",
+      "detail": "logical errors=3",
+      "mismatches": 0,
+      "n": 256,
+      "tier": "struct",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d3_T3_p0.0030",
+      "check": "PyMatching alone (auxiliary shots)",
+      "detail": "logical errors=0",
+      "mismatches": 0,
+      "n": 65,
+      "tier": "struct",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d3_T3_p0.0030",
+      "check": "my post-processing + matcher on NVIDIA's decisions; decisions = (logits >= 0)",
+      "detail": "pipeline logical errors=5 of 256 test shots",
+      "mismatches": 0,
+      "n": 321,
+      "tier": "asshipped",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d3_T3_p0.0030",
+      "check": "my post-processing + matcher on NVIDIA's decisions; decisions = (logits >= 0)",
+      "detail": "pipeline logical errors=5 of 256 test shots",
+      "mismatches": 0,
+      "n": 321,
+      "tier": "asshipped_nocompile",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d3_T3_p0.0030",
+      "check": "my post-processing + matcher on NVIDIA's decisions; decisions = (logits >= 0)",
+      "detail": "pipeline logical errors=5 of 256 test shots",
+      "mismatches": 0,
+      "n": 321,
+      "tier": "fp32",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d3_T3_p0.0030",
+      "check": "my post-processing + matcher on NVIDIA's decisions; decisions = (logits >= 0)",
+      "detail": "pipeline logical errors=5 of 256 test shots",
+      "mismatches": 0,
+      "n": 321,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d3_T3_p0.0030",
+      "check": "zero syndrome through NVIDIA's module",
+      "detail": "decisions equal to 1: 0; cells read without effect equal to 1: 0; largest decision logit -4.5; residual weight 0; pre_L 0",
+      "mismatches": 0,
+      "n": 1,
+      "tier": "asshipped",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d3_T3_p0.0030",
+      "check": "zero syndrome through NVIDIA's module",
+      "detail": "decisions equal to 1: 0; cells read without effect equal to 1: 0; largest decision logit -4.5; residual weight 0; pre_L 0",
+      "mismatches": 0,
+      "n": 1,
+      "tier": "asshipped_nocompile",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d3_T3_p0.0030",
+      "check": "zero syndrome through NVIDIA's module",
+      "detail": "decisions equal to 1: 0; cells read without effect equal to 1: 0; largest decision logit -4.49779; residual weight 0; pre_L 0",
+      "mismatches": 0,
+      "n": 1,
+      "tier": "fp32",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d3_T3_p0.0030",
+      "check": "zero syndrome through NVIDIA's module",
+      "detail": "decisions equal to 1: 0; cells read without effect equal to 1: 0; largest decision logit -4.49779; residual weight 0; pre_L 0",
+      "mismatches": 0,
+      "n": 1,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d3_T3_p0.0030",
+      "check": "zero syndrome through my copy (double precision)",
+      "detail": "cells read without effect equal to 1: 0; largest decision logit -4.49779; residual weight 0",
+      "mismatches": 0,
+      "n": 1,
+      "tier": "mine",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d3_T3_p0.0030",
+      "check": "auxiliary: logits (tolerance 1e-06 + 1e-06*|x|)",
+      "detail": "max |difference| = 3.268e-13 over 65 shots",
+      "mismatches": 0,
+      "n": 7020,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d3_T3_p0.0030",
+      "check": "auxiliary: every decision",
+      "detail": "65 shots x 69 decisions; voxels that are not decisions: 0 differences at cells read without effect, 0 at cells never read (reported, they neither count nor stop)",
+      "mismatches": 0,
+      "n": 4485,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d3_T3_p0.0030",
+      "check": "auxiliary: residual syndromes",
+      "detail": "",
+      "mismatches": 0,
+      "n": 65,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d3_T3_p0.0030",
+      "check": "auxiliary: pre_L",
+      "detail": "",
+      "mismatches": 0,
+      "n": 65,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d3_T3_p0.0030",
+      "check": "auxiliary: final predictions",
+      "detail": "",
+      "mismatches": 0,
+      "n": 65,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d3_T3_p0.0030",
+      "check": "decisions per shot (voxels that change NVIDIA's result)",
+      "detail": "read without effect: 9; read in total: 78; all voxels: 108; number declared in the rules: none for this size",
+      "mismatches": 0,
+      "n": 69,
+      "tier": "struct",
+      "verdict": "INFORMATION"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d3_T3_p0.0030",
+      "check": "circuit",
+      "detail": "detectors=24",
+      "mismatches": 0,
+      "n": 24,
+      "tier": "struct",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d3_T3_p0.0030",
+      "check": "error model",
+      "detail": "bitwise=True cross-type components=0 readout components=0",
+      "mismatches": 0,
+      "n": 232,
+      "tier": "struct",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d3_T3_p0.0030",
+      "check": "maps",
+      "detail": "parity, cells, weights, logicals",
+      "mismatches": 0,
+      "n": 10,
+      "tier": "struct",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d3_T3_p0.0030",
+      "check": "network inputs, every test shot",
+      "detail": "values [0.0, 0.5, 1.0]; saved from NVIDIA's variant 'fp64'",
+      "mismatches": 0,
+      "n": 256,
+      "tier": "struct",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d3_T3_p0.0030",
+      "check": "network inputs, every auxiliary shot",
+      "detail": "values [0.0, 0.5, 1.0]; saved from NVIDIA's variant 'fp64'",
+      "mismatches": 0,
+      "n": 65,
+      "tier": "struct",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d3_T3_p0.0030",
+      "check": "PyMatching alone (test shots)",
+      "detail": "logical errors=0",
+      "mismatches": 0,
+      "n": 256,
+      "tier": "struct",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d3_T3_p0.0030",
+      "check": "PyMatching alone (auxiliary shots)",
+      "detail": "logical errors=3",
+      "mismatches": 0,
+      "n": 65,
+      "tier": "struct",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d3_T3_p0.0030",
+      "check": "my post-processing + matcher on NVIDIA's decisions; decisions = (logits >= 0)",
+      "detail": "pipeline logical errors=1 of 256 test shots",
+      "mismatches": 0,
+      "n": 321,
+      "tier": "asshipped",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d3_T3_p0.0030",
+      "check": "my post-processing + matcher on NVIDIA's decisions; decisions = (logits >= 0)",
+      "detail": "pipeline logical errors=1 of 256 test shots",
+      "mismatches": 0,
+      "n": 321,
+      "tier": "asshipped_nocompile",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d3_T3_p0.0030",
+      "check": "my post-processing + matcher on NVIDIA's decisions; decisions = (logits >= 0)",
+      "detail": "pipeline logical errors=1 of 256 test shots",
+      "mismatches": 0,
+      "n": 321,
+      "tier": "fp32",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d3_T3_p0.0030",
+      "check": "my post-processing + matcher on NVIDIA's decisions; decisions = (logits >= 0)",
+      "detail": "pipeline logical errors=1 of 256 test shots",
+      "mismatches": 0,
+      "n": 321,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d3_T3_p0.0030",
+      "check": "zero syndrome through NVIDIA's module",
+      "detail": "decisions equal to 1: 0; cells read without effect equal to 1: 0; largest decision logit -4.70312; residual weight 0; pre_L 0",
+      "mismatches": 0,
+      "n": 1,
+      "tier": "asshipped",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d3_T3_p0.0030",
+      "check": "zero syndrome through NVIDIA's module",
+      "detail": "decisions equal to 1: 0; cells read without effect equal to 1: 0; largest decision logit -4.70312; residual weight 0; pre_L 0",
+      "mismatches": 0,
+      "n": 1,
+      "tier": "asshipped_nocompile",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d3_T3_p0.0030",
+      "check": "zero syndrome through NVIDIA's module",
+      "detail": "decisions equal to 1: 0; cells read without effect equal to 1: 0; largest decision logit -4.70454; residual weight 0; pre_L 0",
+      "mismatches": 0,
+      "n": 1,
+      "tier": "fp32",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d3_T3_p0.0030",
+      "check": "zero syndrome through NVIDIA's module",
+      "detail": "decisions equal to 1: 0; cells read without effect equal to 1: 0; largest decision logit -4.70454; residual weight 0; pre_L 0",
+      "mismatches": 0,
+      "n": 1,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d3_T3_p0.0030",
+      "check": "zero syndrome through my copy (double precision)",
+      "detail": "cells read without effect equal to 1: 0; largest decision logit -4.70454; residual weight 0",
+      "mismatches": 0,
+      "n": 1,
+      "tier": "mine",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d3_T3_p0.0030",
+      "check": "auxiliary: logits (tolerance 1e-06 + 1e-06*|x|)",
+      "detail": "max |difference| = 3.340e-13 over 65 shots",
+      "mismatches": 0,
+      "n": 7020,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d3_T3_p0.0030",
+      "check": "auxiliary: every decision",
+      "detail": "65 shots x 69 decisions; voxels that are not decisions: 0 differences at cells read without effect, 0 at cells never read (reported, they neither count nor stop)",
+      "mismatches": 0,
+      "n": 4485,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d3_T3_p0.0030",
+      "check": "auxiliary: residual syndromes",
+      "detail": "",
+      "mismatches": 0,
+      "n": 65,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d3_T3_p0.0030",
+      "check": "auxiliary: pre_L",
+      "detail": "",
+      "mismatches": 0,
+      "n": 65,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d3_T3_p0.0030",
+      "check": "auxiliary: final predictions",
+      "detail": "",
+      "mismatches": 0,
+      "n": 65,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d3_T3_p0.0060",
+      "check": "test: logits (tolerance 1e-06 + 1e-06*|x|)",
+      "detail": "max |difference| = 3.268e-13 over 256 shots",
+      "mismatches": 0,
+      "n": 27648,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d3_T3_p0.0060",
+      "check": "test: every decision",
+      "detail": "256 shots x 69 decisions; voxels that are not decisions: 0 differences at cells read without effect, 0 at cells never read (reported, they neither count nor stop)",
+      "mismatches": 0,
+      "n": 17664,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d3_T3_p0.0060",
+      "check": "test: residual syndromes",
+      "detail": "",
+      "mismatches": 0,
+      "n": 256,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d3_T3_p0.0060",
+      "check": "test: pre_L",
+      "detail": "",
+      "mismatches": 0,
+      "n": 256,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d3_T3_p0.0060",
+      "check": "test: final predictions",
+      "detail": "",
+      "mismatches": 0,
+      "n": 256,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d3_T3_p0.0060",
+      "check": "rule 1b: decisions against my double precision, margin 0.00344597",
+      "detail": "decisions differing inside the margin=0 (in 0 shots); differences at cells read without effect=0 (in 0 shots; reported, they neither count nor stop); at cells never read=0; shots whose residual / pre_L / prediction differ=0 / 0 / 0, of which without any decision inside the margin=0; logical errors=4; largest |16-bit - double| over the decisions of the test shots 0.01675 (6132 above the margin); over the cells read without effect 0.01026",
+      "mismatches": 0,
+      "n": 17664,
+      "tier": "asshipped",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d3_T3_p0.0060",
+      "check": "rule 1b: decisions against my double precision, margin 0.00344597",
+      "detail": "decisions differing inside the margin=0 (in 0 shots); differences at cells read without effect=0 (in 0 shots; reported, they neither count nor stop); at cells never read=0; shots whose residual / pre_L / prediction differ=0 / 0 / 0, of which without any decision inside the margin=0; logical errors=4; largest |16-bit - double| over the decisions of the test shots 0.0199 (6536 above the margin); over the cells read without effect 0.01146",
+      "mismatches": 0,
+      "n": 17664,
+      "tier": "asshipped_nocompile",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d3_T3_p0.0060",
+      "check": "rule 1b: NVIDIA's unmodified program (compile1, launcher) against my double precision",
+      "detail": "shots whose residual / prediction / recovered pre_L differ from mine=0 / 0 / 0; identical to the hooked run 'asshipped' on 256 shots: True; logical errors=4",
+      "mismatches": 0,
+      "n": 256,
+      "tier": "runner",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d3_T3_p0.0060",
+      "check": "rule 1b: NVIDIA's unmodified program (compile0, launcher) against my double precision",
+      "detail": "shots whose residual / prediction / recovered pre_L differ from mine=0 / 0 / 0; identical to the hooked run 'asshipped_nocompile' on 256 shots: True; logical errors=4",
+      "mismatches": 0,
+      "n": 256,
+      "tier": "runner",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d3_T3_p0.0060",
+      "check": "information: against my double precision (logits torch.float32)",
+      "detail": "shots affected=0 residual shots=0 prediction shots=0",
+      "mismatches": 0,
+      "n": 27648,
+      "tier": "fp32",
+      "verdict": "INFORMATION"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d3_T3_p0.0060",
+      "check": "information: NVIDIA compiled against NVIDIA eager (two runs of their code)",
+      "detail": "shots affected=0 residual shots=0 prediction shots=0",
+      "mismatches": 0,
+      "n": 27648,
+      "tier": "nvidia",
+      "verdict": "INFORMATION"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d3_T3_p0.0060",
+      "check": "information: my fp16 emulation (separate bias) against this run",
+      "detail": "shots affected=0 residual shots=0",
+      "mismatches": 0,
+      "n": 27648,
+      "tier": "asshipped_nocompile",
+      "verdict": "INFORMATION"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d3_T3_p0.0060",
+      "check": "test: logits (tolerance 1e-06 + 1e-06*|x|)",
+      "detail": "max |difference| = 4.334e-13 over 256 shots",
+      "mismatches": 0,
+      "n": 27648,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d3_T3_p0.0060",
+      "check": "test: every decision",
+      "detail": "256 shots x 69 decisions; voxels that are not decisions: 0 differences at cells read without effect, 0 at cells never read (reported, they neither count nor stop)",
+      "mismatches": 0,
+      "n": 17664,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d3_T3_p0.0060",
+      "check": "test: residual syndromes",
+      "detail": "",
+      "mismatches": 0,
+      "n": 256,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d3_T3_p0.0060",
+      "check": "test: pre_L",
+      "detail": "",
+      "mismatches": 0,
+      "n": 256,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d3_T3_p0.0060",
+      "check": "test: final predictions",
+      "detail": "",
+      "mismatches": 0,
+      "n": 256,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d3_T3_p0.0060",
+      "check": "rule 1b: decisions against my double precision, margin 0.00344597",
+      "detail": "decisions differing inside the margin=0 (in 0 shots); differences at cells read without effect=0 (in 0 shots; reported, they neither count nor stop); at cells never read=0; shots whose residual / pre_L / prediction differ=0 / 0 / 0, of which without any decision inside the margin=0; logical errors=7; largest |16-bit - double| over the decisions of the test shots 0.03316 (6976 above the margin); over the cells read without effect 0.00906",
+      "mismatches": 0,
+      "n": 17664,
+      "tier": "asshipped",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d3_T3_p0.0060",
+      "check": "rule 1b: decisions against my double precision, margin 0.00344597",
+      "detail": "decisions differing inside the margin=0 (in 0 shots); differences at cells read without effect=0 (in 0 shots; reported, they neither count nor stop); at cells never read=0; shots whose residual / pre_L / prediction differ=0 / 0 / 0, of which without any decision inside the margin=0; logical errors=7; largest |16-bit - double| over the decisions of the test shots 0.03713 (6948 above the margin); over the cells read without effect 0.008436",
+      "mismatches": 0,
+      "n": 17664,
+      "tier": "asshipped_nocompile",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d3_T3_p0.0060",
+      "check": "rule 1b: NVIDIA's unmodified program (compile1, launcher) against my double precision",
+      "detail": "shots whose residual / prediction / recovered pre_L differ from mine=0 / 0 / 0; identical to the hooked run 'asshipped' on 256 shots: True; logical errors=7",
+      "mismatches": 0,
+      "n": 256,
+      "tier": "runner",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d3_T3_p0.0060",
+      "check": "rule 1b: NVIDIA's unmodified program (compile0, launcher) against my double precision",
+      "detail": "shots whose residual / prediction / recovered pre_L differ from mine=0 / 0 / 0; identical to the hooked run 'asshipped_nocompile' on 256 shots: True; logical errors=7",
+      "mismatches": 0,
+      "n": 256,
+      "tier": "runner",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d3_T3_p0.0060",
+      "check": "information: against my double precision (logits torch.float32)",
+      "detail": "shots affected=0 residual shots=0 prediction shots=0",
+      "mismatches": 0,
+      "n": 27648,
+      "tier": "fp32",
+      "verdict": "INFORMATION"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d3_T3_p0.0060",
+      "check": "information: NVIDIA compiled against NVIDIA eager (two runs of their code)",
+      "detail": "shots affected=0 residual shots=0 prediction shots=0",
+      "mismatches": 0,
+      "n": 27648,
+      "tier": "nvidia",
+      "verdict": "INFORMATION"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d3_T3_p0.0060",
+      "check": "information: my fp16 emulation (separate bias) against this run",
+      "detail": "shots affected=0 residual shots=0",
+      "mismatches": 0,
+      "n": 27648,
+      "tier": "asshipped_nocompile",
+      "verdict": "INFORMATION"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d3_T3_p0.0030",
+      "check": "test: logits (tolerance 1e-06 + 1e-06*|x|)",
+      "detail": "max |difference| = 3.268e-13 over 256 shots",
+      "mismatches": 0,
+      "n": 27648,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d3_T3_p0.0030",
+      "check": "test: every decision",
+      "detail": "256 shots x 69 decisions; voxels that are not decisions: 0 differences at cells read without effect, 0 at cells never read (reported, they neither count nor stop)",
+      "mismatches": 0,
+      "n": 17664,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d3_T3_p0.0030",
+      "check": "test: residual syndromes",
+      "detail": "",
+      "mismatches": 0,
+      "n": 256,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d3_T3_p0.0030",
+      "check": "test: pre_L",
+      "detail": "",
+      "mismatches": 0,
+      "n": 256,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d3_T3_p0.0030",
+      "check": "test: final predictions",
+      "detail": "",
+      "mismatches": 0,
+      "n": 256,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d3_T3_p0.0030",
+      "check": "rule 1b: decisions against my double precision, margin 0.00344597",
+      "detail": "decisions differing inside the margin=0 (in 0 shots); differences at cells read without effect=0 (in 0 shots; reported, they neither count nor stop); at cells never read=0; shots whose residual / pre_L / prediction differ=0 / 0 / 0, of which without any decision inside the margin=0; logical errors=5; largest |16-bit - double| over the decisions of the test shots 0.01675 (6838 above the margin); over the cells read without effect 0.01026",
+      "mismatches": 0,
+      "n": 17664,
+      "tier": "asshipped",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d3_T3_p0.0030",
+      "check": "rule 1b: decisions against my double precision, margin 0.00344597",
+      "detail": "decisions differing inside the margin=0 (in 0 shots); differences at cells read without effect=0 (in 0 shots; reported, they neither count nor stop); at cells never read=0; shots whose residual / pre_L / prediction differ=0 / 0 / 0, of which without any decision inside the margin=0; logical errors=5; largest |16-bit - double| over the decisions of the test shots 0.01853 (7376 above the margin); over the cells read without effect 0.01169",
+      "mismatches": 0,
+      "n": 17664,
+      "tier": "asshipped_nocompile",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d3_T3_p0.0030",
+      "check": "rule 1b: NVIDIA's unmodified program (compile1, launcher) against my double precision",
+      "detail": "shots whose residual / prediction / recovered pre_L differ from mine=0 / 0 / 0; identical to the hooked run 'asshipped' on 256 shots: True; logical errors=5",
+      "mismatches": 0,
+      "n": 256,
+      "tier": "runner",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d3_T3_p0.0030",
+      "check": "rule 1b: NVIDIA's unmodified program (compile0, launcher) against my double precision",
+      "detail": "shots whose residual / prediction / recovered pre_L differ from mine=0 / 0 / 0; identical to the hooked run 'asshipped_nocompile' on 256 shots: True; logical errors=5",
+      "mismatches": 0,
+      "n": 256,
+      "tier": "runner",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d3_T3_p0.0030",
+      "check": "information: against my double precision (logits torch.float32)",
+      "detail": "shots affected=0 residual shots=0 prediction shots=0",
+      "mismatches": 0,
+      "n": 27648,
+      "tier": "fp32",
+      "verdict": "INFORMATION"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d3_T3_p0.0030",
+      "check": "information: NVIDIA compiled against NVIDIA eager (two runs of their code)",
+      "detail": "shots affected=0 residual shots=0 prediction shots=0",
+      "mismatches": 0,
+      "n": 27648,
+      "tier": "nvidia",
+      "verdict": "INFORMATION"
+    },
+    {
+      "basis": "X",
+      "case": "fast_d3_T3_p0.0030",
+      "check": "information: my fp16 emulation (separate bias) against this run",
+      "detail": "shots affected=0 residual shots=0",
+      "mismatches": 0,
+      "n": 27648,
+      "tier": "asshipped_nocompile",
+      "verdict": "INFORMATION"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d3_T3_p0.0030",
+      "check": "test: logits (tolerance 1e-06 + 1e-06*|x|)",
+      "detail": "max |difference| = 4.334e-13 over 256 shots",
+      "mismatches": 0,
+      "n": 27648,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d3_T3_p0.0030",
+      "check": "test: every decision",
+      "detail": "256 shots x 69 decisions; voxels that are not decisions: 0 differences at cells read without effect, 0 at cells never read (reported, they neither count nor stop)",
+      "mismatches": 0,
+      "n": 17664,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d3_T3_p0.0030",
+      "check": "test: residual syndromes",
+      "detail": "",
+      "mismatches": 0,
+      "n": 256,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d3_T3_p0.0030",
+      "check": "test: pre_L",
+      "detail": "",
+      "mismatches": 0,
+      "n": 256,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d3_T3_p0.0030",
+      "check": "test: final predictions",
+      "detail": "",
+      "mismatches": 0,
+      "n": 256,
+      "tier": "fp64",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d3_T3_p0.0030",
+      "check": "rule 1b: decisions against my double precision, margin 0.00344597",
+      "detail": "decisions differing inside the margin=0 (in 0 shots); differences at cells read without effect=0 (in 0 shots; reported, they neither count nor stop); at cells never read=0; shots whose residual / pre_L / prediction differ=0 / 0 / 0, of which without any decision inside the margin=0; logical errors=1; largest |16-bit - double| over the decisions of the test shots 0.03316 (7861 above the margin); over the cells read without effect 0.006734",
+      "mismatches": 0,
+      "n": 17664,
+      "tier": "asshipped",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d3_T3_p0.0030",
+      "check": "rule 1b: decisions against my double precision, margin 0.00344597",
+      "detail": "decisions differing inside the margin=0 (in 0 shots); differences at cells read without effect=0 (in 0 shots; reported, they neither count nor stop); at cells never read=0; shots whose residual / pre_L / prediction differ=0 / 0 / 0, of which without any decision inside the margin=0; logical errors=1; largest |16-bit - double| over the decisions of the test shots 0.03713 (7584 above the margin); over the cells read without effect 0.007277",
+      "mismatches": 0,
+      "n": 17664,
+      "tier": "asshipped_nocompile",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d3_T3_p0.0030",
+      "check": "rule 1b: NVIDIA's unmodified program (compile1, launcher) against my double precision",
+      "detail": "shots whose residual / prediction / recovered pre_L differ from mine=0 / 0 / 0; identical to the hooked run 'asshipped' on 256 shots: True; logical errors=1",
+      "mismatches": 0,
+      "n": 256,
+      "tier": "runner",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d3_T3_p0.0030",
+      "check": "rule 1b: NVIDIA's unmodified program (compile0, launcher) against my double precision",
+      "detail": "shots whose residual / prediction / recovered pre_L differ from mine=0 / 0 / 0; identical to the hooked run 'asshipped_nocompile' on 256 shots: True; logical errors=1",
+      "mismatches": 0,
+      "n": 256,
+      "tier": "runner",
+      "verdict": "IDENTICAL"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d3_T3_p0.0030",
+      "check": "information: against my double precision (logits torch.float32)",
+      "detail": "shots affected=0 residual shots=0 prediction shots=0",
+      "mismatches": 0,
+      "n": 27648,
+      "tier": "fp32",
+      "verdict": "INFORMATION"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d3_T3_p0.0030",
+      "check": "information: NVIDIA compiled against NVIDIA eager (two runs of their code)",
+      "detail": "shots affected=0 residual shots=0 prediction shots=0",
+      "mismatches": 0,
+      "n": 27648,
+      "tier": "nvidia",
+      "verdict": "INFORMATION"
+    },
+    {
+      "basis": "Z",
+      "case": "fast_d3_T3_p0.0030",
+      "check": "information: my fp16 emulation (separate bias) against this run",
+      "detail": "shots affected=0 residual shots=0",
+      "mismatches": 0,
+      "n": 27648,
+      "tier": "asshipped_nocompile",
+      "verdict": "INFORMATION"
+    }
+  ],
+  "rule1": "NOT APPLICABLE (smoke run: a code exercise at a small distance; the stop rules are evaluated only by the full comparison)",
+  "rule1a": "NOT APPLICABLE (smoke run: a code exercise at a small distance; the stop rules are evaluated only by the full comparison)",
+  "rule1b": "NOT APPLICABLE (smoke run: a code exercise at a small distance; the stop rules are evaluated only by the full comparison)",
+  "rule1b_cap": "NOT APPLICABLE (smoke run: a code exercise at a small distance; the stop rules are evaluated only by the full comparison)",
+  "rule1b_failures": [],
+  "rule1b_incomplete": [],
+  "rule2": "NOT APPLICABLE (smoke run: a code exercise at a small distance; the stop rules are evaluated only by the full comparison)",
+  "rule2_examined_on": [
+    {
+      "my_copy": true,
+      "nvidia_variants": [
+        "asshipped",
+        "asshipped_nocompile",
+        "fp64"
+      ],
+      "nvidia_variants_information_only": [
+        "fp32"
+      ],
+      "pair": "fast_d3_T3_p0.0060/X"
+    },
+    {
+      "my_copy": true,
+      "nvidia_variants": [
+        "asshipped",
+        "asshipped_nocompile",
+        "fp64"
+      ],
+      "nvidia_variants_information_only": [
+        "fp32"
+      ],
+      "pair": "fast_d3_T3_p0.0060/Z"
+    },
+    {
+      "my_copy": true,
+      "nvidia_variants": [
+        "asshipped",
+        "asshipped_nocompile",
+        "fp64"
+      ],
+      "nvidia_variants_information_only": [
+        "fp32"
+      ],
+      "pair": "fast_d3_T3_p0.0030/X"
+    },
+    {
+      "my_copy": true,
+      "nvidia_variants": [
+        "asshipped",
+        "asshipped_nocompile",
+        "fp64"
+      ],
+      "nvidia_variants_information_only": [
+        "fp32"
+      ],
+      "pair": "fast_d3_T3_p0.0030/Z"
+    }
+  ],
+  "rule2_failure": null,
+  "rule2_pairs_expected": [
+    "fast_d3_T3_p0.0060/X",
+    "fast_d3_T3_p0.0060/Z",
+    "fast_d3_T3_p0.0030/X",
+    "fast_d3_T3_p0.0030/Z"
+  ],
+  "seconds": 6.8440399169921875,
+  "seconds_per_shot_my_forward": 0.0017284576395218988,
+  "smoke": true,
+  "smoke_checks": {
+    "cap": "not exceeded on the smoke shots",
+    "deployed_tier": "no difference outside the margin on the smoke shots",
+    "exact_tier": "no difference on the smoke shots",
+    "zero_syndrome": "no correction on the zero syndrome"
+  },
+  "verdict": "SMOKE RUN FINISHED WITH FLAGS",
+  "versions": {
+    "machine": "x86_64",
+    "mpmath": "1.3.0",
+    "numpy": "2.1.3",
+    "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+    "pymatching": "2.4.0",
+    "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+    "stim": "1.16.0"
+  },
+  "weights_only_bound": {
+    "fast": 71414783.68039043
+  }
+}

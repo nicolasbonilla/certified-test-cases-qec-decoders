@@ -1,0 +1,558 @@
+{
+  "code_fingerprint": "9a4e2e02dceab11d7f5fb3319c304f40467255bfb10ad7549a24de9a278328b5",
+  "code_hash_of_src_and_vm": "043a7bb1d8e47d3d470ebf1028f8fa7e96ead302c490ce223a28a655fa5175de",
+  "confirmations": [
+    {
+      "distance": 11,
+      "errors": [],
+      "exit_code": 30,
+      "hard": [],
+      "hits_confirmed_as_shipped": 11,
+      "hits_examined": 11,
+      "incomplete": [],
+      "model": "fast",
+      "ran": true,
+      "tag": "nvidia_fast_d11",
+      "verdict": "AT LEAST ONE HIT HOLDS IN ALL FOUR OF NVIDIA'S AS-SHIPPED RUNS: still only a candidate for a case (rule 4 asks for steps 3 and 4 of the plan)"
+    },
+    {
+      "distance": 13,
+      "errors": [],
+      "exit_code": 30,
+      "hard": [],
+      "hits_confirmed_as_shipped": 1,
+      "hits_examined": 1,
+      "incomplete": [],
+      "model": "fast",
+      "ran": true,
+      "tag": "nvidia_fast_d13",
+      "verdict": "AT LEAST ONE HIT HOLDS IN ALL FOUR OF NVIDIA'S AS-SHIPPED RUNS: still only a candidate for a case (rule 4 asks for steps 3 and 4 of the plan)"
+    }
+  ],
+  "exit_code": 21,
+  "gpu": "Tesla T4 (CUDA compute capability 7.5)",
+  "images": {
+    "accurate_d13": [],
+    "fast_d11": [
+      {
+        "case": "X:61",
+        "demonstrated_at": [
+          "0.006",
+          "0.003"
+        ],
+        "members": [
+          942,
+          1191,
+          1637,
+          1860
+        ],
+        "n_faults": 4,
+        "per_p": {
+          "0.003": {
+            "failing_steps": [],
+            "undecided_steps": [],
+            "verdict": "demonstrated"
+          },
+          "0.006": {
+            "failing_steps": [],
+            "undecided_steps": [],
+            "verdict": "demonstrated"
+          }
+        },
+        "r43_holds": true,
+        "r43_holds_with_numpy_1e-13": true,
+        "r43_min_margin_over_radius": 30124046.895221885,
+        "r43_reason": null
+      },
+      {
+        "case": "X:71",
+        "demonstrated_at": [
+          "0.006",
+          "0.003"
+        ],
+        "members": [
+          942,
+          1414,
+          1637,
+          1860
+        ],
+        "n_faults": 4,
+        "per_p": {
+          "0.003": {
+            "failing_steps": [],
+            "undecided_steps": [],
+            "verdict": "demonstrated"
+          },
+          "0.006": {
+            "failing_steps": [],
+            "undecided_steps": [],
+            "verdict": "demonstrated"
+          }
+        },
+        "r43_holds": true,
+        "r43_holds_with_numpy_1e-13": true,
+        "r43_min_margin_over_radius": 42079242.246050864,
+        "r43_reason": null
+      },
+      {
+        "case": "X:91",
+        "demonstrated_at": [
+          "0.006",
+          "0.003"
+        ],
+        "members": [
+          1191,
+          1414,
+          1637,
+          1860
+        ],
+        "n_faults": 4,
+        "per_p": {
+          "0.003": {
+            "failing_steps": [],
+            "undecided_steps": [],
+            "verdict": "demonstrated"
+          },
+          "0.006": {
+            "failing_steps": [],
+            "undecided_steps": [],
+            "verdict": "demonstrated"
+          }
+        },
+        "r43_holds": true,
+        "r43_holds_with_numpy_1e-13": true,
+        "r43_min_margin_over_radius": 29770061.46319234,
+        "r43_reason": null
+      },
+      {
+        "case": "X:92",
+        "demonstrated_at": [
+          "0.006",
+          "0.003"
+        ],
+        "members": [
+          1191,
+          1414,
+          1637,
+          2083
+        ],
+        "n_faults": 4,
+        "per_p": {
+          "0.003": {
+            "failing_steps": [],
+            "undecided_steps": [],
+            "verdict": "demonstrated"
+          },
+          "0.006": {
+            "failing_steps": [],
+            "undecided_steps": [],
+            "verdict": "demonstrated"
+          }
+        },
+        "r43_holds": true,
+        "r43_holds_with_numpy_1e-13": true,
+        "r43_min_margin_over_radius": 29633208.807284113,
+        "r43_reason": null
+      },
+      {
+        "case": "X:95",
+        "demonstrated_at": [
+          "0.006",
+          "0.003"
+        ],
+        "members": [
+          1191,
+          1414,
+          1860,
+          2083
+        ],
+        "n_faults": 4,
+        "per_p": {
+          "0.003": {
+            "failing_steps": [],
+            "undecided_steps": [],
+            "verdict": "demonstrated"
+          },
+          "0.006": {
+            "failing_steps": [],
+            "undecided_steps": [],
+            "verdict": "demonstrated"
+          }
+        },
+        "r43_holds": true,
+        "r43_holds_with_numpy_1e-13": true,
+        "r43_min_margin_over_radius": 11378819.418161364,
+        "r43_reason": null
+      },
+      {
+        "case": "X:112",
+        "demonstrated_at": [
+          "0.006",
+          "0.003"
+        ],
+        "members": [
+          1860,
+          2083,
+          2306,
+          2752
+        ],
+        "n_faults": 4,
+        "per_p": {
+          "0.003": {
+            "failing_steps": [],
+            "undecided_steps": [],
+            "verdict": "demonstrated"
+          },
+          "0.006": {
+            "failing_steps": [],
+            "undecided_steps": [],
+            "verdict": "demonstrated"
+          }
+        },
+        "r43_holds": true,
+        "r43_holds_with_numpy_1e-13": true,
+        "r43_min_margin_over_radius": 42507673.5375999,
+        "r43_reason": null
+      },
+      {
+        "case": "X:113",
+        "demonstrated_at": [
+          "0.006",
+          "0.003"
+        ],
+        "members": [
+          1860,
+          2083,
+          2306,
+          2940
+        ],
+        "n_faults": 4,
+        "per_p": {
+          "0.003": {
+            "failing_steps": [],
+            "undecided_steps": [],
+            "verdict": "demonstrated"
+          },
+          "0.006": {
+            "failing_steps": [],
+            "undecided_steps": [],
+            "verdict": "demonstrated"
+          }
+        },
+        "r43_holds": true,
+        "r43_holds_with_numpy_1e-13": true,
+        "r43_min_margin_over_radius": 12745078.475512963,
+        "r43_reason": null
+      },
+      {
+        "case": "X:114",
+        "demonstrated_at": [
+          "0.006",
+          "0.003"
+        ],
+        "members": [
+          1860,
+          2083,
+          2529,
+          2752
+        ],
+        "n_faults": 4,
+        "per_p": {
+          "0.003": {
+            "failing_steps": [],
+            "undecided_steps": [],
+            "verdict": "demonstrated"
+          },
+          "0.006": {
+            "failing_steps": [],
+            "undecided_steps": [],
+            "verdict": "demonstrated"
+          }
+        },
+        "r43_holds": true,
+        "r43_holds_with_numpy_1e-13": true,
+        "r43_min_margin_over_radius": 42298412.137764886,
+        "r43_reason": null
+      },
+      {
+        "case": "Z:61",
+        "demonstrated_at": [
+          "0.006",
+          "0.003"
+        ],
+        "members": [
+          3252,
+          3311,
+          3434,
+          3498
+        ],
+        "n_faults": 4,
+        "per_p": {
+          "0.003": {
+            "failing_steps": [],
+            "undecided_steps": [],
+            "verdict": "demonstrated"
+          },
+          "0.006": {
+            "failing_steps": [],
+            "undecided_steps": [],
+            "verdict": "demonstrated"
+          }
+        },
+        "r43_holds": true,
+        "r43_holds_with_numpy_1e-13": true,
+        "r43_min_margin_over_radius": 49776366.57590041,
+        "r43_reason": null
+      },
+      {
+        "case": "Z:71",
+        "demonstrated_at": [
+          "0.006",
+          "0.003"
+        ],
+        "members": [
+          3252,
+          3311,
+          3375,
+          3498
+        ],
+        "n_faults": 4,
+        "per_p": {
+          "0.003": {
+            "failing_steps": [],
+            "undecided_steps": [],
+            "verdict": "demonstrated"
+          },
+          "0.006": {
+            "failing_steps": [],
+            "undecided_steps": [],
+            "verdict": "demonstrated"
+          }
+        },
+        "r43_holds": true,
+        "r43_holds_with_numpy_1e-13": true,
+        "r43_min_margin_over_radius": 26570287.887881383,
+        "r43_reason": null
+      },
+      {
+        "case": "Z:91",
+        "demonstrated_at": [
+          "0.006",
+          "0.003"
+        ],
+        "members": [
+          3252,
+          3311,
+          3375,
+          3434
+        ],
+        "n_faults": 4,
+        "per_p": {
+          "0.003": {
+            "failing_steps": [],
+            "undecided_steps": [],
+            "verdict": "demonstrated"
+          },
+          "0.006": {
+            "failing_steps": [],
+            "undecided_steps": [],
+            "verdict": "demonstrated"
+          }
+        },
+        "r43_holds": true,
+        "r43_holds_with_numpy_1e-13": true,
+        "r43_min_margin_over_radius": 1701911.2940256835,
+        "r43_reason": null
+      }
+    ],
+    "fast_d13": [
+      {
+        "case": "X:95",
+        "demonstrated_at": [
+          "0.006",
+          "0.003"
+        ],
+        "members": [
+          1655,
+          1918,
+          2444,
+          2707
+        ],
+        "n_faults": 4,
+        "per_p": {
+          "0.003": {
+            "failing_steps": [],
+            "undecided_steps": [],
+            "verdict": "demonstrated"
+          },
+          "0.006": {
+            "failing_steps": [],
+            "undecided_steps": [],
+            "verdict": "demonstrated"
+          }
+        },
+        "r43_holds": true,
+        "r43_holds_with_numpy_1e-13": true,
+        "r43_min_margin_over_radius": 11378819.418161364,
+        "r43_reason": null
+      }
+    ]
+  },
+  "ledger_priors": {
+    "accurate": {
+      "earlier_session3_evaluations": 0,
+      "earlier_session3_ledger": null,
+      "prior": 0,
+      "sessions_1_2": 0
+    },
+    "fast": {
+      "earlier_session3_evaluations": 0,
+      "earlier_session3_ledger": null,
+      "prior": 121908,
+      "sessions_1_2": 121908
+    }
+  },
+  "ledgers": {
+    "accurate": {
+      "cap": 500000,
+      "prior": 0,
+      "session3_started": 48,
+      "total": 48
+    },
+    "fast": {
+      "cap": 500000,
+      "prior": 121908,
+      "session3_started": 9383,
+      "total": 131291
+    }
+  },
+  "minutes": "27 of 540",
+  "plan_sha256": "26a42827b37f1e2b567437a1e4d1205e5dd7c252a10231760fb217e38e68d6fb",
+  "r43_shared_budget": null,
+  "real_difference_on_nvidia_module": [],
+  "reason": "all steps of PLAN_SESION_3.md ran",
+  "rule5": {
+    "a": false,
+    "a_reason": null,
+    "b": true,
+    "b_detail": {
+      "counts": {
+        "both_zero": 0,
+        "ge": 61,
+        "lt": 0,
+        "no_pm": 0
+      },
+      "holds": true,
+      "indices_no_comparison": [],
+      "n_decided": 61,
+      "n_undecided": 0,
+      "n_values": 61,
+      "note": "PLAN_SESION_3.md section 4: both sides are lower bounds of the two logical error rates.  At each grid value only the sets evaluated and certified with the matcher at that value are counted (precision of 2026-11-19, section 6): a set counts there only if R4.4 (its analogue on the PyMatching side) holds with the matcher at that value AND that matcher's own decoding fails as its side needs, so each sum is a lower bound at that value.  Pipeline side: the cases demonstrated at 0.006 or 0.003 in section 1 (plan section 4) and their translations in time; a translation enters if it is a hit in my copy at 0.006, 0.003 or some grid value and its R4.3 holds (one whose R4.3 was not reached within the time or the budget is left out, counted: F_pipe can only be undercounted).  PyMatching side: every 5-subset of family A's minimum-weight paths and every translation, with no filter.  Probabilities in the circuit's detector error model (stim, approximate_disjoint_errors=True, mechanisms independent)",
+      "p_star": 0.01,
+      "p_star_index": 60,
+      "p_star_is": "exact",
+      "reason": "p* = 0.01 (grid index 60) > 1e-4: F_pipe >= F_PM with the sets certified at that value",
+      "stopped": null,
+      "threshold": 0.0001,
+      "threshold_index": 20,
+      "undecided_indices": []
+    },
+    "c": false,
+    "c_parts": {
+      "at_d11_fast": false,
+      "at_d13_fast": false,
+      "three_fault_case_demonstrated_at_d9": true
+    },
+    "c_reason": null
+  },
+  "rules_sha256": "e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a",
+  "section1": {
+    "comparison_with_session2_flagged_list": {
+      "largest_relative_margin_difference": 4.768756664072475e-09,
+      "margin_differs_beyond_9_digits": 0,
+      "margin_tolerance": "relative 1e-08 plus 1e-12 (flagged.csv writes %.9g)",
+      "residual_weight_differs": 0,
+      "symptom_weight_and_obs_equal_for_all": true
+    },
+    "counts": {
+      "X|3|0.003|demonstrated": 5,
+      "X|3|0.006|demonstrated": 5,
+      "X|4|0.003|demonstrated": 276,
+      "X|4|0.003|failing:R4.2": 2,
+      "X|4|0.003|failing:R4.4": 2,
+      "X|4|0.003|failing:re-evaluation: a hit at this p in my copy": 2,
+      "X|4|0.003|not demonstrated": 2,
+      "X|4|0.006|demonstrated": 275,
+      "X|4|0.006|failing:R4.2": 3,
+      "X|4|0.006|failing:R4.4": 3,
+      "X|4|0.006|failing:re-evaluation: a hit at this p in my copy": 3,
+      "X|4|0.006|not demonstrated": 3,
+      "Z|3|0.003|demonstrated": 3,
+      "Z|3|0.006|demonstrated": 3,
+      "Z|4|0.003|demonstrated": 204,
+      "Z|4|0.006|demonstrated": 199,
+      "Z|4|0.006|failing:R4.2": 5,
+      "Z|4|0.006|failing:R4.4": 5,
+      "Z|4|0.006|failing:re-evaluation: a hit at this p in my copy": 5,
+      "Z|4|0.006|not demonstrated": 5
+    },
+    "demonstrated_3_fault_at_some_p": 8,
+    "demonstrated_4_fault_at_some_p": 482,
+    "demonstrated_at_both_p": 480,
+    "demonstrated_at_some_p": 490,
+    "ledger": {
+      "allowance_left": 376622,
+      "cap": 500000,
+      "evaluations_started_in_session3": 1470,
+      "prior_evaluations": 121908,
+      "total": 123378
+    },
+    "r43_backend": {
+      "error": null,
+      "exact_rounding": true,
+      "failures_before_it": [],
+      "fallback": false,
+      "gmpy2_is_the_pinned_version": true,
+      "gmpy2_pin": "2.2.1",
+      "library_calls_so_far": 70,
+      "mpfr_version": "MPFR 4.2.1",
+      "name": "gmpy2",
+      "selftest": {
+        "arguments": 35,
+        "ok": true,
+        "widest_enclosure_in_ulps": 1
+      },
+      "version": "2.2.1"
+    },
+    "r43_budget_as_planned": true,
+    "r43_budget_min": 240.0,
+    "r43_certified": 490,
+    "r43_cut_by_step_limit": null,
+    "r43_deferred_by_fallback_order": 0,
+    "r43_failed": 0,
+    "r43_fallback": false,
+    "r43_not_reached": 0,
+    "r43_numpy_1e13_information": {
+      "fails_with_it": 0,
+      "holds_with_it": 490,
+      "note": "information only (PLAN_SESION_3.md section 6, 2026-11-19): the certificate that assumes 1e-13 for numpy's tanh and exp; the verdict of R4.3 is the rigorous certificate",
+      "rigorous_fails_1e13_holds": 0,
+      "rigorous_holds_1e13_fails": 0
+    },
+    "r43_phase": "all",
+    "r43_seconds": 752.2012741565704,
+    "r43_shared_budget": null
+  },
+  "section1_complete": true,
+  "section4_complete": true,
+  "selection_of_the_transferred_cases": {
+    "complete": true,
+    "reasons": [],
+    "selected_in_step_03": 48,
+    "selected_now": 48,
+    "three_fault_complete": true
+  },
+  "status": "THE STEPS ENDED",
+  "transfer_complete": true,
+  "written_utc": "2026-11-19T20:13:46Z"
+}

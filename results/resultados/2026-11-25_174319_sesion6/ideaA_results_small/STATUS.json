@@ -1,0 +1,71 @@
+{
+  "code_source": "/kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-decoder-audit-code",
+  "collector_exit_code": 0,
+  "gpu_text": "Tesla T4 (CUDA compute capability 7.5)",
+  "large_outputs": [
+    "/kaggle/working/ideaA_large_outputs/session6.tar (0.48 GB)"
+  ],
+  "machine": {
+    "cuda_available": true,
+    "gpus": [
+      {
+        "capability": [
+          7,
+          5
+        ],
+        "index": 0,
+        "memory_gb": 14.6,
+        "name": "Tesla T4"
+      },
+      {
+        "capability": [
+          7,
+          5
+        ],
+        "index": 1,
+        "memory_gb": 14.6,
+        "name": "Tesla T4"
+      }
+    ],
+    "logical_cpus": 4,
+    "nvidia_smi": [
+      "0, Tesla T4, 15360 MiB, 580.178.04",
+      "1, Tesla T4, 15360 MiB, 580.178.04"
+    ],
+    "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130",
+    "torch_cuda_build": "13.0"
+  },
+  "mode": "session",
+  "plan_sha256": "e04c20057b0499c3351efa42045316a8ced31b2cb1abbcb8bdb2b96d59b4a2d6",
+  "prior_archive": "/kaggle/working/ideaA_session6_prior.tar.gz (0.5 MB): s6_rule3_ledger_fast.json, s6_passes_counted_apart.json, s6_fast_d17_checkpoint.npz, r43_checkpoint.json, r44_checkpoint.json, r42_nvidia_plan.json, r42_outcome.json, r42_confirm_summary.json, r42_MANIFEST.json, r42_hits_for_nvidia.json",
+  "priors": {
+    "PART_A_COUNTED": 1566,
+    "PART_B_COUNTED": 312935,
+    "PLAN6_SHA256": "e04c20057b0499c3351efa42045316a8ced31b2cb1abbcb8bdb2b96d59b4a2d6",
+    "PLANNED_TOTAL": 50916,
+    "RULE3_CAP": 500000,
+    "S3_FAST_TOTAL": 131291,
+    "declaration": "earlier_runs_of_session6: 0",
+    "session6_prior": []
+  },
+  "python_version": "3.13.16",
+  "reason": null,
+  "rules_acceptance_line": "> **Aceptaci\u00f3n:** ACEPTADO por el autor el 16-11-2026",
+  "rules_accepted": true,
+  "rules_block_text_is_pinned": true,
+  "rules_block_text_sha256": "96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d",
+  "rules_sha256": "e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a",
+  "seconds_total": 2803.2872598171234,
+  "session_exit_code": 21,
+  "setup_exit_code": 0,
+  "started_utc": "2026-11-25T15:54:54Z",
+  "status": "SESSION FINISHED: AT LEAST ONE CERTIFIED FAILING SET OF THE FAST MODEL (read SESSION6_SUMMARY.txt)",
+  "torch_version": "2.11.0+cu130",
+  "weights": {
+    "fast": "/kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-nvidia-ising-weights/ising_decoder_surface_code_1_fast_r9_v1.0.77_fp16.safetensors"
+  },
+  "work": "/kaggle/temp/ideaA_work",
+  "written_utc": "2026-11-25T16:41:38Z"
+}

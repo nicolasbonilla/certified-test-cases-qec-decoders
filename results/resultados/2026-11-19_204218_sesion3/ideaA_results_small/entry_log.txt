@@ -1,0 +1,91 @@
+[entry 2026-11-19T19:37:56Z +   0.0 min] Idea A, session 3: entry file of the private Kaggle notebook
+[entry 2026-11-19T19:37:56Z +   0.0 min] ===== the machine =====
+[entry 2026-11-19T19:37:56Z +   0.0 min] graphics card (nvidia-smi): 0, Tesla T4, 15360 MiB, 580.178.04
+[entry 2026-11-19T19:37:56Z +   0.0 min] graphics card (nvidia-smi): 1, Tesla T4, 15360 MiB, 580.178.04
+[entry 2026-11-19T19:37:56Z +   0.0 min] Python 3.13.16; Linux-6.18.55+-x86_64-with-glibc2.39; 4 logical CPUs
+[entry 2026-11-19T19:38:08Z +   0.2 min] PyTorch 2.11.0+cu130; a graphics card is visible to PyTorch: True
+[entry 2026-11-19T19:38:08Z +   0.2 min] graphics card 0: Tesla T4, capability 7.5, 14.6 GB
+[entry 2026-11-19T19:38:08Z +   0.2 min] graphics card 1: Tesla T4, capability 7.5, 14.6 GB
+[entry 2026-11-19T19:38:08Z +   0.2 min] free disk space in /kaggle/working: 19.5 GB
+[entry 2026-11-19T19:38:08Z +   0.2 min] free disk space in /tmp: 2514.6 GB
+[entry 2026-11-19T19:38:08Z +   0.2 min] ===== the code dataset under /kaggle/input =====
+[entry 2026-11-19T19:38:10Z +   0.2 min] code found in /kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-decoder-audit-code (folders)
+[entry 2026-11-19T19:38:22Z +   0.4 min] code copied to /kaggle/working/ideaA_code (51 files); PLAN_SESION_3.md SHA-256 26a42827b37f1e2b567437a1e4d1205e5dd7c252a10231760fb217e38e68d6fb
+[entry 2026-11-19T19:38:22Z +   0.4 min] ===== the author's acceptance of stop rule 1 (REGLAS_DE_PARADA.md of the code dataset) =====
+[entry 2026-11-19T19:38:22Z +   0.4 min] RULES GATE: file /kaggle/working/ideaA_code/REGLAS_DE_PARADA.md
+[entry 2026-11-19T19:38:22Z +   0.4 min] RULES GATE: SHA-256 e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a (11544 bytes)
+[entry 2026-11-19T19:38:22Z +   0.4 min] RULES GATE: text of the 'Segundo cambio' block without its last line (lines 37-109): SHA-256 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d; pinned in rules_gate.py: 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d; identical: yes
+[entry 2026-11-19T19:38:22Z +   0.4 min] RULES GATE: ACCEPTED: line 111 of the rules file is the last line of the 'Segundo cambio' block and reads '> **Aceptación:** ACEPTADO por el autor el 16-11-2026'; the text of the block without that line is the pinned text (SHA-256 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d) (date 2026-11-16)
+[entry 2026-11-19T19:38:22Z +   0.4 min] ===== the weights dataset under /kaggle/input =====
+[entry 2026-11-19T19:38:22Z +   0.4 min] weight file (fast): /kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-nvidia-ising-weights/ising_decoder_surface_code_1_fast_r9_v1.0.77_fp16.safetensors, 1826360 bytes
+[entry 2026-11-19T19:38:22Z +   0.4 min] weight file (accurate): /kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-nvidia-ising-weights/ising_decoder_surface_code_1_accurate_r13_v1.0.86_fp16.safetensors, 3596688 bytes
+[entry 2026-11-19T19:38:22Z +   0.4 min] work folder candidate /kaggle/temp/ideaA_work: 2514.6 GB free
+[entry 2026-11-19T19:38:22Z +   0.4 min] START vm/setup.sh (Kaggle mode, part base): bash /kaggle/working/ideaA_code/vm/setup.sh  (stopped at the latest 30 min after the start of this file)
+[entry 2026-11-19T19:38:42Z +   0.8 min] END   vm/setup.sh (Kaggle mode, part base): exit code 0
+[entry 2026-11-19T19:38:42Z +   0.8 min] START vm/run_session3.sh: bash /kaggle/working/ideaA_code/vm/run_session3.sh  (stopped at the latest 540 min after the start of this file)
+[entry 2026-11-19T19:39:32Z +   1.6 min] END   vm/run_session3.sh: exit code 10
+[entry 2026-11-19T19:39:32Z +   1.6 min] [collect] collected work: 25 small files copied (249077 bytes), 0 other files listed with their SHA-256 (0 bytes)
+[entry 2026-11-19T19:39:32Z +   1.6 min] [collect] small results in /kaggle/working/ideaA_results_small: 25 files, 249077 bytes; 0 other files (0 bytes) listed in LARGE_FILES_NOT_COPIED.tsv
+[entry 2026-11-19T19:39:32Z +   1.6 min] ===== SESSION3_SUMMARY.txt =====
+[entry 2026-11-19T19:39:32Z +   1.6 min] IDEA A -- SESSION 3 SUMMARY (PLAN_SESION_3.md: rule 4 for the hits of session 2, rule 5)
+[entry 2026-11-19T19:39:32Z +   1.6 min] written (UTC): 2026-11-19T19:39:30Z
+[entry 2026-11-19T19:39:32Z +   1.6 min] status       : STOPPED
+[entry 2026-11-19T19:39:32Z +   1.6 min] reason       : self-checks failed (/kaggle/temp/ideaA_work/session3/logs/01_selfcheck.log): nothing of the plan is run
+[entry 2026-11-19T19:39:32Z +   1.6 min] minutes used : 1 of 540; graphics card: Tesla T4 (CUDA compute capability 7.5)
+[entry 2026-11-19T19:39:32Z +   1.6 min] REGLAS_DE_PARADA.md SHA-256: e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a
+[entry 2026-11-19T19:39:32Z +   1.6 min] PLAN_SESION_3.md    SHA-256: 26a42827b37f1e2b567437a1e4d1205e5dd7c252a10231760fb217e38e68d6fb
+[entry 2026-11-19T19:39:32Z +   1.6 min] code: hash of src/ and vm/ 3de9f6366b60aee3a152b2da83ef9017dbcd5541eeae0345c1d755fc9675c441; fingerprint of the numerical code 8dd00f32591ce7a06fba614a8b08170ad3c9afe19c7f04b3e4659b76ede6fd7f
+[entry 2026-11-19T19:39:32Z +   1.6 min] 
+[entry 2026-11-19T19:39:32Z +   1.6 min] STEPS (name, exit code, seconds; 124 = time limit, 125 = not started, session cap)
+[entry 2026-11-19T19:39:32Z +   1.6 min]   00_gmpy2    0    2
+[entry 2026-11-19T19:39:32Z +   1.6 min]   00_weights_fast    0    0
+[entry 2026-11-19T19:39:32Z +   1.6 min]   00_model_fast    0    0
+[entry 2026-11-19T19:39:32Z +   1.6 min]   00_weights_accurate    0    0
+[entry 2026-11-19T19:39:32Z +   1.6 min]   00_model_accurate    0    1
+[entry 2026-11-19T19:39:32Z +   1.6 min]   01_selfcheck    1    39
+[entry 2026-11-19T19:39:32Z +   1.6 min] 
+[entry 2026-11-19T19:39:32Z +   1.6 min] RULE 5 (what is worth an article; each YES / no / NOT DECIDED)
+[entry 2026-11-19T19:39:32Z +   1.6 min]   5(a) a demonstrated case in the Accurate model (d = 13)                     : NOT DECIDED
+[entry 2026-11-19T19:39:32Z +   1.6 min]   5(b) p* > 1e-4 at d = 9 (sets certified at each grid value, plan section 4) : NOT DECIDED  (p* = None; section 4 (step 07) did not finish)
+[entry 2026-11-19T19:39:32Z +   1.6 min]        note: -
+[entry 2026-11-19T19:39:32Z +   1.6 min]   5(c) a 3-fault case demonstrated at d = 9, 11 and 13                        : NOT DECIDED  (d=9 NOT DECIDED, d=11 NOT DECIDED, d=13 NOT DECIDED)
+[entry 2026-11-19T19:39:32Z +   1.6 min] 
+[entry 2026-11-19T19:39:32Z +   1.6 min] SECTION 1: RULE 4 FOR THE 490 HITS OF SESSION 2 (Fast, d = 9, T = 9)
+[entry 2026-11-19T19:39:32Z +   1.6 min]   NOT COMPLETE
+[entry 2026-11-19T19:39:32Z +   1.6 min] 
+[entry 2026-11-19T19:39:32Z +   1.6 min] SECTIONS 2 AND 3: THE TRANSFER TO d' = 11 AND 13, AND THE ACCURATE MODEL AT d = 13
+[entry 2026-11-19T19:39:32Z +   1.6 min]   NOT COMPLETE
+[entry 2026-11-19T19:39:32Z +   1.6 min] 
+[entry 2026-11-19T19:39:32Z +   1.6 min] SECTION 4: F_pipe AND F_PM ON THE 61-POINT GRID (d = 9)
+[entry 2026-11-19T19:39:32Z +   1.6 min]   NOT COMPLETE
+[entry 2026-11-19T19:39:32Z +   1.6 min] 
+[entry 2026-11-19T19:39:32Z +   1.6 min] RULE 3 LEDGERS (session 3 + before; cap 500,000 per model)
+[entry 2026-11-19T19:39:32Z +   1.6 min]   accurate: 'before' = sessions 1-2 only (0); no earlier session-3 run was added
+[entry 2026-11-19T19:39:32Z +   1.6 min]   fast: 'before' = sessions 1-2 only (121908); no earlier session-3 run was added
+[entry 2026-11-19T19:39:32Z +   1.6 min] 
+[entry 2026-11-19T19:39:32Z +   1.6 min] FLAGS
+[entry 2026-11-19T19:39:32Z +   1.6 min]   STOP: self-checks failed (/kaggle/temp/ideaA_work/session3/logs/01_selfcheck.log): nothing of the plan is run
+[entry 2026-11-19T19:39:32Z +   1.6 min] 
+[entry 2026-11-19T19:39:32Z +   1.6 min] Exit code of this summary: 0 (0 no demonstrated case; 20 demonstrated cases, no condition of rule 5; 21 a condition of rule 5 holds; 11 a real difference on NVIDIA's module)
+[entry 2026-11-19T19:39:32Z +   1.6 min] Nothing was shut down or deleted by the session.
+[entry 2026-11-19T19:39:32Z +   1.6 min] ===== STATUS =====
+[entry 2026-11-19T19:39:32Z +   1.6 min] IDEA A, SESSION 3 ON KAGGLE -- STATUS
+[entry 2026-11-19T19:39:32Z +   1.6 min] status            : SESSION STOPPED: a refused start, a failed self-check, or section 1 did not finish (on Kaggle a new push does NOT resume)
+[entry 2026-11-19T19:39:32Z +   1.6 min] reason            : -
+[entry 2026-11-19T19:39:32Z +   1.6 min] session exit code : 10   (0 = SESSION FINISHED: all steps ran; no hit of session 2 is a demonstrated case; 10 = SESSION STOPPED: a refused start, a failed self-check, or section 1 did not finish (on Kaggle a new push does NOT resume); 11 = SESSION STOPPED BY RULE 1 OR 2: a real difference or a correction on the zero syndrome (NVIDIA's module or my copy); REGLAS_DE_PARADA.md: everything stops; read the HARD lines; 13 = SESSION STOPPED: A CERTIFICATE MODULE OF RULE 4 CONTRADICTED ITSELF (a defect; read DEFECT_*.json); 14 = SESSION ENDED WITH INCOMPLETE STEPS: some verdicts are 'not decided' (read the flags in SESSION3_SUMMARY.txt); 20 = SESSION FINISHED: at least one demonstrated case; no condition of rule 5 holds; 21 = SESSION FINISHED: AT LEAST ONE CONDITION OF RULE 5 HOLDS (read SESSION3_SUMMARY.txt); None = the session did not run)
+[entry 2026-11-19T19:39:32Z +   1.6 min] set-up exit code  : 0
+[entry 2026-11-19T19:39:32Z +   1.6 min] minutes           : 1.6
+[entry 2026-11-19T19:39:32Z +   1.6 min] graphics card     : Tesla T4 (CUDA compute capability 7.5)
+[entry 2026-11-19T19:39:32Z +   1.6 min] Python / PyTorch  : 3.13.16 / 2.11.0+cu130
+[entry 2026-11-19T19:39:32Z +   1.6 min] rules file SHA-256: e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a
+[entry 2026-11-19T19:39:32Z +   1.6 min] rules accepted    : yes   (> **Aceptación:** ACEPTADO por el autor el 16-11-2026)
+[entry 2026-11-19T19:39:32Z +   1.6 min] rule text (block) : SHA-256 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d; identical to the text pinned in the code: yes
+[entry 2026-11-19T19:39:32Z +   1.6 min] plan file SHA-256 : 26a42827b37f1e2b567437a1e4d1205e5dd7c252a10231760fb217e38e68d6fb   (PLAN_SESION_3.md of the code dataset)
+[entry 2026-11-19T19:39:32Z +   1.6 min] prior evaluations : Fast 121908, Accurate 0   (rule 3, sessions 1 and 2; src/s3_common.py, checked there against session 2's ledger)
+[entry 2026-11-19T19:39:32Z +   1.6 min] earlier session 3 : none (no session3_prior/ in the code dataset: nothing is added to the prior)
+[entry 2026-11-19T19:39:32Z +   1.6 min] large outputs     : written to /kaggle/temp/ideaA_work; in the notebook output: None
+[entry 2026-11-19T19:39:32Z +   1.6 min] 
+[entry 2026-11-19T19:39:32Z +   1.6 min] Kaggle's own status 'complete' only says that the notebook ended.  What the session found is in
+[entry 2026-11-19T19:39:32Z +   1.6 min] SESSION3_SUMMARY.txt (in this folder, when the session ran).
+[entry 2026-11-19T19:39:32Z +   1.6 min] Nothing was shut down or deleted.
+[entry 2026-11-19T19:39:32Z +   1.6 min] large outputs: wrote /kaggle/working/ideaA_large_outputs/session3.tar (0.00 GB)

@@ -1,0 +1,71 @@
+\makeatletter
+\ifx\documentclass\@twoclasseserror\def\PsixAlone{0}\else\def\PsixAlone{1}\fi
+\makeatother
+\ifnum\PsixAlone=1
+\documentclass[10pt,border=1pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{amsmath,amssymb}\usepackage{xcolor}
+\usepackage{tikz}\usepackage{pgfplots}\pgfplotsset{compat=1.17}
+\input{figstyle}
+\newcommand{\FCdir}{}
+\begin{document}
+\fi
+\ifdefined\PsixStyleLoaded\else\errmessage{fig_rates.tex: put \string\input{figs/figstyle} in the preamble}\fi
+\pgfplotsset{
+  p6bar/.style={error bars/.cd, y dir=both, y explicit,
+                error bar style={line width=0.6pt}, error mark options={rotate=90, mark size=1.6pt, line width=0.6pt}},
+}
+\begin{tikzpicture}
+\begin{loglogaxis}[p6axis, name=rates,
+    scale only axis, width=6.75cm, height=4.3cm,
+    ylabel={logical errors per shot},
+    xmin=8.3e-4, xmax=3.7e-3, ymin=2.5e-6, ymax=4e-3,
+    xtick={1e-3,1.5e-3,2e-3,3e-3}, xticklabels={},
+    ytick={1e-5,1e-4,1e-3}, yticklabels={\PsixPow{-5},\PsixPow{-4},\PsixPow{-3}},
+    tick label style={font=\PsixL, text=p6ink},
+    xminorticks=false, yminorticks=false,
+    xmajorgrids=false,
+  ]
+  \addplot[p6pm, p6matchink, p6bar]
+      table[col sep=comma, x expr=\thisrow{p}*1.035, y=rate_matcher,
+            y error plus expr=\thisrow{rate_matcher_hi}-\thisrow{rate_matcher},
+            y error minus expr=\thisrow{rate_matcher}-\thisrow{rate_matcher_lo}] {\FCdir ../data/measure_f_rates.csv};
+  \addplot[p6fast, p6net, p6bar]
+      table[col sep=comma, x expr=\thisrow{p}/1.035, y=rate_pipeline,
+            y error plus expr=\thisrow{rate_pipeline_hi}-\thisrow{rate_pipeline},
+            y error minus expr=\thisrow{rate_pipeline}-\thisrow{rate_pipeline_lo}] {\FCdir ../data/measure_f_rates.csv};
+  \node[p6/M, anchor=south east, text=p6net, align=right] at (axis cs:1.42e-3,7.5e-5)
+       {Fast pipeline\\(pre-decoder, then\\PyMatching)};
+  \node[p6/M, anchor=north west, text=p6matchink, align=left] at (axis cs:1.62e-3,3.3e-5)
+       {PyMatching alone,\\same shots};
+  \node[p6/L, anchor=north west] at (rel axis cs:0.02,0.985) {(a)};
+  \draw[p6/leader, {Stealth[length=1.3mm,width=1.0mm]}-] (axis cs:3e-3,2.55e-3) -- (axis cs:3e-3,3.6e-3);
+  \node[p6/S, anchor=east, text=p6mute, align=right, inner sep=1.5pt] at (axis cs:2.93e-3,3.0e-3)
+       {lowest $p$ of NVIDIA's tables};
+\end{loglogaxis}
+\begin{semilogxaxis}[p6axis, at={(rates.south west)}, anchor=north west, yshift=-0.32cm,
+    scale only axis, width=6.75cm, height=2.5cm,
+    xlabel={noise strength $p$}, ylabel={ratio},
+    xmin=8.3e-4, xmax=3.7e-3, ymin=0.7, ymax=2.9,
+    xtick={1e-3,1.5e-3,2e-3,3e-3}, xticklabels={0.001,0.0015,0.002,0.003},
+    ytick={1,1.5,2,2.5},
+    xminorticks=false,
+    xmajorgrids=false,
+  ]
+  \draw[p6ink, dash pattern=on 3pt off 2pt, line width=0.6pt] (axis cs:8.3e-4,1) -- (axis cs:3.7e-3,1);
+  \addplot[only marks, mark=*, mark size=2.3pt, mark options={fill=p6ink, draw=white, line width=0.3pt}, p6ink,
+           restrict expr to domain={\thisrow{sign_p}}{0:0.0125}, p6bar]
+      table[col sep=comma, x=p, y=ratio,
+            y error plus expr=\thisrow{ratio_hi}-\thisrow{ratio},
+            y error minus expr=\thisrow{ratio}-\thisrow{ratio_lo}] {\FCdir ../data/measure_f_rates.csv};
+  \addplot[only marks, mark=*, mark size=2.3pt, mark options={fill=white, draw=p6ink, line width=0.8pt}, p6ink,
+           restrict expr to domain={\thisrow{sign_p}}{0.0125:1}, p6bar]
+      table[col sep=comma, x=p, y=ratio,
+            y error plus expr=\thisrow{ratio_hi}-\thisrow{ratio},
+            y error minus expr=\thisrow{ratio}-\thisrow{ratio_lo}] {\FCdir ../data/measure_f_rates.csv};
+  \node[p6/M, anchor=north east, align=right] at (rel axis cs:0.99,0.97)
+       {pipeline over matcher\\{\PsixS filled: significant; open: not}};
+  \node[p6/L, anchor=north west] at (rel axis cs:0.02,0.97) {(b)};
+\end{semilogxaxis}
+\end{tikzpicture}%
+\ifnum\PsixAlone=1 \def\PsixEnd{\end{document}}\else\let\PsixEnd\relax\fi
+\PsixEnd

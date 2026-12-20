@@ -1,0 +1,53 @@
+{
+ "A4_our_route": {
+  "certified_n": 490,
+  "certified_residual_zero": 490,
+  "certified_preL_equal": 490,
+  "A5_control_n": 489,
+  "A5_control_residual_zero": 489,
+  "A5_control_preL_equal": 489
+ },
+ "A5": {
+  "certified_p0.003_n": 488,
+  "certified_p0.003_ok_our_f64": 488,
+  "certified_p0.003_ok_nvidia_fp32": 488,
+  "A5_control_p0.003_n": 489,
+  "A5_control_p0.003_ok_our_f64": 489,
+  "A5_control_p0.003_ok_nvidia_fp32": 489,
+  "certified_p0.006_n": 482,
+  "certified_p0.006_ok_our_f64": 482,
+  "certified_p0.006_ok_nvidia_fp32": 482,
+  "A5_control_p0.006_n": 489,
+  "A5_control_p0.006_ok_our_f64": 489,
+  "A5_control_p0.006_ok_nvidia_fp32": 489,
+  "certified_decisions_equal_our_f64_vs_nvidia_fp32": 490,
+  "certified_residual_equal": 490,
+  "A5_control_decisions_equal_our_f64_vs_nvidia_fp32": 489,
+  "A5_control_residual_equal": 489
+ },
+ "A5_disagreements": [],
+ "B10": {
+  "test|0-1": {
+   "cases": 28
+  },
+  "test|2": {
+   "cases": 69,
+   "memoriser_fixed": 69
+  },
+  "val|0-1": {
+   "cases": 18
+  },
+  "val|2": {
+   "cases": 81,
+   "memoriser_fixed": 81
+  }
+ },
+ "B7": {
+  "a0_is_fp16_exact": true,
+  "rounded_logits_identical": true
+ },
+ "log": [
+  "[C    38.5s] basis X: A-4 and A-5 done (565 examples)",
+  "[C    66.1s] basis Z: A-4 and A-5 done (414 examples)"
+ ]
+}

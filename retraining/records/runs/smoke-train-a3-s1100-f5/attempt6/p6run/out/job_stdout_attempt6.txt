@@ -1,0 +1,37 @@
+[p6-job 09:35:00] train job train-a3-s1100-f5 attempt 6: arm A3 seed 1100 f 0.0500 noise mix N 245760
+[p6-job 09:35:00] free disk under /tmp/p6: 2505 GB (need 15)
+[p6-job 09:35:00] inputs verified (code, data); Python stack installed by the venue (P6_PY_EXTERNAL=1), see p6_stack_id
+[p6-job 09:35:00] Python stack installed by the venue: /usr/bin/python3
+/usr/local/lib/python3.13/dist-packages/cupy/_environment.py:677: UserWarning: 
+--------------------------------------------------------------------------------
+
+  CuPy may not function correctly because multiple CuPy packages are installed
+  in your environment:
+
+    cupy-cuda12x, cupy-cuda13x
+
+  Follow these steps to resolve this issue:
+
+    1. For all packages listed above, run the following command to remove all
+       existing CuPy installations:
+
+         $ pip uninstall <package_name>
+
+      If you previously installed CuPy via conda, also run the following:
+
+         $ conda uninstall cupy
+
+    2. Install the appropriate CuPy package.
+       Refer to the Installation Guide for detailed instructions.
+
+         https://docs.cupy.dev/en/stable/install.html
+
+--------------------------------------------------------------------------------
+
+  warnings.warn(f'''
+[p6-job] torch 2.11.0+cu128 cuda 12.8 cudnn 91900 gpus 2
+[p6-job] env: 0, Tesla T4, 7.5, 15360 MiB, 580.178.04 | 3.13.16 | torch 2.11.0+cu128 | driver 580.178.04
+[p6-job 09:35:08] repo /tmp/p6/train/repo_a6 (study) ready; patch diff sha256 efa4cb54b77319f69de64b4cd3706c4fab53146553e8d642233c1ab6ca592c83
+[p6-job 09:39:06] trainer p6_A3_s1100 finished rc=0 in 235.2s
+P6_FINAL_VERIFIED=yes 
+[p6-job 09:39:06] run finished: final weights in /kaggle/working/p6run/ckpt/final/, record in /kaggle/working/p6run/out/FINAL.json

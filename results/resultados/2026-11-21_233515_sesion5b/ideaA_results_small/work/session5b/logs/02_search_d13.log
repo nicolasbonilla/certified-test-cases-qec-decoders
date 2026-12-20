@@ -1,0 +1,66 @@
+[2026-11-21T19:54:43Z +     7.1s] basis X: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -4.69528
+[2026-11-21T19:54:43Z +     7.4s] basis Z: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -4.75443
+[2026-11-21T19:54:45Z +     9.3s] d=13 basis X: 2184 detectors, 40073 mechanisms; circuits {"0.003": "5031c3136af9197d9f41613f7f76ef76adcef52567a5a886821d90bf72cf04d9", "0.006": "497e212e7596ee9facd2030210d8d0a7886bd567de56102114f4d596123601ca"} (1.7 s)
+[2026-11-21T19:54:47Z +    10.9s] d=13 basis Z: 2184 detectors, 40072 mechanisms; circuits {"0.003": "80fc9ab72879016efdd95f037952a2ca5b582625ac84bd4be315d202db5ab40e", "0.006": "c944e5f37b91a00de5d1c084e4c5d260c621e5b0c5ec16f54323c8724cd30fa3"} (1.6 s)
+[2026-11-21T19:54:51Z +    15.3s] basis X: location table of Stim's explanation (d=13): 121239 locations, 0 ambiguous (2.8 s)
+[2026-11-21T19:55:19Z +    43.1s] basis X: family T: 283 of 283 images possible (27.8 s)
+[2026-11-21T19:55:23Z +    47.3s] basis Z: location table of Stim's explanation (d=13): 121240 locations, 0 ambiguous (2.8 s)
+[2026-11-21T19:55:44Z +    68.0s] basis Z: family T: 207 of 207 images possible (20.7 s)
+[2026-11-21T19:55:44Z +    68.7s] search d'=13: batch 256; ledger: prior 132857, 3600 started, 358400 allowed; double-precision allowance of the distance: 0 used of 15000; start: fresh
+[2026-11-21T19:55:45Z +    68.9s] basis X: family A': 10872 edges in the matcher's graph at p=0.006; exact Dijkstra, then 2000 randomised runs
+[2026-11-21T19:56:01Z +    85.6s] basis X: family A': W_min 48.553358 (13 edges); 2000 runs, 12 distinct paths; 12 taken (1 at W_min), 12 kept, 0 + 0 dropped (17 s)
+[2026-11-21T19:56:01Z +    85.6s] basis Z: family A': 10872 edges in the matcher's graph at p=0.006; exact Dijkstra, then 2000 randomised runs
+[2026-11-21T19:56:18Z +   102.2s] basis Z: family A': W_min 49.078984 (13 edges); 2000 runs, 134 distinct paths; 134 taken (1 at W_min), 134 kept, 0 + 0 dropped (17 s)
+[2026-11-21T19:56:18Z +   102.2s] family T' basis X: start (0 already evaluated)
+[2026-11-21T19:56:22Z +   106.1s] family T' basis X: budget used; 283 evaluated
+[2026-11-21T19:56:22Z +   106.1s] family T' basis Z: start (0 already evaluated)
+[2026-11-21T19:56:23Z +   107.7s] family T' basis Z: budget used; 207 evaluated
+[2026-11-21T19:56:23Z +   107.7s] family A' basis X: start (0 already evaluated)
+[2026-11-21T19:56:45Z +   129.2s] d'=13 family A basis X: 3840 evaluated in this family; 4330 stored in all; ledger 8025; double precision 95 of 15000 at this distance; screen 14 s, double precision 10 s, matching 0 s
+[2026-11-21T19:56:56Z +   139.9s] family A' basis X: budget used; 6000 evaluated
+[2026-11-21T19:56:56Z +   139.9s] family A' basis Z: start (0 already evaluated)
+[2026-11-21T19:57:36Z +   180.2s] family A' basis Z: budget used; 6000 evaluated
+[2026-11-21T19:57:36Z +   180.2s] family D' basis X: start (0 already evaluated)
+[2026-11-21T19:57:47Z +   191.0s] d'=13 family D basis X: 1024 evaluated in this family; 13514 stored in all; ledger 17471; double precision 357 of 15000 at this distance; screen 39 s, double precision 38 s, matching 0 s
+[2026-11-21T19:58:48Z +   252.6s] d'=13 family D basis X: 6912 evaluated in this family; 19402 stored in all; ledger 23640; double precision 638 of 15000 at this distance; screen 57 s, double precision 68 s, matching 1 s
+[2026-11-21T19:59:51Z +   315.1s] d'=13 family D basis X: 12544 evaluated in this family; 25034 stored in all; ledger 29566; double precision 932 of 15000 at this distance; screen 74 s, double precision 100 s, matching 2 s
+[2026-11-21T20:00:37Z +   361.2s] checkpoint written (X 22923, Z 6207; ledger 33880)
+[2026-11-21T20:00:53Z +   377.4s] d'=13 family D basis X: 18176 evaluated in this family; 30666 stored in all; ledger 35488; double precision 1222 of 15000 at this distance; screen 91 s, double precision 131 s, matching 2 s
+[2026-11-21T20:01:54Z +   438.0s] d'=13 family D basis X: 23808 evaluated in this family; 36298 stored in all; ledger 41398; double precision 1500 of 15000 at this distance; screen 107 s, double precision 162 s, matching 3 s
+[2026-11-21T20:02:56Z +   500.0s] d'=13 family D basis X: 29440 evaluated in this family; 41930 stored in all; ledger 47314; double precision 1784 of 15000 at this distance; screen 124 s, double precision 193 s, matching 4 s
+[2026-11-21T20:03:02Z +   506.5s] family D' basis X: budget used; 30000 evaluated
+[2026-11-21T20:03:02Z +   506.5s] family D' basis Z: start (0 already evaluated)
+[2026-11-21T20:03:59Z +   563.2s] d'=13 family D basis Z: 4864 evaluated in this family; 47354 stored in all; ledger 53043; double precision 2089 of 15000 at this distance; screen 140 s, double precision 226 s, matching 4 s
+[2026-11-21T20:05:00Z +   623.8s] d'=13 family D basis Z: 9984 evaluated in this family; 52474 stored in all; ledger 58462; double precision 2388 of 15000 at this distance; screen 155 s, double precision 260 s, matching 5 s
+[2026-11-21T20:06:00Z +   684.7s] d'=13 family D basis Z: 15360 evaluated in this family; 57850 stored in all; ledger 64128; double precision 2678 of 15000 at this distance; screen 171 s, double precision 292 s, matching 5 s
+[2026-11-21T20:06:04Z +   688.3s] checkpoint written (X 36283, Z 21823; ledger 64403)
+[2026-11-21T20:07:03Z +   747.5s] d'=13 family D basis Z: 20736 evaluated in this family; 63226 stored in all; ledger 69810; double precision 2984 of 15000 at this distance; screen 187 s, double precision 326 s, matching 6 s
+[2026-11-21T20:08:03Z +   807.7s] d'=13 family D basis Z: 26112 evaluated in this family; 68602 stored in all; ledger 75467; double precision 3265 of 15000 at this distance; screen 203 s, double precision 357 s, matching 6 s
+[2026-11-21T20:08:47Z +   850.9s] family D' basis Z: budget used; 30000 evaluated
+[2026-11-21T20:08:47Z +   850.9s] family B' basis X: start (0 already evaluated)
+[2026-11-21T20:09:06Z +   869.9s] d'=13 family B basis X: 2109 evaluated in this family; 74599 stored in all; ledger 81766; double precision 3567 of 15000 at this distance; screen 221 s, double precision 390 s, matching 7 s
+[2026-11-21T20:10:06Z +   930.4s] d'=13 family B basis X: 8303 evaluated in this family; 80793 stored in all; ledger 88294; double precision 3901 of 15000 at this distance; screen 241 s, double precision 426 s, matching 7 s
+[2026-11-21T20:10:12Z +   936.2s] family B' basis X: budget used; 8755 evaluated
+[2026-11-21T20:10:12Z +   936.2s] family B' basis Z: start (0 already evaluated)
+[2026-11-21T20:11:08Z +   992.3s] d'=13 family B basis Z: 5358 evaluated in this family; 86603 stored in all; ledger 94465; double precision 4262 of 15000 at this distance; screen 259 s, double precision 464 s, matching 7 s
+[2026-11-21T20:11:44Z +  1028.3s] family B' basis Z: budget used; 8755 evaluated
+SESSION 5, PART B: THE FAST MODEL'S SEARCH AT d' = 13 (PLAN_SESION_5.md sections 2-3) -- s5b_fast_d13
+exit code 8; ended: True; stop reason: None; all families ended: True; the allowance of the distance ended: None; cap of rule 3 reached: False; cut by its time limit (never continued): None
+numbers as the plan fixes them: True
+weights SHA-256: 22db7ad25b584d7588493d6ef815381c8d1263cfb29f212391a591b285ad0a05; margin 0.014380839148401492; start: fresh
+rule 3 (Fast model): prior 132857, started in this run 98070, allowance left 263930; double precision at this distance: {"allowance": 15000, "left": 10530, "used_at_this_distance": 4470, "used_in_this_run": 4470}
+stop rule 2, basis X: decisions equal to 1 on the zero syndrome: my copy 0, the port 0
+stop rule 2, basis Z: decisions equal to 1 on the zero syndrome: my copy 0, the port 0
+family T' basis X: 283 of budget 283 evaluated (budget used)
+family T' basis Z: 207 of budget 207 evaluated (budget used)
+family A' basis X: 6000 of budget 6000 evaluated (budget used)
+family A' basis Z: 6000 of budget 6000 evaluated (budget used)
+family D' basis X: 30000 of budget 30000 evaluated (budget used)
+family D' basis Z: 30000 of budget 30000 evaluated (budget used)
+family B' basis X: 8755 of budget 8755 evaluated (budget used)
+family B' basis Z: 8755 of budget 8755 evaluated (budget used)
+basis X: 45038 evaluated; HITS 74; PyMatching alone fails 0 (both fail 0); inside the margin 1594
+basis Z: 44962 evaluated; HITS 110; PyMatching alone fails 0 (both fail 0); inside the margin 1850
+screen: re-evaluated 4470 (screen hits 184, inside the margin 3445, 1 % sample 885); screened, not re-evaluated: {"allowance_ended": null, "by_cause": {}, "total": 0}; Delta_near largest 3.08536001045745e-05, Delta_all largest 6.594662748682367e-05
+HITS IN ALL: 184; on the list of section 4: {"X": 74, "Z": 110} (each is only a candidate for a certified set: rule 4 asks for the demonstration)
+[2026-11-21T20:13:05Z +  1109.1s] search d' = 13: exit code 8; ended True; hits 184

@@ -1,0 +1,288 @@
+{
+ "accelerated_program_used": false,
+ "code_manifest_sha256": "0ac2c6dbd6ec56202c0b03085307a2e0e3f78d34f60e0e758a8e8a489a153a0d",
+ "cpu_count": 4,
+ "deadline": {
+  "deadline_h": 10.75,
+  "grace_s": 300,
+  "quota_h_at_push": 29.23
+ },
+ "end_utc": "2026-12-13T06:40:25Z",
+ "eval_shim_sha256": "975f8812ef83a4678d3fae73b8366673950f1de05af549d515b73e4534bdc0e6",
+ "gpu_by_process": {
+  "p0": {
+   "CUDA_VISIBLE_DEVICES": "0",
+   "mem_gb": 14.6,
+   "name": "Tesla T4",
+   "uuid": "b3549feb-29e2-c405-6913-1f5b8686ff86"
+  },
+  "p1": {
+   "CUDA_VISIBLE_DEVICES": "1",
+   "mem_gb": 14.6,
+   "name": "Tesla T4",
+   "uuid": "61abc8ba-1254-f3de-6ec1-db5dc86fcfe0"
+  }
+ },
+ "gpus_nvidia_smi": [
+  [
+   "0",
+   "Tesla T4",
+   "580.178.04",
+   "15360 MiB",
+   "GPU-b3549feb-29e2-c405-6913-1f5b8686ff86"
+  ],
+  [
+   "1",
+   "Tesla T4",
+   "580.178.04",
+   "15360 MiB",
+   "GPU-61abc8ba-1254-f3de-6ec1-db5dc86fcfe0"
+  ]
+ ],
+ "lists_json_sha256": "182ab10b0ae67b2db2634b02992fc358579890dc4f20a2b5b18dace4a60d429a",
+ "lists_table": {
+  "file": "e2_lists__182ab10b0ae67b2d.dat",
+  "sha256": "182ab10b0ae67b2db2634b02992fc358579890dc4f20a2b5b18dace4a60d429a"
+ },
+ "mode": "t4",
+ "models": {
+  "A2_1104": {
+   "file": "A2_1104__ema_fp16.safetensors",
+   "kind": "finetuned",
+   "sha256": "7f08a97898f006da4eb8876d7455d6ca640570cc68e4b22a2b84fb251c0d6de4"
+  },
+  "A2_1105": {
+   "file": "A2_1105__ema_fp16.safetensors",
+   "kind": "finetuned",
+   "sha256": "4898e0669d06e8171eef70622c096524ab2dbcd281f2d8cb9f1bae884734ba93"
+  }
+ },
+ "models_table": {
+  "A2_1104": {
+   "file": "A2_1104__ema_fp16.safetensors",
+   "kind": "finetuned",
+   "sha256": "7f08a97898f006da4eb8876d7455d6ca640570cc68e4b22a2b84fb251c0d6de4"
+  },
+  "A2_1105": {
+   "file": "A2_1105__ema_fp16.safetensors",
+   "kind": "finetuned",
+   "sha256": "4898e0669d06e8171eef70622c096524ab2dbcd281f2d8cb9f1bae884734ba93"
+  }
+ },
+ "program_sha256": {
+  "audit/data_prep/eval_fp16.py": "57076e50cea305ea42e1082aa21140f134857865e1bac17c69cd3fed72d03b5a",
+  "audit/data_prep/h1_certified_sample.json": "017cfd8c4907b033f3664f6cab27529584cde2d8f4d36a78808f8ff8748d3389",
+  "audit/data_prep/kaggle_shift_test.py": "03ad3b398a268e59bfc99f011a03fd676a6b19f444b9992ba171996a4036502f",
+  "audit/data_prep/overlap_report_d9.json": "5ad1e86955d9025a181a6cffae7ee1a900749822b45304c0a60d301b544d8f36",
+  "audit/data_prep/split_d9_v2.json": "604c827c82453d5d3d54b0e1fcae56f175abf3978cd9bd96c89b64b5b2a6e5a9",
+  "audit/eval_programs/e1_certified.py": "4d5e104be5851aa2a64bc87a15e466be683d4fd45edfd6432f4a1a6b3ee31431",
+  "audit/eval_programs/e2_ler.py": "f21a8d93d0fa9b99d965af925592f1581af56fc853388e244e0ad28069054be3",
+  "audit/eval_programs/e3_search.py": "0a357ae2be07cb19e6b04880b2981528ca091497db229bc96724019e72193fa8",
+  "audit/eval_programs/eval_common.py": "a35c4d59c06a0e46e83098223f2ba5bf5bed2f648fbb092f3da95aedd326a0ed",
+  "audit/kaggle/resultados/2026-12-01_e3a_list/e3a/e3a_list_d9.npz": "fbbef6a16c322237e5d8acdb1a514fbb974f347032b0d24dd81df78a5b67cb5a",
+  "audit/release/data/certified_fast_d9.json": "085670736a9b042f699284841498089cba8d9afbc45342e1c84b6fa399b1867c"
+ },
+ "python": "3.13.16",
+ "script_path_runtime": "script.py",
+ "script_sha256_runtime": "6002a7da2195e513bd647087c1d4bf30e09cc6adab016a59e521e4646ca3cb20",
+ "session": "s2t003",
+ "start_utc": "2026-12-12T21:30:51Z",
+ "status": "DONE",
+ "stim_platform_check": {
+  "chunks": 10,
+  "pass": true
+ },
+ "task_table": {
+  "p0": [
+   {
+    "id": "e2__A2_1105__s1105_d9_p0.001",
+    "key": "s1105_d9_p0.001",
+    "kind": "e2",
+    "label": "A2_1105"
+   },
+   {
+    "id": "e2__A2_1105__s1105_d9_p0.0015",
+    "key": "s1105_d9_p0.0015",
+    "kind": "e2",
+    "label": "A2_1105"
+   }
+  ],
+  "p1": [
+   {
+    "id": "e2__A2_1104__s1104_d9_p0.001",
+    "key": "s1104_d9_p0.001",
+    "kind": "e2",
+    "label": "A2_1104"
+   },
+   {
+    "id": "e2__A2_1104__s1104_d9_p0.0015",
+    "key": "s1104_d9_p0.0015",
+    "kind": "e2",
+    "label": "A2_1104"
+   }
+  ]
+ },
+ "tasks": {
+  "e2__A2_1104__s1104_d9_p0.001": {
+   "checks": {
+    "calibration_ok_both_bases": true,
+    "engine_cudnn_both_bases": true,
+    "exactly_this_list": true,
+    "f64_agreement_zero_differ": true,
+    "npz_complete": true,
+    "program_role_label": true,
+    "required_ok": true,
+    "shots_equal_list": true,
+    "weights_fp16_exact": true,
+    "weights_hash": true
+   },
+   "collections": null,
+   "exit_codes": [
+    0
+   ],
+   "files_sha256": {
+    "SEALED_DO_NOT_OPEN/e2__A2_1104__s1104_d9_p0.001/A2_1104__s1104_d9_p0.001.npz": "531734b8104ea575a58853edb5867c182052841a7dadc3811a641410a993d443",
+    "SEALED_DO_NOT_OPEN/e2__A2_1104__s1104_d9_p0.001/stdout.txt": "97653b831f5d9fd899db257a7a413e4b51dda2ecef51c96d4344ae68b7b50b86",
+    "SEALED_DO_NOT_OPEN/e2__A2_1104__s1104_d9_p0.001/summary_A2_1104.json": "297ef41f3f05641ed20ff8b0e2412f7d7cdfd2453942cca34c8452b0c70f56da"
+   },
+   "gpu": {
+    "CUDA_VISIBLE_DEVICES": "1",
+    "mem_gb": 14.6,
+    "name": "Tesla T4",
+    "uuid": "61abc8ba-1254-f3de-6ec1-db5dc86fcfe0"
+   },
+   "key": "s1104_d9_p0.001",
+   "kind": "e2",
+   "label": "A2_1104",
+   "process": "p1",
+   "status": "ok",
+   "weights_sha256": "7f08a97898f006da4eb8876d7455d6ca640570cc68e4b22a2b84fb251c0d6de4"
+  },
+  "e2__A2_1104__s1104_d9_p0.0015": {
+   "checks": {
+    "calibration_ok_both_bases": true,
+    "engine_cudnn_both_bases": true,
+    "exactly_this_list": true,
+    "f64_agreement_zero_differ": true,
+    "npz_complete": true,
+    "program_role_label": true,
+    "required_ok": true,
+    "shots_equal_list": true,
+    "weights_fp16_exact": true,
+    "weights_hash": true
+   },
+   "collections": null,
+   "exit_codes": [
+    0
+   ],
+   "files_sha256": {
+    "SEALED_DO_NOT_OPEN/e2__A2_1104__s1104_d9_p0.0015/A2_1104__s1104_d9_p0.0015.npz": "e2343029841955d8b5f5d9f929fd4c340573b0f762cf6268fb0561a669470fc4",
+    "SEALED_DO_NOT_OPEN/e2__A2_1104__s1104_d9_p0.0015/stdout.txt": "3f1fb1303f41d475e890eaa547d1007a311400f612ef30dc665e2190fd8308fc",
+    "SEALED_DO_NOT_OPEN/e2__A2_1104__s1104_d9_p0.0015/summary_A2_1104.json": "4dcb84eee49043a88f52249f084bdd4b023032d02540d348511a948ebf1d8dad"
+   },
+   "gpu": {
+    "CUDA_VISIBLE_DEVICES": "1",
+    "mem_gb": 14.6,
+    "name": "Tesla T4",
+    "uuid": "61abc8ba-1254-f3de-6ec1-db5dc86fcfe0"
+   },
+   "key": "s1104_d9_p0.0015",
+   "kind": "e2",
+   "label": "A2_1104",
+   "process": "p1",
+   "status": "ok",
+   "weights_sha256": "7f08a97898f006da4eb8876d7455d6ca640570cc68e4b22a2b84fb251c0d6de4"
+  },
+  "e2__A2_1105__s1105_d9_p0.001": {
+   "checks": {
+    "calibration_ok_both_bases": true,
+    "engine_cudnn_both_bases": true,
+    "exactly_this_list": true,
+    "f64_agreement_zero_differ": true,
+    "npz_complete": true,
+    "program_role_label": true,
+    "required_ok": true,
+    "shots_equal_list": true,
+    "weights_fp16_exact": true,
+    "weights_hash": true
+   },
+   "collections": null,
+   "exit_codes": [
+    0
+   ],
+   "files_sha256": {
+    "SEALED_DO_NOT_OPEN/e2__A2_1105__s1105_d9_p0.001/A2_1105__s1105_d9_p0.001.npz": "4544f39f248afa579d310bbac318e14ccd9292cc2d9de2422b26484a18ffbe20",
+    "SEALED_DO_NOT_OPEN/e2__A2_1105__s1105_d9_p0.001/stdout.txt": "f496c7821b0261e6b24d59d1dca3e5fac4e03f3eb0cb8be0dd455f22d0d69777",
+    "SEALED_DO_NOT_OPEN/e2__A2_1105__s1105_d9_p0.001/summary_A2_1105.json": "5830e7cb7586349a638a299a4645cacc2443ff32494fc69ea3d1648054eac510"
+   },
+   "gpu": {
+    "CUDA_VISIBLE_DEVICES": "0",
+    "mem_gb": 14.6,
+    "name": "Tesla T4",
+    "uuid": "b3549feb-29e2-c405-6913-1f5b8686ff86"
+   },
+   "key": "s1105_d9_p0.001",
+   "kind": "e2",
+   "label": "A2_1105",
+   "process": "p0",
+   "status": "ok",
+   "weights_sha256": "4898e0669d06e8171eef70622c096524ab2dbcd281f2d8cb9f1bae884734ba93"
+  },
+  "e2__A2_1105__s1105_d9_p0.0015": {
+   "checks": {
+    "calibration_ok_both_bases": true,
+    "engine_cudnn_both_bases": true,
+    "exactly_this_list": true,
+    "f64_agreement_zero_differ": true,
+    "npz_complete": true,
+    "program_role_label": true,
+    "required_ok": true,
+    "shots_equal_list": true,
+    "weights_fp16_exact": true,
+    "weights_hash": true
+   },
+   "collections": null,
+   "exit_codes": [
+    0
+   ],
+   "files_sha256": {
+    "SEALED_DO_NOT_OPEN/e2__A2_1105__s1105_d9_p0.0015/A2_1105__s1105_d9_p0.0015.npz": "501da701f27c3b1e165960a1b861b61953bb31bf09423fd97dbd7fd399e55849",
+    "SEALED_DO_NOT_OPEN/e2__A2_1105__s1105_d9_p0.0015/stdout.txt": "5a1bcbcf2a11e27c4defe7308efa76faf91b9269fc359a415fb7c3e0b1e4189c",
+    "SEALED_DO_NOT_OPEN/e2__A2_1105__s1105_d9_p0.0015/summary_A2_1105.json": "74f083a1b8378e9de5cb9a6566970bb934bbea1e6ad841f7a020b88de80b15b0"
+   },
+   "gpu": {
+    "CUDA_VISIBLE_DEVICES": "0",
+    "mem_gb": 14.6,
+    "name": "Tesla T4",
+    "uuid": "b3549feb-29e2-c405-6913-1f5b8686ff86"
+   },
+   "key": "s1105_d9_p0.0015",
+   "kind": "e2",
+   "label": "A2_1105",
+   "process": "p0",
+   "status": "ok",
+   "weights_sha256": "4898e0669d06e8171eef70622c096524ab2dbcd281f2d8cb9f1bae884734ba93"
+  }
+ },
+ "venue": "kaggle-t4x2",
+ "versions": {
+  "gmpy2": "IMPORT-ERROR ModuleNotFoundError",
+  "mpmath": "1.3.0",
+  "numpy": "2.1.3",
+  "pymatching": "2.4.0",
+  "python": "3.13.16",
+  "scipy": "1.16.3",
+  "stim": "1.16.0",
+  "torch": "2.11.0+cu130"
+ },
+ "weight_like_files_removed_from_output": 0,
+ "weight_load_selfcheck": {
+  "four_convolutions": true,
+  "fp16_exact": true,
+  "label": "A2_1104",
+  "loaded_file_is_the_expected_one": true,
+  "ok": true,
+  "shim_active_in_this_process": true
+ },
+ "what": "evaluation of fine-tuned models with the frozen programs (preregistration 2026-12-05)"
+}

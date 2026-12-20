@@ -1,0 +1,92 @@
+{
+ "program": "e2_ler_fast.py",
+ "role": "model",
+ "model": "A0fast",
+ "points": {
+  "s1101_d9_p0.006": {
+   "shots": 8192,
+   "pipeline_errors": 185,
+   "ler": 0.0225830078125,
+   "raw_events": 524287,
+   "res_events": 31768,
+   "sdr": 16.503619994963486,
+   "seconds": 1760.8
+  },
+  "s1101_d9_p0.003": {
+   "shots": 8192,
+   "pipeline_errors": 10,
+   "ler": 0.001220703125,
+   "raw_events": 277035,
+   "res_events": 8096,
+   "sdr": 34.21875,
+   "seconds": 2684.2
+  },
+  "s1101_d9_p0.0015": {
+   "shots": 24576,
+   "pipeline_errors": 3,
+   "ler": 0.0001220703125,
+   "raw_events": 424624,
+   "res_events": 8229,
+   "sdr": 51.60092356300887,
+   "seconds": 5302.9
+  },
+  "s1101_d9_p0.001": {
+   "shots": 65536,
+   "pipeline_errors": 1,
+   "ler": 1.52587890625e-05,
+   "raw_events": 762394,
+   "res_events": 12586,
+   "sdr": 60.57476561258541,
+   "seconds": 12467.6
+  },
+  "s1101_d13_p0.003": {
+   "shots": 8192,
+   "pipeline_errors": 3,
+   "ler": 0.0003662109375,
+   "raw_events": 883870,
+   "res_events": 21930,
+   "sdr": 40.30414956680347,
+   "seconds": 17852.0
+  }
+ },
+ "agreement_checks": {
+  "d9_Z": {
+   "shots": 2048,
+   "differ": 0,
+   "engine": "f64",
+   "calibration": null
+  },
+  "d9_X": {
+   "shots": 2048,
+   "differ": 0,
+   "engine": "f64",
+   "calibration": null
+  },
+  "d13_X": {
+   "shots": 2048,
+   "differ": 0,
+   "engine": "f64",
+   "calibration": null
+  },
+  "d13_Z": {
+   "shots": 2048,
+   "differ": 0,
+   "engine": "f64",
+   "calibration": null
+  }
+ },
+ "model_info": {
+  "file": "ising_decoder_surface_code_1_fast_r9_v1.0.77_fp16.safetensors",
+  "file_sha256": "22db7ad25b584d7588493d6ef815381c8d1263cfb29f212391a591b285ad0a05",
+  "fp16_rounded_weights_sha256": "a6ad0d8df87adf6301b1ffde99c51db48b4e55bd4623b4fe6eec7dfced6046a7",
+  "was_fp16_exact": true
+ },
+ "f64_rechecks_by_basis": {
+  "Z": 0,
+  "X": 0
+ },
+ "shots_by_basis": {
+  "Z": 61440,
+  "X": 61440
+ }
+}

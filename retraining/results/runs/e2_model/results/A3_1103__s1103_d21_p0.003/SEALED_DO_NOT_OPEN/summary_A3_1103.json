@@ -1,0 +1,54 @@
+{
+ "program": "e2_ler_fast.py",
+ "role": "model",
+ "model": "A3_1103",
+ "points": {
+  "s1103_d21_p0.003": {
+   "shots": 1048576,
+   "pipeline_errors": 12,
+   "ler": 1.1444091796875e-05,
+   "raw_events": 502549315,
+   "res_events": 11100334,
+   "sdr": 45.2733507838593,
+   "seconds": 12183.3
+  }
+ },
+ "agreement_checks": {
+  "d21_Z": {
+   "shots": 2048,
+   "differ": 0,
+   "engine": "cudnn",
+   "calibration": {
+    "shots": 2048,
+    "max_abs_delta": 0.0001425265831258571,
+    "tau": 0.001,
+    "ok": true
+   }
+  },
+  "d21_X": {
+   "shots": 2048,
+   "differ": 0,
+   "engine": "cudnn",
+   "calibration": {
+    "shots": 2048,
+    "max_abs_delta": 0.0001206152476669331,
+    "tau": 0.001,
+    "ok": true
+   }
+  }
+ },
+ "model_info": {
+  "file": "ema_fp16.safetensors",
+  "file_sha256": "d4f85b104205cc87717c768407c3c5e39b6ae76039d78fc2fc5f493800ba5942",
+  "fp16_rounded_weights_sha256": "8bcf392199c26b6cfca3befd9514e799b8acaedfea976eda1a14b27f90bcbbda",
+  "was_fp16_exact": true
+ },
+ "f64_rechecks_by_basis": {
+  "Z": 10584,
+  "X": 10576
+ },
+ "shots_by_basis": {
+  "Z": 526336,
+  "X": 526336
+ }
+}

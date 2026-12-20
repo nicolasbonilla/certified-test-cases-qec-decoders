@@ -1,0 +1,1786 @@
+INFO scipy cross-check of the Clopper-Pearson limits: agreed
+INFO mpmath cross-check of the Clopper-Pearson limits: agreed
+pass  test_measure_f.test_pure_clopper_pearson_known_answers                                      2.27s
+pass  test_measure_f.test_pure_no_file_of_rule_3_is_named_and_nothing_of_nvidia_is_run            0.00s
+pass  test_measure_f.test_pure_nothing_heavy_is_imported_by_the_pure_modules                      0.00s
+pass  test_measure_f.test_pure_the_block_schedule_and_its_alternation                             0.01s
+pass  test_measure_f.test_pure_the_caps_of_the_ledger                                             0.02s
+MEASUREMENT F (PLAN_MEDIDA_F.md) -- SUMMARY
+status            : STOPPED
+reason            : nothing ran
+exit code         : 10 (stopped early)
+No checkpoint could be read (FileNotFoundError: [Errno 2] No such file or directory: '/tmp/measure_f_test_zc333ky5/f_checkpoint.json'): the measurement did not start, and no shot was made.
+
+This measurement was decided and planned AFTER all the results of sessions 1 to 6 were seen, and because of them.  It is a separate study with its own rules, its own plan and its own count: it does not raise the cap of rule 3 and adds no candidate to the searches.  The passes of the Fast network made here are counted in the ledger of this measurement, not in the ledger of rule 3.
+MEASUREMENT F (PLAN_MEDIDA_F.md) -- SUMMARY
+status            : KILLED
+reason            : from outside
+exit code         : 10 (stopped early)   THE SESSION DID NOT END BY ITSELF: what follows is what its checkpoint holds
+plan              : PLAN_MEDIDA_F.md; SHA-256 found 2dc8a2e7f0f10bb0a46b11a163961d1b35c3b90821e40c4dc115565d2f50d4a1; pinned in src/f_core.py 2dc8a2e7f0f10bb0a46b11a163961d1b35c3b90821e40c4dc115565d2f50d4a1; equal: yes
+rules file        : SHA-256 -
+code              : hash of src/ and vm/ -
+weights           : SHA-256 made-up
+versions          : Python -; numpy -; stim -; pymatching -; torch -
+graphics card     : -; the screen ran on: -  (NOT a graphics card)
+double precision  : my copy (pipeline.run_network, mode f64); - passes; run in: -
+numbers as planned: yes
+minutes           : -
+
+This measurement was decided and planned AFTER all the results of sessions 1 to 6 were seen, and because of them.  It is a separate study with its own rules, its own plan and its own count: it does not raise the cap of rule 3 and adds no candidate to the searches.  The passes of the Fast network made here are counted in the ledger of this measurement, not in the ledger of rule 3.
+
+STOP RULE 2 (zero syndrome): no decision equals 1 (my copy in double precision and the screen, both bases)
+PORT CHECK at d = 9: passed; 800 inputs; largest difference over all decisions 8e-05 (limit 0.01), near the threshold 1e-05 (limit 0.001); decisions differing outside the margin 0, inside 3; logits not finite 0
+
+WHAT THE PLAN LETS THE RESULT SAY (section 4; per p, the two bases together; the sign test rejects when its
+p-value is below 0.05 / 4 = 0.0125; intervals: exact, two-sided, 2.5 % in each tail)
+  THE SESSION DID NOT END NORMALLY (exit code 10): the sentences below are computed from the blocks closed
+  before the stop and are INFORMATION ONLY; nothing of them may be said as a result.
+  F.01 p = 0.003  applies: at p = 0.003, d = 9, the Fast pipeline made more logical errors than PyMatching alone on the same shots: 1299 against 800 in 200000 shots; ratio 1.62 (95 % interval 1.5 to 1.76)
+  F.02 p = 0.003  does not apply (sign test of n10 = 1099 against n01 = 600: p-value 4.463e-34, level 0.0125: rejects)
+  F.03 p = 0.003  does not apply (sign test of n10 = 1099 against n01 = 600: p-value 4.463e-34, level 0.0125: rejects)
+  F.04 p = 0.003  does not apply (this p was not cut by the clock)
+  F.01 p = 0.002  does not apply (sign test of n10 = 60 against n01 = 120: p-value 9.145e-06, level 0.0125: rejects)
+  F.02 p = 0.002  applies: at p = 0.002, d = 9, the Fast pipeline made fewer logical errors than PyMatching alone on the same shots: 80 against 140 in 200000 shots; ratio 0.571 (95 % interval 0.444 to 0.737)
+  F.03 p = 0.002  does not apply (sign test of n10 = 60 against n01 = 120: p-value 9.145e-06, level 0.0125: rejects)
+  F.04 p = 0.002  does not apply (this p was not cut by the clock)
+  F.01 p = 0.0015  does not apply (sign test of n10 = 4 against n01 = 3: p-value 1, level 0.0125: does not reject)
+  F.02 p = 0.0015  does not apply (sign test of n10 = 4 against n01 = 3: p-value 1, level 0.0125: does not reject)
+  F.03 p = 0.0015  applies: at p = 0.0015, the difference is not significant at this sample size: 7 against 6 in 100000 shots
+  F.04 p = 0.0015  applies: p = 0.0015: 100000 shots made of the 12000000 planned; cut by its time limit
+  F.01 p = 0.001  does not apply (no shot was made at this p)
+  F.02 p = 0.001  does not apply (no shot was made at this p)
+  F.03 p = 0.001  does not apply (no shot was made at this p)
+  F.04 p = 0.001  applies: p = 0.001: 0 shots made of the 40000000 planned; cut by its time limit
+  F.05  does not apply (at least one value of p has no shot)
+  F.05, the readings (the strict one decides; the others are information): by_counts (information): no; by_sentences (information): no; strict (applied): no
+
+THE COUNTS (those of double precision on the discordant shots, those of the screen elsewhere)
+
+p = 0.003 (order 1): complete; 200000 shots made of 2000000 planned; 10 min of 30; 3333 shots per second while screening
+                                               two bases together                   basis X                   basis Z
+  shots made                                               200000                    100000                    100000
+  both right                                               198101                     99001                     99100
+  pipeline wrong only (n10)                                  1099                       599                       500
+  matcher wrong only (n01)                                    600                       300                       300
+  both wrong (n11)                                            200                       100                       100
+  logical errors, pipeline                                   1299                       699                       600
+    rate                                                 0.006495                   0.00699                     0.006
+    exact 95 % interval                      0.006148 to 0.006857      0.006483 to 0.007526      0.005531 to 0.006498
+  logical errors, PyMatching alone                            800                       400                       400
+    rate                                                    0.004                     0.004                     0.004
+    exact 95 % interval                      0.003728 to 0.004286      0.003618 to 0.004411      0.003618 to 0.004411
+  sign test n10 against n01, p-value                    4.463e-34                 1.095e-23                 1.526e-12
+  ratio of the two rates                                    1.624                     1.748                       1.5
+    its 95 % interval                                1.5 to 1.757            1.564 to 1.952             1.338 to 1.68
+  discordant shots re-evaluated                              1700                       900                       800
+    of which the outcome changed                                1                         1                         0
+  by the screen alone: n10 / n01                       1100 / 600                 600 / 300                 500 / 300
+  concordant shots with a screen decision inside the margin of rule 1b: 10200; re-evaluated: 1020 (the sample fixed by a hash of the shot, 1 in 10); outcome changed: 2
+    not re-evaluated: 9180; if the 9180 not re-evaluated change at the rate of the sample: about 18 of them (at most 64.86 with the upper end of the exact 95 % interval of that rate)
+    the changes: both_right>pipeline_wrong_only: 1, both_wrong>matcher_wrong_only: 1
+    discordant shots whose outcome changed: pipeline_wrong_only>both_right: 1
+  the screen against double precision on the 2720 re-evaluated shots of the closed blocks: largest difference over all decisions 8.6e-05, near the threshold 1.2e-05; decisions that differ inside the margin 3, outside 0
+  basis X: 1 blocks closed; seeds 20367000 to 20367000; zero-syndrome shots 3
+  basis Z: 1 blocks closed; seeds 20417000 to 20417000; zero-syndrome shots 3
+
+p = 0.002 (order 2): complete; 200000 shots made of 6000000 planned; 11.67 min of 60; 3333 shots per second while screening
+                                               two bases together                   basis X                   basis Z
+  shots made                                               200000                    100000                    100000
+  both right                                               199800                     99900                     99900
+  pipeline wrong only (n10)                                    60                        30                        30
+  matcher wrong only (n01)                                    120                        60                        60
+  both wrong (n11)                                             20                        10                        10
+  logical errors, pipeline                                     80                        40                        40
+    rate                                                   0.0004                    0.0004                    0.0004
+    exact 95 % interval                    0.0003172 to 0.0004978    0.0002858 to 0.0005446    0.0002858 to 0.0005446
+  logical errors, PyMatching alone                            140                        70                        70
+    rate                                                   0.0007                    0.0007                    0.0007
+    exact 95 % interval                     0.0005889 to 0.000826    0.0005457 to 0.0008843    0.0005457 to 0.0008843
+  sign test n10 against n01, p-value                    9.145e-06                   0.00206                   0.00206
+  ratio of the two rates                                   0.5714                    0.5714                    0.5714
+    its 95 % interval                            0.4445 to 0.7366          0.3989 to 0.8227          0.3989 to 0.8227
+  discordant shots re-evaluated                               180                        90                        90
+    of which the outcome changed                                0                         0                         0
+  by the screen alone: n10 / n01                         60 / 120                   30 / 60                   30 / 60
+  concordant shots with a screen decision inside the margin of rule 1b: 6000; re-evaluated: 600 (the sample fixed by a hash of the shot, 1 in 10); outcome changed: 0
+    not re-evaluated: 5400; if the 5400 not re-evaluated change at the rate of the sample: about 0 of them (at most 33.1 with the upper end of the exact 95 % interval of that rate)
+  the screen against double precision on the 780 re-evaluated shots of the closed blocks: largest difference over all decisions 8.6e-05, near the threshold 1.2e-05; decisions that differ inside the margin 0, outside 0
+  basis X: 1 blocks closed; seeds 20467000 to 20467000; zero-syndrome shots 3
+  basis Z: 1 blocks closed; seeds 20517000 to 20517000; zero-syndrome shots 3
+
+p = 0.0015 (order 3): CUT BY its time limit; 100000 shots made of 12000000 planned; 110 min of 110; 3333 shots per second while screening
+                                               two bases together                   basis X                   basis Z
+  shots made                                               100000                    100000                         0
+  both right                                                99990                     99990                         0
+  pipeline wrong only (n10)                                     4                         4                         0
+  matcher wrong only (n01)                                      3                         3                         0
+  both wrong (n11)                                              3                         3                         0
+  logical errors, pipeline                                      7                         7                         0
+    rate                                                    7e-05                     7e-05                         -
+    exact 95 % interval                    2.814e-05 to 0.0001442    2.814e-05 to 0.0001442                    0 to 1
+  logical errors, PyMatching alone                              6                         6                         0
+    rate                                                    6e-05                     6e-05                         -
+    exact 95 % interval                    2.202e-05 to 0.0001306    2.202e-05 to 0.0001306                    0 to 1
+  sign test n10 against n01, p-value                            1                         1                         1
+  ratio of the two rates                                    1.167                     1.167                         -
+    its 95 % interval                              0.4923 to 2.52            0.4923 to 2.52                         -
+  discordant shots re-evaluated                                 7                         7                         0
+    of which the outcome changed                                0                         0                         0
+  by the screen alone: n10 / n01                            4 / 3                     4 / 3                     0 / 0
+  concordant shots with a screen decision inside the margin of rule 1b: 2000; re-evaluated: 2000 (all of them (fewer than 20000 at this p)); outcome changed: 3
+    not re-evaluated: 0; every such shot was re-evaluated
+    the changes: both_right>pipeline_wrong_only: 3
+  the screen against double precision on the 207 re-evaluated shots of the closed blocks: largest difference over all decisions 8.6e-05, near the threshold 1.2e-05; decisions that differ inside the margin 0, outside 0
+  basis X: 1 blocks closed; seeds 20567000 to 20567000; zero-syndrome shots 3
+  basis Z: 0 blocks closed; seeds -; zero-syndrome shots 0
+  BLOCKS SCREENED BUT NOT COUNTED (they enter no number above): 1 -- Z block 0: made up
+
+p = 0.001 (order 4): CUT BY its time limit; 0 shots made of 40000000 planned; 0 min of 260; - shots per second while screening
+                                               two bases together                   basis X                   basis Z
+  shots made                                                    0                         0                         0
+  both right                                                    0                         0                         0
+  pipeline wrong only (n10)                                     0                         0                         0
+  matcher wrong only (n01)                                      0                         0                         0
+  both wrong (n11)                                              0                         0                         0
+  logical errors, pipeline                                      0                         0                         0
+    rate                                                        -                         -                         -
+    exact 95 % interval                                    0 to 1                    0 to 1                    0 to 1
+  logical errors, PyMatching alone                              0                         0                         0
+    rate                                                        -                         -                         -
+    exact 95 % interval                                    0 to 1                    0 to 1                    0 to 1
+  sign test n10 against n01, p-value                            1                         1                         1
+  ratio of the two rates                                        -                         -                         -
+    its 95 % interval                                           -                         -                         -
+  discordant shots re-evaluated                                 0                         0                         0
+    of which the outcome changed                                0                         0                         0
+  by the screen alone: n10 / n01                            0 / 0                     0 / 0                     0 / 0
+  concordant shots with a screen decision inside the margin of rule 1b: 0; re-evaluated: 0 (the sample fixed by a hash of the shot, 1 in 10); outcome changed: 0
+    not re-evaluated: 0; every such shot was re-evaluated
+  the screen against double precision on the 0 re-evaluated shots of the closed blocks: largest difference over all decisions -, near the threshold -; decisions that differ inside the margin 0, outside 0
+  basis X: 0 blocks closed; seeds -; zero-syndrome shots 0
+  basis Z: 0 blocks closed; seeds -; zero-syndrome shots 0
+
+THE LEDGER OF THE MEASUREMENT (f_ledger.json; NOT the ledger of rule 3, which is not read or written)
+  the ledger file could not be read: not readable (FileNotFoundError: [Errno 2] No such file or directory: '/tmp/measure_f_test_zc333ky5/f_ledger.json')
+
+NOT SAID, WHATEVER THE OUTCOME (plan section 4)
+  - anything about other distances, other models, other noise models or the vendor's deployed arithmetic (the vendor's 16-bit runner is not what is measured: rule 1 compared it with my copy at p = 0.006 and 0.003 only)
+  - that the certified failing sets cause the difference (the measurement does not identify the faults of a shot)
+  - any extrapolation in p or in d; no crossing point beyond a bracket between two values of p; no fitted curve
+
+FLAGS
+  none
+
+Per block (seed, SHA-256 of its shots, the four counts by the screen and after the re-evaluation, the shots
+re-evaluated and changed): f_results.json, 'per_p' -> p -> 'blocks'.
+MEASUREMENT F (PLAN_MEDIDA_F.md) -- SUMMARY
+status            : -
+reason            : -
+exit code         : 15 (the screen disagrees with my copy)
+stopped           : MEASUREMENT STOPPED: THE SCREEN DISAGREES WITH MY COPY
+plan              : PLAN_MEDIDA_F.md; SHA-256 found 2dc8a2e7f0f10bb0a46b11a163961d1b35c3b90821e40c4dc115565d2f50d4a1; pinned in src/f_core.py 2dc8a2e7f0f10bb0a46b11a163961d1b35c3b90821e40c4dc115565d2f50d4a1; equal: yes
+rules file        : SHA-256 -
+code              : hash of src/ and vm/ -
+weights           : SHA-256 made-up
+versions          : Python -; numpy -; stim -; pymatching -; torch -
+graphics card     : -; the screen ran on: -  (NOT a graphics card)
+double precision  : my copy (pipeline.run_network, mode f64); - passes; run in: -
+numbers as planned: yes
+minutes           : -
+
+This measurement was decided and planned AFTER all the results of sessions 1 to 6 were seen, and because of them.  It is a separate study with its own rules, its own plan and its own count: it does not raise the cap of rule 3 and adds no candidate to the searches.  The passes of the Fast network made here are counted in the ledger of this measurement, not in the ledger of rule 3.
+
+STOP RULE 2 (zero syndrome): no decision equals 1 (my copy in double precision and the screen, both bases)
+PORT CHECK at d = 9: passed; 800 inputs; largest difference over all decisions 8e-05 (limit 0.01), near the threshold 1e-05 (limit 0.001); decisions differing outside the margin 0, inside 3; logits not finite 0
+
+WHAT THE PLAN LETS THE RESULT SAY (section 4; per p, the two bases together; the sign test rejects when its
+p-value is below 0.05 / 4 = 0.0125; intervals: exact, two-sided, 2.5 % in each tail)
+  THE SESSION DID NOT END NORMALLY (exit code 15): the sentences below are computed from the blocks closed
+  before the stop and are INFORMATION ONLY; nothing of them may be said as a result.
+  F.01 p = 0.003  applies: at p = 0.003, d = 9, the Fast pipeline made more logical errors than PyMatching alone on the same shots: 1299 against 800 in 200000 shots; ratio 1.62 (95 % interval 1.5 to 1.76)
+  F.02 p = 0.003  does not apply (sign test of n10 = 1099 against n01 = 600: p-value 4.463e-34, level 0.0125: rejects)
+  F.03 p = 0.003  does not apply (sign test of n10 = 1099 against n01 = 600: p-value 4.463e-34, level 0.0125: rejects)
+  F.04 p = 0.003  does not apply (this p was not cut by the clock)
+  F.01 p = 0.002  does not apply (sign test of n10 = 60 against n01 = 120: p-value 9.145e-06, level 0.0125: rejects)
+  F.02 p = 0.002  applies: at p = 0.002, d = 9, the Fast pipeline made fewer logical errors than PyMatching alone on the same shots: 80 against 140 in 200000 shots; ratio 0.571 (95 % interval 0.444 to 0.737)
+  F.03 p = 0.002  does not apply (sign test of n10 = 60 against n01 = 120: p-value 9.145e-06, level 0.0125: rejects)
+  F.04 p = 0.002  does not apply (this p was not cut by the clock)
+  F.01 p = 0.0015  does not apply (sign test of n10 = 4 against n01 = 3: p-value 1, level 0.0125: does not reject)
+  F.02 p = 0.0015  does not apply (sign test of n10 = 4 against n01 = 3: p-value 1, level 0.0125: does not reject)
+  F.03 p = 0.0015  applies: at p = 0.0015, the difference is not significant at this sample size: 7 against 6 in 100000 shots
+  F.04 p = 0.0015  applies: p = 0.0015: 100000 shots made of the 12000000 planned; cut by its time limit
+  F.01 p = 0.001  does not apply (no shot was made at this p)
+  F.02 p = 0.001  does not apply (no shot was made at this p)
+  F.03 p = 0.001  does not apply (no shot was made at this p)
+  F.04 p = 0.001  applies: p = 0.001: 0 shots made of the 40000000 planned; cut by its time limit
+  F.05  does not apply (at least one value of p has no shot)
+  F.05, the readings (the strict one decides; the others are information): by_counts (information): no; by_sentences (information): no; strict (applied): no
+
+THE COUNTS (those of double precision on the discordant shots, those of the screen elsewhere)
+
+p = 0.003 (order 1): complete; 200000 shots made of 2000000 planned; 10 min of 30; 3333 shots per second while screening
+                                               two bases together                   basis X                   basis Z
+  shots made                                               200000                    100000                    100000
+  both right                                               198101                     99001                     99100
+  pipeline wrong only (n10)                                  1099                       599                       500
+  matcher wrong only (n01)                                    600                       300                       300
+  both wrong (n11)                                            200                       100                       100
+  logical errors, pipeline                                   1299                       699                       600
+    rate                                                 0.006495                   0.00699                     0.006
+    exact 95 % interval                      0.006148 to 0.006857      0.006483 to 0.007526      0.005531 to 0.006498
+  logical errors, PyMatching alone                            800                       400                       400
+    rate                                                    0.004                     0.004                     0.004
+    exact 95 % interval                      0.003728 to 0.004286      0.003618 to 0.004411      0.003618 to 0.004411
+  sign test n10 against n01, p-value                    4.463e-34                 1.095e-23                 1.526e-12
+  ratio of the two rates                                    1.624                     1.748                       1.5
+    its 95 % interval                                1.5 to 1.757            1.564 to 1.952             1.338 to 1.68
+  discordant shots re-evaluated                              1700                       900                       800
+    of which the outcome changed                                1                         1                         0
+  by the screen alone: n10 / n01                       1100 / 600                 600 / 300                 500 / 300
+  concordant shots with a screen decision inside the margin of rule 1b: 10200; re-evaluated: 1020 (the sample fixed by a hash of the shot, 1 in 10); outcome changed: 2
+    not re-evaluated: 9180; if the 9180 not re-evaluated change at the rate of the sample: about 18 of them (at most 64.86 with the upper end of the exact 95 % interval of that rate)
+    the changes: both_right>pipeline_wrong_only: 1, both_wrong>matcher_wrong_only: 1
+    discordant shots whose outcome changed: pipeline_wrong_only>both_right: 1
+  the screen against double precision on the 2720 re-evaluated shots of the closed blocks: largest difference over all decisions 8.6e-05, near the threshold 1.2e-05; decisions that differ inside the margin 3, outside 0
+  basis X: 1 blocks closed; seeds 20367000 to 20367000; zero-syndrome shots 3
+  basis Z: 1 blocks closed; seeds 20417000 to 20417000; zero-syndrome shots 3
+
+p = 0.002 (order 2): complete; 200000 shots made of 6000000 planned; 11.67 min of 60; 3333 shots per second while screening
+                                               two bases together                   basis X                   basis Z
+  shots made                                               200000                    100000                    100000
+  both right                                               199800                     99900                     99900
+  pipeline wrong only (n10)                                    60                        30                        30
+  matcher wrong only (n01)                                    120                        60                        60
+  both wrong (n11)                                             20                        10                        10
+  logical errors, pipeline                                     80                        40                        40
+    rate                                                   0.0004                    0.0004                    0.0004
+    exact 95 % interval                    0.0003172 to 0.0004978    0.0002858 to 0.0005446    0.0002858 to 0.0005446
+  logical errors, PyMatching alone                            140                        70                        70
+    rate                                                   0.0007                    0.0007                    0.0007
+    exact 95 % interval                     0.0005889 to 0.000826    0.0005457 to 0.0008843    0.0005457 to 0.0008843
+  sign test n10 against n01, p-value                    9.145e-06                   0.00206                   0.00206
+  ratio of the two rates                                   0.5714                    0.5714                    0.5714
+    its 95 % interval                            0.4445 to 0.7366          0.3989 to 0.8227          0.3989 to 0.8227
+  discordant shots re-evaluated                               180                        90                        90
+    of which the outcome changed                                0                         0                         0
+  by the screen alone: n10 / n01                         60 / 120                   30 / 60                   30 / 60
+  concordant shots with a screen decision inside the margin of rule 1b: 6000; re-evaluated: 600 (the sample fixed by a hash of the shot, 1 in 10); outcome changed: 0
+    not re-evaluated: 5400; if the 5400 not re-evaluated change at the rate of the sample: about 0 of them (at most 33.1 with the upper end of the exact 95 % interval of that rate)
+  the screen against double precision on the 780 re-evaluated shots of the closed blocks: largest difference over all decisions 8.6e-05, near the threshold 1.2e-05; decisions that differ inside the margin 0, outside 0
+  basis X: 1 blocks closed; seeds 20467000 to 20467000; zero-syndrome shots 3
+  basis Z: 1 blocks closed; seeds 20517000 to 20517000; zero-syndrome shots 3
+
+p = 0.0015 (order 3): CUT BY its time limit; 100000 shots made of 12000000 planned; 110 min of 110; 3333 shots per second while screening
+                                               two bases together                   basis X                   basis Z
+  shots made                                               100000                    100000                         0
+  both right                                                99990                     99990                         0
+  pipeline wrong only (n10)                                     4                         4                         0
+  matcher wrong only (n01)                                      3                         3                         0
+  both wrong (n11)                                              3                         3                         0
+  logical errors, pipeline                                      7                         7                         0
+    rate                                                    7e-05                     7e-05                         -
+    exact 95 % interval                    2.814e-05 to 0.0001442    2.814e-05 to 0.0001442                    0 to 1
+  logical errors, PyMatching alone                              6                         6                         0
+    rate                                                    6e-05                     6e-05                         -
+    exact 95 % interval                    2.202e-05 to 0.0001306    2.202e-05 to 0.0001306                    0 to 1
+  sign test n10 against n01, p-value                            1                         1                         1
+  ratio of the two rates                                    1.167                     1.167                         -
+    its 95 % interval                              0.4923 to 2.52            0.4923 to 2.52                         -
+  discordant shots re-evaluated                                 7                         7                         0
+    of which the outcome changed                                0                         0                         0
+  by the screen alone: n10 / n01                            4 / 3                     4 / 3                     0 / 0
+  concordant shots with a screen decision inside the margin of rule 1b: 2000; re-evaluated: 2000 (all of them (fewer than 20000 at this p)); outcome changed: 3
+    not re-evaluated: 0; every such shot was re-evaluated
+    the changes: both_right>pipeline_wrong_only: 3
+  the screen against double precision on the 207 re-evaluated shots of the closed blocks: largest difference over all decisions 8.6e-05, near the threshold 1.2e-05; decisions that differ inside the margin 0, outside 0
+  basis X: 1 blocks closed; seeds 20567000 to 20567000; zero-syndrome shots 3
+  basis Z: 0 blocks closed; seeds -; zero-syndrome shots 0
+  BLOCKS SCREENED BUT NOT COUNTED (they enter no number above): 1 -- Z block 0: made up
+
+p = 0.001 (order 4): CUT BY its time limit; 0 shots made of 40000000 planned; 0 min of 260; - shots per second while screening
+                                               two bases together                   basis X                   basis Z
+  shots made                                                    0                         0                         0
+  both right                                                    0                         0                         0
+  pipeline wrong only (n10)                                     0                         0                         0
+  matcher wrong only (n01)                                      0                         0                         0
+  both wrong (n11)                                              0                         0                         0
+  logical errors, pipeline                                      0                         0                         0
+    rate                                                        -                         -                         -
+    exact 95 % interval                                    0 to 1                    0 to 1                    0 to 1
+  logical errors, PyMatching alone                              0                         0                         0
+    rate                                                        -                         -                         -
+    exact 95 % interval                                    0 to 1                    0 to 1                    0 to 1
+  sign test n10 against n01, p-value                            1                         1                         1
+  ratio of the two rates                                        -                         -                         -
+    its 95 % interval                                           -                         -                         -
+  discordant shots re-evaluated                                 0                         0                         0
+    of which the outcome changed                                0                         0                         0
+  by the screen alone: n10 / n01                            0 / 0                     0 / 0                     0 / 0
+  concordant shots with a screen decision inside the margin of rule 1b: 0; re-evaluated: 0 (the sample fixed by a hash of the shot, 1 in 10); outcome changed: 0
+    not re-evaluated: 0; every such shot was re-evaluated
+  the screen against double precision on the 0 re-evaluated shots of the closed blocks: largest difference over all decisions -, near the threshold -; decisions that differ inside the margin 0, outside 0
+  basis X: 0 blocks closed; seeds -; zero-syndrome shots 0
+  basis Z: 0 blocks closed; seeds -; zero-syndrome shots 0
+
+THE LEDGER OF THE MEASUREMENT (f_ledger.json; NOT the ledger of rule 3, which is not read or written)
+  the ledger file could not be read: not readable (FileNotFoundError: [Errno 2] No such file or directory: '/tmp/measure_f_test_zc333ky5/f_ledger.json')
+
+NOT SAID, WHATEVER THE OUTCOME (plan section 4)
+  - anything about other distances, other models, other noise models or the vendor's deployed arithmetic (the vendor's 16-bit runner is not what is measured: rule 1 compared it with my copy at p = 0.006 and 0.003 only)
+  - that the certified failing sets cause the difference (the measurement does not identify the faults of a shot)
+  - any extrapolation in p or in d; no crossing point beyond a bracket between two values of p; no fitted curve
+
+FLAGS
+  none
+
+Per block (seed, SHA-256 of its shots, the four counts by the screen and after the re-evaluation, the shots
+re-evaluated and changed): f_results.json, 'per_p' -> p -> 'blocks'.
+MEASUREMENT F (PLAN_MEDIDA_F.md) -- SUMMARY
+status            : -
+reason            : -
+exit code         : 10 (stopped early)
+THE SUMMARY COULD NOT BE MADE FROM THE CHECKPOINT (a defect; the checkpoint f_checkpoint.json is kept as it is and nothing of it may be said as a result):
+Traceback (most recent call last):
+  File "/kaggle/temp/ideaA_code/src/f_summary.py", line 487, in summarize
+    res = build_results(ck, ledger, meta)
+  File "/kaggle/temp/ideaA_code/src/f_summary.py", line 209, in build_results
+    both = aggregate_blocks(per["blocks"])
+  File "/kaggle/temp/ideaA_code/src/f_summary.py", line 115, in aggregate_blocks
+    raise AssertionError("the four counts do not add up to the shots: %r, %r, %d shots"
+                         % (out["counts"], out["counts_by_the_screen"], out["shots"]))
+AssertionError: the four counts do not add up to the shots: {'both_right': 198102, 'pipeline_wrong_only': 1099, 'matcher_wrong_only': 600, 'both_wrong': 200}, {'both_right': 198100, 'pipeline_wrong_only': 1100, 'matcher_wrong_only': 600, 'both_wrong': 200}, 200000 shots
+
+This measurement was decided and planned AFTER all the results of sessions 1 to 6 were seen, and because of them.  It is a separate study with its own rules, its own plan and its own count: it does not raise the cap of rule 3 and adds no candidate to the searches.  The passes of the Fast network made here are counted in the ledger of this measurement, not in the ledger of rule 3.
+2dc8a2e7f0f10bb0a46b11a163961d1b35c3b90821e40c4dc115565d2f50d4a1
+pass  test_measure_f.test_pure_the_exit_code_of_a_session_whatever_happened                       0.29s
+pass  test_measure_f.test_pure_the_four_counts_add_up                                             0.00s
+pass  test_measure_f.test_pure_the_ledger_refuses_a_second_run                                    0.00s
+pass  test_measure_f.test_pure_the_plan_pin_and_the_table                                         0.00s
+pass  test_measure_f.test_pure_the_ratio_and_its_interval                                         0.01s
+INFO the notebook folders are not next to the code here (Kaggle): their text is checked on the laptop
+pass  test_measure_f.test_pure_the_run_script_and_the_notebooks                                   0.00s
+pass  test_measure_f.test_pure_the_sample_fixed_by_a_hash_of_the_shot                             0.20s
+pass  test_measure_f.test_pure_the_seed_formula                                                   0.00s
+pass  test_measure_f.test_pure_the_sentence_f05                                                   0.02s
+pass  test_measure_f.test_pure_the_sentences_f01_to_f04                                           0.03s
+INFO scipy cross-check of the sign test: agreed
+pass  test_measure_f.test_pure_the_sign_test_known_answers                                        0.05s
+MEASUREMENT F (PLAN_MEDIDA_F.md) -- SUMMARY
+status            : THE STEPS ENDED
+reason            : made up
+exit code         : 14 (at least one value of p was cut)
+plan              : PLAN_MEDIDA_F.md; SHA-256 found 2dc8a2e7f0f10bb0a46b11a163961d1b35c3b90821e40c4dc115565d2f50d4a1; pinned in src/f_core.py 2dc8a2e7f0f10bb0a46b11a163961d1b35c3b90821e40c4dc115565d2f50d4a1; equal: yes
+rules file        : SHA-256 r
+code              : hash of src/ and vm/ c
+weights           : SHA-256 made-up
+versions          : Python -; numpy -; stim -; pymatching -; torch -
+graphics card     : Tesla T4; the screen ran on: -  (NOT a graphics card)
+double precision  : my copy (pipeline.run_network, mode f64); - passes; run in: -
+numbers as planned: yes
+minutes           : 450 of 540
+
+This measurement was decided and planned AFTER all the results of sessions 1 to 6 were seen, and because of them.  It is a separate study with its own rules, its own plan and its own count: it does not raise the cap of rule 3 and adds no candidate to the searches.  The passes of the Fast network made here are counted in the ledger of this measurement, not in the ledger of rule 3.
+
+STOP RULE 2 (zero syndrome): no decision equals 1 (my copy in double precision and the screen, both bases)
+PORT CHECK at d = 9: passed; 800 inputs; largest difference over all decisions 8e-05 (limit 0.01), near the threshold 1e-05 (limit 0.001); decisions differing outside the margin 0, inside 3; logits not finite 0
+
+WHAT THE PLAN LETS THE RESULT SAY (section 4; per p, the two bases together; the sign test rejects when its
+p-value is below 0.05 / 4 = 0.0125; intervals: exact, two-sided, 2.5 % in each tail)
+  F.01 p = 0.003  applies: at p = 0.003, d = 9, the Fast pipeline made more logical errors than PyMatching alone on the same shots: 1299 against 800 in 200000 shots; ratio 1.62 (95 % interval 1.5 to 1.76)
+  F.02 p = 0.003  does not apply (sign test of n10 = 1099 against n01 = 600: p-value 4.463e-34, level 0.0125: rejects)
+  F.03 p = 0.003  does not apply (sign test of n10 = 1099 against n01 = 600: p-value 4.463e-34, level 0.0125: rejects)
+  F.04 p = 0.003  does not apply (this p was not cut by the clock)
+  F.01 p = 0.002  does not apply (sign test of n10 = 60 against n01 = 120: p-value 9.145e-06, level 0.0125: rejects)
+  F.02 p = 0.002  applies: at p = 0.002, d = 9, the Fast pipeline made fewer logical errors than PyMatching alone on the same shots: 80 against 140 in 200000 shots; ratio 0.571 (95 % interval 0.444 to 0.737)
+  F.03 p = 0.002  does not apply (sign test of n10 = 60 against n01 = 120: p-value 9.145e-06, level 0.0125: rejects)
+  F.04 p = 0.002  does not apply (this p was not cut by the clock)
+  F.01 p = 0.0015  does not apply (sign test of n10 = 4 against n01 = 3: p-value 1, level 0.0125: does not reject)
+  F.02 p = 0.0015  does not apply (sign test of n10 = 4 against n01 = 3: p-value 1, level 0.0125: does not reject)
+  F.03 p = 0.0015  applies: at p = 0.0015, the difference is not significant at this sample size: 7 against 6 in 100000 shots
+  F.04 p = 0.0015  applies: p = 0.0015: 100000 shots made of the 12000000 planned; cut by its time limit
+  F.01 p = 0.001  does not apply (no shot was made at this p)
+  F.02 p = 0.001  does not apply (no shot was made at this p)
+  F.03 p = 0.001  does not apply (no shot was made at this p)
+  F.04 p = 0.001  applies: p = 0.001: 0 shots made of the 40000000 planned; cut by its time limit
+  F.05  does not apply (at least one value of p has no shot)
+  F.05, the readings (the strict one decides; the others are information): by_counts (information): no; by_sentences (information): no; strict (applied): no
+
+THE COUNTS (those of double precision on the discordant shots, those of the screen elsewhere)
+
+p = 0.003 (order 1): complete; 200000 shots made of 2000000 planned; 10 min of 30; 3333 shots per second while screening
+                                               two bases together                   basis X                   basis Z
+  shots made                                               200000                    100000                    100000
+  both right                                               198101                     99001                     99100
+  pipeline wrong only (n10)                                  1099                       599                       500
+  matcher wrong only (n01)                                    600                       300                       300
+  both wrong (n11)                                            200                       100                       100
+  logical errors, pipeline                                   1299                       699                       600
+    rate                                                 0.006495                   0.00699                     0.006
+    exact 95 % interval                      0.006148 to 0.006857      0.006483 to 0.007526      0.005531 to 0.006498
+  logical errors, PyMatching alone                            800                       400                       400
+    rate                                                    0.004                     0.004                     0.004
+    exact 95 % interval                      0.003728 to 0.004286      0.003618 to 0.004411      0.003618 to 0.004411
+  sign test n10 against n01, p-value                    4.463e-34                 1.095e-23                 1.526e-12
+  ratio of the two rates                                    1.624                     1.748                       1.5
+    its 95 % interval                                1.5 to 1.757            1.564 to 1.952             1.338 to 1.68
+  discordant shots re-evaluated                              1700                       900                       800
+    of which the outcome changed                                1                         1                         0
+  by the screen alone: n10 / n01                       1100 / 600                 600 / 300                 500 / 300
+  concordant shots with a screen decision inside the margin of rule 1b: 10200; re-evaluated: 1020 (the sample fixed by a hash of the shot, 1 in 10); outcome changed: 2
+    not re-evaluated: 9180; if the 9180 not re-evaluated change at the rate of the sample: about 18 of them (at most 64.86 with the upper end of the exact 95 % interval of that rate)
+    the changes: both_right>pipeline_wrong_only: 1, both_wrong>matcher_wrong_only: 1
+    discordant shots whose outcome changed: pipeline_wrong_only>both_right: 1
+  the screen against double precision on the 2720 re-evaluated shots of the closed blocks: largest difference over all decisions 8.6e-05, near the threshold 1.2e-05; decisions that differ inside the margin 3, outside 0
+  basis X: 1 blocks closed; seeds 20367000 to 20367000; zero-syndrome shots 3
+  basis Z: 1 blocks closed; seeds 20417000 to 20417000; zero-syndrome shots 3
+
+p = 0.002 (order 2): complete; 200000 shots made of 6000000 planned; 11.67 min of 60; 3333 shots per second while screening
+                                               two bases together                   basis X                   basis Z
+  shots made                                               200000                    100000                    100000
+  both right                                               199800                     99900                     99900
+  pipeline wrong only (n10)                                    60                        30                        30
+  matcher wrong only (n01)                                    120                        60                        60
+  both wrong (n11)                                             20                        10                        10
+  logical errors, pipeline                                     80                        40                        40
+    rate                                                   0.0004                    0.0004                    0.0004
+    exact 95 % interval                    0.0003172 to 0.0004978    0.0002858 to 0.0005446    0.0002858 to 0.0005446
+  logical errors, PyMatching alone                            140                        70                        70
+    rate                                                   0.0007                    0.0007                    0.0007
+    exact 95 % interval                     0.0005889 to 0.000826    0.0005457 to 0.0008843    0.0005457 to 0.0008843
+  sign test n10 against n01, p-value                    9.145e-06                   0.00206                   0.00206
+  ratio of the two rates                                   0.5714                    0.5714                    0.5714
+    its 95 % interval                            0.4445 to 0.7366          0.3989 to 0.8227          0.3989 to 0.8227
+  discordant shots re-evaluated                               180                        90                        90
+    of which the outcome changed                                0                         0                         0
+  by the screen alone: n10 / n01                         60 / 120                   30 / 60                   30 / 60
+  concordant shots with a screen decision inside the margin of rule 1b: 6000; re-evaluated: 600 (the sample fixed by a hash of the shot, 1 in 10); outcome changed: 0
+    not re-evaluated: 5400; if the 5400 not re-evaluated change at the rate of the sample: about 0 of them (at most 33.1 with the upper end of the exact 95 % interval of that rate)
+  the screen against double precision on the 780 re-evaluated shots of the closed blocks: largest difference over all decisions 8.6e-05, near the threshold 1.2e-05; decisions that differ inside the margin 0, outside 0
+  basis X: 1 blocks closed; seeds 20467000 to 20467000; zero-syndrome shots 3
+  basis Z: 1 blocks closed; seeds 20517000 to 20517000; zero-syndrome shots 3
+
+p = 0.0015 (order 3): CUT BY its time limit; 100000 shots made of 12000000 planned; 110 min of 110; 3333 shots per second while screening
+                                               two bases together                   basis X                   basis Z
+  shots made                                               100000                    100000                         0
+  both right                                                99990                     99990                         0
+  pipeline wrong only (n10)                                     4                         4                         0
+  matcher wrong only (n01)                                      3                         3                         0
+  both wrong (n11)                                              3                         3                         0
+  logical errors, pipeline                                      7                         7                         0
+    rate                                                    7e-05                     7e-05                         -
+    exact 95 % interval                    2.814e-05 to 0.0001442    2.814e-05 to 0.0001442                    0 to 1
+  logical errors, PyMatching alone                              6                         6                         0
+    rate                                                    6e-05                     6e-05                         -
+    exact 95 % interval                    2.202e-05 to 0.0001306    2.202e-05 to 0.0001306                    0 to 1
+  sign test n10 against n01, p-value                            1                         1                         1
+  ratio of the two rates                                    1.167                     1.167                         -
+    its 95 % interval                              0.4923 to 2.52            0.4923 to 2.52                         -
+  discordant shots re-evaluated                                 7                         7                         0
+    of which the outcome changed                                0                         0                         0
+  by the screen alone: n10 / n01                            4 / 3                     4 / 3                     0 / 0
+  concordant shots with a screen decision inside the margin of rule 1b: 2000; re-evaluated: 2000 (all of them (fewer than 20000 at this p)); outcome changed: 3
+    not re-evaluated: 0; every such shot was re-evaluated
+    the changes: both_right>pipeline_wrong_only: 3
+  the screen against double precision on the 207 re-evaluated shots of the closed blocks: largest difference over all decisions 8.6e-05, near the threshold 1.2e-05; decisions that differ inside the margin 0, outside 0
+  basis X: 1 blocks closed; seeds 20567000 to 20567000; zero-syndrome shots 3
+  basis Z: 0 blocks closed; seeds -; zero-syndrome shots 0
+  BLOCKS SCREENED BUT NOT COUNTED (they enter no number above): 1 -- Z block 0: made up
+
+p = 0.001 (order 4): CUT BY its time limit; 0 shots made of 40000000 planned; 0 min of 260; - shots per second while screening
+                                               two bases together                   basis X                   basis Z
+  shots made                                                    0                         0                         0
+  both right                                                    0                         0                         0
+  pipeline wrong only (n10)                                     0                         0                         0
+  matcher wrong only (n01)                                      0                         0                         0
+  both wrong (n11)                                              0                         0                         0
+  logical errors, pipeline                                      0                         0                         0
+    rate                                                        -                         -                         -
+    exact 95 % interval                                    0 to 1                    0 to 1                    0 to 1
+  logical errors, PyMatching alone                              0                         0                         0
+    rate                                                        -                         -                         -
+    exact 95 % interval                                    0 to 1                    0 to 1                    0 to 1
+  sign test n10 against n01, p-value                            1                         1                         1
+  ratio of the two rates                                        -                         -                         -
+    its 95 % interval                                           -                         -                         -
+  discordant shots re-evaluated                                 0                         0                         0
+    of which the outcome changed                                0                         0                         0
+  by the screen alone: n10 / n01                            0 / 0                     0 / 0                     0 / 0
+  concordant shots with a screen decision inside the margin of rule 1b: 0; re-evaluated: 0 (the sample fixed by a hash of the shot, 1 in 10); outcome changed: 0
+    not re-evaluated: 0; every such shot was re-evaluated
+  the screen against double precision on the 0 re-evaluated shots of the closed blocks: largest difference over all decisions -, near the threshold -; decisions that differ inside the margin 0, outside 0
+  basis X: 0 blocks closed; seeds -; zero-syndrome shots 0
+  basis Z: 0 blocks closed; seeds -; zero-syndrome shots 0
+
+THE LEDGER OF THE MEASUREMENT (f_ledger.json; NOT the ledger of rule 3, which is not read or written)
+  screened shots: 100000 of the cap 60000000; double-precision passes: 2200 of the cap 400000 (of which the measurement 1400); screen passes apart, not in the cap: 0
+  p of order 1 (0.003): screened X 100000, Z 0; double precision X: discordant 900, rest 0, sample 500; Z: discordant 0, rest 0, sample 0
+  p of order 2 (0.002): screened X 0, Z 0; double precision X: discordant 0, rest 0, sample 0; Z: discordant 0, rest 0, sample 0
+  p of order 3 (0.0015): screened X 0, Z 0; double precision X: discordant 0, rest 0, sample 0; Z: discordant 0, rest 0, sample 0
+  p of order 4 (0.001): screened X 0, Z 0; double precision X: discordant 0, rest 0, sample 0; Z: discordant 0, rest 0, sample 0
+  apart: port_check_f64 800, port_check_screen 0, rule2_f64 0, rule2_screen 0
+
+NOT SAID, WHATEVER THE OUTCOME (plan section 4)
+  - anything about other distances, other models, other noise models or the vendor's deployed arithmetic (the vendor's 16-bit runner is not what is measured: rule 1 compared it with my copy at p = 0.006 and 0.003 only)
+  - that the certified failing sets cause the difference (the measurement does not identify the faults of a shot)
+  - any extrapolation in p or in d; no crossing point beyond a bracket between two values of p; no fitted curve
+
+FLAGS
+  - a flag of the run script
+
+STEPS (name, exit code, seconds)
+  00_weights_fast  0  3
+  02_measure  14  27000
+
+Per block (seed, SHA-256 of its shots, the four counts by the screen and after the re-evaluation, the shots
+re-evaluated and changed): f_results.json, 'per_p' -> p -> 'blocks'.
+pass  test_measure_f.test_pure_the_summary_from_a_made_up_checkpoint                              0.33s
+[2026-11-25T20:00:53Z +     6.1s] FLAG: the plan file was not checked against its pin (a self-check configuration)
+[2026-11-25T20:00:53Z +     6.1s] FLAG: THE NETWORK IS NOT THE FAST MODEL: random-network-of-the-self-checks-of-measurement-F-4x12x12x4-seed-20261125-bias--0.6 (a self-check)
+[2026-11-25T20:00:53Z +     6.1s] network: 3 convolutions, SHA-256 random-network-of-the-self-checks-of-measurement-F-4x12x12x4-seed-20261125-bias--0.6
+[2026-11-25T20:00:53Z +     6.1s] double precision: inline
+[2026-11-25T20:00:57Z +    10.7s] screen: cpu, float32, blocks of 64 shots
+[2026-11-25T20:00:57Z +    10.7s] FLAG: the screen runs on the processor (its CPU fallback), not on a graphics card
+[2026-11-25T20:00:57Z +    10.9s] circuits and matchers at d=9 T=9 for 2 values of p and 2 bases (0.2 s)
+[2026-11-25T20:00:57Z +     4.8s] basis X: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.600098
+[2026-11-25T20:00:58Z +     5.1s] basis Z: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.600098
+[2026-11-25T20:00:58Z +    11.4s] stop rule 2: no decision equals 1 on the zero syndrome (my copy and the screen, both bases)
+[2026-11-25T20:00:58Z +    11.7s] port check p=0.003 basis X: 20 inputs; largest difference near the threshold 2.4772028337505247e-06, over all decisions 2.914927343056206e-06; 0 inputs violate a limit; 0 screen logits not finite; my copy 0.006 s per pass
+[2026-11-25T20:00:58Z +    12.0s] port check p=0.003 basis Z: 20 inputs; largest difference near the threshold 2.1071801818983715e-06, over all decisions 2.4981610660113063e-06; 0 inputs violate a limit; 0 screen logits not finite; my copy 0.005 s per pass
+[2026-11-25T20:00:59Z +    12.3s] port check p=0.002 basis X: 20 inputs; largest difference near the threshold 1.7960674243422403e-06, over all decisions 2.1969958163836623e-06; 0 inputs violate a limit; 0 screen logits not finite; my copy 0.005 s per pass
+[2026-11-25T20:00:59Z +    12.6s] port check p=0.002 basis Z: 20 inputs; largest difference near the threshold 1.9494226874972043e-06, over all decisions 1.9731854941085203e-06; 0 inputs violate a limit; 0 screen logits not finite; my copy 0.005 s per pass
+[2026-11-25T20:00:59Z +    12.6s] port check passed: 80 inputs
+[2026-11-25T20:00:59Z +    12.6s] ===== p = 0.003 (order 1): up to 1 blocks of 400 shots per basis, time limit 0 min =====
+[2026-11-25T20:00:59Z +    12.6s] p = 0.003: no block is started any more: cut by its time limit (0.0 min used)
+[2026-11-25T20:00:59Z +    12.6s] p = 0.003: CUT BY its time limit; shots made: X 0, Z 0; 0.0 min
+[2026-11-25T20:00:59Z +    12.6s] ===== p = 0.002 (order 2): up to 1 blocks of 400 shots per basis, time limit 60 min =====
+[2026-11-25T20:01:00Z +    14.0s] p=0.002 X block 0 (seed 20467000): 400 shots screened in 1.4 s (287 shots/s; 287 over the session); by the screen: both right 205, pipeline wrong only 195, matcher wrong only 0, both wrong 0; inside the margin 400; to double precision: 195 discordant + 29 of the sample
+[2026-11-25T20:01:03Z +    16.9s] p=0.002 Z block 0 (seed 20517000): 400 shots screened in 1.4 s (286 shots/s; 287 over the session); by the screen: both right 215, pipeline wrong only 185, matcher wrong only 0, both wrong 0; inside the margin 400; to double precision: 185 discordant + 23 of the sample
+[2026-11-25T20:01:05Z +    18.2s] p=0.002 basis X: fewer than 20000 shots inside the margin: the 176 that the sample does not hold are re-evaluated too
+[2026-11-25T20:01:06Z +    19.3s] p=0.002 basis Z: fewer than 20000 shots inside the margin: the 192 that the sample does not hold are re-evaluated too
+[2026-11-25T20:01:07Z +    20.5s] p = 0.002: complete; shots made: X 400, Z 400; 0.1 min
+[2026-11-25T20:01:07Z +    20.5s] END: exit code 14 (at least one value of p was cut)
+MEASUREMENT F (PLAN_MEDIDA_F.md) -- SUMMARY
+status            : self-check
+reason            : -
+exit code         : 14 (at least one value of p was cut)
+plan              : PLAN_MEDIDA_F.md; SHA-256 found -; pinned in src/f_core.py 2dc8a2e7f0f10bb0a46b11a163961d1b35c3b90821e40c4dc115565d2f50d4a1; equal: NO OR NOT CHECKED
+rules file        : SHA-256 -
+code              : hash of src/ and vm/ -
+weights           : SHA-256 random-network-of-the-self-checks-of-measurement-F-4x12x12x4-seed-20261125-bias--0.6
+versions          : Python 3.13.18; numpy 2.1.3; stim 1.16.0; pymatching 2.4.0; torch 2.11.0+cpu
+graphics card     : -; the screen ran on: cpu  (NOT a graphics card)
+double precision  : my copy (pipeline.run_network, mode f64); 800 passes; run in: inline
+numbers as planned: NO -- block_shots, check_plan, port_check_shots, table
+minutes           : -
+
+This measurement was decided and planned AFTER all the results of sessions 1 to 6 were seen, and because of them.  It is a separate study with its own rules, its own plan and its own count: it does not raise the cap of rule 3 and adds no candidate to the searches.  The passes of the Fast network made here are counted in the ledger of this measurement, not in the ledger of rule 3.
+
+STOP RULE 2 (zero syndrome): no decision equals 1 (my copy in double precision and the screen, both bases)
+PORT CHECK at d = 9: passed; 80 inputs; largest difference over all decisions 2.915e-06 (limit 0.01), near the threshold 2.477e-06 (limit 0.001); decisions differing outside the margin 0, inside 0; logits not finite 0
+
+WHAT THE PLAN LETS THE RESULT SAY (section 4; per p, the two bases together; the sign test rejects when its
+p-value is below 0.05 / 4 = 0.0125; intervals: exact, two-sided, 2.5 % in each tail)
+  F.01 p = 0.003  does not apply (no shot was made at this p)
+  F.02 p = 0.003  does not apply (no shot was made at this p)
+  F.03 p = 0.003  does not apply (no shot was made at this p)
+  F.04 p = 0.003  applies: p = 0.003: 0 shots made of the 800 planned; cut by its time limit
+  F.01 p = 0.002  applies: at p = 0.002, d = 9, the Fast pipeline made more logical errors than PyMatching alone on the same shots: 380 against 0 in 800 shots; ratio infinite (95 % interval 103 to infinity)
+  F.02 p = 0.002  does not apply (sign test of n10 = 380 against n01 = 0: p-value 8.121e-115, level 0.0125: rejects)
+  F.03 p = 0.002  does not apply (sign test of n10 = 380 against n01 = 0: p-value 8.121e-115, level 0.0125: rejects)
+  F.04 p = 0.002  does not apply (this p was not cut by the clock)
+  F.05  does not apply (at least one value of p has no shot)
+  F.05, the readings (the strict one decides; the others are information): by_counts (information): no; by_sentences (information): no; strict (applied): no
+
+THE COUNTS (those of double precision on the discordant shots, those of the screen elsewhere)
+
+p = 0.003 (order 1): CUT BY its time limit; 0 shots made of 800 planned; 1.736e-06 min of 0; - shots per second while screening
+                                               two bases together                   basis X                   basis Z
+  shots made                                                    0                         0                         0
+  both right                                                    0                         0                         0
+  pipeline wrong only (n10)                                     0                         0                         0
+  matcher wrong only (n01)                                      0                         0                         0
+  both wrong (n11)                                              0                         0                         0
+  logical errors, pipeline                                      0                         0                         0
+    rate                                                        -                         -                         -
+    exact 95 % interval                                    0 to 1                    0 to 1                    0 to 1
+  logical errors, PyMatching alone                              0                         0                         0
+    rate                                                        -                         -                         -
+    exact 95 % interval                                    0 to 1                    0 to 1                    0 to 1
+  sign test n10 against n01, p-value                            1                         1                         1
+  ratio of the two rates                                        -                         -                         -
+    its 95 % interval                                           -                         -                         -
+  discordant shots re-evaluated                                 0                         0                         0
+    of which the outcome changed                                0                         0                         0
+  by the screen alone: n10 / n01                            0 / 0                     0 / 0                     0 / 0
+  concordant shots with a screen decision inside the margin of rule 1b: 0; re-evaluated: 0 (all of them (fewer than 20000 at this p)); outcome changed: 0
+    not re-evaluated: 0; every such shot was re-evaluated
+  the screen against double precision on the 0 re-evaluated shots of the closed blocks: largest difference over all decisions -, near the threshold -; decisions that differ inside the margin 0, outside 0
+  basis X: 0 blocks closed; seeds -; zero-syndrome shots 0
+  basis Z: 0 blocks closed; seeds -; zero-syndrome shots 0
+
+p = 0.002 (order 2): complete; 800 shots made of 800 planned; 0.1301 min of 60; 286.6 shots per second while screening
+                                               two bases together                   basis X                   basis Z
+  shots made                                                  800                       400                       400
+  both right                                                  420                       205                       215
+  pipeline wrong only (n10)                                   380                       195                       185
+  matcher wrong only (n01)                                      0                         0                         0
+  both wrong (n11)                                              0                         0                         0
+  logical errors, pipeline                                    380                       195                       185
+    rate                                                    0.475                    0.4875                    0.4625
+    exact 95 % interval                          0.4399 to 0.5103          0.4375 to 0.5377          0.4128 to 0.5127
+  logical errors, PyMatching alone                              0                         0                         0
+    rate                                                        0                         0                         0
+    exact 95 % interval                               0 to 0.0046              0 to 0.00918              0 to 0.00918
+  sign test n10 against n01, p-value                   8.121e-115                 3.983e-59                 4.078e-56
+  ratio of the two rates                                        -                         -                         -
+    its 95 % interval                           102.5 to infinity         52.36 to infinity         49.65 to infinity
+  discordant shots re-evaluated                               380                       195                       185
+    of which the outcome changed                                0                         0                         0
+  by the screen alone: n10 / n01                          380 / 0                   195 / 0                   185 / 0
+  concordant shots with a screen decision inside the margin of rule 1b: 420; re-evaluated: 420 (all of them (fewer than 20000 at this p)); outcome changed: 0
+    not re-evaluated: 0; every such shot was re-evaluated
+  the screen against double precision on the 432 re-evaluated shots of the closed blocks: largest difference over all decisions 2.55e-06, near the threshold 2.547e-06; decisions that differ inside the margin 0, outside 0
+  basis X: 1 blocks closed; seeds 20467000 to 20467000; zero-syndrome shots 0
+  basis Z: 1 blocks closed; seeds 20517000 to 20517000; zero-syndrome shots 0
+
+THE LEDGER OF THE MEASUREMENT (f_ledger.json; NOT the ledger of rule 3, which is not read or written)
+  screened shots: 800 of the cap 60000000; double-precision passes: 882 of the cap 400000 (of which the measurement 800); screen passes apart, not in the cap: 82
+  p of order 1 (0.003): screened X 0, Z 0; double precision X: discordant 0, rest 0, sample 0; Z: discordant 0, rest 0, sample 0
+  p of order 2 (0.002): screened X 400, Z 400; double precision X: discordant 195, rest 176, sample 29; Z: discordant 185, rest 192, sample 23
+  apart: port_check_f64 80, port_check_screen 80, rule2_f64 2, rule2_screen 2
+
+NOT SAID, WHATEVER THE OUTCOME (plan section 4)
+  - anything about other distances, other models, other noise models or the vendor's deployed arithmetic (the vendor's 16-bit runner is not what is measured: rule 1 compared it with my copy at p = 0.006 and 0.003 only)
+  - that the certified failing sets cause the difference (the measurement does not identify the faults of a shot)
+  - any extrapolation in p or in d; no crossing point beyond a bracket between two values of p; no fitted curve
+
+FLAGS
+  - the plan file was not checked against its pin (a self-check configuration)
+  - THE NETWORK IS NOT THE FAST MODEL: random-network-of-the-self-checks-of-measurement-F-4x12x12x4-seed-20261125-bias--0.6 (a self-check)
+  - the screen runs on the processor (its CPU fallback), not on a graphics card
+
+Per block (seed, SHA-256 of its shots, the four counts by the screen and after the re-evaluation, the shots
+re-evaluated and changed): f_results.json, 'per_p' -> p -> 'blocks'.
+[2026-11-25T20:01:07Z +    20.5s] FLAG: the plan file was not checked against its pin (a self-check configuration)
+[2026-11-25T20:01:07Z +    20.5s] FLAG: THE NETWORK IS NOT THE FAST MODEL: random-network-of-the-self-checks-of-measurement-F-4x12x12x4-seed-20261125-bias--0.6 (a self-check)
+[2026-11-25T20:01:07Z +    20.5s] network: 3 convolutions, SHA-256 random-network-of-the-self-checks-of-measurement-F-4x12x12x4-seed-20261125-bias--0.6
+[2026-11-25T20:01:07Z +    20.5s] double precision: inline
+[2026-11-25T20:01:07Z +    20.5s] screen: cpu, float32, blocks of 64 shots
+[2026-11-25T20:01:07Z +    20.5s] FLAG: the screen runs on the processor (its CPU fallback), not on a graphics card
+[2026-11-25T20:01:07Z +    20.6s] circuits and matchers at d=9 T=9 for 1 values of p and 2 bases (0.1 s)
+[2026-11-25T20:01:07Z +    14.5s] basis X: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.600098
+[2026-11-25T20:01:07Z +    14.8s] basis Z: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.600098
+[2026-11-25T20:01:07Z +    21.0s] stop rule 2: no decision equals 1 on the zero syndrome (my copy and the screen, both bases)
+[2026-11-25T20:01:08Z +    21.3s] port check p=0.003 basis X: 20 inputs; largest difference near the threshold 2.4772028337505247e-06, over all decisions 2.914927343056206e-06; 0 inputs violate a limit; 0 screen logits not finite; my copy 0.005 s per pass
+[2026-11-25T20:01:08Z +    21.6s] port check p=0.003 basis Z: 20 inputs; largest difference near the threshold 2.1071801818983715e-06, over all decisions 2.4981610660113063e-06; 0 inputs violate a limit; 0 screen logits not finite; my copy 0.005 s per pass
+[2026-11-25T20:01:08Z +    21.6s] port check passed: 40 inputs
+[2026-11-25T20:01:08Z +    21.6s] ===== p = 0.003 (order 1): up to 200 blocks of 200 shots per basis, time limit 0.025 min =====
+[2026-11-25T20:01:09Z +    22.3s] p=0.003 X block 0 (seed 20367000): 200 shots screened in 0.7 s (272 shots/s; 272 over the session); by the screen: both right 110, pipeline wrong only 90, matcher wrong only 0, both wrong 0; inside the margin 200; to double precision: 90 discordant + 12 of the sample
+[2026-11-25T20:01:10Z +    23.7s] p=0.003 Z block 0 (seed 20417000): 200 shots screened in 0.7 s (280 shots/s; 276 over the session); by the screen: both right 95, pipeline wrong only 105, matcher wrong only 0, both wrong 0; inside the margin 200; to double precision: 105 discordant + 8 of the sample
+[2026-11-25T20:01:11Z +    24.5s] p = 0.003: no block is started any more: cut by its time limit (0.0 min used)
+[2026-11-25T20:01:11Z +    24.5s] p=0.003 basis X: fewer than 20000 shots inside the margin: the 98 that the sample does not hold are re-evaluated too
+[2026-11-25T20:01:12Z +    25.1s] p=0.003 basis Z: fewer than 20000 shots inside the margin: the 87 that the sample does not hold are re-evaluated too
+[2026-11-25T20:01:12Z +    25.7s] p = 0.003: CUT BY its time limit; shots made: X 200, Z 200; 0.1 min
+[2026-11-25T20:01:12Z +    25.7s] END: exit code 14 (at least one value of p was cut)
+MEASUREMENT F (PLAN_MEDIDA_F.md) -- SUMMARY
+status            : self-check
+reason            : -
+exit code         : 14 (at least one value of p was cut)
+plan              : PLAN_MEDIDA_F.md; SHA-256 found -; pinned in src/f_core.py 2dc8a2e7f0f10bb0a46b11a163961d1b35c3b90821e40c4dc115565d2f50d4a1; equal: NO OR NOT CHECKED
+rules file        : SHA-256 -
+code              : hash of src/ and vm/ -
+weights           : SHA-256 random-network-of-the-self-checks-of-measurement-F-4x12x12x4-seed-20261125-bias--0.6
+versions          : Python 3.13.18; numpy 2.1.3; stim 1.16.0; pymatching 2.4.0; torch 2.11.0+cpu
+graphics card     : -; the screen ran on: cpu  (NOT a graphics card)
+double precision  : my copy (pipeline.run_network, mode f64); 400 passes; run in: inline
+numbers as planned: NO -- block_shots, check_plan, port_check_shots, table
+minutes           : -
+
+This measurement was decided and planned AFTER all the results of sessions 1 to 6 were seen, and because of them.  It is a separate study with its own rules, its own plan and its own count: it does not raise the cap of rule 3 and adds no candidate to the searches.  The passes of the Fast network made here are counted in the ledger of this measurement, not in the ledger of rule 3.
+
+STOP RULE 2 (zero syndrome): no decision equals 1 (my copy in double precision and the screen, both bases)
+PORT CHECK at d = 9: passed; 40 inputs; largest difference over all decisions 2.915e-06 (limit 0.01), near the threshold 2.477e-06 (limit 0.001); decisions differing outside the margin 0, inside 0; logits not finite 0
+
+WHAT THE PLAN LETS THE RESULT SAY (section 4; per p, the two bases together; the sign test rejects when its
+p-value is below 0.05 / 4 = 0.0125; intervals: exact, two-sided, 2.5 % in each tail)
+  F.01 p = 0.003  applies: at p = 0.003, d = 9, the Fast pipeline made more logical errors than PyMatching alone on the same shots: 195 against 0 in 400 shots; ratio infinite (95 % interval 52.4 to infinity)
+  F.02 p = 0.003  does not apply (sign test of n10 = 195 against n01 = 0: p-value 3.983e-59, level 0.0125: rejects)
+  F.03 p = 0.003  does not apply (sign test of n10 = 195 against n01 = 0: p-value 3.983e-59, level 0.0125: rejects)
+  F.04 p = 0.003  applies: p = 0.003: 400 shots made of the 80000 planned; cut by its time limit
+  F.05  does not apply (the pattern 'more logical errors (F.01) at the lower values of p, fewer or as many (n10 <= n01) at the higher ones' does not hold)
+  F.05, the readings (the strict one decides; the others are information): by_counts (information): no; by_sentences (information): no; strict (applied): no
+
+THE COUNTS (those of double precision on the discordant shots, those of the screen elsewhere)
+
+p = 0.003 (order 1): CUT BY its time limit; 400 shots made of 80000 planned; 0.06851 min of 0.025; 275.9 shots per second while screening
+                                               two bases together                   basis X                   basis Z
+  shots made                                                  400                       200                       200
+  both right                                                  205                       110                        95
+  pipeline wrong only (n10)                                   195                        90                       105
+  matcher wrong only (n01)                                      0                         0                         0
+  both wrong (n11)                                              0                         0                         0
+  logical errors, pipeline                                    195                        90                       105
+    rate                                                   0.4875                      0.45                     0.525
+    exact 95 % interval                          0.4375 to 0.5377          0.3798 to 0.5218          0.4534 to 0.5959
+  logical errors, PyMatching alone                              0                         0                         0
+    rate                                                        0                         0                         0
+    exact 95 % interval                              0 to 0.00918              0 to 0.01828              0 to 0.01828
+  sign test n10 against n01, p-value                    3.983e-59                 1.616e-27                  4.93e-32
+  ratio of the two rates                                        -                         -                         -
+    its 95 % interval                           52.36 to infinity          23.9 to infinity         27.97 to infinity
+  discordant shots re-evaluated                               195                        90                       105
+    of which the outcome changed                                0                         0                         0
+  by the screen alone: n10 / n01                          195 / 0                    90 / 0                   105 / 0
+  concordant shots with a screen decision inside the margin of rule 1b: 205; re-evaluated: 205 (all of them (fewer than 20000 at this p)); outcome changed: 0
+    not re-evaluated: 0; every such shot was re-evaluated
+  the screen against double precision on the 215 re-evaluated shots of the closed blocks: largest difference over all decisions 3.075e-06, near the threshold 2.688e-06; decisions that differ inside the margin 0, outside 0
+  basis X: 1 blocks closed; seeds 20367000 to 20367000; zero-syndrome shots 0
+  basis Z: 1 blocks closed; seeds 20417000 to 20417000; zero-syndrome shots 0
+
+THE LEDGER OF THE MEASUREMENT (f_ledger.json; NOT the ledger of rule 3, which is not read or written)
+  screened shots: 400 of the cap 60000000; double-precision passes: 442 of the cap 400000 (of which the measurement 400); screen passes apart, not in the cap: 42
+  p of order 1 (0.003): screened X 200, Z 200; double precision X: discordant 90, rest 98, sample 12; Z: discordant 105, rest 87, sample 8
+  apart: port_check_f64 40, port_check_screen 40, rule2_f64 2, rule2_screen 2
+
+NOT SAID, WHATEVER THE OUTCOME (plan section 4)
+  - anything about other distances, other models, other noise models or the vendor's deployed arithmetic (the vendor's 16-bit runner is not what is measured: rule 1 compared it with my copy at p = 0.006 and 0.003 only)
+  - that the certified failing sets cause the difference (the measurement does not identify the faults of a shot)
+  - any extrapolation in p or in d; no crossing point beyond a bracket between two values of p; no fitted curve
+
+FLAGS
+  - the plan file was not checked against its pin (a self-check configuration)
+  - THE NETWORK IS NOT THE FAST MODEL: random-network-of-the-self-checks-of-measurement-F-4x12x12x4-seed-20261125-bias--0.6 (a self-check)
+  - the screen runs on the processor (its CPU fallback), not on a graphics card
+
+Per block (seed, SHA-256 of its shots, the four counts by the screen and after the re-evaluation, the shots
+re-evaluated and changed): f_results.json, 'per_p' -> p -> 'blocks'.
+INFO a limit of 1.5 s: 2 block(s) of 200 shots were made (the block in progress is always finished)
+[2026-11-25T20:01:12Z +    25.7s] FLAG: the plan file was not checked against its pin (a self-check configuration)
+[2026-11-25T20:01:12Z +    25.7s] FLAG: THE NETWORK IS NOT THE FAST MODEL: random-network-of-the-self-checks-of-measurement-F-4x12x12x4-seed-20261125-bias--0.6 (a self-check)
+[2026-11-25T20:01:12Z +    25.7s] network: 3 convolutions, SHA-256 random-network-of-the-self-checks-of-measurement-F-4x12x12x4-seed-20261125-bias--0.6
+[2026-11-25T20:01:12Z +    25.7s] double precision: inline
+[2026-11-25T20:01:12Z +    25.7s] screen: cpu, float32, blocks of 64 shots
+[2026-11-25T20:01:12Z +    25.7s] FLAG: the screen runs on the processor (its CPU fallback), not on a graphics card
+[2026-11-25T20:01:12Z +    25.9s] circuits and matchers at d=9 T=9 for 2 values of p and 2 bases (0.2 s)
+[2026-11-25T20:01:12Z +    19.9s] basis X: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.600098
+[2026-11-25T20:01:13Z +    20.1s] basis Z: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.600098
+[2026-11-25T20:01:13Z +    26.4s] stop rule 2: no decision equals 1 on the zero syndrome (my copy and the screen, both bases)
+[2026-11-25T20:01:13Z +    26.7s] port check p=0.003 basis X: 20 inputs; largest difference near the threshold 2.4772028337505247e-06, over all decisions 2.914927343056206e-06; 0 inputs violate a limit; 0 screen logits not finite; my copy 0.006 s per pass
+[2026-11-25T20:01:13Z +    27.0s] port check p=0.003 basis Z: 20 inputs; largest difference near the threshold 2.1071801818983715e-06, over all decisions 2.4981610660113063e-06; 0 inputs violate a limit; 0 screen logits not finite; my copy 0.006 s per pass
+[2026-11-25T20:01:14Z +    27.4s] port check p=0.002 basis X: 20 inputs; largest difference near the threshold 1.7960674243422403e-06, over all decisions 2.1969958163836623e-06; 0 inputs violate a limit; 0 screen logits not finite; my copy 0.006 s per pass
+[2026-11-25T20:01:14Z +    27.7s] port check p=0.002 basis Z: 20 inputs; largest difference near the threshold 1.9494226874972043e-06, over all decisions 1.9731854941085203e-06; 0 inputs violate a limit; 0 screen logits not finite; my copy 0.005 s per pass
+[2026-11-25T20:01:14Z +    27.7s] port check passed: 80 inputs
+[2026-11-25T20:01:14Z +    27.7s] ===== p = 0.003 (order 1): up to 2 blocks of 400 shots per basis, time limit 60 min =====
+[2026-11-25T20:01:14Z +    27.7s] p = 0.003: no block is started any more: cut by the session's time cap (the clock only; before its own limit) (0.0 min used)
+[2026-11-25T20:01:14Z +    27.7s] p = 0.003: CUT BY the session's time cap (the clock only; before its own limit); shots made: X 0, Z 0; 0.0 min
+[2026-11-25T20:01:14Z +    27.7s] ===== p = 0.002 (order 2): up to 2 blocks of 400 shots per basis, time limit 60 min =====
+[2026-11-25T20:01:14Z +    27.7s] p = 0.002: no block is started any more: cut by the session's time cap (the clock only; before its own limit) (0.0 min used)
+[2026-11-25T20:01:14Z +    27.7s] p = 0.002: CUT BY the session's time cap (the clock only; before its own limit); shots made: X 0, Z 0; 0.0 min
+[2026-11-25T20:01:14Z +    27.7s] END: exit code 14 (at least one value of p was cut)
+MEASUREMENT F (PLAN_MEDIDA_F.md) -- SUMMARY
+status            : self-check
+reason            : -
+exit code         : 14 (at least one value of p was cut)
+plan              : PLAN_MEDIDA_F.md; SHA-256 found -; pinned in src/f_core.py 2dc8a2e7f0f10bb0a46b11a163961d1b35c3b90821e40c4dc115565d2f50d4a1; equal: NO OR NOT CHECKED
+rules file        : SHA-256 -
+code              : hash of src/ and vm/ -
+weights           : SHA-256 random-network-of-the-self-checks-of-measurement-F-4x12x12x4-seed-20261125-bias--0.6
+versions          : Python 3.13.18; numpy 2.1.3; stim 1.16.0; pymatching 2.4.0; torch 2.11.0+cpu
+graphics card     : -; the screen ran on: cpu  (NOT a graphics card)
+double precision  : my copy (pipeline.run_network, mode f64); 0 passes; run in: inline
+numbers as planned: NO -- block_shots, check_plan, port_check_shots, table
+minutes           : -
+
+This measurement was decided and planned AFTER all the results of sessions 1 to 6 were seen, and because of them.  It is a separate study with its own rules, its own plan and its own count: it does not raise the cap of rule 3 and adds no candidate to the searches.  The passes of the Fast network made here are counted in the ledger of this measurement, not in the ledger of rule 3.
+
+STOP RULE 2 (zero syndrome): no decision equals 1 (my copy in double precision and the screen, both bases)
+PORT CHECK at d = 9: passed; 80 inputs; largest difference over all decisions 2.915e-06 (limit 0.01), near the threshold 2.477e-06 (limit 0.001); decisions differing outside the margin 0, inside 0; logits not finite 0
+
+WHAT THE PLAN LETS THE RESULT SAY (section 4; per p, the two bases together; the sign test rejects when its
+p-value is below 0.05 / 4 = 0.0125; intervals: exact, two-sided, 2.5 % in each tail)
+  F.01 p = 0.003  does not apply (no shot was made at this p)
+  F.02 p = 0.003  does not apply (no shot was made at this p)
+  F.03 p = 0.003  does not apply (no shot was made at this p)
+  F.04 p = 0.003  applies: p = 0.003: 0 shots made of the 1600 planned; cut by the session's time cap (the clock only; before its own limit)
+  F.01 p = 0.002  does not apply (no shot was made at this p)
+  F.02 p = 0.002  does not apply (no shot was made at this p)
+  F.03 p = 0.002  does not apply (no shot was made at this p)
+  F.04 p = 0.002  applies: p = 0.002: 0 shots made of the 1600 planned; cut by the session's time cap (the clock only; before its own limit)
+  F.05  does not apply (at least one value of p has no shot)
+  F.05, the readings (the strict one decides; the others are information): by_counts (information): no; by_sentences (information): no; strict (applied): no
+
+THE COUNTS (those of double precision on the discordant shots, those of the screen elsewhere)
+
+p = 0.003 (order 1): CUT BY the session's time cap (the clock only; before its own limit); 0 shots made of 1600 planned; 1.045e-06 min of 60; - shots per second while screening
+                                               two bases together                   basis X                   basis Z
+  shots made                                                    0                         0                         0
+  both right                                                    0                         0                         0
+  pipeline wrong only (n10)                                     0                         0                         0
+  matcher wrong only (n01)                                      0                         0                         0
+  both wrong (n11)                                              0                         0                         0
+  logical errors, pipeline                                      0                         0                         0
+    rate                                                        -                         -                         -
+    exact 95 % interval                                    0 to 1                    0 to 1                    0 to 1
+  logical errors, PyMatching alone                              0                         0                         0
+    rate                                                        -                         -                         -
+    exact 95 % interval                                    0 to 1                    0 to 1                    0 to 1
+  sign test n10 against n01, p-value                            1                         1                         1
+  ratio of the two rates                                        -                         -                         -
+    its 95 % interval                                           -                         -                         -
+  discordant shots re-evaluated                                 0                         0                         0
+    of which the outcome changed                                0                         0                         0
+  by the screen alone: n10 / n01                            0 / 0                     0 / 0                     0 / 0
+  concordant shots with a screen decision inside the margin of rule 1b: 0; re-evaluated: 0 (all of them (fewer than 20000 at this p)); outcome changed: 0
+    not re-evaluated: 0; every such shot was re-evaluated
+  the screen against double precision on the 0 re-evaluated shots of the closed blocks: largest difference over all decisions -, near the threshold -; decisions that differ inside the margin 0, outside 0
+  basis X: 0 blocks closed; seeds -; zero-syndrome shots 0
+  basis Z: 0 blocks closed; seeds -; zero-syndrome shots 0
+
+p = 0.002 (order 2): CUT BY the session's time cap (the clock only; before its own limit); 0 shots made of 1600 planned; 9.02e-07 min of 60; - shots per second while screening
+                                               two bases together                   basis X                   basis Z
+  shots made                                                    0                         0                         0
+  both right                                                    0                         0                         0
+  pipeline wrong only (n10)                                     0                         0                         0
+  matcher wrong only (n01)                                      0                         0                         0
+  both wrong (n11)                                              0                         0                         0
+  logical errors, pipeline                                      0                         0                         0
+    rate                                                        -                         -                         -
+    exact 95 % interval                                    0 to 1                    0 to 1                    0 to 1
+  logical errors, PyMatching alone                              0                         0                         0
+    rate                                                        -                         -                         -
+    exact 95 % interval                                    0 to 1                    0 to 1                    0 to 1
+  sign test n10 against n01, p-value                            1                         1                         1
+  ratio of the two rates                                        -                         -                         -
+    its 95 % interval                                           -                         -                         -
+  discordant shots re-evaluated                                 0                         0                         0
+    of which the outcome changed                                0                         0                         0
+  by the screen alone: n10 / n01                            0 / 0                     0 / 0                     0 / 0
+  concordant shots with a screen decision inside the margin of rule 1b: 0; re-evaluated: 0 (all of them (fewer than 20000 at this p)); outcome changed: 0
+    not re-evaluated: 0; every such shot was re-evaluated
+  the screen against double precision on the 0 re-evaluated shots of the closed blocks: largest difference over all decisions -, near the threshold -; decisions that differ inside the margin 0, outside 0
+  basis X: 0 blocks closed; seeds -; zero-syndrome shots 0
+  basis Z: 0 blocks closed; seeds -; zero-syndrome shots 0
+
+THE LEDGER OF THE MEASUREMENT (f_ledger.json; NOT the ledger of rule 3, which is not read or written)
+  screened shots: 0 of the cap 60000000; double-precision passes: 82 of the cap 400000 (of which the measurement 0); screen passes apart, not in the cap: 82
+  p of order 1 (0.003): screened X 0, Z 0; double precision X: discordant 0, rest 0, sample 0; Z: discordant 0, rest 0, sample 0
+  p of order 2 (0.002): screened X 0, Z 0; double precision X: discordant 0, rest 0, sample 0; Z: discordant 0, rest 0, sample 0
+  apart: port_check_f64 80, port_check_screen 80, rule2_f64 2, rule2_screen 2
+
+NOT SAID, WHATEVER THE OUTCOME (plan section 4)
+  - anything about other distances, other models, other noise models or the vendor's deployed arithmetic (the vendor's 16-bit runner is not what is measured: rule 1 compared it with my copy at p = 0.006 and 0.003 only)
+  - that the certified failing sets cause the difference (the measurement does not identify the faults of a shot)
+  - any extrapolation in p or in d; no crossing point beyond a bracket between two values of p; no fitted curve
+
+FLAGS
+  - the plan file was not checked against its pin (a self-check configuration)
+  - THE NETWORK IS NOT THE FAST MODEL: random-network-of-the-self-checks-of-measurement-F-4x12x12x4-seed-20261125-bias--0.6 (a self-check)
+  - the screen runs on the processor (its CPU fallback), not on a graphics card
+
+Per block (seed, SHA-256 of its shots, the four counts by the screen and after the re-evaluation, the shots
+re-evaluated and changed): f_results.json, 'per_p' -> p -> 'blocks'.
+pass  test_measure_f.test_real_a_p_is_cut_by_the_clock_and_only_between_blocks                   24.50s
+[2026-11-25T20:01:14Z +    27.7s] FLAG: the plan file was not checked against its pin (a self-check configuration)
+[2026-11-25T20:01:14Z +    27.7s] FLAG: THE NETWORK IS NOT THE FAST MODEL: random-network-of-the-self-checks-of-measurement-F-4x12x12x4-seed-20261125-bias--0.6 (a self-check)
+[2026-11-25T20:01:14Z +    27.7s] network: 3 convolutions, SHA-256 random-network-of-the-self-checks-of-measurement-F-4x12x12x4-seed-20261125-bias--0.6
+[2026-11-25T20:01:14Z +    27.7s] double precision: worker
+[2026-11-25T20:01:14Z +    27.7s] screen: cpu, float32, blocks of 64 shots
+[2026-11-25T20:01:14Z +    27.7s] FLAG: the screen runs on the processor (its CPU fallback), not on a graphics card
+[2026-11-25T20:01:14Z +    28.0s] circuits and matchers at d=9 T=9 for 2 values of p and 2 bases (0.3 s)
+[2026-11-25T20:01:14Z +    22.0s] basis X: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.600098
+[2026-11-25T20:01:15Z +    22.2s] basis Z: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.600098
+[2026-11-25T20:01:15Z +    28.5s] stop rule 2: no decision equals 1 on the zero syndrome (my copy and the screen, both bases)
+[2026-11-25T20:01:15Z +    28.9s] port check p=0.003 basis X: 20 inputs; largest difference near the threshold 2.4772028337505247e-06, over all decisions 2.914927343056206e-06; 0 inputs violate a limit; 0 screen logits not finite; my copy 0.009 s per pass
+[2026-11-25T20:01:16Z +    29.3s] port check p=0.003 basis Z: 20 inputs; largest difference near the threshold 2.1071801818983715e-06, over all decisions 2.4981610660113063e-06; 0 inputs violate a limit; 0 screen logits not finite; my copy 0.006 s per pass
+[2026-11-25T20:01:16Z +    29.7s] port check p=0.002 basis X: 20 inputs; largest difference near the threshold 1.7960674243422403e-06, over all decisions 2.1969958163836623e-06; 0 inputs violate a limit; 0 screen logits not finite; my copy 0.008 s per pass
+[2026-11-25T20:01:16Z +    30.1s] port check p=0.002 basis Z: 20 inputs; largest difference near the threshold 1.9494226874972043e-06, over all decisions 1.9731854941085203e-06; 0 inputs violate a limit; 0 screen logits not finite; my copy 0.005 s per pass
+[2026-11-25T20:01:16Z +    30.1s] port check passed: 80 inputs
+[2026-11-25T20:01:16Z +    30.1s] ===== p = 0.003 (order 1): up to 2 blocks of 400 shots per basis, time limit 60 min =====
+[2026-11-25T20:01:18Z +    31.5s] p=0.003 X block 0 (seed 20367000): 400 shots screened in 1.4 s (278 shots/s; 278 over the session); by the screen: both right 199, pipeline wrong only 200, matcher wrong only 0, both wrong 1; inside the margin 400; to double precision: 200 discordant + 19 of the sample
+[2026-11-25T20:01:20Z +    33.2s] p=0.003 Z block 0 (seed 20417000): 400 shots screened in 1.7 s (235 shots/s; 255 over the session); by the screen: both right 206, pipeline wrong only 194, matcher wrong only 0, both wrong 0; inside the margin 400; to double precision: 194 discordant + 26 of the sample
+[2026-11-25T20:01:22Z +    35.1s] p=0.003 X block 1 (seed 20367001): 400 shots screened in 1.8 s (227 shots/s; 245 over the session); by the screen: both right 198, pipeline wrong only 201, matcher wrong only 0, both wrong 1; inside the margin 400; to double precision: 201 discordant + 15 of the sample
+[2026-11-25T20:01:23Z +    36.9s] p=0.003 Z block 1 (seed 20417001): 400 shots screened in 1.7 s (237 shots/s; 243 over the session); by the screen: both right 201, pipeline wrong only 197, matcher wrong only 0, both wrong 2; inside the margin 400; to double precision: 197 discordant + 18 of the sample
+[2026-11-25T20:01:25Z +    38.3s] p=0.003 basis X: fewer than 1000000000 shots inside the margin: the 365 that the sample does not hold are re-evaluated too
+[2026-11-25T20:01:27Z +    40.6s] p=0.003 basis Z: fewer than 1000000000 shots inside the margin: the 365 that the sample does not hold are re-evaluated too
+[2026-11-25T20:01:29Z +    42.8s] p = 0.003: complete; shots made: X 800, Z 800; 0.2 min
+[2026-11-25T20:01:29Z +    42.8s] ===== p = 0.002 (order 2): up to 2 blocks of 400 shots per basis, time limit 60 min =====
+[2026-11-25T20:01:31Z +    44.1s] p=0.002 X block 0 (seed 20467000): 400 shots screened in 1.3 s (301 shots/s; 253 over the session); by the screen: both right 205, pipeline wrong only 195, matcher wrong only 0, both wrong 0; inside the margin 400; to double precision: 195 discordant + 29 of the sample
+[2026-11-25T20:01:32Z +    45.9s] p=0.002 Z block 0 (seed 20517000): 400 shots screened in 1.8 s (221 shots/s; 247 over the session); by the screen: both right 215, pipeline wrong only 185, matcher wrong only 0, both wrong 0; inside the margin 400; to double precision: 185 discordant + 23 of the sample
+[2026-11-25T20:01:34Z +    47.8s] p=0.002 X block 1 (seed 20467001): 400 shots screened in 1.7 s (229 shots/s; 244 over the session); by the screen: both right 201, pipeline wrong only 199, matcher wrong only 0, both wrong 0; inside the margin 400; to double precision: 199 discordant + 22 of the sample
+[2026-11-25T20:01:36Z +    49.7s] p=0.002 Z block 1 (seed 20517001): 400 shots screened in 1.8 s (227 shots/s; 242 over the session); by the screen: both right 215, pipeline wrong only 185, matcher wrong only 0, both wrong 0; inside the margin 400; to double precision: 185 discordant + 19 of the sample
+[2026-11-25T20:01:37Z +    50.9s] p=0.002 basis X: fewer than 1000000000 shots inside the margin: the 355 that the sample does not hold are re-evaluated too
+[2026-11-25T20:01:39Z +    53.1s] p=0.002 basis Z: fewer than 1000000000 shots inside the margin: the 388 that the sample does not hold are re-evaluated too
+[2026-11-25T20:01:42Z +    55.5s] p = 0.002: complete; shots made: X 800, Z 800; 0.2 min
+[2026-11-25T20:01:42Z +    55.7s] END: exit code 0 (all four values of p ran to their number of shots)
+MEASUREMENT F (PLAN_MEDIDA_F.md) -- SUMMARY
+status            : self-check
+reason            : -
+exit code         : 0 (all four values of p ran to their number of shots)
+plan              : PLAN_MEDIDA_F.md; SHA-256 found -; pinned in src/f_core.py 2dc8a2e7f0f10bb0a46b11a163961d1b35c3b90821e40c4dc115565d2f50d4a1; equal: NO OR NOT CHECKED
+rules file        : SHA-256 -
+code              : hash of src/ and vm/ -
+weights           : SHA-256 random-network-of-the-self-checks-of-measurement-F-4x12x12x4-seed-20261125-bias--0.6
+versions          : Python 3.13.18; numpy 2.1.3; stim 1.16.0; pymatching 2.4.0; torch 2.11.0+cpu
+graphics card     : -; the screen ran on: cpu  (NOT a graphics card)
+double precision  : my copy (pipeline.run_network, mode f64); 3200 passes; run in: worker
+numbers as planned: NO -- block_shots, check_plan, port_check_shots, sample_all_below, table
+minutes           : -
+
+This measurement was decided and planned AFTER all the results of sessions 1 to 6 were seen, and because of them.  It is a separate study with its own rules, its own plan and its own count: it does not raise the cap of rule 3 and adds no candidate to the searches.  The passes of the Fast network made here are counted in the ledger of this measurement, not in the ledger of rule 3.
+
+STOP RULE 2 (zero syndrome): no decision equals 1 (my copy in double precision and the screen, both bases)
+PORT CHECK at d = 9: passed; 80 inputs; largest difference over all decisions 2.915e-06 (limit 0.01), near the threshold 2.477e-06 (limit 0.001); decisions differing outside the margin 0, inside 0; logits not finite 0
+
+WHAT THE PLAN LETS THE RESULT SAY (section 4; per p, the two bases together; the sign test rejects when its
+p-value is below 0.05 / 4 = 0.0125; intervals: exact, two-sided, 2.5 % in each tail)
+  F.01 p = 0.003  applies: at p = 0.003, d = 9, the Fast pipeline made more logical errors than PyMatching alone on the same shots: 796 against 4 in 1600 shots; ratio 199 (95 % interval 103 to 199)
+  F.02 p = 0.003  does not apply (sign test of n10 = 792 against n01 = 0: p-value 7.678e-239, level 0.0125: rejects)
+  F.03 p = 0.003  does not apply (sign test of n10 = 792 against n01 = 0: p-value 7.678e-239, level 0.0125: rejects)
+  F.04 p = 0.003  does not apply (this p was not cut by the clock)
+  F.01 p = 0.002  applies: at p = 0.002, d = 9, the Fast pipeline made more logical errors than PyMatching alone on the same shots: 764 against 0 in 1600 shots; ratio infinite (95 % interval 207 to infinity)
+  F.02 p = 0.002  does not apply (sign test of n10 = 764 against n01 = 0: p-value 2.061e-230, level 0.0125: rejects)
+  F.03 p = 0.002  does not apply (sign test of n10 = 764 against n01 = 0: p-value 2.061e-230, level 0.0125: rejects)
+  F.04 p = 0.002  does not apply (this p was not cut by the clock)
+  F.05  does not apply (the pattern 'more logical errors (F.01) at the lower values of p, fewer or as many (n10 <= n01) at the higher ones' does not hold)
+  F.05, the readings (the strict one decides; the others are information): by_counts (information): no; by_sentences (information): no; strict (applied): no
+
+THE COUNTS (those of double precision on the discordant shots, those of the screen elsewhere)
+
+p = 0.003 (order 1): complete; 1600 shots made of 1600 planned; 0.2115 min of 60; 242.8 shots per second while screening
+                                               two bases together                   basis X                   basis Z
+  shots made                                                 1600                       800                       800
+  both right                                                  804                       397                       407
+  pipeline wrong only (n10)                                   792                       401                       391
+  matcher wrong only (n01)                                      0                         0                         0
+  both wrong (n11)                                              4                         2                         2
+  logical errors, pipeline                                    796                       403                       393
+    rate                                                   0.4975                    0.5038                    0.4913
+    exact 95 % interval                          0.4727 to 0.5223           0.4685 to 0.539          0.4561 to 0.5265
+  logical errors, PyMatching alone                              4                         2                         2
+    rate                                                   0.0025                    0.0025                    0.0025
+    exact 95 % interval                     0.0006816 to 0.006389     0.0003029 to 0.009001     0.0003029 to 0.009001
+  sign test n10 against n01, p-value                   7.678e-239                3.873e-121                3.966e-118
+  ratio of the two rates                                      199                     201.5                     196.5
+    its 95 % interval                                103.2 to 199             70.4 to 201.5            68.65 to 196.5
+  discordant shots re-evaluated                               792                       401                       391
+    of which the outcome changed                                0                         0                         0
+  by the screen alone: n10 / n01                          792 / 0                   401 / 0                   391 / 0
+  concordant shots with a screen decision inside the margin of rule 1b: 808; re-evaluated: 808 (all of them (fewer than 1000000000 at this p)); outcome changed: 0
+    not re-evaluated: 0; every such shot was re-evaluated
+  the screen against double precision on the 870 re-evaluated shots of the closed blocks: largest difference over all decisions 3.921e-06, near the threshold 2.876e-06; decisions that differ inside the margin 0, outside 0
+  basis X: 2 blocks closed; seeds 20367000 to 20367001; zero-syndrome shots 0
+  basis Z: 2 blocks closed; seeds 20417000 to 20417001; zero-syndrome shots 0
+
+p = 0.002 (order 2): complete; 1600 shots made of 1600 planned; 0.2124 min of 60; 240.4 shots per second while screening
+                                               two bases together                   basis X                   basis Z
+  shots made                                                 1600                       800                       800
+  both right                                                  836                       406                       430
+  pipeline wrong only (n10)                                   764                       394                       370
+  matcher wrong only (n01)                                      0                         0                         0
+  both wrong (n11)                                              0                         0                         0
+  logical errors, pipeline                                    764                       394                       370
+    rate                                                   0.4775                    0.4925                    0.4625
+    exact 95 % interval                          0.4528 to 0.5023          0.4573 to 0.5277          0.4275 to 0.4978
+  logical errors, PyMatching alone                              0                         0                         0
+    rate                                                        0                         0                         0
+    exact 95 % interval                             0 to 0.002303               0 to 0.0046               0 to 0.0046
+  sign test n10 against n01, p-value                   2.061e-230                4.957e-119                8.316e-112
+  ratio of the two rates                                        -                         -                         -
+    its 95 % interval                           206.6 to infinity         106.3 to infinity          99.8 to infinity
+  discordant shots re-evaluated                               764                       394                       370
+    of which the outcome changed                                0                         0                         0
+  by the screen alone: n10 / n01                          764 / 0                   394 / 0                   370 / 0
+  concordant shots with a screen decision inside the margin of rule 1b: 836; re-evaluated: 836 (all of them (fewer than 1000000000 at this p)); outcome changed: 0
+    not re-evaluated: 0; every such shot was re-evaluated
+  the screen against double precision on the 857 re-evaluated shots of the closed blocks: largest difference over all decisions 3.037e-06, near the threshold 2.547e-06; decisions that differ inside the margin 0, outside 0
+  basis X: 2 blocks closed; seeds 20467000 to 20467001; zero-syndrome shots 0
+  basis Z: 2 blocks closed; seeds 20517000 to 20517001; zero-syndrome shots 0
+
+THE LEDGER OF THE MEASUREMENT (f_ledger.json; NOT the ledger of rule 3, which is not read or written)
+  screened shots: 3200 of the cap 60000000; double-precision passes: 3282 of the cap 400000 (of which the measurement 3200); screen passes apart, not in the cap: 82
+  p of order 1 (0.003): screened X 800, Z 800; double precision X: discordant 401, rest 365, sample 34; Z: discordant 391, rest 365, sample 44
+  p of order 2 (0.002): screened X 800, Z 800; double precision X: discordant 394, rest 355, sample 51; Z: discordant 370, rest 388, sample 42
+  apart: port_check_f64 80, port_check_screen 80, rule2_f64 2, rule2_screen 2
+
+NOT SAID, WHATEVER THE OUTCOME (plan section 4)
+  - anything about other distances, other models, other noise models or the vendor's deployed arithmetic (the vendor's 16-bit runner is not what is measured: rule 1 compared it with my copy at p = 0.006 and 0.003 only)
+  - that the certified failing sets cause the difference (the measurement does not identify the faults of a shot)
+  - any extrapolation in p or in d; no crossing point beyond a bracket between two values of p; no fitted curve
+
+FLAGS
+  - the plan file was not checked against its pin (a self-check configuration)
+  - THE NETWORK IS NOT THE FAST MODEL: random-network-of-the-self-checks-of-measurement-F-4x12x12x4-seed-20261125-bias--0.6 (a self-check)
+  - the screen runs on the processor (its CPU fallback), not on a graphics card
+
+Per block (seed, SHA-256 of its shots, the four counts by the screen and after the re-evaluation, the shots
+re-evaluated and changed): f_results.json, 'per_p' -> p -> 'blocks'.
+INFO double precision ran in: worker (asked: a separate process)
+INFO small random network: 1644 of 3200 shots have a screen decision inside the margin and are concordant; 1556 discordant; 0 outcomes changed in double precision
+[2026-11-25T20:01:42Z +    55.8s] FLAG: the plan file was not checked against its pin (a self-check configuration)
+[2026-11-25T20:01:42Z +    55.8s] FLAG: THE NETWORK IS NOT THE FAST MODEL: random-network-of-the-self-checks-of-measurement-F-4x12x12x4-seed-20261125-bias--0.6 (a self-check)
+[2026-11-25T20:01:42Z +    55.8s] network: 3 convolutions, SHA-256 random-network-of-the-self-checks-of-measurement-F-4x12x12x4-seed-20261125-bias--0.6
+[2026-11-25T20:01:42Z +    55.8s] double precision: inline
+[2026-11-25T20:01:42Z +    55.8s] screen: cpu, float32, blocks of 64 shots
+[2026-11-25T20:01:42Z +    55.8s] FLAG: the screen runs on the processor (its CPU fallback), not on a graphics card
+[2026-11-25T20:01:42Z +    55.9s] circuits and matchers at d=9 T=9 for 2 values of p and 2 bases (0.2 s)
+[2026-11-25T20:01:42Z +    49.9s] basis X: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.600098
+[2026-11-25T20:01:43Z +    50.1s] basis Z: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.600098
+[2026-11-25T20:01:43Z +    56.3s] stop rule 2: no decision equals 1 on the zero syndrome (my copy and the screen, both bases)
+[2026-11-25T20:01:43Z +    56.6s] port check p=0.003 basis X: 20 inputs; largest difference near the threshold 2.4772028337505247e-06, over all decisions 2.914927343056206e-06; 0 inputs violate a limit; 0 screen logits not finite; my copy 0.005 s per pass
+[2026-11-25T20:01:43Z +    56.9s] port check p=0.003 basis Z: 20 inputs; largest difference near the threshold 2.1071801818983715e-06, over all decisions 2.4981610660113063e-06; 0 inputs violate a limit; 0 screen logits not finite; my copy 0.005 s per pass
+[2026-11-25T20:01:44Z +    57.2s] port check p=0.002 basis X: 20 inputs; largest difference near the threshold 1.7960674243422403e-06, over all decisions 2.1969958163836623e-06; 0 inputs violate a limit; 0 screen logits not finite; my copy 0.005 s per pass
+[2026-11-25T20:01:44Z +    57.6s] port check p=0.002 basis Z: 20 inputs; largest difference near the threshold 1.9494226874972043e-06, over all decisions 1.9731854941085203e-06; 0 inputs violate a limit; 0 screen logits not finite; my copy 0.005 s per pass
+[2026-11-25T20:01:44Z +    57.6s] port check passed: 80 inputs
+[2026-11-25T20:01:44Z +    57.6s] ===== p = 0.003 (order 1): up to 2 blocks of 400 shots per basis, time limit 60 min =====
+[2026-11-25T20:01:45Z +    59.0s] p=0.003 X block 0 (seed 20367000): 400 shots screened in 1.4 s (276 shots/s; 276 over the session); by the screen: both right 199, pipeline wrong only 200, matcher wrong only 0, both wrong 1; inside the margin 400; to double precision: 200 discordant + 19 of the sample
+[2026-11-25T20:01:48Z +    61.8s] p=0.003 Z block 0 (seed 20417000): 400 shots screened in 1.4 s (282 shots/s; 279 over the session); by the screen: both right 206, pipeline wrong only 194, matcher wrong only 0, both wrong 0; inside the margin 400; to double precision: 194 discordant + 26 of the sample
+[2026-11-25T20:01:51Z +    64.6s] p=0.003 X block 1 (seed 20367001): 400 shots screened in 1.4 s (277 shots/s; 278 over the session); by the screen: both right 198, pipeline wrong only 201, matcher wrong only 0, both wrong 1; inside the margin 400; to double precision: 201 discordant + 15 of the sample
+[2026-11-25T20:01:54Z +    67.4s] p=0.003 Z block 1 (seed 20417001): 400 shots screened in 1.4 s (281 shots/s; 279 over the session); by the screen: both right 201, pipeline wrong only 197, matcher wrong only 0, both wrong 2; inside the margin 400; to double precision: 197 discordant + 18 of the sample
+[2026-11-25T20:01:55Z +    68.8s] p=0.003 basis X: fewer than 1000000000 shots inside the margin: the 365 that the sample does not hold are re-evaluated too
+[2026-11-25T20:01:58Z +    71.1s] p=0.003 basis Z: fewer than 1000000000 shots inside the margin: the 365 that the sample does not hold are re-evaluated too
+[2026-11-25T20:02:00Z +    73.5s] p = 0.003: complete; shots made: X 800, Z 800; 0.3 min
+[2026-11-25T20:02:00Z +    73.5s] ===== p = 0.002 (order 2): up to 2 blocks of 400 shots per basis, time limit 60 min =====
+[2026-11-25T20:02:01Z +    74.9s] p=0.002 X block 0 (seed 20467000): 400 shots screened in 1.4 s (282 shots/s; 280 over the session); by the screen: both right 205, pipeline wrong only 195, matcher wrong only 0, both wrong 0; inside the margin 400; to double precision: 195 discordant + 29 of the sample
+[2026-11-25T20:02:04Z +    77.7s] p=0.002 Z block 0 (seed 20517000): 400 shots screened in 1.4 s (295 shots/s; 282 over the session); by the screen: both right 215, pipeline wrong only 185, matcher wrong only 0, both wrong 0; inside the margin 400; to double precision: 185 discordant + 23 of the sample
+[2026-11-25T20:02:07Z +    80.3s] p=0.002 X block 1 (seed 20467001): 400 shots screened in 1.3 s (299 shots/s; 284 over the session); by the screen: both right 201, pipeline wrong only 199, matcher wrong only 0, both wrong 0; inside the margin 400; to double precision: 199 discordant + 22 of the sample
+[2026-11-25T20:02:09Z +    83.0s] p=0.002 Z block 1 (seed 20517001): 400 shots screened in 1.3 s (301 shots/s; 286 over the session); by the screen: both right 215, pipeline wrong only 185, matcher wrong only 0, both wrong 0; inside the margin 400; to double precision: 185 discordant + 19 of the sample
+[2026-11-25T20:02:11Z +    84.4s] p=0.002 basis X: fewer than 1000000000 shots inside the margin: the 355 that the sample does not hold are re-evaluated too
+[2026-11-25T20:02:13Z +    86.7s] p=0.002 basis Z: fewer than 1000000000 shots inside the margin: the 388 that the sample does not hold are re-evaluated too
+[2026-11-25T20:02:16Z +    89.2s] p = 0.002: complete; shots made: X 800, Z 800; 0.3 min
+[2026-11-25T20:02:16Z +    89.2s] END: exit code 0 (all four values of p ran to their number of shots)
+MEASUREMENT F (PLAN_MEDIDA_F.md) -- SUMMARY
+status            : self-check
+reason            : -
+exit code         : 0 (all four values of p ran to their number of shots)
+plan              : PLAN_MEDIDA_F.md; SHA-256 found -; pinned in src/f_core.py 2dc8a2e7f0f10bb0a46b11a163961d1b35c3b90821e40c4dc115565d2f50d4a1; equal: NO OR NOT CHECKED
+rules file        : SHA-256 -
+code              : hash of src/ and vm/ -
+weights           : SHA-256 random-network-of-the-self-checks-of-measurement-F-4x12x12x4-seed-20261125-bias--0.6
+versions          : Python 3.13.18; numpy 2.1.3; stim 1.16.0; pymatching 2.4.0; torch 2.11.0+cpu
+graphics card     : -; the screen ran on: cpu  (NOT a graphics card)
+double precision  : my copy (pipeline.run_network, mode f64); 3200 passes; run in: inline
+numbers as planned: NO -- block_shots, check_plan, port_check_shots, sample_all_below, table
+minutes           : -
+
+This measurement was decided and planned AFTER all the results of sessions 1 to 6 were seen, and because of them.  It is a separate study with its own rules, its own plan and its own count: it does not raise the cap of rule 3 and adds no candidate to the searches.  The passes of the Fast network made here are counted in the ledger of this measurement, not in the ledger of rule 3.
+
+STOP RULE 2 (zero syndrome): no decision equals 1 (my copy in double precision and the screen, both bases)
+PORT CHECK at d = 9: passed; 80 inputs; largest difference over all decisions 2.915e-06 (limit 0.01), near the threshold 2.477e-06 (limit 0.001); decisions differing outside the margin 0, inside 0; logits not finite 0
+
+WHAT THE PLAN LETS THE RESULT SAY (section 4; per p, the two bases together; the sign test rejects when its
+p-value is below 0.05 / 4 = 0.0125; intervals: exact, two-sided, 2.5 % in each tail)
+  F.01 p = 0.003  applies: at p = 0.003, d = 9, the Fast pipeline made more logical errors than PyMatching alone on the same shots: 796 against 4 in 1600 shots; ratio 199 (95 % interval 103 to 199)
+  F.02 p = 0.003  does not apply (sign test of n10 = 792 against n01 = 0: p-value 7.678e-239, level 0.0125: rejects)
+  F.03 p = 0.003  does not apply (sign test of n10 = 792 against n01 = 0: p-value 7.678e-239, level 0.0125: rejects)
+  F.04 p = 0.003  does not apply (this p was not cut by the clock)
+  F.01 p = 0.002  applies: at p = 0.002, d = 9, the Fast pipeline made more logical errors than PyMatching alone on the same shots: 764 against 0 in 1600 shots; ratio infinite (95 % interval 207 to infinity)
+  F.02 p = 0.002  does not apply (sign test of n10 = 764 against n01 = 0: p-value 2.061e-230, level 0.0125: rejects)
+  F.03 p = 0.002  does not apply (sign test of n10 = 764 against n01 = 0: p-value 2.061e-230, level 0.0125: rejects)
+  F.04 p = 0.002  does not apply (this p was not cut by the clock)
+  F.05  does not apply (the pattern 'more logical errors (F.01) at the lower values of p, fewer or as many (n10 <= n01) at the higher ones' does not hold)
+  F.05, the readings (the strict one decides; the others are information): by_counts (information): no; by_sentences (information): no; strict (applied): no
+
+THE COUNTS (those of double precision on the discordant shots, those of the screen elsewhere)
+
+p = 0.003 (order 1): complete; 1600 shots made of 1600 planned; 0.2654 min of 60; 279.1 shots per second while screening
+                                               two bases together                   basis X                   basis Z
+  shots made                                                 1600                       800                       800
+  both right                                                  804                       397                       407
+  pipeline wrong only (n10)                                   792                       401                       391
+  matcher wrong only (n01)                                      0                         0                         0
+  both wrong (n11)                                              4                         2                         2
+  logical errors, pipeline                                    796                       403                       393
+    rate                                                   0.4975                    0.5038                    0.4913
+    exact 95 % interval                          0.4727 to 0.5223           0.4685 to 0.539          0.4561 to 0.5265
+  logical errors, PyMatching alone                              4                         2                         2
+    rate                                                   0.0025                    0.0025                    0.0025
+    exact 95 % interval                     0.0006816 to 0.006389     0.0003029 to 0.009001     0.0003029 to 0.009001
+  sign test n10 against n01, p-value                   7.678e-239                3.873e-121                3.966e-118
+  ratio of the two rates                                      199                     201.5                     196.5
+    its 95 % interval                                103.2 to 199             70.4 to 201.5            68.65 to 196.5
+  discordant shots re-evaluated                               792                       401                       391
+    of which the outcome changed                                0                         0                         0
+  by the screen alone: n10 / n01                          792 / 0                   401 / 0                   391 / 0
+  concordant shots with a screen decision inside the margin of rule 1b: 808; re-evaluated: 808 (all of them (fewer than 1000000000 at this p)); outcome changed: 0
+    not re-evaluated: 0; every such shot was re-evaluated
+  the screen against double precision on the 870 re-evaluated shots of the closed blocks: largest difference over all decisions 3.921e-06, near the threshold 2.876e-06; decisions that differ inside the margin 0, outside 0
+  basis X: 2 blocks closed; seeds 20367000 to 20367001; zero-syndrome shots 0
+  basis Z: 2 blocks closed; seeds 20417000 to 20417001; zero-syndrome shots 0
+
+p = 0.002 (order 2): complete; 1600 shots made of 1600 planned; 0.2613 min of 60; 294 shots per second while screening
+                                               two bases together                   basis X                   basis Z
+  shots made                                                 1600                       800                       800
+  both right                                                  836                       406                       430
+  pipeline wrong only (n10)                                   764                       394                       370
+  matcher wrong only (n01)                                      0                         0                         0
+  both wrong (n11)                                              0                         0                         0
+  logical errors, pipeline                                    764                       394                       370
+    rate                                                   0.4775                    0.4925                    0.4625
+    exact 95 % interval                          0.4528 to 0.5023          0.4573 to 0.5277          0.4275 to 0.4978
+  logical errors, PyMatching alone                              0                         0                         0
+    rate                                                        0                         0                         0
+    exact 95 % interval                             0 to 0.002303               0 to 0.0046               0 to 0.0046
+  sign test n10 against n01, p-value                   2.061e-230                4.957e-119                8.316e-112
+  ratio of the two rates                                        -                         -                         -
+    its 95 % interval                           206.6 to infinity         106.3 to infinity          99.8 to infinity
+  discordant shots re-evaluated                               764                       394                       370
+    of which the outcome changed                                0                         0                         0
+  by the screen alone: n10 / n01                          764 / 0                   394 / 0                   370 / 0
+  concordant shots with a screen decision inside the margin of rule 1b: 836; re-evaluated: 836 (all of them (fewer than 1000000000 at this p)); outcome changed: 0
+    not re-evaluated: 0; every such shot was re-evaluated
+  the screen against double precision on the 857 re-evaluated shots of the closed blocks: largest difference over all decisions 3.037e-06, near the threshold 2.547e-06; decisions that differ inside the margin 0, outside 0
+  basis X: 2 blocks closed; seeds 20467000 to 20467001; zero-syndrome shots 0
+  basis Z: 2 blocks closed; seeds 20517000 to 20517001; zero-syndrome shots 0
+
+THE LEDGER OF THE MEASUREMENT (f_ledger.json; NOT the ledger of rule 3, which is not read or written)
+  screened shots: 3200 of the cap 60000000; double-precision passes: 3282 of the cap 400000 (of which the measurement 3200); screen passes apart, not in the cap: 82
+  p of order 1 (0.003): screened X 800, Z 800; double precision X: discordant 401, rest 365, sample 34; Z: discordant 391, rest 365, sample 44
+  p of order 2 (0.002): screened X 800, Z 800; double precision X: discordant 394, rest 355, sample 51; Z: discordant 370, rest 388, sample 42
+  apart: port_check_f64 80, port_check_screen 80, rule2_f64 2, rule2_screen 2
+
+NOT SAID, WHATEVER THE OUTCOME (plan section 4)
+  - anything about other distances, other models, other noise models or the vendor's deployed arithmetic (the vendor's 16-bit runner is not what is measured: rule 1 compared it with my copy at p = 0.006 and 0.003 only)
+  - that the certified failing sets cause the difference (the measurement does not identify the faults of a shot)
+  - any extrapolation in p or in d; no crossing point beyond a bracket between two values of p; no fitted curve
+
+FLAGS
+  - the plan file was not checked against its pin (a self-check configuration)
+  - THE NETWORK IS NOT THE FAST MODEL: random-network-of-the-self-checks-of-measurement-F-4x12x12x4-seed-20261125-bias--0.6 (a self-check)
+  - the screen runs on the processor (its CPU fallback), not on a graphics card
+
+Per block (seed, SHA-256 of its shots, the four counts by the screen and after the re-evaluation, the shots
+re-evaluated and changed): f_results.json, 'per_p' -> p -> 'blocks'.
+INFO the two ways of running the double-precision passes (a separate process, the calling process) gave the same blocks, the same re-evaluated shots and the same changed outcomes
+[2026-11-25T20:02:16Z +    89.2s] FLAG: the plan file was not checked against its pin (a self-check configuration)
+[2026-11-25T20:02:16Z +    89.2s] FLAG: THE NETWORK IS NOT THE FAST MODEL: random-network-of-the-self-checks-of-measurement-F-4x12x12x4-seed-20261125-bias--0.6 (a self-check)
+[2026-11-25T20:02:16Z +    89.2s] network: 3 convolutions, SHA-256 random-network-of-the-self-checks-of-measurement-F-4x12x12x4-seed-20261125-bias--0.6
+[2026-11-25T20:02:16Z +    89.2s] double precision: inline
+[2026-11-25T20:02:16Z +    89.2s] screen: cpu, float32, blocks of 64 shots
+[2026-11-25T20:02:16Z +    89.2s] FLAG: the screen runs on the processor (its CPU fallback), not on a graphics card
+[2026-11-25T20:02:16Z +    89.4s] circuits and matchers at d=9 T=9 for 2 values of p and 2 bases (0.2 s)
+[2026-11-25T20:02:16Z +    83.4s] basis X: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.600098
+[2026-11-25T20:02:16Z +    83.6s] basis Z: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.600098
+[2026-11-25T20:02:16Z +    89.9s] stop rule 2: no decision equals 1 on the zero syndrome (my copy and the screen, both bases)
+[2026-11-25T20:02:17Z +    90.2s] port check p=0.003 basis X: 20 inputs; largest difference near the threshold 2.4772028337505247e-06, over all decisions 2.914927343056206e-06; 0 inputs violate a limit; 0 screen logits not finite; my copy 0.005 s per pass
+[2026-11-25T20:02:17Z +    90.5s] port check p=0.003 basis Z: 20 inputs; largest difference near the threshold 2.1071801818983715e-06, over all decisions 2.4981610660113063e-06; 0 inputs violate a limit; 0 screen logits not finite; my copy 0.005 s per pass
+[2026-11-25T20:02:17Z +    90.8s] port check p=0.002 basis X: 20 inputs; largest difference near the threshold 1.7960674243422403e-06, over all decisions 2.1969958163836623e-06; 0 inputs violate a limit; 0 screen logits not finite; my copy 0.005 s per pass
+[2026-11-25T20:02:18Z +    91.1s] port check p=0.002 basis Z: 20 inputs; largest difference near the threshold 1.9494226874972043e-06, over all decisions 1.9731854941085203e-06; 0 inputs violate a limit; 0 screen logits not finite; my copy 0.005 s per pass
+[2026-11-25T20:02:18Z +    91.1s] port check passed: 80 inputs
+[2026-11-25T20:02:18Z +    91.1s] ===== p = 0.003 (order 1): up to 2 blocks of 400 shots per basis, time limit 60 min =====
+[2026-11-25T20:02:19Z +    92.6s] p=0.003 X block 0 (seed 20367000): 400 shots screened in 1.4 s (279 shots/s; 279 over the session); by the screen: both right 199, pipeline wrong only 200, matcher wrong only 0, both wrong 1; inside the margin 400; to double precision: 200 discordant + 19 of the sample
+[2026-11-25T20:02:22Z +    95.4s] p=0.003 Z block 0 (seed 20417000): 400 shots screened in 1.4 s (283 shots/s; 281 over the session); by the screen: both right 206, pipeline wrong only 194, matcher wrong only 0, both wrong 0; inside the margin 400; to double precision: 194 discordant + 26 of the sample
+[2026-11-25T20:02:25Z +    98.3s] p=0.003 X block 1 (seed 20367001): 400 shots screened in 1.4 s (280 shots/s; 281 over the session); by the screen: both right 198, pipeline wrong only 201, matcher wrong only 0, both wrong 1; inside the margin 400; to double precision: 201 discordant + 15 of the sample
+[2026-11-25T20:02:27Z +   101.1s] p=0.003 Z block 1 (seed 20417001): 400 shots screened in 1.4 s (287 shots/s; 282 over the session); by the screen: both right 201, pipeline wrong only 197, matcher wrong only 0, both wrong 2; inside the margin 400; to double precision: 197 discordant + 18 of the sample
+[2026-11-25T20:02:29Z +   102.5s] p = 0.003: complete; shots made: X 800, Z 800; 0.2 min
+[2026-11-25T20:02:29Z +   102.5s] ===== p = 0.002 (order 2): up to 2 blocks of 400 shots per basis, time limit 60 min =====
+[2026-11-25T20:02:30Z +   103.8s] p=0.002 X block 0 (seed 20467000): 400 shots screened in 1.4 s (293 shots/s; 284 over the session); by the screen: both right 205, pipeline wrong only 195, matcher wrong only 0, both wrong 0; inside the margin 400; to double precision: 195 discordant + 29 of the sample
+[2026-11-25T20:02:33Z +   106.8s] p=0.002 Z block 0 (seed 20517000): 400 shots screened in 1.5 s (268 shots/s; 281 over the session); by the screen: both right 215, pipeline wrong only 185, matcher wrong only 0, both wrong 0; inside the margin 400; to double precision: 185 discordant + 23 of the sample
+[2026-11-25T20:02:36Z +   109.6s] p=0.002 X block 1 (seed 20467001): 400 shots screened in 1.4 s (286 shots/s; 282 over the session); by the screen: both right 201, pipeline wrong only 199, matcher wrong only 0, both wrong 0; inside the margin 400; to double precision: 199 discordant + 22 of the sample
+[2026-11-25T20:02:39Z +   112.4s] p=0.002 Z block 1 (seed 20517001): 400 shots screened in 1.4 s (289 shots/s; 283 over the session); by the screen: both right 215, pipeline wrong only 185, matcher wrong only 0, both wrong 0; inside the margin 400; to double precision: 185 discordant + 19 of the sample
+[2026-11-25T20:02:40Z +   113.7s] p = 0.002: complete; shots made: X 800, Z 800; 0.2 min
+[2026-11-25T20:02:40Z +   113.7s] END: exit code 0 (all four values of p ran to their number of shots)
+MEASUREMENT F (PLAN_MEDIDA_F.md) -- SUMMARY
+status            : self-check
+reason            : -
+exit code         : 0 (all four values of p ran to their number of shots)
+plan              : PLAN_MEDIDA_F.md; SHA-256 found -; pinned in src/f_core.py 2dc8a2e7f0f10bb0a46b11a163961d1b35c3b90821e40c4dc115565d2f50d4a1; equal: NO OR NOT CHECKED
+rules file        : SHA-256 -
+code              : hash of src/ and vm/ -
+weights           : SHA-256 random-network-of-the-self-checks-of-measurement-F-4x12x12x4-seed-20261125-bias--0.6
+versions          : Python 3.13.18; numpy 2.1.3; stim 1.16.0; pymatching 2.4.0; torch 2.11.0+cpu
+graphics card     : -; the screen ran on: cpu  (NOT a graphics card)
+double precision  : my copy (pipeline.run_network, mode f64); 1727 passes; run in: inline
+numbers as planned: NO -- block_shots, check_plan, port_check_shots, sample_all_below, table
+minutes           : -
+
+This measurement was decided and planned AFTER all the results of sessions 1 to 6 were seen, and because of them.  It is a separate study with its own rules, its own plan and its own count: it does not raise the cap of rule 3 and adds no candidate to the searches.  The passes of the Fast network made here are counted in the ledger of this measurement, not in the ledger of rule 3.
+
+STOP RULE 2 (zero syndrome): no decision equals 1 (my copy in double precision and the screen, both bases)
+PORT CHECK at d = 9: passed; 80 inputs; largest difference over all decisions 2.915e-06 (limit 0.01), near the threshold 2.477e-06 (limit 0.001); decisions differing outside the margin 0, inside 0; logits not finite 0
+
+WHAT THE PLAN LETS THE RESULT SAY (section 4; per p, the two bases together; the sign test rejects when its
+p-value is below 0.05 / 4 = 0.0125; intervals: exact, two-sided, 2.5 % in each tail)
+  F.01 p = 0.003  applies: at p = 0.003, d = 9, the Fast pipeline made more logical errors than PyMatching alone on the same shots: 796 against 4 in 1600 shots; ratio 199 (95 % interval 103 to 199)
+  F.02 p = 0.003  does not apply (sign test of n10 = 792 against n01 = 0: p-value 7.678e-239, level 0.0125: rejects)
+  F.03 p = 0.003  does not apply (sign test of n10 = 792 against n01 = 0: p-value 7.678e-239, level 0.0125: rejects)
+  F.04 p = 0.003  does not apply (this p was not cut by the clock)
+  F.01 p = 0.002  applies: at p = 0.002, d = 9, the Fast pipeline made more logical errors than PyMatching alone on the same shots: 764 against 0 in 1600 shots; ratio infinite (95 % interval 207 to infinity)
+  F.02 p = 0.002  does not apply (sign test of n10 = 764 against n01 = 0: p-value 2.061e-230, level 0.0125: rejects)
+  F.03 p = 0.002  does not apply (sign test of n10 = 764 against n01 = 0: p-value 2.061e-230, level 0.0125: rejects)
+  F.04 p = 0.002  does not apply (this p was not cut by the clock)
+  F.05  does not apply (the pattern 'more logical errors (F.01) at the lower values of p, fewer or as many (n10 <= n01) at the higher ones' does not hold)
+  F.05, the readings (the strict one decides; the others are information): by_counts (information): no; by_sentences (information): no; strict (applied): no
+
+THE COUNTS (those of double precision on the discordant shots, those of the screen elsewhere)
+
+p = 0.003 (order 1): complete; 1600 shots made of 1600 planned; 0.1886 min of 60; 282.4 shots per second while screening
+                                               two bases together                   basis X                   basis Z
+  shots made                                                 1600                       800                       800
+  both right                                                  804                       397                       407
+  pipeline wrong only (n10)                                   792                       401                       391
+  matcher wrong only (n01)                                      0                         0                         0
+  both wrong (n11)                                              4                         2                         2
+  logical errors, pipeline                                    796                       403                       393
+    rate                                                   0.4975                    0.5038                    0.4913
+    exact 95 % interval                          0.4727 to 0.5223           0.4685 to 0.539          0.4561 to 0.5265
+  logical errors, PyMatching alone                              4                         2                         2
+    rate                                                   0.0025                    0.0025                    0.0025
+    exact 95 % interval                     0.0006816 to 0.006389     0.0003029 to 0.009001     0.0003029 to 0.009001
+  sign test n10 against n01, p-value                   7.678e-239                3.873e-121                3.966e-118
+  ratio of the two rates                                      199                     201.5                     196.5
+    its 95 % interval                                103.2 to 199             70.4 to 201.5            68.65 to 196.5
+  discordant shots re-evaluated                               792                       401                       391
+    of which the outcome changed                                0                         0                         0
+  by the screen alone: n10 / n01                          792 / 0                   401 / 0                   391 / 0
+  concordant shots with a screen decision inside the margin of rule 1b: 808; re-evaluated: 78 (the sample fixed by a hash of the shot, 1 in 10); outcome changed: 0
+    not re-evaluated: 730; if the 730 not re-evaluated change at the rate of the sample: about 0 of them (at most 33.72 with the upper end of the exact 95 % interval of that rate)
+  the screen against double precision on the 870 re-evaluated shots of the closed blocks: largest difference over all decisions 3.921e-06, near the threshold 2.876e-06; decisions that differ inside the margin 0, outside 0
+  basis X: 2 blocks closed; seeds 20367000 to 20367001; zero-syndrome shots 0
+  basis Z: 2 blocks closed; seeds 20417000 to 20417001; zero-syndrome shots 0
+
+p = 0.002 (order 2): complete; 1600 shots made of 1600 planned; 0.1872 min of 60; 283.5 shots per second while screening
+                                               two bases together                   basis X                   basis Z
+  shots made                                                 1600                       800                       800
+  both right                                                  836                       406                       430
+  pipeline wrong only (n10)                                   764                       394                       370
+  matcher wrong only (n01)                                      0                         0                         0
+  both wrong (n11)                                              0                         0                         0
+  logical errors, pipeline                                    764                       394                       370
+    rate                                                   0.4775                    0.4925                    0.4625
+    exact 95 % interval                          0.4528 to 0.5023          0.4573 to 0.5277          0.4275 to 0.4978
+  logical errors, PyMatching alone                              0                         0                         0
+    rate                                                        0                         0                         0
+    exact 95 % interval                             0 to 0.002303               0 to 0.0046               0 to 0.0046
+  sign test n10 against n01, p-value                   2.061e-230                4.957e-119                8.316e-112
+  ratio of the two rates                                        -                         -                         -
+    its 95 % interval                           206.6 to infinity         106.3 to infinity          99.8 to infinity
+  discordant shots re-evaluated                               764                       394                       370
+    of which the outcome changed                                0                         0                         0
+  by the screen alone: n10 / n01                          764 / 0                   394 / 0                   370 / 0
+  concordant shots with a screen decision inside the margin of rule 1b: 836; re-evaluated: 93 (the sample fixed by a hash of the shot, 1 in 10); outcome changed: 0
+    not re-evaluated: 743; if the 743 not re-evaluated change at the rate of the sample: about 0 of them (at most 28.89 with the upper end of the exact 95 % interval of that rate)
+  the screen against double precision on the 857 re-evaluated shots of the closed blocks: largest difference over all decisions 3.037e-06, near the threshold 2.547e-06; decisions that differ inside the margin 0, outside 0
+  basis X: 2 blocks closed; seeds 20467000 to 20467001; zero-syndrome shots 0
+  basis Z: 2 blocks closed; seeds 20517000 to 20517001; zero-syndrome shots 0
+
+THE LEDGER OF THE MEASUREMENT (f_ledger.json; NOT the ledger of rule 3, which is not read or written)
+  screened shots: 3200 of the cap 60000000; double-precision passes: 1809 of the cap 400000 (of which the measurement 1727); screen passes apart, not in the cap: 82
+  p of order 1 (0.003): screened X 800, Z 800; double precision X: discordant 401, rest 0, sample 34; Z: discordant 391, rest 0, sample 44
+  p of order 2 (0.002): screened X 800, Z 800; double precision X: discordant 394, rest 0, sample 51; Z: discordant 370, rest 0, sample 42
+  apart: port_check_f64 80, port_check_screen 80, rule2_f64 2, rule2_screen 2
+
+NOT SAID, WHATEVER THE OUTCOME (plan section 4)
+  - anything about other distances, other models, other noise models or the vendor's deployed arithmetic (the vendor's 16-bit runner is not what is measured: rule 1 compared it with my copy at p = 0.006 and 0.003 only)
+  - that the certified failing sets cause the difference (the measurement does not identify the faults of a shot)
+  - any extrapolation in p or in d; no crossing point beyond a bracket between two values of p; no fitted curve
+
+FLAGS
+  - the plan file was not checked against its pin (a self-check configuration)
+  - THE NETWORK IS NOT THE FAST MODEL: random-network-of-the-self-checks-of-measurement-F-4x12x12x4-seed-20261125-bias--0.6 (a self-check)
+  - the screen runs on the processor (its CPU fallback), not on a graphics card
+
+Per block (seed, SHA-256 of its shots, the four counts by the screen and after the re-evaluation, the shots
+re-evaluated and changed): f_results.json, 'per_p' -> p -> 'blocks'.
+pass  test_measure_f.test_real_a_small_run_end_to_end_and_both_ways_of_running_double_precision   86.05s
+[2026-11-25T20:02:40Z +   113.8s] FLAG: the plan file was not checked against its pin (a self-check configuration)
+[2026-11-25T20:02:40Z +   113.8s] FLAG: THE NETWORK IS NOT THE FAST MODEL: random-network-of-the-self-checks-of-measurement-F-4x128x128x128x4-seed-20261125-bias--0.6 (a self-check)
+[2026-11-25T20:02:40Z +   113.8s] network: 4 convolutions, SHA-256 random-network-of-the-self-checks-of-measurement-F-4x128x128x128x4-seed-20261125-bias--0.6
+[2026-11-25T20:02:40Z +   113.8s] double precision: inline
+[2026-11-25T20:02:40Z +   113.8s] screen: cpu, float32, blocks of 16 shots
+[2026-11-25T20:02:40Z +   113.8s] FLAG: the screen runs on the processor (its CPU fallback), not on a graphics card
+[2026-11-25T20:02:40Z +   113.9s] circuits and matchers at d=9 T=9 for 1 values of p and 2 bases (0.1 s)
+[2026-11-25T20:02:40Z +   107.9s] basis X: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.600098
+[2026-11-25T20:02:41Z +   108.7s] basis Z: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.600098
+[2026-11-25T20:02:42Z +   115.4s] stop rule 2: no decision equals 1 on the zero syndrome (my copy and the screen, both bases)
+[2026-11-25T20:02:43Z +   116.3s] port check p=0.003 basis X: 4 inputs; largest difference near the threshold 3.4675168297249037e-06, over all decisions 3.4675168297249037e-06; 0 inputs violate a limit; 0 screen logits not finite; my copy 0.072 s per pass
+[2026-11-25T20:02:44Z +   117.2s] port check p=0.003 basis Z: 4 inputs; largest difference near the threshold 3.1011302312755618e-06, over all decisions 3.809066601689892e-06; 0 inputs violate a limit; 0 screen logits not finite; my copy 0.065 s per pass
+[2026-11-25T20:02:44Z +   117.2s] port check passed: 8 inputs
+[2026-11-25T20:02:44Z +   117.2s] ===== p = 0.003 (order 1): up to 1 blocks of 192 shots per basis, time limit 60 min =====
+[2026-11-25T20:02:50Z +   123.9s] p=0.003 X block 0 (seed 20367000): 192 shots screened in 6.7 s (29 shots/s; 29 over the session); by the screen: both right 105, pipeline wrong only 87, matcher wrong only 0, both wrong 0; inside the margin 192; to double precision: 87 discordant + 14 of the sample
+[2026-11-25T20:03:05Z +   138.3s] p=0.003 Z block 0 (seed 20417000): 192 shots screened in 6.9 s (28 shots/s; 28 over the session); by the screen: both right 101, pipeline wrong only 91, matcher wrong only 0, both wrong 0; inside the margin 192; to double precision: 91 discordant + 11 of the sample
+[2026-11-25T20:03:12Z +   145.7s] p=0.003 basis X: fewer than 1000000000 shots inside the margin: the 91 that the sample does not hold are re-evaluated too
+[2026-11-25T20:03:19Z +   152.2s] p=0.003 basis Z: fewer than 1000000000 shots inside the margin: the 90 that the sample does not hold are re-evaluated too
+[2026-11-25T20:03:25Z +   158.8s] p = 0.003: complete; shots made: X 192, Z 192; 0.7 min
+[2026-11-25T20:03:25Z +   158.8s] END: exit code 0 (all four values of p ran to their number of shots)
+MEASUREMENT F (PLAN_MEDIDA_F.md) -- SUMMARY
+status            : self-check
+reason            : -
+exit code         : 0 (all four values of p ran to their number of shots)
+plan              : PLAN_MEDIDA_F.md; SHA-256 found -; pinned in src/f_core.py 2dc8a2e7f0f10bb0a46b11a163961d1b35c3b90821e40c4dc115565d2f50d4a1; equal: NO OR NOT CHECKED
+rules file        : SHA-256 -
+code              : hash of src/ and vm/ -
+weights           : SHA-256 random-network-of-the-self-checks-of-measurement-F-4x128x128x128x4-seed-20261125-bias--0.6
+versions          : Python 3.13.18; numpy 2.1.3; stim 1.16.0; pymatching 2.4.0; torch 2.11.0+cpu
+graphics card     : -; the screen ran on: cpu  (NOT a graphics card)
+double precision  : my copy (pipeline.run_network, mode f64); 384 passes; run in: inline
+numbers as planned: NO -- block_shots, check_plan, port_check_shots, sample_all_below, table
+minutes           : -
+
+This measurement was decided and planned AFTER all the results of sessions 1 to 6 were seen, and because of them.  It is a separate study with its own rules, its own plan and its own count: it does not raise the cap of rule 3 and adds no candidate to the searches.  The passes of the Fast network made here are counted in the ledger of this measurement, not in the ledger of rule 3.
+
+STOP RULE 2 (zero syndrome): no decision equals 1 (my copy in double precision and the screen, both bases)
+PORT CHECK at d = 9: passed; 8 inputs; largest difference over all decisions 3.809e-06 (limit 0.01), near the threshold 3.468e-06 (limit 0.001); decisions differing outside the margin 0, inside 0; logits not finite 0
+
+WHAT THE PLAN LETS THE RESULT SAY (section 4; per p, the two bases together; the sign test rejects when its
+p-value is below 0.05 / 4 = 0.0125; intervals: exact, two-sided, 2.5 % in each tail)
+  F.01 p = 0.003  applies: at p = 0.003, d = 9, the Fast pipeline made more logical errors than PyMatching alone on the same shots: 178 against 0 in 384 shots; ratio infinite (95 % interval 47.8 to infinity)
+  F.02 p = 0.003  does not apply (sign test of n10 = 178 against n01 = 0: p-value 5.22e-54, level 0.0125: rejects)
+  F.03 p = 0.003  does not apply (sign test of n10 = 178 against n01 = 0: p-value 5.22e-54, level 0.0125: rejects)
+  F.04 p = 0.003  does not apply (this p was not cut by the clock)
+  F.05  does not apply (the pattern 'more logical errors (F.01) at the lower values of p, fewer or as many (n10 <= n01) at the higher ones' does not hold)
+  F.05, the readings (the strict one decides; the others are information): by_counts (information): no; by_sentences (information): no; strict (applied): no
+
+THE COUNTS (those of double precision on the discordant shots, those of the screen elsewhere)
+
+p = 0.003 (order 1): complete; 384 shots made of 384 planned; 0.6931 min of 60; 28.29 shots per second while screening
+                                               two bases together                   basis X                   basis Z
+  shots made                                                  384                       192                       192
+  both right                                                  206                       105                       101
+  pipeline wrong only (n10)                                   178                        87                        91
+  matcher wrong only (n01)                                      0                         0                         0
+  both wrong (n11)                                              0                         0                         0
+  logical errors, pipeline                                    178                        87                        91
+    rate                                                   0.4635                    0.4531                     0.474
+    exact 95 % interval                          0.4128 to 0.5148          0.3813 to 0.5264          0.4016 to 0.5471
+  logical errors, PyMatching alone                              0                         0                         0
+    rate                                                        0                         0                         0
+    exact 95 % interval                              0 to 0.00956              0 to 0.01903              0 to 0.01903
+  sign test n10 against n01, p-value                     5.22e-54                 1.292e-26                 8.078e-28
+  ratio of the two rates                                        -                         -                         -
+    its 95 % interval                           47.75 to infinity         23.09 to infinity         24.17 to infinity
+  discordant shots re-evaluated                               178                        87                        91
+    of which the outcome changed                                0                         0                         0
+  by the screen alone: n10 / n01                          178 / 0                    87 / 0                    91 / 0
+  concordant shots with a screen decision inside the margin of rule 1b: 206; re-evaluated: 206 (all of them (fewer than 1000000000 at this p)); outcome changed: 0
+    not re-evaluated: 0; every such shot was re-evaluated
+  the screen against double precision on the 203 re-evaluated shots of the closed blocks: largest difference over all decisions 4.55e-06, near the threshold 4.229e-06; decisions that differ inside the margin 0, outside 0
+  basis X: 1 blocks closed; seeds 20367000 to 20367000; zero-syndrome shots 0
+  basis Z: 1 blocks closed; seeds 20417000 to 20417000; zero-syndrome shots 0
+
+THE LEDGER OF THE MEASUREMENT (f_ledger.json; NOT the ledger of rule 3, which is not read or written)
+  screened shots: 384 of the cap 60000000; double-precision passes: 394 of the cap 400000 (of which the measurement 384); screen passes apart, not in the cap: 10
+  p of order 1 (0.003): screened X 192, Z 192; double precision X: discordant 87, rest 91, sample 14; Z: discordant 91, rest 90, sample 11
+  apart: port_check_f64 8, port_check_screen 8, rule2_f64 2, rule2_screen 2
+
+NOT SAID, WHATEVER THE OUTCOME (plan section 4)
+  - anything about other distances, other models, other noise models or the vendor's deployed arithmetic (the vendor's 16-bit runner is not what is measured: rule 1 compared it with my copy at p = 0.006 and 0.003 only)
+  - that the certified failing sets cause the difference (the measurement does not identify the faults of a shot)
+  - any extrapolation in p or in d; no crossing point beyond a bracket between two values of p; no fitted curve
+
+FLAGS
+  - the plan file was not checked against its pin (a self-check configuration)
+  - THE NETWORK IS NOT THE FAST MODEL: random-network-of-the-self-checks-of-measurement-F-4x128x128x128x4-seed-20261125-bias--0.6 (a self-check)
+  - the screen runs on the processor (its CPU fallback), not on a graphics card
+
+Per block (seed, SHA-256 of its shots, the four counts by the screen and after the re-evaluation, the shots
+re-evaluated and changed): f_results.json, 'per_p' -> p -> 'blocks'.
+INFO 192 shots per basis at d = 9, p = 0.003, random network of the Fast architecture: every prediction equals pipeline.run_pipeline in double precision; 384 shots had a screen decision inside the margin, 0 of them another prediction in double precision
+INFO throughput on this machine (screen on cpu, FOR INFORMATION): 28.3 shots per second while screening; double precision 0.068 s per pass; the whole small run 45 s
+pass  test_measure_f.test_real_every_shot_as_pipeline_run_pipeline_in_double_precision           73.37s
+INFO versions: stim 1.16.0, pymatching 2.4.0, numpy 2.1.3, torch 2.11.0+cpu
+INFO the released Fast weight file: 4 convolutions, channels 4-128-128-128-4, SHA-256 as pinned; NO forward pass was made with it
+pass  test_measure_f.test_real_the_pins_of_the_earlier_sessions                                   0.11s
+pass  test_measure_f.test_real_the_same_seed_gives_the_same_shots                                 0.26s
+pass  test_measure_f.test_real_the_separate_process_of_double_precision_and_its_fallback          3.61s
+[2026-11-25T20:03:58Z +   191.1s] FLAG: the plan file was not checked against its pin (a self-check configuration)
+[2026-11-25T20:03:58Z +   191.1s] FLAG: THE NETWORK IS NOT THE FAST MODEL: random-network-of-the-self-checks-of-measurement-F-4x12x12x4-seed-20261125-bias--0.6 (a self-check)
+[2026-11-25T20:03:58Z +   191.1s] network: 3 convolutions, SHA-256 random-network-of-the-self-checks-of-measurement-F-4x12x12x4-seed-20261125-bias--0.6
+[2026-11-25T20:03:58Z +   191.1s] double precision: inline
+[2026-11-25T20:03:58Z +   191.1s] screen: cpu, float32, blocks of 64 shots
+[2026-11-25T20:03:58Z +   191.1s] FLAG: the screen runs on the processor (its CPU fallback), not on a graphics card
+[2026-11-25T20:03:58Z +   191.3s] circuits and matchers at d=9 T=9 for 2 values of p and 2 bases (0.2 s)
+[2026-11-25T20:03:58Z +   185.3s] basis X: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.600098
+[2026-11-25T20:03:58Z +   185.5s] basis Z: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.600098
+[2026-11-25T20:03:58Z +   191.8s] stop rule 2: no decision equals 1 on the zero syndrome (my copy and the screen, both bases)
+[2026-11-25T20:03:58Z +   192.1s] port check p=0.003 basis X: 20 inputs; largest difference near the threshold 2.4772028337505247e-06, over all decisions 2.914927343056206e-06; 20 inputs violate a limit; 0 screen logits not finite; my copy 0.005 s per pass
+[2026-11-25T20:03:59Z +   192.4s] port check p=0.003 basis Z: 20 inputs; largest difference near the threshold 2.1071801818983715e-06, over all decisions 2.4981610660113063e-06; 20 inputs violate a limit; 0 screen logits not finite; my copy 0.005 s per pass
+[2026-11-25T20:03:59Z +   192.7s] port check p=0.002 basis X: 20 inputs; largest difference near the threshold 1.7960674243422403e-06, over all decisions 2.1969958163836623e-06; 20 inputs violate a limit; 0 screen logits not finite; my copy 0.005 s per pass
+[2026-11-25T20:03:59Z +   193.1s] port check p=0.002 basis Z: 20 inputs; largest difference near the threshold 1.9494226874972043e-06, over all decisions 1.9731854941085203e-06; 20 inputs violate a limit; 0 screen logits not finite; my copy 0.005 s per pass
+[2026-11-25T20:03:59Z +   193.1s] END: exit code 15 (the screen disagrees with my copy): MEASUREMENT STOPPED: THE SCREEN DISAGREES WITH MY COPY (the port check; F_SCREEN_DISAGREES.json)
+MEASUREMENT F (PLAN_MEDIDA_F.md) -- SUMMARY
+status            : -
+reason            : -
+exit code         : 15 (the screen disagrees with my copy)
+stopped           : MEASUREMENT STOPPED: THE SCREEN DISAGREES WITH MY COPY (the port check; F_SCREEN_DISAGREES.json)
+plan              : PLAN_MEDIDA_F.md; SHA-256 found -; pinned in src/f_core.py 2dc8a2e7f0f10bb0a46b11a163961d1b35c3b90821e40c4dc115565d2f50d4a1; equal: NO OR NOT CHECKED
+rules file        : SHA-256 -
+code              : hash of src/ and vm/ -
+weights           : SHA-256 random-network-of-the-self-checks-of-measurement-F-4x12x12x4-seed-20261125-bias--0.6
+versions          : Python 3.13.18; numpy 2.1.3; stim 1.16.0; pymatching 2.4.0; torch 2.11.0+cpu
+graphics card     : -; the screen ran on: cpu  (NOT a graphics card)
+double precision  : my copy (pipeline.run_network, mode f64); 0 passes; run in: inline
+numbers as planned: NO -- block_shots, check_plan, delta_all_limit, delta_near_limit, port_check_shots, table
+minutes           : -
+
+This measurement was decided and planned AFTER all the results of sessions 1 to 6 were seen, and because of them.  It is a separate study with its own rules, its own plan and its own count: it does not raise the cap of rule 3 and adds no candidate to the searches.  The passes of the Fast network made here are counted in the ledger of this measurement, not in the ledger of rule 3.
+
+STOP RULE 2 (zero syndrome): no decision equals 1 (my copy in double precision and the screen, both bases)
+PORT CHECK at d = 9: FAILED: THE SCREEN DISAGREES WITH MY COPY; 80 inputs; largest difference over all decisions 2.915e-06 (limit 0), near the threshold 2.477e-06 (limit 0); decisions differing outside the margin 0, inside 0; logits not finite 0
+
+WHAT THE PLAN LETS THE RESULT SAY (section 4; per p, the two bases together; the sign test rejects when its
+p-value is below 0.05 / 4 = 0.0125; intervals: exact, two-sided, 2.5 % in each tail)
+  THE SESSION DID NOT END NORMALLY (exit code 15): the sentences below are computed from the blocks closed
+  before the stop and are INFORMATION ONLY; nothing of them may be said as a result.
+  F.01 p = 0.003  does not apply (no shot was made at this p)
+  F.02 p = 0.003  does not apply (no shot was made at this p)
+  F.03 p = 0.003  does not apply (no shot was made at this p)
+  F.04 p = 0.003  does not apply (this p was not cut by the clock)
+  F.01 p = 0.002  does not apply (no shot was made at this p)
+  F.02 p = 0.002  does not apply (no shot was made at this p)
+  F.03 p = 0.002  does not apply (no shot was made at this p)
+  F.04 p = 0.002  does not apply (this p was not cut by the clock)
+  F.05  does not apply (at least one value of p has no shot)
+  F.05, the readings (the strict one decides; the others are information): by_counts (information): no; by_sentences (information): no; strict (applied): no
+
+THE COUNTS (those of double precision on the discordant shots, those of the screen elsewhere)
+
+p = 0.003 (order 1): not started; 0 shots made of 1600 planned; - min of 60; - shots per second while screening
+                                               two bases together                   basis X                   basis Z
+  shots made                                                    0                         0                         0
+  both right                                                    0                         0                         0
+  pipeline wrong only (n10)                                     0                         0                         0
+  matcher wrong only (n01)                                      0                         0                         0
+  both wrong (n11)                                              0                         0                         0
+  logical errors, pipeline                                      0                         0                         0
+    rate                                                        -                         -                         -
+    exact 95 % interval                                    0 to 1                    0 to 1                    0 to 1
+  logical errors, PyMatching alone                              0                         0                         0
+    rate                                                        -                         -                         -
+    exact 95 % interval                                    0 to 1                    0 to 1                    0 to 1
+  sign test n10 against n01, p-value                            1                         1                         1
+  ratio of the two rates                                        -                         -                         -
+    its 95 % interval                                           -                         -                         -
+  discordant shots re-evaluated                                 0                         0                         0
+    of which the outcome changed                                0                         0                         0
+  by the screen alone: n10 / n01                            0 / 0                     0 / 0                     0 / 0
+  concordant shots with a screen decision inside the margin of rule 1b: 0; re-evaluated: 0 (the sample fixed by a hash of the shot, 1 in 10); outcome changed: 0
+    not re-evaluated: 0; every such shot was re-evaluated
+  the screen against double precision on the 0 re-evaluated shots of the closed blocks: largest difference over all decisions -, near the threshold -; decisions that differ inside the margin 0, outside 0
+  basis X: 0 blocks closed; seeds -; zero-syndrome shots 0
+  basis Z: 0 blocks closed; seeds -; zero-syndrome shots 0
+
+p = 0.002 (order 2): not started; 0 shots made of 1600 planned; - min of 60; - shots per second while screening
+                                               two bases together                   basis X                   basis Z
+  shots made                                                    0                         0                         0
+  both right                                                    0                         0                         0
+  pipeline wrong only (n10)                                     0                         0                         0
+  matcher wrong only (n01)                                      0                         0                         0
+  both wrong (n11)                                              0                         0                         0
+  logical errors, pipeline                                      0                         0                         0
+    rate                                                        -                         -                         -
+    exact 95 % interval                                    0 to 1                    0 to 1                    0 to 1
+  logical errors, PyMatching alone                              0                         0                         0
+    rate                                                        -                         -                         -
+    exact 95 % interval                                    0 to 1                    0 to 1                    0 to 1
+  sign test n10 against n01, p-value                            1                         1                         1
+  ratio of the two rates                                        -                         -                         -
+    its 95 % interval                                           -                         -                         -
+  discordant shots re-evaluated                                 0                         0                         0
+    of which the outcome changed                                0                         0                         0
+  by the screen alone: n10 / n01                            0 / 0                     0 / 0                     0 / 0
+  concordant shots with a screen decision inside the margin of rule 1b: 0; re-evaluated: 0 (the sample fixed by a hash of the shot, 1 in 10); outcome changed: 0
+    not re-evaluated: 0; every such shot was re-evaluated
+  the screen against double precision on the 0 re-evaluated shots of the closed blocks: largest difference over all decisions -, near the threshold -; decisions that differ inside the margin 0, outside 0
+  basis X: 0 blocks closed; seeds -; zero-syndrome shots 0
+  basis Z: 0 blocks closed; seeds -; zero-syndrome shots 0
+
+THE LEDGER OF THE MEASUREMENT (f_ledger.json; NOT the ledger of rule 3, which is not read or written)
+  screened shots: 0 of the cap 60000000; double-precision passes: 82 of the cap 400000 (of which the measurement 0); screen passes apart, not in the cap: 82
+  p of order 1 (0.003): screened X 0, Z 0; double precision X: discordant 0, rest 0, sample 0; Z: discordant 0, rest 0, sample 0
+  p of order 2 (0.002): screened X 0, Z 0; double precision X: discordant 0, rest 0, sample 0; Z: discordant 0, rest 0, sample 0
+  apart: port_check_f64 80, port_check_screen 80, rule2_f64 2, rule2_screen 2
+
+NOT SAID, WHATEVER THE OUTCOME (plan section 4)
+  - anything about other distances, other models, other noise models or the vendor's deployed arithmetic (the vendor's 16-bit runner is not what is measured: rule 1 compared it with my copy at p = 0.006 and 0.003 only)
+  - that the certified failing sets cause the difference (the measurement does not identify the faults of a shot)
+  - any extrapolation in p or in d; no crossing point beyond a bracket between two values of p; no fitted curve
+
+FLAGS
+  - the plan file was not checked against its pin (a self-check configuration)
+  - THE NETWORK IS NOT THE FAST MODEL: random-network-of-the-self-checks-of-measurement-F-4x12x12x4-seed-20261125-bias--0.6 (a self-check)
+  - the screen runs on the processor (its CPU fallback), not on a graphics card
+
+Per block (seed, SHA-256 of its shots, the four counts by the screen and after the re-evaluation, the shots
+re-evaluated and changed): f_results.json, 'per_p' -> p -> 'blocks'.
+[2026-11-25T20:04:00Z +   193.1s] FLAG: the plan file was not checked against its pin (a self-check configuration)
+[2026-11-25T20:04:00Z +   193.1s] FLAG: THE NETWORK IS NOT THE FAST MODEL: random-network-of-the-self-checks-of-measurement-F-4x12x12x4-seed-20261125-bias-0.6 (a self-check)
+[2026-11-25T20:04:00Z +   193.1s] network: 3 convolutions, SHA-256 random-network-of-the-self-checks-of-measurement-F-4x12x12x4-seed-20261125-bias-0.6
+[2026-11-25T20:04:00Z +   193.1s] double precision: inline
+[2026-11-25T20:04:00Z +   193.1s] screen: cpu, float32, blocks of 64 shots
+[2026-11-25T20:04:00Z +   193.1s] FLAG: the screen runs on the processor (its CPU fallback), not on a graphics card
+[2026-11-25T20:04:00Z +   193.3s] circuits and matchers at d=9 T=9 for 2 values of p and 2 bases (0.2 s)
+[2026-11-25T20:04:00Z +   187.2s] basis X: zero syndrome, mode f64: decisions equal to 1: 2097; read-only cells equal to 1: 81; largest decision logit 0.600098
+[2026-11-25T20:04:00Z +   187.5s] basis Z: zero syndrome, mode f64: decisions equal to 1: 2097; read-only cells equal to 1: 81; largest decision logit 0.600098
+[2026-11-25T20:04:00Z +   193.8s] END: exit code 11 (stop rule 2: the zero syndrome gives a correction): STOP RULE 2: the zero syndrome gives a correction (my copy or the screen); see 'rule2' in f_checkpoint.json
+MEASUREMENT F (PLAN_MEDIDA_F.md) -- SUMMARY
+status            : -
+reason            : -
+exit code         : 11 (stop rule 2: the zero syndrome gives a correction)
+stopped           : STOP RULE 2: the zero syndrome gives a correction (my copy or the screen); see 'rule2' in f_checkpoint.json
+plan              : PLAN_MEDIDA_F.md; SHA-256 found -; pinned in src/f_core.py 2dc8a2e7f0f10bb0a46b11a163961d1b35c3b90821e40c4dc115565d2f50d4a1; equal: NO OR NOT CHECKED
+rules file        : SHA-256 -
+code              : hash of src/ and vm/ -
+weights           : SHA-256 random-network-of-the-self-checks-of-measurement-F-4x12x12x4-seed-20261125-bias-0.6
+versions          : Python 3.13.18; numpy 2.1.3; stim 1.16.0; pymatching 2.4.0; torch 2.11.0+cpu
+graphics card     : -; the screen ran on: cpu  (NOT a graphics card)
+double precision  : my copy (pipeline.run_network, mode f64); 0 passes; run in: inline
+numbers as planned: NO -- block_shots, check_plan, port_check_shots, table
+minutes           : -
+
+This measurement was decided and planned AFTER all the results of sessions 1 to 6 were seen, and because of them.  It is a separate study with its own rules, its own plan and its own count: it does not raise the cap of rule 3 and adds no candidate to the searches.  The passes of the Fast network made here are counted in the ledger of this measurement, not in the ledger of rule 3.
+
+STOP RULE 2 (zero syndrome): A CORRECTION IS PROPOSED: everything stops
+PORT CHECK: not reached
+
+WHAT THE PLAN LETS THE RESULT SAY (section 4; per p, the two bases together; the sign test rejects when its
+p-value is below 0.05 / 4 = 0.0125; intervals: exact, two-sided, 2.5 % in each tail)
+  THE SESSION DID NOT END NORMALLY (exit code 11): the sentences below are computed from the blocks closed
+  before the stop and are INFORMATION ONLY; nothing of them may be said as a result.
+  F.01 p = 0.003  does not apply (no shot was made at this p)
+  F.02 p = 0.003  does not apply (no shot was made at this p)
+  F.03 p = 0.003  does not apply (no shot was made at this p)
+  F.04 p = 0.003  does not apply (this p was not cut by the clock)
+  F.01 p = 0.002  does not apply (no shot was made at this p)
+  F.02 p = 0.002  does not apply (no shot was made at this p)
+  F.03 p = 0.002  does not apply (no shot was made at this p)
+  F.04 p = 0.002  does not apply (this p was not cut by the clock)
+  F.05  does not apply (at least one value of p has no shot)
+  F.05, the readings (the strict one decides; the others are information): by_counts (information): no; by_sentences (information): no; strict (applied): no
+
+THE COUNTS (those of double precision on the discordant shots, those of the screen elsewhere)
+
+p = 0.003 (order 1): not started; 0 shots made of 1600 planned; - min of 60; - shots per second while screening
+                                               two bases together                   basis X                   basis Z
+  shots made                                                    0                         0                         0
+  both right                                                    0                         0                         0
+  pipeline wrong only (n10)                                     0                         0                         0
+  matcher wrong only (n01)                                      0                         0                         0
+  both wrong (n11)                                              0                         0                         0
+  logical errors, pipeline                                      0                         0                         0
+    rate                                                        -                         -                         -
+    exact 95 % interval                                    0 to 1                    0 to 1                    0 to 1
+  logical errors, PyMatching alone                              0                         0                         0
+    rate                                                        -                         -                         -
+    exact 95 % interval                                    0 to 1                    0 to 1                    0 to 1
+  sign test n10 against n01, p-value                            1                         1                         1
+  ratio of the two rates                                        -                         -                         -
+    its 95 % interval                                           -                         -                         -
+  discordant shots re-evaluated                                 0                         0                         0
+    of which the outcome changed                                0                         0                         0
+  by the screen alone: n10 / n01                            0 / 0                     0 / 0                     0 / 0
+  concordant shots with a screen decision inside the margin of rule 1b: 0; re-evaluated: 0 (the sample fixed by a hash of the shot, 1 in 10); outcome changed: 0
+    not re-evaluated: 0; every such shot was re-evaluated
+  the screen against double precision on the 0 re-evaluated shots of the closed blocks: largest difference over all decisions -, near the threshold -; decisions that differ inside the margin 0, outside 0
+  basis X: 0 blocks closed; seeds -; zero-syndrome shots 0
+  basis Z: 0 blocks closed; seeds -; zero-syndrome shots 0
+
+p = 0.002 (order 2): not started; 0 shots made of 1600 planned; - min of 60; - shots per second while screening
+                                               two bases together                   basis X                   basis Z
+  shots made                                                    0                         0                         0
+  both right                                                    0                         0                         0
+  pipeline wrong only (n10)                                     0                         0                         0
+  matcher wrong only (n01)                                      0                         0                         0
+  both wrong (n11)                                              0                         0                         0
+  logical errors, pipeline                                      0                         0                         0
+    rate                                                        -                         -                         -
+    exact 95 % interval                                    0 to 1                    0 to 1                    0 to 1
+  logical errors, PyMatching alone                              0                         0                         0
+    rate                                                        -                         -                         -
+    exact 95 % interval                                    0 to 1                    0 to 1                    0 to 1
+  sign test n10 against n01, p-value                            1                         1                         1
+  ratio of the two rates                                        -                         -                         -
+    its 95 % interval                                           -                         -                         -
+  discordant shots re-evaluated                                 0                         0                         0
+    of which the outcome changed                                0                         0                         0
+  by the screen alone: n10 / n01                            0 / 0                     0 / 0                     0 / 0
+  concordant shots with a screen decision inside the margin of rule 1b: 0; re-evaluated: 0 (the sample fixed by a hash of the shot, 1 in 10); outcome changed: 0
+    not re-evaluated: 0; every such shot was re-evaluated
+  the screen against double precision on the 0 re-evaluated shots of the closed blocks: largest difference over all decisions -, near the threshold -; decisions that differ inside the margin 0, outside 0
+  basis X: 0 blocks closed; seeds -; zero-syndrome shots 0
+  basis Z: 0 blocks closed; seeds -; zero-syndrome shots 0
+
+THE LEDGER OF THE MEASUREMENT (f_ledger.json; NOT the ledger of rule 3, which is not read or written)
+  screened shots: 0 of the cap 60000000; double-precision passes: 2 of the cap 400000 (of which the measurement 0); screen passes apart, not in the cap: 2
+  p of order 1 (0.003): screened X 0, Z 0; double precision X: discordant 0, rest 0, sample 0; Z: discordant 0, rest 0, sample 0
+  p of order 2 (0.002): screened X 0, Z 0; double precision X: discordant 0, rest 0, sample 0; Z: discordant 0, rest 0, sample 0
+  apart: port_check_f64 0, port_check_screen 0, rule2_f64 2, rule2_screen 2
+
+NOT SAID, WHATEVER THE OUTCOME (plan section 4)
+  - anything about other distances, other models, other noise models or the vendor's deployed arithmetic (the vendor's 16-bit runner is not what is measured: rule 1 compared it with my copy at p = 0.006 and 0.003 only)
+  - that the certified failing sets cause the difference (the measurement does not identify the faults of a shot)
+  - any extrapolation in p or in d; no crossing point beyond a bracket between two values of p; no fitted curve
+
+FLAGS
+  - the plan file was not checked against its pin (a self-check configuration)
+  - THE NETWORK IS NOT THE FAST MODEL: random-network-of-the-self-checks-of-measurement-F-4x12x12x4-seed-20261125-bias-0.6 (a self-check)
+  - the screen runs on the processor (its CPU fallback), not on a graphics card
+
+Per block (seed, SHA-256 of its shots, the four counts by the screen and after the re-evaluation, the shots
+re-evaluated and changed): f_results.json, 'per_p' -> p -> 'blocks'.
+[2026-11-25T20:04:00Z +   193.8s] FLAG: the plan file was not checked against its pin (a self-check configuration)
+[2026-11-25T20:04:00Z +   193.8s] FLAG: THE NETWORK IS NOT THE FAST MODEL: random-network-of-the-self-checks-of-measurement-F-4x12x12x4-seed-20261125-bias--0.6 (a self-check)
+[2026-11-25T20:04:00Z +   193.8s] network: 3 convolutions, SHA-256 random-network-of-the-self-checks-of-measurement-F-4x12x12x4-seed-20261125-bias--0.6
+[2026-11-25T20:04:00Z +   193.8s] double precision: inline
+[2026-11-25T20:04:00Z +   193.8s] screen: cpu, float32, blocks of 64 shots
+[2026-11-25T20:04:00Z +   193.8s] FLAG: the screen runs on the processor (its CPU fallback), not on a graphics card
+[2026-11-25T20:04:00Z +   194.0s] circuits and matchers at d=9 T=9 for 2 values of p and 2 bases (0.2 s)
+[2026-11-25T20:04:00Z +   187.9s] basis X: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.600098
+[2026-11-25T20:04:01Z +   188.2s] basis Z: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.600098
+[2026-11-25T20:04:01Z +   194.4s] stop rule 2: no decision equals 1 on the zero syndrome (my copy and the screen, both bases)
+[2026-11-25T20:04:01Z +   194.7s] port check p=0.003 basis X: 20 inputs; largest difference near the threshold 2.4772028337505247e-06, over all decisions 2.914927343056206e-06; 0 inputs violate a limit; 0 screen logits not finite; my copy 0.005 s per pass
+[2026-11-25T20:04:01Z +   195.0s] port check p=0.003 basis Z: 20 inputs; largest difference near the threshold 2.1071801818983715e-06, over all decisions 2.4981610660113063e-06; 0 inputs violate a limit; 0 screen logits not finite; my copy 0.005 s per pass
+[2026-11-25T20:04:02Z +   195.3s] port check p=0.002 basis X: 20 inputs; largest difference near the threshold 1.7960674243422403e-06, over all decisions 2.1969958163836623e-06; 0 inputs violate a limit; 0 screen logits not finite; my copy 0.005 s per pass
+[2026-11-25T20:04:02Z +   195.7s] port check p=0.002 basis Z: 20 inputs; largest difference near the threshold 1.9494226874972043e-06, over all decisions 1.9731854941085203e-06; 0 inputs violate a limit; 0 screen logits not finite; my copy 0.005 s per pass
+[2026-11-25T20:04:02Z +   195.7s] port check passed: 80 inputs
+[2026-11-25T20:04:02Z +   195.7s] ===== p = 0.003 (order 1): up to 2 blocks of 400 shots per basis, time limit 60 min =====
+[2026-11-25T20:04:04Z +   197.1s] p=0.003 X block 0 (seed 20367000): 400 shots screened in 1.4 s (281 shots/s; 281 over the session); by the screen: both right 199, pipeline wrong only 200, matcher wrong only 0, both wrong 1; inside the margin 400; to double precision: 200 discordant + 200 of the sample
+[2026-11-25T20:04:04Z +   197.1s] p=0.003 X block 0 is NOT counted: the cap of double-precision passes left no room for its 400 passes
+[2026-11-25T20:04:04Z +   197.1s] END: exit code 10 (stopped early): THE CAP OF DOUBLE-PRECISION PASSES IS REACHED: 82 double-precision passes counted, 400 more would pass the cap of 83.  PLAN_MEDIDA_F.md section 3: the session stops and says so
+MEASUREMENT F (PLAN_MEDIDA_F.md) -- SUMMARY
+status            : -
+reason            : -
+exit code         : 10 (stopped early)
+stopped           : THE CAP OF DOUBLE-PRECISION PASSES IS REACHED: 82 double-precision passes counted, 400 more would pass the cap of 83.  PLAN_MEDIDA_F.md section 3: the session stops and says so
+plan              : PLAN_MEDIDA_F.md; SHA-256 found -; pinned in src/f_core.py 2dc8a2e7f0f10bb0a46b11a163961d1b35c3b90821e40c4dc115565d2f50d4a1; equal: NO OR NOT CHECKED
+rules file        : SHA-256 -
+code              : hash of src/ and vm/ -
+weights           : SHA-256 random-network-of-the-self-checks-of-measurement-F-4x12x12x4-seed-20261125-bias--0.6
+versions          : Python 3.13.18; numpy 2.1.3; stim 1.16.0; pymatching 2.4.0; torch 2.11.0+cpu
+graphics card     : -; the screen ran on: cpu  (NOT a graphics card)
+double precision  : my copy (pipeline.run_network, mode f64); 0 passes; run in: inline
+numbers as planned: NO -- block_shots, cap_f64, check_plan, port_check_shots, sample_all_below, sample_denominator, table
+minutes           : -
+
+This measurement was decided and planned AFTER all the results of sessions 1 to 6 were seen, and because of them.  It is a separate study with its own rules, its own plan and its own count: it does not raise the cap of rule 3 and adds no candidate to the searches.  The passes of the Fast network made here are counted in the ledger of this measurement, not in the ledger of rule 3.
+
+STOP RULE 2 (zero syndrome): no decision equals 1 (my copy in double precision and the screen, both bases)
+PORT CHECK at d = 9: passed; 80 inputs; largest difference over all decisions 2.915e-06 (limit 0.01), near the threshold 2.477e-06 (limit 0.001); decisions differing outside the margin 0, inside 0; logits not finite 0
+
+WHAT THE PLAN LETS THE RESULT SAY (section 4; per p, the two bases together; the sign test rejects when its
+p-value is below 0.05 / 4 = 0.0125; intervals: exact, two-sided, 2.5 % in each tail)
+  THE SESSION DID NOT END NORMALLY (exit code 10): the sentences below are computed from the blocks closed
+  before the stop and are INFORMATION ONLY; nothing of them may be said as a result.
+  F.01 p = 0.003  does not apply (no shot was made at this p)
+  F.02 p = 0.003  does not apply (no shot was made at this p)
+  F.03 p = 0.003  does not apply (no shot was made at this p)
+  F.04 p = 0.003  does not apply (this p was not cut by the clock)
+  F.01 p = 0.002  does not apply (no shot was made at this p)
+  F.02 p = 0.002  does not apply (no shot was made at this p)
+  F.03 p = 0.002  does not apply (no shot was made at this p)
+  F.04 p = 0.002  does not apply (this p was not cut by the clock)
+  F.05  does not apply (at least one value of p has no shot)
+  F.05, the readings (the strict one decides; the others are information): by_counts (information): no; by_sentences (information): no; strict (applied): no
+
+THE COUNTS (those of double precision on the discordant shots, those of the screen elsewhere)
+
+p = 0.003 (order 1): stopped; 0 shots made of 1600 planned; - min of 60; - shots per second while screening
+                                               two bases together                   basis X                   basis Z
+  shots made                                                    0                         0                         0
+  both right                                                    0                         0                         0
+  pipeline wrong only (n10)                                     0                         0                         0
+  matcher wrong only (n01)                                      0                         0                         0
+  both wrong (n11)                                              0                         0                         0
+  logical errors, pipeline                                      0                         0                         0
+    rate                                                        -                         -                         -
+    exact 95 % interval                                    0 to 1                    0 to 1                    0 to 1
+  logical errors, PyMatching alone                              0                         0                         0
+    rate                                                        -                         -                         -
+    exact 95 % interval                                    0 to 1                    0 to 1                    0 to 1
+  sign test n10 against n01, p-value                            1                         1                         1
+  ratio of the two rates                                        -                         -                         -
+    its 95 % interval                                           -                         -                         -
+  discordant shots re-evaluated                                 0                         0                         0
+    of which the outcome changed                                0                         0                         0
+  by the screen alone: n10 / n01                            0 / 0                     0 / 0                     0 / 0
+  concordant shots with a screen decision inside the margin of rule 1b: 0; re-evaluated: 0 (the sample fixed by a hash of the shot, 1 in 1); outcome changed: 0
+    not re-evaluated: 0; every such shot was re-evaluated
+  the screen against double precision on the 0 re-evaluated shots of the closed blocks: largest difference over all decisions -, near the threshold -; decisions that differ inside the margin 0, outside 0
+  basis X: 0 blocks closed; seeds -; zero-syndrome shots 0
+  basis Z: 0 blocks closed; seeds -; zero-syndrome shots 0
+  BLOCKS SCREENED BUT NOT COUNTED (they enter no number above): 1 -- X block 0: the cap of double-precision passes left no room for its 400 passes
+
+p = 0.002 (order 2): not started; 0 shots made of 1600 planned; - min of 60; - shots per second while screening
+                                               two bases together                   basis X                   basis Z
+  shots made                                                    0                         0                         0
+  both right                                                    0                         0                         0
+  pipeline wrong only (n10)                                     0                         0                         0
+  matcher wrong only (n01)                                      0                         0                         0
+  both wrong (n11)                                              0                         0                         0
+  logical errors, pipeline                                      0                         0                         0
+    rate                                                        -                         -                         -
+    exact 95 % interval                                    0 to 1                    0 to 1                    0 to 1
+  logical errors, PyMatching alone                              0                         0                         0
+    rate                                                        -                         -                         -
+    exact 95 % interval                                    0 to 1                    0 to 1                    0 to 1
+  sign test n10 against n01, p-value                            1                         1                         1
+  ratio of the two rates                                        -                         -                         -
+    its 95 % interval                                           -                         -                         -
+  discordant shots re-evaluated                                 0                         0                         0
+    of which the outcome changed                                0                         0                         0
+  by the screen alone: n10 / n01                            0 / 0                     0 / 0                     0 / 0
+  concordant shots with a screen decision inside the margin of rule 1b: 0; re-evaluated: 0 (the sample fixed by a hash of the shot, 1 in 1); outcome changed: 0
+    not re-evaluated: 0; every such shot was re-evaluated
+  the screen against double precision on the 0 re-evaluated shots of the closed blocks: largest difference over all decisions -, near the threshold -; decisions that differ inside the margin 0, outside 0
+  basis X: 0 blocks closed; seeds -; zero-syndrome shots 0
+  basis Z: 0 blocks closed; seeds -; zero-syndrome shots 0
+
+THE LEDGER OF THE MEASUREMENT (f_ledger.json; NOT the ledger of rule 3, which is not read or written)
+  screened shots: 400 of the cap 60000000; double-precision passes: 82 of the cap 83 (of which the measurement 0); screen passes apart, not in the cap: 82
+  p of order 1 (0.003): screened X 400, Z 0; double precision X: discordant 0, rest 0, sample 0; Z: discordant 0, rest 0, sample 0
+  p of order 2 (0.002): screened X 0, Z 0; double precision X: discordant 0, rest 0, sample 0; Z: discordant 0, rest 0, sample 0
+  apart: port_check_f64 80, port_check_screen 80, rule2_f64 2, rule2_screen 2
+
+NOT SAID, WHATEVER THE OUTCOME (plan section 4)
+  - anything about other distances, other models, other noise models or the vendor's deployed arithmetic (the vendor's 16-bit runner is not what is measured: rule 1 compared it with my copy at p = 0.006 and 0.003 only)
+  - that the certified failing sets cause the difference (the measurement does not identify the faults of a shot)
+  - any extrapolation in p or in d; no crossing point beyond a bracket between two values of p; no fitted curve
+
+FLAGS
+  - the plan file was not checked against its pin (a self-check configuration)
+  - THE NETWORK IS NOT THE FAST MODEL: random-network-of-the-self-checks-of-measurement-F-4x12x12x4-seed-20261125-bias--0.6 (a self-check)
+  - the screen runs on the processor (its CPU fallback), not on a graphics card
+
+Per block (seed, SHA-256 of its shots, the four counts by the screen and after the re-evaluation, the shots
+re-evaluated and changed): f_results.json, 'per_p' -> p -> 'blocks'.
+[2026-11-25T20:04:04Z +   197.1s] END: exit code 10 (stopped early): REFUSED: the plan file '/tmp/measure_f_test_rk6uiolr/PLAN_MEDIDA_F.md' has SHA-256 c6ee0e768193af24228f5c4a0b01fc996602a9fa0761ec2b5106aeb4ae31a518, the code pins 2dc8a2e7f0f10bb0a46b11a163961d1b35c3b90821e40c4dc115565d2f50d4a1 (f_core.PLAN_F_SHA256): the measurement does not start
+[2026-11-25T20:04:04Z +   197.1s] FLAG: the plan file was not checked against its pin (a self-check configuration)
+[2026-11-25T20:04:04Z +   197.1s] FLAG: THE NETWORK IS NOT THE FAST MODEL: random-network-of-the-self-checks-of-measurement-F-4x12x12x4-seed-20261125-bias--0.6 (a self-check)
+[2026-11-25T20:04:04Z +   197.1s] network: 3 convolutions, SHA-256 random-network-of-the-self-checks-of-measurement-F-4x12x12x4-seed-20261125-bias--0.6
+[2026-11-25T20:04:04Z +   197.1s] double precision: inline
+[2026-11-25T20:04:04Z +   197.1s] screen: cpu, float32, blocks of 64 shots
+[2026-11-25T20:04:04Z +   197.1s] FLAG: the screen runs on the processor (its CPU fallback), not on a graphics card
+[2026-11-25T20:04:04Z +   197.3s] circuits and matchers at d=9 T=9 for 2 values of p and 2 bases (0.2 s)
+[2026-11-25T20:04:04Z +   191.2s] basis X: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.600098
+[2026-11-25T20:04:04Z +   191.5s] basis Z: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.600098
+[2026-11-25T20:04:04Z +   197.8s] stop rule 2: no decision equals 1 on the zero syndrome (my copy and the screen, both bases)
+[2026-11-25T20:04:04Z +   198.0s] port check p=0.003 basis X: 20 inputs; largest difference near the threshold 2.4772028337505247e-06, over all decisions 2.914927343056206e-06; 0 inputs violate a limit; 0 screen logits not finite; my copy 0.005 s per pass
+[2026-11-25T20:04:05Z +   198.3s] port check p=0.003 basis Z: 20 inputs; largest difference near the threshold 2.1071801818983715e-06, over all decisions 2.4981610660113063e-06; 0 inputs violate a limit; 0 screen logits not finite; my copy 0.005 s per pass
+[2026-11-25T20:04:05Z +   198.7s] port check p=0.002 basis X: 20 inputs; largest difference near the threshold 1.7960674243422403e-06, over all decisions 2.1969958163836623e-06; 0 inputs violate a limit; 0 screen logits not finite; my copy 0.005 s per pass
+[2026-11-25T20:04:05Z +   199.0s] port check p=0.002 basis Z: 20 inputs; largest difference near the threshold 1.9494226874972043e-06, over all decisions 1.9731854941085203e-06; 0 inputs violate a limit; 0 screen logits not finite; my copy 0.005 s per pass
+[2026-11-25T20:04:05Z +   199.0s] port check passed: 80 inputs
+[2026-11-25T20:04:05Z +   199.0s] ===== p = 0.003 (order 1): up to 2 blocks of 400 shots per basis, time limit 60 min =====
+[2026-11-25T20:04:07Z +   200.4s] p=0.003 X block 0 (seed 20367000): 400 shots screened in 1.4 s (283 shots/s; 283 over the session); by the screen: both right 199, pipeline wrong only 200, matcher wrong only 0, both wrong 1; inside the margin 400; to double precision: 200 discordant + 19 of the sample
+[2026-11-25T20:04:10Z +   203.1s] p=0.003 Z block 0 (seed 20417000): 400 shots screened in 1.4 s (292 shots/s; 287 over the session); by the screen: both right 206, pipeline wrong only 194, matcher wrong only 0, both wrong 0; inside the margin 400; to double precision: 194 discordant + 26 of the sample
+[2026-11-25T20:04:12Z +   206.0s] p=0.003 X block 1 (seed 20367001): 400 shots screened in 1.4 s (285 shots/s; 286 over the session); by the screen: both right 198, pipeline wrong only 201, matcher wrong only 0, both wrong 1; inside the margin 400; to double precision: 201 discordant + 15 of the sample
+[2026-11-25T20:04:15Z +   208.8s] p=0.003 Z block 1 (seed 20417001): 400 shots screened in 1.4 s (289 shots/s; 287 over the session); by the screen: both right 201, pipeline wrong only 197, matcher wrong only 0, both wrong 2; inside the margin 400; to double precision: 197 discordant + 18 of the sample
+[2026-11-25T20:04:17Z +   210.2s] p=0.003 basis X: fewer than 20000 shots inside the margin: the 365 that the sample does not hold are re-evaluated too
+[2026-11-25T20:04:19Z +   212.5s] p=0.003 basis Z: fewer than 20000 shots inside the margin: the 365 that the sample does not hold are re-evaluated too
+[2026-11-25T20:04:21Z +   214.9s] p = 0.003: complete; shots made: X 800, Z 800; 0.3 min
+[2026-11-25T20:04:21Z +   214.9s] ===== p = 0.002 (order 2): up to 2 blocks of 400 shots per basis, time limit 60 min =====
+[2026-11-25T20:04:23Z +   216.3s] p=0.002 X block 0 (seed 20467000): 400 shots screened in 1.4 s (289 shots/s; 288 over the session); by the screen: both right 205, pipeline wrong only 195, matcher wrong only 0, both wrong 0; inside the margin 400; to double precision: 195 discordant + 29 of the sample
+[2026-11-25T20:04:25Z +   219.0s] p=0.002 Z block 0 (seed 20517000): 400 shots screened in 1.4 s (292 shots/s; 288 over the session); by the screen: both right 215, pipeline wrong only 185, matcher wrong only 0, both wrong 0; inside the margin 400; to double precision: 185 discordant + 23 of the sample
+[2026-11-25T20:04:28Z +   221.7s] p=0.002 X block 1 (seed 20467001): 400 shots screened in 1.4 s (290 shots/s; 289 over the session); by the screen: both right 201, pipeline wrong only 199, matcher wrong only 0, both wrong 0; inside the margin 400; to double precision: 199 discordant + 22 of the sample
+[2026-11-25T20:04:31Z +   224.5s] p=0.002 Z block 1 (seed 20517001): 400 shots screened in 1.4 s (281 shots/s; 288 over the session); by the screen: both right 215, pipeline wrong only 185, matcher wrong only 0, both wrong 0; inside the margin 400; to double precision: 185 discordant + 19 of the sample
+[2026-11-25T20:04:32Z +   225.8s] p=0.002 basis X: fewer than 20000 shots inside the margin: the 355 that the sample does not hold are re-evaluated too
+[2026-11-25T20:04:35Z +   228.1s] p=0.002 basis Z: fewer than 20000 shots inside the margin: the 388 that the sample does not hold are re-evaluated too
+[2026-11-25T20:04:37Z +   230.5s] p = 0.002: complete; shots made: X 800, Z 800; 0.3 min
+[2026-11-25T20:04:37Z +   230.5s] END: exit code 0 (all four values of p ran to their number of shots)
+[2026-11-25T20:04:37Z +   230.6s] FLAG: a checkpoint of an earlier start was in the output folder: it is kept as f_checkpoint.earlier.1795637077.json
+[2026-11-25T20:04:37Z +   230.6s] FLAG: the plan file was not checked against its pin (a self-check configuration)
+[2026-11-25T20:04:37Z +   230.6s] END: exit code 10 (stopped early): REFUSED: the ledger /tmp/measure_f_test_it94s21e/f_ledger.json counts 3200 screened shots of an earlier run of measurement F.  PLAN_MEDIDA_F.md section 2: 'No p is added, repeated or extended after results are seen': nothing is run; the author decides with that ledger in front of him
+[2026-11-25T20:04:37Z +   230.6s] FLAG: the plan file was not checked against its pin (a self-check configuration)
+[2026-11-25T20:04:37Z +   230.6s] END: exit code 10 (stopped early): REFUSED: stim is 1.16.0; PLAN_MEDIDA_F.md section 2 fixes 0.0.0
+pass  test_measure_f.test_real_the_stops_with_exit_15_11_and_10                                  39.44s
+------------------------------------------------------------------------------
+tests passed: 24   failed: 0   total time: 230.6s
+RESULT: OK

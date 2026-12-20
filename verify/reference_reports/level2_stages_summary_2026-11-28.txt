@@ -1,0 +1,9 @@
+[verify_l2 +    0.0s] python 3.13.18; 4 CPUs
+[verify_l2 +    3.8s] deposit copy /kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-deposit-verify-l1: 77 files, each with its listed SHA-256
+[verify_l2 +    3.8s] plan: PLAN_VERIFICACION_NIVEL2.md SHA-256 f5f046e1b93e8b0b4ca215064cdda8d544ec6c4dff6e9d4dc391d0f2d6bfd508
+[verify_l2 +    3.9s] Fast weight file found in the input dataset, SHA-256 22db7ad25b584d7588493d6ef815381c8d1263cfb29f212391a591b285ad0a05; read in place, never copied
+[verify_l2 +   13.6s] pip install numpy==2.1.3 stim==1.16.0 pymatching==2.4.0 gmpy2==2.2.1 mpmath==1.3.0: exit code 0
+[verify_l2 +   13.6s] running: verify.py --level 2 --only-stages --weights-fast <input> --passes-left 3857
+[verify_l2 + 2648.5s] level 2: exit code 0 in 43.9 min; LEVEL 2: PASS  (12 checks passed, 0 failed, 3 informative, 0 skipped; 506 sets compared, 0 failed; 2634.2 s)
+[verify_l2 + 2648.5s] verdict PASS; summary {"FAIL": 0, "INFO": 3, "PASS": 12, "SKIP": 0, "sets_compared": 506, "sets_failed": 0}
+[verify_l2 + 2648.5s] ledger: 1012 passes made; Fast model 497155 of 500000 after this run

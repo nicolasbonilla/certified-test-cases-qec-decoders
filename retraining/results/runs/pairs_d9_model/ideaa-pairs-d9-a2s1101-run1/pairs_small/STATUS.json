@@ -1,0 +1,53 @@
+{
+  "driver_exit_code": 0,
+  "machine": {
+    "cuda": true,
+    "gpus": [
+      {
+        "cap": [
+          7,
+          5
+        ],
+        "name": "Tesla T4"
+      },
+      {
+        "cap": [
+          7,
+          5
+        ],
+        "name": "Tesla T4"
+      }
+    ],
+    "logical_cpus": 4,
+    "nvidia_smi": [
+      "0, Tesla T4, 15360 MiB, 580.178.04",
+      "1, Tesla T4, 15360 MiB, 580.178.04"
+    ],
+    "torch": "2.11.0+cu130"
+  },
+  "mode": "dual",
+  "model": {
+    "eval_shim_sha256": "975f8812ef83a4678d3fae73b8366673950f1de05af549d515b73e4534bdc0e6",
+    "label": "A2_1101",
+    "pin_line_after": "WEIGHTS_SHA256 = \"507fe6f5d715cfabf39fa4075d9046f09df7ab2cbed61657026260c5c50eceed\"",
+    "pin_line_before": "WEIGHTS_SHA256 = \"22db7ad25b584d7588493d6ef815381c8d1263cfb29f212391a591b285ad0a05\"",
+    "pq_core_sha256_after": "0826fe7e135089e4b8144e3e01ade4ab7e4c791573ffe302183c092bd7e8cc38",
+    "pq_core_sha256_before": "b86b9ccc51ebac910846cee0e5597ae2414ac4bbf5c22eb0d043829833649eac",
+    "weights_sha256_expected": "507fe6f5d715cfabf39fa4075d9046f09df7ab2cbed61657026260c5c50eceed",
+    "weights_sha256_found": "507fe6f5d715cfabf39fa4075d9046f09df7ab2cbed61657026260c5c50eceed"
+  },
+  "notebook": "ideaa-pairs-d9-a2s1101-run1",
+  "priors_checked": [
+    {
+      "marker": {
+        "label": "A2_1101",
+        "notebook": "ideaa-pairs-d9-a2s1101-timing",
+        "weights_sha256": "507fe6f5d715cfabf39fa4075d9046f09df7ab2cbed61657026260c5c50eceed"
+      },
+      "prior": "/kaggle/input/notebooks/KAGGLE_ACCOUNT/ideaa-pairs-d9-a2s1101-timing/pairs_out"
+    }
+  ],
+  "seconds_total": 36815.65605187416,
+  "setup_exit_code": 0,
+  "status": "the driver ended normally"
+}

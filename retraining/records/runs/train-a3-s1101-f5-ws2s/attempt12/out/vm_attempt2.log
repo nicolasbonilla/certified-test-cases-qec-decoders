@@ -1,0 +1,334 @@
+p6: start job=train-a3-s1101-f5-ws2s attempt=2 vm=p6-train-a3-s1101-f5-ws2s-a2 zone=europe-west4-a 2026-12-07T07:33:41Z
+Copying file://- to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/status/attempt-2.txt
+  
+
+Copying gs://p6-retraining-ew4-ckpt7610/code/p6_code.tar.gz to file:///work/p6_code.tar.gz
+  
+.
+
+Average throughput: 239.2MiB/s
+Copying gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/job.sh to file:///work/job.sh
+  
+
+At gs://p6-retraining-ew4-ckpt7610/wheels/**, worker process 1518 thread 131968351631168 listed 64...
+Copying gs://p6-retraining-ew4-ckpt7610/wheels/PYVERSION to file:///work/wheels/PYVERSION
+Copying gs://p6-retraining-ew4-ckpt7610/wheels/SHA256SUMS to file:///work/wheels/SHA256SUMS
+  
+Copying gs://p6-retraining-ew4-ckpt7610/wheels/antlr4_python3_runtime-4.9.3-py3-none-any.whl to file:///work/wheels/antlr4_python3_runtime-4.9.3-py3-none-any.whl
+Copying gs://p6-retraining-ew4-ckpt7610/wheels/contourpy-1.4.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl to file:///work/wheels/contourpy-1.4.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+Copying gs://p6-retraining-ew4-ckpt7610/wheels/cuda_bindings-12.9.11-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl to file:///work/wheels/cuda_bindings-12.9.11-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl
+Copying gs://p6-retraining-ew4-ckpt7610/wheels/cuda_core-1.3.1-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl to file:///work/wheels/cuda_core-1.3.1-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl
+Copying gs://p6-retraining-ew4-ckpt7610/wheels/cuda_pathfinder-1.9.1-py3-none-any.whl to file:///work/wheels/cuda_pathfinder-1.9.1-py3-none-any.whl
+Copying gs://p6-retraining-ew4-ckpt7610/wheels/cuda_toolkit-12.8.1-py2.py3-none-any.whl to file:///work/wheels/cuda_toolkit-12.8.1-py2.py3-none-any.whl
+Copying gs://p6-retraining-ew4-ckpt7610/wheels/cudensitymat_cu12-0.7.1-py3-none-manylinux2014_x86_64.whl to file:///work/wheels/cudensitymat_cu12-0.7.1-py3-none-manylinux2014_x86_64.whl
+Copying gs://p6-retraining-ew4-ckpt7610/wheels/cupauliprop_cu12-0.5.1-py3-none-manylinux2014_x86_64.whl to file:///work/wheels/cupauliprop_cu12-0.5.1-py3-none-manylinux2014_x86_64.whl
+Copying gs://p6-retraining-ew4-ckpt7610/wheels/cupy_cuda12x-14.2.0-cp312-cp312-manylinux2014_x86_64.whl to file:///work/wheels/cupy_cuda12x-14.2.0-cp312-cp312-manylinux2014_x86_64.whl
+Copying gs://p6-retraining-ew4-ckpt7610/wheels/cuquantum_python_cu12-26.11.0-cp312-cp312-manylinux2014_x86_64.whl to file:///work/wheels/cuquantum_python_cu12-26.11.0-cp312-cp312-manylinux2014_x86_64.whl
+Copying gs://p6-retraining-ew4-ckpt7610/wheels/custabilizer_cu12-0.5.0-py3-none-manylinux2014_x86_64.whl to file:///work/wheels/custabilizer_cu12-0.5.0-py3-none-manylinux2014_x86_64.whl
+Copying gs://p6-retraining-ew4-ckpt7610/wheels/custatevec_cu12-1.15.1-py3-none-manylinux2014_x86_64.whl to file:///work/wheels/custatevec_cu12-1.15.1-py3-none-manylinux2014_x86_64.whl
+Copying gs://p6-retraining-ew4-ckpt7610/wheels/cutensor_cu12-2.8.1-py3-none-manylinux2014_x86_64.whl to file:///work/wheels/cutensor_cu12-2.8.1-py3-none-manylinux2014_x86_64.whl
+Copying gs://p6-retraining-ew4-ckpt7610/wheels/cutensornet_cu12-2.15.0-py3-none-manylinux2014_x86_64.whl to file:///work/wheels/cutensornet_cu12-2.15.0-py3-none-manylinux2014_x86_64.whl
+Copying gs://p6-retraining-ew4-ckpt7610/wheels/cycler-0.12.1-py3-none-any.whl to file:///work/wheels/cycler-0.12.1-py3-none-any.whl
+Copying gs://p6-retraining-ew4-ckpt7610/wheels/filelock-4.3.2-py3-none-any.whl to file:///work/wheels/filelock-4.3.2-py3-none-any.whl
+Copying gs://p6-retraining-ew4-ckpt7610/wheels/fonttools-4.69.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl to file:///work/wheels/fonttools-4.69.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+Copying gs://p6-retraining-ew4-ckpt7610/wheels/fsspec-2026.9.0-py3-none-any.whl to file:///work/wheels/fsspec-2026.9.0-py3-none-any.whl
+Copying gs://p6-retraining-ew4-ckpt7610/wheels/gmpy2-2.2.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl to file:///work/wheels/gmpy2-2.2.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
+Copying gs://p6-retraining-ew4-ckpt7610/wheels/hydra_core-1.3.8-py3-none-any.whl to file:///work/wheels/hydra_core-1.3.8-py3-none-any.whl
+Copying gs://p6-retraining-ew4-ckpt7610/wheels/jinja2-3.1.6-py3-none-any.whl to file:///work/wheels/jinja2-3.1.6-py3-none-any.whl
+Copying gs://p6-retraining-ew4-ckpt7610/wheels/kiwisolver-1.5.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl to file:///work/wheels/kiwisolver-1.5.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+Copying gs://p6-retraining-ew4-ckpt7610/wheels/markupsafe-3.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl to file:///work/wheels/markupsafe-3.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Copying gs://p6-retraining-ew4-ckpt7610/wheels/matplotlib-3.11.2-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl to file:///work/wheels/matplotlib-3.11.2-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+Copying gs://p6-retraining-ew4-ckpt7610/wheels/mpmath-1.3.0-py3-none-any.whl to file:///work/wheels/mpmath-1.3.0-py3-none-any.whl
+Copying gs://p6-retraining-ew4-ckpt7610/wheels/networkx-3.7-py3-none-any.whl to file:///work/wheels/networkx-3.7-py3-none-any.whl
+Copying gs://p6-retraining-ew4-ckpt7610/wheels/numpy-2.1.3-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl to file:///work/wheels/numpy-2.1.3-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
+Copying gs://p6-retraining-ew4-ckpt7610/wheels/nvidia_cublas_cu12-12.8.4.1-py3-none-manylinux_2_27_x86_64.whl to file:///work/wheels/nvidia_cublas_cu12-12.8.4.1-py3-none-manylinux_2_27_x86_64.whl
+Copying gs://p6-retraining-ew4-ckpt7610/wheels/nvidia_cuda_cupti_cu12-12.8.90-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl to file:///work/wheels/nvidia_cuda_cupti_cu12-12.8.90-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+Copying gs://p6-retraining-ew4-ckpt7610/wheels/nvidia_cuda_nvrtc_cu12-12.8.93-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl to file:///work/wheels/nvidia_cuda_nvrtc_cu12-12.8.93-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl
+Copying gs://p6-retraining-ew4-ckpt7610/wheels/nvidia_cuda_runtime_cu12-12.8.90-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl to file:///work/wheels/nvidia_cuda_runtime_cu12-12.8.90-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+Copying gs://p6-retraining-ew4-ckpt7610/wheels/nvidia_cudnn_cu12-9.19.0.56-py3-none-manylinux_2_27_x86_64.whl to file:///work/wheels/nvidia_cudnn_cu12-9.19.0.56-py3-none-manylinux_2_27_x86_64.whl
+Copying gs://p6-retraining-ew4-ckpt7610/wheels/nvidia_cufft_cu12-11.3.3.83-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl to file:///work/wheels/nvidia_cufft_cu12-11.3.3.83-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+Copying gs://p6-retraining-ew4-ckpt7610/wheels/nvidia_cufile_cu12-1.13.1.3-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl to file:///work/wheels/nvidia_cufile_cu12-1.13.1.3-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+Copying gs://p6-retraining-ew4-ckpt7610/wheels/nvidia_curand_cu12-10.3.9.90-py3-none-manylinux_2_27_x86_64.whl to file:///work/wheels/nvidia_curand_cu12-10.3.9.90-py3-none-manylinux_2_27_x86_64.whl
+Copying gs://p6-retraining-ew4-ckpt7610/wheels/nvidia_cusolver_cu12-11.7.3.90-py3-none-manylinux_2_27_x86_64.whl to file:///work/wheels/nvidia_cusolver_cu12-11.7.3.90-py3-none-manylinux_2_27_x86_64.whl
+Copying gs://p6-retraining-ew4-ckpt7610/wheels/nvidia_cusparse_cu12-12.5.8.93-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl to file:///work/wheels/nvidia_cusparse_cu12-12.5.8.93-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+Copying gs://p6-retraining-ew4-ckpt7610/wheels/nvidia_cusparselt_cu12-0.7.1-py3-none-manylinux2014_x86_64.whl to file:///work/wheels/nvidia_cusparselt_cu12-0.7.1-py3-none-manylinux2014_x86_64.whl
+Copying gs://p6-retraining-ew4-ckpt7610/wheels/nvidia_nccl_cu12-2.28.9-py3-none-manylinux_2_18_x86_64.whl to file:///work/wheels/nvidia_nccl_cu12-2.28.9-py3-none-manylinux_2_18_x86_64.whl
+Copying gs://p6-retraining-ew4-ckpt7610/wheels/nvidia_nvjitlink_cu12-12.8.93-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl to file:///work/wheels/nvidia_nvjitlink_cu12-12.8.93-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl
+Copying gs://p6-retraining-ew4-ckpt7610/wheels/nvidia_nvshmem_cu12-3.4.5-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl to file:///work/wheels/nvidia_nvshmem_cu12-3.4.5-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+Copying gs://p6-retraining-ew4-ckpt7610/wheels/nvidia_nvtx_cu12-12.8.90-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl to file:///work/wheels/nvidia_nvtx_cu12-12.8.90-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+Copying gs://p6-retraining-ew4-ckpt7610/wheels/nvmath_python-1.0.1-cp312-cp312-manylinux_2_28_x86_64.whl to file:///work/wheels/nvmath_python-1.0.1-cp312-cp312-manylinux_2_28_x86_64.whl
+Copying gs://p6-retraining-ew4-ckpt7610/wheels/omegaconf-2.3.1-py3-none-any.whl to file:///work/wheels/omegaconf-2.3.1-py3-none-any.whl
+Copying gs://p6-retraining-ew4-ckpt7610/wheels/packaging-26.4-py3-none-any.whl to file:///work/wheels/packaging-26.4-py3-none-any.whl
+Copying gs://p6-retraining-ew4-ckpt7610/wheels/pillow-13.0.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl to file:///work/wheels/pillow-13.0.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+Copying gs://p6-retraining-ew4-ckpt7610/wheels/pip-26.3-py3-none-any.whl to file:///work/wheels/pip-26.3-py3-none-any.whl
+Copying gs://p6-retraining-ew4-ckpt7610/wheels/pymatching-2.4.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl to file:///work/wheels/pymatching-2.4.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+Copying gs://p6-retraining-ew4-ckpt7610/wheels/pyparsing-3.3.3-py3-none-any.whl to file:///work/wheels/pyparsing-3.3.3-py3-none-any.whl
+Copying gs://p6-retraining-ew4-ckpt7610/wheels/python_dateutil-4.0.0-py3-none-any.whl to file:///work/wheels/python_dateutil-4.0.0-py3-none-any.whl
+Copying gs://p6-retraining-ew4-ckpt7610/wheels/pyyaml-6.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl to file:///work/wheels/pyyaml-6.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Copying gs://p6-retraining-ew4-ckpt7610/wheels/requirements_p6.txt to file:///work/wheels/requirements_p6.txt
+Copying gs://p6-retraining-ew4-ckpt7610/wheels/safetensors-0.8.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl to file:///work/wheels/safetensors-0.8.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
+Copying gs://p6-retraining-ew4-ckpt7610/wheels/scipy-1.16.3-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl to file:///work/wheels/scipy-1.16.3-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+Copying gs://p6-retraining-ew4-ckpt7610/wheels/setuptools-81.0.0-py3-none-any.whl to file:///work/wheels/setuptools-81.0.0-py3-none-any.whl
+Copying gs://p6-retraining-ew4-ckpt7610/wheels/stim-1.16.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl to file:///work/wheels/stim-1.16.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+Copying gs://p6-retraining-ew4-ckpt7610/wheels/sympy-1.14.0-py3-none-any.whl to file:///work/wheels/sympy-1.14.0-py3-none-any.whl
+Copying gs://p6-retraining-ew4-ckpt7610/wheels/torch-2.11.0+cu128-cp312-cp312-manylinux_2_28_x86_64.whl to file:///work/wheels/torch-2.11.0+cu128-cp312-cp312-manylinux_2_28_x86_64.whl
+Copying gs://p6-retraining-ew4-ckpt7610/wheels/torchinfo-1.8.0-py3-none-any.whl to file:///work/wheels/torchinfo-1.8.0-py3-none-any.whl
+Copying gs://p6-retraining-ew4-ckpt7610/wheels/triton-3.6.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl to file:///work/wheels/triton-3.6.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+Copying gs://p6-retraining-ew4-ckpt7610/wheels/typing_extensions-4.16.0-py3-none-any.whl to file:///work/wheels/typing_extensions-4.16.0-py3-none-any.whl
+Copying gs://p6-retraining-ew4-ckpt7610/wheels/tzdata-2026.6-py2.py3-none-any.whl to file:///work/wheels/tzdata-2026.6-py2.py3-none-any.whl
+...............
+
+Average throughput: 1.6GiB/s
+At gs://p6-retraining-ew4-ckpt7610/data/**, worker process 1775 thread 132027615061824 listed 6...
+Copying gs://p6-retraining-ew4-ckpt7610/data/DATA_MANIFEST.sha256 to file:///work/data/DATA_MANIFEST.sha256
+Copying gs://p6-retraining-ew4-ckpt7610/data/nvidia/ising_decoder_surface_code_1_fast_r9_v1.0.77_fp16.safetensors to file:///work/data/nvidia/ising_decoder_surface_code_1_fast_r9_v1.0.77_fp16.safetensors
+  
+Copying gs://p6-retraining-ew4-ckpt7610/data/p6/a5v3_controls_d9.json to file:///work/data/p6/a5v3_controls_d9.json
+Copying gs://p6-retraining-ew4-ckpt7610/data/p6/nvidia_targets_a5v3_controls_d9.npz to file:///work/data/p6/nvidia_targets_a5v3_controls_d9.npz
+Copying gs://p6-retraining-ew4-ckpt7610/data/p6/nvidia_targets_certified_d9_v2.npz to file:///work/data/p6/nvidia_targets_certified_d9_v2.npz
+Copying gs://p6-retraining-ew4-ckpt7610/data/p6/split_d9_v2.json to file:///work/data/p6/split_d9_v2.json
+
+
+Average throughput: 83.3MiB/s
+At gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/ckpt/**, worker process 1994 thread 126546154972992 listed 6...
+Copying gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/ckpt/p6_g000000200.ckpt to file:///work/ckpt/p6_g000000200.ckpt
+Copying gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/ckpt/p6_g000000200.ckpt.json to file:///work/ckpt/p6_g000000200.ckpt.json
+  
+Copying gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/ckpt/p6_g000000400.ckpt to file:///work/ckpt/p6_g000000400.ckpt
+Copying gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/ckpt/p6_g000000400.ckpt.json to file:///work/ckpt/p6_g000000400.ckpt.json
+Copying gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/ckpt/p6_g000000600.ckpt to file:///work/ckpt/p6_g000000600.ckpt
+Copying gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/ckpt/p6_g000000600.ckpt.json to file:///work/ckpt/p6_g000000600.ckpt.json
+.
+
+Average throughput: 284.9MiB/s
+p6: pinned wheels staged; job.sh installs them into its own venv
+Mon Dec  7 07:33:56 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.178.04             Driver Version: 580.178.04     CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA L4                      On  |   00000000:00:03.0 Off |                    0 |
+| N/A   62C    P8             14W /   72W |       0MiB /  23034MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+[p6-job 07:33:57] train job train-a3-s1101-f5-ws2s attempt 2: arm A3 seed 1101 f 0.0500 noise mix N 20000000
+[p6-job 07:33:57] free disk under /work: 65 GB (need 15)
+[p6-job 07:34:10] inputs verified (code, data, wheels) against their SHA-256 lists
+[p6-job 07:34:10] python candidate python3.12 -> 3.12
+[p6-job 07:34:10] creating venv with python3.12
+The virtual environment was not created successfully because ensurepip is not
+available.  On Debian/Ubuntu systems, you need to install the python3-venv
+package using the following command.
+
+    apt install python3.12-venv
+
+You may need to use sudo with that command.  After installing the python3-venv
+package, recreate your virtual environment.
+
+Failing command: /work/venv/bin/python3.12
+
+[p6-job 07:34:10] venv with pip failed; trying --without-pip and the staged pip wheel
+Processing /work/wheels/pip-26.3-py3-none-any.whl
+Installing collected packages: pip
+Successfully installed pip-26.3
+[p6-job] torch 2.11.0+cu128 cuda 12.8 cudnn 91900 gpus 1
+[p6-job] env: 0, NVIDIA L4, 8.9, 23034 MiB, 580.178.04 | 3.12.3 | torch 2.11.0+cu128 | driver 580.178.04
+[p6-job 07:36:07] P6_SHARED_GPU=1: world size 2 as two ranks on one GPU (gloo); the VM has 1 GPU(s)
+[p6-job 07:36:07] repo /work/train/repo_a2 (study) ready; patch diff sha256 efa4cb54b77319f69de64b4cd3706c4fab53146553e8d642233c1ab6ca592c83
+At file:///work/ckpt/**, worker process 2504 thread 132603835422528 listed 8...
+At gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/ckpt/**, worker process 2504 thread 132603835422528 listed 6...
+Copying file:///work/ckpt/p6_g000000800.ckpt to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/ckpt/p6_g000000800.ckpt
+Copying file:///work/ckpt/p6_g000000800.ckpt.json to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/ckpt/p6_g000000800.ckpt.json
+  
+..
+
+Average throughput: 43.8MiB/s
+At file:///work/out/**, worker process 2717 thread 127952290654016 listed 11...
+At gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/out/**, worker process 2717 thread 127952290654016 listed 13...
+Copying file:///work/out/env_attempt2.json to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/out/env_attempt2.json
+Copying file:///work/out/fingerprint_attempt2.json to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/out/fingerprint_attempt2.json
+  
+Copying file:///work/out/nvidia_smi_attempt2.txt to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/out/nvidia_smi_attempt2.txt
+Copying file:///work/out/p6_checkpoints.jsonl to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/out/p6_checkpoints.jsonl
+Copying file:///work/out/p6_events.jsonl to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/out/p6_events.jsonl
+Copying file:///work/out/p6_trace.jsonl to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/out/p6_trace.jsonl
+Copying file:///work/out/pip_install_attempt2.log to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/out/pip_install_attempt2.log
+Copying file:///work/out/pool_A3.json to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/out/pool_A3.json
+Copying file:///work/out/repo_a2.patches.diff to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/out/repo_a2.patches.diff
+Copying file:///work/out/train_attempt2.log to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/out/train_attempt2.log
+Copying file:///work/out/vm_attempt2.log to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/out/vm_attempt2.log
+.
+
+Average throughput: 3.0MiB/s
+At file:///work/ckpt/**, worker process 3090 thread 130751845128000 listed 12...
+At gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/ckpt/**, worker process 3090 thread 130751845128000 listed 8...
+Copying file:///work/ckpt/p6_g000001000.ckpt to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/ckpt/p6_g000001000.ckpt
+Copying file:///work/ckpt/p6_g000001000.ckpt.json to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/ckpt/p6_g000001000.ckpt.json
+  
+Copying file:///work/ckpt/p6_g000001200.ckpt to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/ckpt/p6_g000001200.ckpt
+Copying file:///work/ckpt/p6_g000001200.ckpt.json to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/ckpt/p6_g000001200.ckpt.json
+..
+
+Average throughput: 95.1MiB/s
+At file:///work/out/**, worker process 3307 thread 133778372241216 listed 11...
+At gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/out/**, worker process 3307 thread 133778372241216 listed 20...
+Copying file:///work/out/p6_checkpoints.jsonl to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/out/p6_checkpoints.jsonl
+Copying file:///work/out/p6_trace.jsonl to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/out/p6_trace.jsonl
+  
+Copying file:///work/out/train_attempt2.log to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/out/train_attempt2.log
+Copying file:///work/out/vm_attempt2.log to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/out/vm_attempt2.log
+.
+
+Average throughput: 2.3MiB/s
+At file:///work/ckpt/**, worker process 3542 thread 136042870880064 listed 16...
+At gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/ckpt/**, worker process 3542 thread 136042870880064 listed 12...
+Copying file:///work/ckpt/p6_g000001400.ckpt to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/ckpt/p6_g000001400.ckpt
+Copying file:///work/ckpt/p6_g000001400.ckpt.json to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/ckpt/p6_g000001400.ckpt.json
+  
+Copying file:///work/ckpt/p6_g000001600.ckpt to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/ckpt/p6_g000001600.ckpt
+Copying file:///work/ckpt/p6_g000001600.ckpt.json to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/ckpt/p6_g000001600.ckpt.json
+..
+
+Average throughput: 100.5MiB/s
+At file:///work/out/**, worker process 3759 thread 137572832278336 listed 11...
+At gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/out/**, worker process 3759 thread 137572832278336 listed 20...
+Copying file:///work/out/p6_checkpoints.jsonl to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/out/p6_checkpoints.jsonl
+Copying file:///work/out/p6_trace.jsonl to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/out/p6_trace.jsonl
+  
+Copying file:///work/out/train_attempt2.log to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/out/train_attempt2.log
+Copying file:///work/out/vm_attempt2.log to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/out/vm_attempt2.log
+.
+
+Average throughput: 3.7MiB/s
+At file:///work/ckpt/**, worker process 3996 thread 129618729584448 listed 20...
+At gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/ckpt/**, worker process 3996 thread 129618729584448 listed 16...
+Copying file:///work/ckpt/p6_g000001800.ckpt to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/ckpt/p6_g000001800.ckpt
+Copying file:///work/ckpt/p6_g000001800.ckpt.json to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/ckpt/p6_g000001800.ckpt.json
+  
+Copying file:///work/ckpt/p6_g000002000.ckpt to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/ckpt/p6_g000002000.ckpt
+Copying file:///work/ckpt/p6_g000002000.ckpt.json to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/ckpt/p6_g000002000.ckpt.json
+..
+
+Average throughput: 98.1MiB/s
+At file:///work/out/**, worker process 4212 thread 125260060985152 listed 11...
+At gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/out/**, worker process 4212 thread 125260060985152 listed 20...
+Copying file:///work/out/p6_checkpoints.jsonl to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/out/p6_checkpoints.jsonl
+Copying file:///work/out/p6_trace.jsonl to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/out/p6_trace.jsonl
+  
+Copying file:///work/out/train_attempt2.log to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/out/train_attempt2.log
+Copying file:///work/out/vm_attempt2.log to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/out/vm_attempt2.log
+.
+
+Average throughput: 3.4MiB/s
+At file:///work/ckpt/**, worker process 4453 thread 127520066574144 listed 26...
+At gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/ckpt/**, worker process 4453 thread 127520066574144 listed 20...
+Copying file:///work/ckpt/p6_g000002200.ckpt to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/ckpt/p6_g000002200.ckpt
+Copying file:///work/ckpt/p6_g000002200.ckpt.json to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/ckpt/p6_g000002200.ckpt.json
+  
+Copying file:///work/ckpt/p6_g000002400.ckpt to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/ckpt/p6_g000002400.ckpt
+Copying file:///work/ckpt/p6_g000002400.ckpt.json to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/ckpt/p6_g000002400.ckpt.json
+Copying file:///work/ckpt/p6_g000002600.ckpt to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/ckpt/p6_g000002600.ckpt
+Copying file:///work/ckpt/p6_g000002600.ckpt.json to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/ckpt/p6_g000002600.ckpt.json
+..
+
+Average throughput: 162.7MiB/s
+At file:///work/out/**, worker process 4670 thread 129451810662208 listed 11...
+At gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/out/**, worker process 4670 thread 129451810662208 listed 20...
+Copying file:///work/out/p6_checkpoints.jsonl to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/out/p6_checkpoints.jsonl
+Copying file:///work/out/p6_trace.jsonl to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/out/p6_trace.jsonl
+  
+Copying file:///work/out/train_attempt2.log to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/out/train_attempt2.log
+Copying file:///work/out/vm_attempt2.log to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/out/vm_attempt2.log
+.
+
+Average throughput: 17.5MiB/s
+At file:///work/ckpt/**, worker process 4903 thread 125607471507264 listed 30...
+At gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/ckpt/**, worker process 4903 thread 125607471507264 listed 26...
+Copying file:///work/ckpt/p6_g000002800.ckpt to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/ckpt/p6_g000002800.ckpt
+Copying file:///work/ckpt/p6_g000002800.ckpt.json to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/ckpt/p6_g000002800.ckpt.json
+  
+Copying file:///work/ckpt/p6_g000003000.ckpt to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/ckpt/p6_g000003000.ckpt
+Copying file:///work/ckpt/p6_g000003000.ckpt.json to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/ckpt/p6_g000003000.ckpt.json
+..
+
+Average throughput: 87.7MiB/s
+At file:///work/out/**, worker process 5121 thread 137517521733440 listed 11...
+At gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/out/**, worker process 5121 thread 137517521733440 listed 20...
+Copying file:///work/out/p6_checkpoints.jsonl to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/out/p6_checkpoints.jsonl
+Copying file:///work/out/p6_trace.jsonl to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/out/p6_trace.jsonl
+  
+Copying file:///work/out/train_attempt2.log to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/out/train_attempt2.log
+Copying file:///work/out/vm_attempt2.log to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/out/vm_attempt2.log
+.
+
+Average throughput: 19.5MiB/s
+At file:///work/ckpt/**, worker process 5357 thread 134051952813888 listed 34...
+At gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/ckpt/**, worker process 5357 thread 134051952813888 listed 30...
+Copying file:///work/ckpt/p6_g000003200.ckpt to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/ckpt/p6_g000003200.ckpt
+Copying file:///work/ckpt/p6_g000003200.ckpt.json to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/ckpt/p6_g000003200.ckpt.json
+  
+Copying file:///work/ckpt/p6_g000003400.ckpt to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/ckpt/p6_g000003400.ckpt
+Copying file:///work/ckpt/p6_g000003400.ckpt.json to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/ckpt/p6_g000003400.ckpt.json
+..
+
+Average throughput: 89.5MiB/s
+At file:///work/out/**, worker process 5574 thread 140638090651456 listed 11...
+At gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/out/**, worker process 5574 thread 140638090651456 listed 20...
+Copying file:///work/out/p6_checkpoints.jsonl to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/out/p6_checkpoints.jsonl
+Copying file:///work/out/p6_trace.jsonl to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/out/p6_trace.jsonl
+  
+Copying file:///work/out/train_attempt2.log to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/out/train_attempt2.log
+Copying file:///work/out/vm_attempt2.log to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/out/vm_attempt2.log
+.
+
+Average throughput: 6.3MiB/s
+At file:///work/ckpt/**, worker process 5809 thread 135217865393984 listed 38...
+At gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/ckpt/**, worker process 5809 thread 135217865393984 listed 34...
+Copying file:///work/ckpt/p6_g000003600.ckpt to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/ckpt/p6_g000003600.ckpt
+Copying file:///work/ckpt/p6_g000003600.ckpt.json to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/ckpt/p6_g000003600.ckpt.json
+  
+Copying file:///work/ckpt/p6_g000003800.ckpt to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/ckpt/p6_g000003800.ckpt
+Copying file:///work/ckpt/p6_g000003800.ckpt.json to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/ckpt/p6_g000003800.ckpt.json
+..
+
+Average throughput: 99.9MiB/s
+At file:///work/out/**, worker process 6026 thread 131980529465152 listed 11...
+At gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/out/**, worker process 6026 thread 131980529465152 listed 20...
+Copying file:///work/out/p6_checkpoints.jsonl to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/out/p6_checkpoints.jsonl
+Copying file:///work/out/p6_trace.jsonl to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/out/p6_trace.jsonl
+  
+Copying file:///work/out/train_attempt2.log to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/out/train_attempt2.log
+Copying file:///work/out/vm_attempt2.log to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/out/vm_attempt2.log
+.
+
+Average throughput: 4.6MiB/s
+p6: PREEMPTED
+Copying file://- to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/status/attempt-2.txt
+  
+.
+At file:///work/ckpt/**, worker process 6291 thread 123253798770496 listed 40...
+At gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/ckpt/**, worker process 6291 thread 123253798770496 listed 38...
+Copying file:///work/ckpt/p6_g000004000.ckpt to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/ckpt/p6_g000004000.ckpt
+Copying file:///work/ckpt/p6_g000004000.ckpt.json to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/ckpt/p6_g000004000.ckpt.json
+  
+..
+
+Average throughput: 46.9MiB/s
+At file:///work/out/**, worker process 6506 thread 135169444104000 listed 11...
+At gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/out/**, worker process 6506 thread 135169444104000 listed 20...
+Copying file:///work/out/p6_checkpoints.jsonl to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/out/p6_checkpoints.jsonl
+Copying file:///work/out/p6_trace.jsonl to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/out/p6_trace.jsonl
+  
+Copying file:///work/out/train_attempt2.log to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/out/train_attempt2.log
+Copying file:///work/out/vm_attempt2.log to gs://p6-retraining-ew4-ckpt7610/jobs/train-a3-s1101-f5-ws2s/out/vm_attempt2.log

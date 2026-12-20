@@ -1,0 +1,20 @@
+[E3c] pq_run with weights sha256 22db7ad25b584d7588493d6ef815381c8d1263cfb29f212391a591b285ad0a05
+[pq 2026-12-01T05:06:51Z +    0.1s] double precision: 2 separate process(es), 1 linear-algebra thread(s) each
+[pq 2026-12-01T05:06:56Z +    4.9s] screen: Tesla T4 cuda, blocks of 64 shots, TF32 probe exact: True
+[pq 2026-12-01T05:06:56Z +    5.5s] basis X: 11899 mechanisms, 720 detectors, circuits as pinned (0.6 s)
+[pq 2026-12-01T05:06:57Z +    6.0s] basis Z: 11898 mechanisms, 720 detectors, circuits as pinned (0.5 s)
+[2026-12-01T05:06:57Z +     6.6s] basis X: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -4.69528
+[2026-12-01T05:06:57Z +     6.7s] basis Z: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -4.75443
+[pq 2026-12-01T05:06:58Z +    6.9s] self-check basis X: 67 pairs, symptoms equal by two routes; two-path check on 14 pairs passed; screen change with the batch 0
+[pq 2026-12-01T05:06:58Z +    7.6s] self-check basis Z: 67 pairs, symptoms equal by two routes; two-path check on 14 pairs passed; screen change with the batch 0
+[pq 2026-12-01T05:07:03Z +   12.2s] port check basis X: 128 pairs; largest difference 4.19e-05 (near the threshold 3.84e-06); 0 violations; double precision 0.035 s per pass
+[pq 2026-12-01T05:07:07Z +   16.9s] port check basis Z: 128 pairs; largest difference 4.87e-05 (near the threshold 3.3e-06); 0 violations; double precision 0.035 s per pass
+[pq 2026-12-01T05:10:52Z +  241.8s] block X-0000: 250000 pairs screened in 224.9 s (1112 pairs/s); screen failing 0.006:0/0.003:0; inside the margin 110; sample 2470; to double precision 2579
+[pq 2026-12-01T05:12:07Z +  315.9s] block X-0000 closed: 2579 re-evaluated (largest logit difference 4.43e-05; decisions differing inside the margin 0); failing in double precision 0.006:0/0.003:0; outcomes changed 0.006:0/0.003:0; 1 blocks recorded
+[pq 2026-12-01T05:12:07Z +  315.9s] PAIRS AT d = 9 (PLAN_ESTUDIO_PAREJAS_D9.md) -- timing run
+[pq 2026-12-01T05:12:07Z +  315.9s] status: ended normally (exit 0)
+[pq 2026-12-01T05:12:07Z +  315.9s] NOT part of the enumeration (mode timing)
+[pq 2026-12-01T05:12:07Z +  315.9s] throughput: {"pairs": 250000, "seconds_screening": 224.89932107925415, "pairs_per_second": 1111.608513535265, "blocks": [["X-0000", 224.89932107925415, 2579]]}
+[pq 2026-12-01T05:12:07Z +  315.9s] double precision: 2579 passes, 0.0565 s per pass per worker
+[pq 2026-12-01T05:12:07Z +  315.9s] ledger (own; never added to rule 3's): {"f64:crosscheck": 0, "f64:pairs": 2579, "f64:port_check": 256, "f64:rule2": 2, "f64:selfcheck": 0, "interval": 0, "screen:crosscheck": 0, "screen:pairs": 250000, "screen:port_check": 256, "screen:rule2": 2, "screen:selfcheck": 396}
+[pq 2026-12-01T05:12:07Z +  315.9s] timing (s): {"units": 2.2, "encode": 0.0, "launch": 200.4, "wait": 0.9, "postprocess": 19.7, "matching": 1.2, "sample_hash": 0.4, "bookkeeping": 0.1, "close": 0.3}

@@ -1,0 +1,47 @@
+[{"stream_name":"stdout","time":0.764340759,"data":"[   0.00 min] evaluation session s2t002, mode t4 (frozen programs; outputs sealed)\n"}
+,{"stream_name":"stdout","time":0.804472295,"data":"[   0.00 min] step machine: 4 CPU(s); GPUs: Tesla T4; Tesla T4\n"}
+,{"stream_name":"stdout","time":34.412249143,"data":"[   0.56 min] step code: package manifest 0ac2c6dbd6ec56202c0b03085307a2e0e3f78d34f60e0e758a8e8a489a153a0d = registered; 673 files verified\n"}
+,{"stream_name":"stdout","time":47.76128638,"data":"[   0.78 min] step pins: pip rc=0; versions {\"gmpy2\": \"IMPORT-ERROR ModuleNotFoundError\", \"mpmath\": \"1.3.0\", \"numpy\": \"2.1.3\", \"pymatching\": \"2.4.0\", \"python\": \"3.13.16\", \"scipy\": \"1.16.3\", \"stim\": \"1.16.0\", \"torch\": \"2.11.0+cu130\"}\n"}
+,{"stream_name":"stdout","time":47.761746197,"data":"[   0.78 min] step eval shim: sitecustomize.py 975f8812ef83a4678d3fae73b8366673950f1de05af549d515b73e4534bdc0e6\n"}
+,{"stream_name":"stdout","time":48.317081791,"data":"[   0.79 min] step inputs: 2 model file(s) and the lists file verified by SHA-256\n"}
+,{"stream_name":"stdout","time":48.586095735,"data":"[   0.80 min] step weight-load self-check (A2_1104, shim on): PASS\n"}
+,{"stream_name":"stdout","time":50.792549191,"data":"[   0.83 min] step gpu probe: process p0 sees Tesla T4\n"}
+,{"stream_name":"stdout","time":52.970100099,"data":"[   0.87 min] step gpu probe: process p1 sees Tesla T4\n"}
+,{"stream_name":"stdout","time":53.532794185,"data":"[   0.88 min] step stim check: 10 re-drawn reference chunks identical: True\n"}
+,{"stream_name":"stdout","time":2764.160308055,"data":"task e2__A2_1105__s1105_d9_p0.003: process p0, exit codes [0], status ok\n"}
+,{"stream_name":"stdout","time":2764.160362773,"data":"task e2__A2_1105__s1105_d9_p0.006: process p0, exit codes [0], status ok\n"}
+,{"stream_name":"stdout","time":2764.16036949,"data":"task e2__A2_1104__s1104_d9_p0.003: process p1, exit codes [0], status ok\n"}
+,{"stream_name":"stdout","time":2764.1603921,"data":"task e2__A2_1104__s1104_d9_p0.006: process p1, exit codes [0], status ok\n"}
+,{"stream_name":"stdout","time":2764.16184045,"data":"sha256 0bd60fd7487a5a05a353ae6b623e3a8fff5566d57953a3ea8357b84f02b7eb6d  SEALED_DO_NOT_OPEN/e2__A2_1104__s1104_d9_p0.003/A2_1104__s1104_d9_p0.003.npz\n"}
+,{"stream_name":"stdout","time":2764.161861264,"data":"sha256 58e952140c268872fa6da543e02d7b3967926008badf9498715217340903ab33  SEALED_DO_NOT_OPEN/e2__A2_1104__s1104_d9_p0.003/stdout.txt\n"}
+,{"stream_name":"stdout","time":2764.161867091,"data":"sha256 6ed8f75af32784bdfc14122f7ac7ad23b7a6cf14d306e4842eebd9c236cad9b0  SEALED_DO_NOT_OPEN/e2__A2_1104__s1104_d9_p0.003/summary_A2_1104.json\n"}
+,{"stream_name":"stdout","time":2764.161910372,"data":"sha256 4f9ffabbf50045cbf9e25fe1eebf19f1b4fad90d7f761033e1b207db19596c70  SEALED_DO_NOT_OPEN/e2__A2_1104__s1104_d9_p0.006/A2_1104__s1104_d9_p0.006.npz\n"}
+,{"stream_name":"stdout","time":2764.161954796,"data":"sha256 eeee284de5f270d0f1d2964c002108ca93ac0e61b26b48eed3bd0c9e5b85054b  SEALED_DO_NOT_OPEN/e2__A2_1104__s1104_d9_p0.006/stdout.txt\n"}
+,{"stream_name":"stdout","time":2764.161995318,"data":"sha256 86f767637430f82a2bfe4fd45aadf0895f1421722892f44947969c61bb3ed663  SEALED_DO_NOT_OPEN/e2__A2_1104__s1104_d9_p0.006/summary_A2_1104.json\n"}
+,{"stream_name":"stdout","time":2764.162074556,"data":"sha256 39911cb48d922bf35e13bfa04573ccd6aa47df3ab066c6cee5f86e2b260e13eb  SEALED_DO_NOT_OPEN/e2__A2_1105__s1105_d9_p0.003/A2_1105__s1105_d9_p0.003.npz\n"}
+,{"stream_name":"stdout","time":2764.163176637,"data":"sha256 3142891ce28daeed647a8fd58895d238e35541c5a0d4d01622883d7c438d8e66  SEALED_DO_NOT_OPEN/e2__A2_1105__s1105_d9_p0.003/stdout.txt\n"}
+,{"stream_name":"stdout","time":2764.163194184,"data":"sha256 f90262cf19a7db6f714093262a207d1c499d6e14503ddf7797342337fee9dc4b  SEALED_DO_NOT_OPEN/e2__A2_1105__s1105_d9_p0.003/summary_A2_1105.json\n"}
+,{"stream_name":"stdout","time":2764.163213816,"data":"sha256 f2e7ac0c8f99d2bcbeba206243435a4cec643c7b182d6d927da7e768717288ff  SEALED_DO_NOT_OPEN/e2__A2_1105__s1105_d9_p0.006/A2_1105__s1105_d9_p0.006.npz\n"}
+,{"stream_name":"stdout","time":2764.163219583,"data":"sha256 9f8c650067f9cd829243075a3b3e6abde7f2c372e6c5fab168654355c7d05de4  SEALED_DO_NOT_OPEN/e2__A2_1105__s1105_d9_p0.006/stdout.txt\n"}
+,{"stream_name":"stdout","time":2764.163224703,"data":"sha256 5888ebefe552cef919274e69cff57321e02856f73251ce4c974a01e79ec975a1  SEALED_DO_NOT_OPEN/e2__A2_1105__s1105_d9_p0.006/summary_A2_1105.json\n"}
+,{"stream_name":"stdout","time":2764.163229567,"data":"sha256 33607ce952a6d17b345e9d5bfac7bdb87aba77038052c65b47205c1bd7616e57  SESSION_MANIFEST.json\n"}
+,{"stream_name":"stdout","time":2764.163233702,"data":"sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  diagnostics/e2__A2_1104__s1104_d9_p0.003.stderr.txt\n"}
+,{"stream_name":"stdout","time":2764.163237846,"data":"sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  diagnostics/e2__A2_1104__s1104_d9_p0.006.stderr.txt\n"}
+,{"stream_name":"stdout","time":2764.163241917,"data":"sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  diagnostics/e2__A2_1105__s1105_d9_p0.003.stderr.txt\n"}
+,{"stream_name":"stdout","time":2764.163246048,"data":"sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  diagnostics/e2__A2_1105__s1105_d9_p0.006.stderr.txt\n"}
+,{"stream_name":"stdout","time":2764.163250169,"data":"sha256 96248ed12ea61e777aa1ae8955b9ee1c0a4b44cd845cce9680be9a3bb22f7be2  diagnostics/gpu_probe_0.txt\n"}
+,{"stream_name":"stdout","time":2764.163256171,"data":"sha256 bc5fb882c4aa995e0a34a03c242c7fa6c916b53841ffeafb3af581167ff9055f  diagnostics/gpu_probe_1.txt\n"}
+,{"stream_name":"stdout","time":2764.163264281,"data":"sha256 16000a2707cf07db4157e928e0e13ddc50b1bf9cd21da763e14c4b57571a078b  diagnostics/nvidia_smi.txt\n"}
+,{"stream_name":"stdout","time":2764.163267043,"data":"sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  diagnostics/pip_install.txt\n"}
+,{"stream_name":"stdout","time":2764.163270086,"data":"sha256 4d7603acb1f8db69c96cf4c5f4e5e0e01639608d488ef6ecdf8aef467bbd6012  diagnostics/stim_check.txt\n"}
+,{"stream_name":"stdout","time":2764.163272739,"data":"sha256 48a1e49bf553d44bd0125f6fd3702e0f1af58f01168c807b0fde6f6c43459dde  diagnostics/versions_probe.txt\n"}
+,{"stream_name":"stdout","time":2764.163276275,"data":"sha256 b7dd96e17624da415c251d4569b56ebfcc27fbbf8c4ef4d9c3a2557f43f63fd6  diagnostics/weight_load_selfcheck.txt\n"}
+,{"stream_name":"stdout","time":2764.163295274,"data":"session status: DONE\n"}
+,{"stream_name":"stdout","time":2764.163299717,"data":"END\n"}
+,{"stream_name":"stderr","time":2766.251443545,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":2766.251473613,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":2766.483489132,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":2766.483515533,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":2767.254407551,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":2768.328757702,"data":"[NbConvertApp] Writing 469909 bytes to __results__.html\n"}
+]

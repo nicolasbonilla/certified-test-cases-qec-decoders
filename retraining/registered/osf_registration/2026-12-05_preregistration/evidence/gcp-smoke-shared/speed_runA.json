@@ -1,0 +1,57 @@
+{
+ "effective_batch": {
+  "0": {
+   "accumulate": 2,
+   "effective": 8192,
+   "per_gpu": 2048,
+   "world": 2
+  }
+ },
+ "error_lines": [
+  "Traceback (most recent call last):",
+  "RuntimeError: The buffer has already been freed.",
+  "Traceback (most recent call last):",
+  "RuntimeError: The buffer has already been freed.",
+  "Traceback (most recent call last):",
+  "RuntimeError: The buffer has already been freed.",
+  "Traceback (most recent call last):",
+  "RuntimeError: The buffer has already been freed.",
+  "Traceback (most recent call last):",
+  "RuntimeError: The buffer has already been freed.",
+  "Traceback (most recent call last):",
+  "RuntimeError: The buffer has already been freed.",
+  "Traceback (most recent call last):",
+  "RuntimeError: The buffer has already been freed.",
+  "Traceback (most recent call last):",
+  "RuntimeError: The buffer has already been freed.",
+  "Traceback (most recent call last):",
+  "RuntimeError: The buffer has already been freed.",
+  "Traceback (most recent call last):",
+  "RuntimeError: The buffer has already been freed."
+ ],
+ "gpus": 2,
+ "name": "ws2shared_A",
+ "rc": 0,
+ "samples_per_epoch": 294912,
+ "settings": {},
+ "train_epochs": [
+  {
+   "avg_loss": "0.00388",
+   "epoch": 0,
+   "ms_per_batch": 1464.1,
+   "per_gpu_batch": 2048,
+   "samples": 294912,
+   "samples_per_s": 2798.0,
+   "seconds": 105.4,
+   "steps": 72
+  }
+ ],
+ "train_seconds_total": 105.4,
+ "validation": [
+  {
+   "seconds": 20.9,
+   "steps": 16
+  }
+ ],
+ "wall_s": 0.0
+}

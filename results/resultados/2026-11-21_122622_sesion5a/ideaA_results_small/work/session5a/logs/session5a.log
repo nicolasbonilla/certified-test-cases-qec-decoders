@@ -1,0 +1,60 @@
+[session 2026-11-21T10:59:21Z] Idea A, session 5, part A (no graphics card).  Output: /kaggle/temp/ideaA_work/session5a
+[session 2026-11-21T10:59:21Z] machine: 4 logical CPUs; Linux 6.18.55+; Kaggle: 1; session cap: 550 min, of which 1 already used
+               total        used        free      shared  buff/cache   available
+Mem:              31           0          24           0           6          30
+Swap:              0           0           0
+        | RULES GATE: file /kaggle/working/ideaA_code/REGLAS_DE_PARADA.md
+        | RULES GATE: SHA-256 e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a (11544 bytes)
+        | RULES GATE: text of the 'Segundo cambio' block without its last line (lines 37-109): SHA-256 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d; pinned in rules_gate.py: 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d; identical: yes
+        | RULES GATE: ACCEPTED: line 111 of the rules file is the last line of the 'Segundo cambio' block and reads '> **Aceptación:** ACEPTADO por el autor el 16-11-2026'; the text of the block without that line is the pinned text (SHA-256 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d) (date 2026-11-16)
+[session 2026-11-21T10:59:21Z] stop rules file: /kaggle/working/ideaA_code/REGLAS_DE_PARADA.md; SHA-256 e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a; rules_gate.py found the author's acceptance
+[session 2026-11-21T10:59:21Z] plan of the session: /kaggle/working/ideaA_code/PLAN_SESION_5.md; SHA-256 fdc0ebee66aadf5a99e6b78f228a8eafed9c2da8bf541b674c7b247626aaae9e (src/session5a.py check-inputs compares it with the value pinned in src/s5a_inputs.py)
+[session 2026-11-21T10:59:21Z] earlier runs of part A declared: 0; session5a_prior/ present: 0
+        | [2026-11-21T10:59:24Z +     2.4s] REFUSED: the folder /kaggle/working/ideaA_code/release_candidate is not the one of its manifest: 1 listed files are missing (first: ['results/LARGE_FILES.zip']), 6 files are not listed (first: ['results/LARGE_FILES/results/dataset_code/session4_prior/r44_checkpoint.json', 'results/LARGE_FILES/results/resultados/2026-11-20_182753_sesion4/ideaA_results_small/work/session4/rule4/r44_results.json', 'results/LARGE_FILES/results/resultados/2026-11-20_182753_sesion4/ideaA_results_small/work/session4/session4_summary.json'])
+        | RESULT: REFUSED: the folder /kaggle/working/ideaA_code/release_candidate is not the one of its manifest: 1 listed files are missing (first: ['results/LARGE_FILES.zip']), 6 files are not listed (first: ['results/LARGE_FILES/results/dataset_code/session4_prior/r44_checkpoint.json', 'results/LARGE_FILES/results/resultados/2026-11-20_182753_sesion4/ideaA_results_small/work/session4/rule4/r44_results.json', 'results/LARGE_FILES/results/resultados/2026-11-20_182753_sesion4/ideaA_results_small/work/session4/session4_summary.json'])
+[session 2026-11-21T10:59:24Z] STOP: the inputs of PLAN_SESION_5.md section 0 are missing or are not the pinned files (the plan, session5_inputs/, the deposit's copy and its manifest, a weight file), or the declared earlier run has no ledger (session5a.py check-inputs exit code 2; /kaggle/temp/ideaA_work/session5a/logs/00_inputs.log); kaggle/PASOS_KAGGLE_S5A.md, paso 1
+IDEA A -- SESSION 5, PART A -- SUMMARY (no graphics card; no new fault set evaluated by either network)
+status       : STOPPED
+reason       : the inputs of PLAN_SESION_5.md section 0 are missing or are not the pinned files (the plan, session5_inputs/, the deposit's copy and its manifest, a weight file), or the declared earlier run has no ledger (session5a.py check-inputs exit code 2; /kaggle/temp/ideaA_work/session5a/logs/00_inputs.log); kaggle/PASOS_KAGGLE_S5A.md, paso 1
+exit code    : 14  (0 every analysis ran to its end; 14 something is incomplete; 13 a defect)
+plan SHA-256 : fdc0ebee66aadf5a99e6b78f228a8eafed9c2da8bf541b674c7b247626aaae9e  (pinned in src/s5a_inputs.py: fdc0ebee66aadf5a99e6b78f228a8eafed9c2da8bf541b674c7b247626aaae9e)
+rules SHA-256: e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a
+code hash    : fb465c41fb174f9c9725f27c1138357aefc1224555012e21d0bb6f0bfabead61;  minutes: 1 of 550;  earlier runs of part A declared: 0
+
+INCOMPLETE:
+  - step 00 did not write inputs_check.json: the inputs were not checked
+  - A1 did not run
+  - A2 did not run
+  - A3 did not run
+  - A4 did not run
+  - A5 did not run
+
+STEPS (name, exit code, seconds):
+
+FLAGS:
+  - STOP: the inputs of PLAN_SESION_5.md section 0 are missing or are not the pinned files (the plan, session5_inputs/, the deposit's copy and its manifest, a weight file), or the declared earlier run has no ledger (session5a.py check-inputs exit code 2; /kaggle/temp/ideaA_work/session5a/logs/00_inputs.log); kaggle/PASOS_KAGGLE_S5A.md, paso 1
+
+INPUTS (plan section 0): 0 files of sessions 2-4 pinned; the deposit's copy None files, manifest None
+  certified sets: Fast d=9 None (None three-fault, None at both p), d=11 None, d=13 None; Accurate d=13 None; two proofs only: None translations at d=9, None Accurate sets (None more at one p only)
+
+A1. FAULT DISTANCE OF THE CIRCUITS (p = 0.006, T = d; each call in its own process, 12 GB and its time limit)
+  not run
+
+A2. THE MATCHER'S GUARANTEE (exact W_min(p); verdict of the RIGHT class on the observable-carrying part)
+  not run
+
+A3. THE RECORDED FAILURES OF PYMATCHING ALONE (no network evaluated)
+  not run
+
+A4. INDEPENDENT RE-EVALUATION IN BALL ARITHMETIC (Arb through python-flint, 128 bits)
+  not run
+
+A5. THE DEPOSIT'S VERIFICATION SCRIPT (a test of the script, not a new result)
+  not run
+
+RULE 3, FAST MODEL (part A's own ledger; part B's prior is 132857 whatever part A did)
+  no pass of the Fast network was made or counted (no ledger file): prior 131291, part A used 0 of 1566
+
+Nothing was shut down or deleted.  No candidate was searched; NVIDIA's code was not downloaded or run.
+
+[session 2026-11-21T10:59:24Z] Nothing was shut down or deleted. The coordinator decides what happens next.

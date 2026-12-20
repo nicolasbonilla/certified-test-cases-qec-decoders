@@ -1,0 +1,496 @@
+{
+ "schema": "sessions/1",
+ "sessions": [
+  {
+   "accurate": {
+    "decisions_compared": 65371800,
+    "decisions_inside_the_margin": 1947,
+    "largest_calibration_difference": 0.03209313692289584,
+    "margin": 0.014029439426623824,
+    "rule1": "PASS",
+    "rule1a": "PASS",
+    "rule1b": "PASS",
+    "rule2": "PASS",
+    "shots_compared_as_shipped": 10200,
+    "shots_compared_in_double_precision": 10200
+   },
+   "fast": {
+    "decisions_compared": 83880000,
+    "decisions_inside_the_margin": 3494,
+    "largest_calibration_difference": 0.04160736598686299,
+    "margin": 0.014380839148401492,
+    "rule1": "PASS",
+    "rule1a": "PASS",
+    "rule1b": "PASS",
+    "rule2": "PASS",
+    "shots_compared_as_shipped": 40000,
+    "shots_compared_in_double_precision": 40000
+   },
+   "largest_decision_logit_on_the_empty_syndrome_fast_d9": {
+    "X": -4.6952834305319815,
+    "Z": -4.7544271347371305
+   },
+   "record": {
+    "graphics_card": "Tesla T4 (CUDA compute capability 7.5)",
+    "minutes": 122.5,
+    "plan_sha256": null,
+    "python": "3.13.16",
+    "rules_accepted": true,
+    "rules_sha256": "e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a",
+    "session_exit_code": 3,
+    "started_utc": "2026-11-16T16:44:44Z",
+    "status": "SESSION FINISHED WITH FLAGS (read SESSION1_SUMMARY.txt)",
+    "torch": "2.11.0+cu130",
+    "written_utc": "2026-11-16T18:47:11Z"
+   },
+   "run": "resultados/2026-11-17_154931/ideaA_results_small",
+   "session": 1,
+   "single_mechanisms_fast_d9": {
+    "X": {
+     "abnormal": 0,
+     "mechanisms": 11899
+    },
+    "Z": {
+     "abnormal": 0,
+     "mechanisms": 11898
+    }
+   },
+   "what": "validation of the independent copy against the vendor's code; all single mechanisms of the Fast model at d = 9"
+  },
+  {
+   "per_basis": {
+    "X": {
+     "both_fail": {
+      "0.003": 7,
+      "0.006": 10
+     },
+     "candidates": 48249,
+     "candidates_by_family": {
+      "A": 246,
+      "B": 23003,
+      "C": 25000
+     },
+     "candidates_by_family_and_weight": {
+      "A": {
+       "2": 36,
+       "3": 84,
+       "4": 126
+      },
+      "B": {
+       "2": 2490,
+       "3": 7465,
+       "4": 13048
+      },
+      "C": {
+       "2": 25000,
+       "3": 0,
+       "4": 0
+      }
+     },
+     "detectors": 720,
+     "failing_sets": 283,
+     "failing_sets_by_family": {
+      "A": 26,
+      "B": 257,
+      "C": 0
+     },
+     "mechanisms": 11899,
+     "pymatching_alone_failures": {
+      "0.003": 7,
+      "0.006": 11
+     }
+    },
+    "Z": {
+     "both_fail": {
+      "0.003": 2,
+      "0.006": 7
+     },
+     "candidates": 49507,
+     "candidates_by_family": {
+      "A": 246,
+      "B": 24261,
+      "C": 25000
+     },
+     "candidates_by_family_and_weight": {
+      "A": {
+       "2": 36,
+       "3": 84,
+       "4": 126
+      },
+      "B": {
+       "2": 2754,
+       "3": 8225,
+       "4": 13282
+      },
+      "C": {
+       "2": 25000,
+       "3": 0,
+       "4": 0
+      }
+     },
+     "detectors": 720,
+     "failing_sets": 207,
+     "failing_sets_by_family": {
+      "A": 26,
+      "B": 181,
+      "C": 0
+     },
+     "mechanisms": 11898,
+     "pymatching_alone_failures": {
+      "0.003": 2,
+      "0.006": 7
+     }
+    }
+   },
+   "record": {
+    "graphics_card": "Tesla T4 (CUDA compute capability 7.5)",
+    "minutes": 78.2,
+    "plan_sha256": "7fafe3edc345f7c33f4d32e48dae1d5a209290767b75744417222eeb9a49a62c",
+    "python": "3.13.16",
+    "rules_accepted": true,
+    "rules_sha256": "e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a",
+    "session_exit_code": 12,
+    "started_utc": "2026-11-18T04:44:08Z",
+    "status": "SESSION ENDED: THE SEARCH FOUND AT LEAST ONE HIT; the confirmation with NVIDIA's module is in SESSION2_SUMMARY.txt",
+    "torch": "2.11.0+cu130",
+    "written_utc": "2026-11-18T06:02:19Z"
+   },
+   "run": "resultados/2026-11-18_144215_sesion2/ideaA_results_small",
+   "session": 2,
+   "smallest_weight_of_a_logical_path_at_0.006": {
+    "X": 33.069227932385864,
+    "Z": 33.59485394744581
+   },
+   "what": "search for failing sets of two to four faults, Fast model, d = 9; the vendor's code on the failing sets"
+  },
+  {
+   "certified_images": {
+    "accurate_d13": 0,
+    "fast_d11": 11,
+    "fast_d13": 1
+   },
+   "code_hash_of_src_and_vm": "043a7bb1d8e47d3d470ebf1028f8fa7e96ead302c490ce223a28a655fa5175de",
+   "first_push": {
+    "note": "stopped at its self-checks; no certificate was computed",
+    "record": {
+     "graphics_card": "Tesla T4 (CUDA compute capability 7.5)",
+     "minutes": 1.6,
+     "plan_sha256": "26a42827b37f1e2b567437a1e4d1205e5dd7c252a10231760fb217e38e68d6fb",
+     "python": "3.13.16",
+     "rules_accepted": true,
+     "rules_sha256": "e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a",
+     "session_exit_code": 10,
+     "started_utc": "2026-11-19T19:37:56Z",
+     "status": "SESSION STOPPED: a refused start, a failed self-check, or section 1 did not finish (on Kaggle a new push does NOT resume)",
+     "torch": "2.11.0+cu130",
+     "written_utc": "2026-11-19T19:39:32Z"
+    },
+    "run": "resultados/2026-11-19_204218_sesion3/ideaA_results_small"
+   },
+   "largest_decision_logit_on_the_empty_syndrome": {
+    "accurate_d13_X": -4.779088786130734,
+    "accurate_d13_Z": -4.948582453197249,
+    "fast_d11_X": -4.6952834305319815,
+    "fast_d11_Z": -4.7544271347371305,
+    "fast_d13_X": -4.6952834305319815,
+    "fast_d13_Z": -4.7544271347371305
+   },
+   "record": {
+    "graphics_card": "Tesla T4 (CUDA compute capability 7.5)",
+    "minutes": 27.5,
+    "plan_sha256": "26a42827b37f1e2b567437a1e4d1205e5dd7c252a10231760fb217e38e68d6fb",
+    "python": "3.13.16",
+    "rules_accepted": true,
+    "rules_sha256": "e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a",
+    "session_exit_code": 21,
+    "started_utc": "2026-11-19T19:46:19Z",
+    "status": "SESSION FINISHED: AT LEAST ONE CONDITION OF RULE 5 HOLDS (read SESSION3_SUMMARY.txt)",
+    "torch": "2.11.0+cu130",
+    "written_utc": "2026-11-19T20:13:49Z"
+   },
+   "rule5": {
+    "a": false,
+    "b": true,
+    "c": false
+   },
+   "run": "resultados/2026-11-19_211645_sesion3/ideaA_results_small",
+   "section1_counts": {
+    "X|3|0.003|demonstrated": 5,
+    "X|3|0.006|demonstrated": 5,
+    "X|4|0.003|demonstrated": 276,
+    "X|4|0.003|failing:R4.2": 2,
+    "X|4|0.003|failing:R4.4": 2,
+    "X|4|0.003|failing:re-evaluation: a hit at this p in my copy": 2,
+    "X|4|0.003|not demonstrated": 2,
+    "X|4|0.006|demonstrated": 275,
+    "X|4|0.006|failing:R4.2": 3,
+    "X|4|0.006|failing:R4.4": 3,
+    "X|4|0.006|failing:re-evaluation: a hit at this p in my copy": 3,
+    "X|4|0.006|not demonstrated": 3,
+    "Z|3|0.003|demonstrated": 3,
+    "Z|3|0.006|demonstrated": 3,
+    "Z|4|0.003|demonstrated": 204,
+    "Z|4|0.006|demonstrated": 199,
+    "Z|4|0.006|failing:R4.2": 5,
+    "Z|4|0.006|failing:R4.4": 5,
+    "Z|4|0.006|failing:re-evaluation: a hit at this p in my copy": 5,
+    "Z|4|0.006|not demonstrated": 5
+   },
+   "session": 3,
+   "what": "the two proofs for the 490 failing sets at d = 9; their images at d = 11 and 13 with both models; the certified floor"
+  },
+  {
+   "both_fail": {
+    "X": {
+     "0.003": 2,
+     "0.006": 4
+    },
+    "Z": {
+     "0.003": 0,
+     "0.006": 1
+    }
+   },
+   "by_family": {
+    "A": {
+     "candidates": 180000,
+     "failing_sets": 21148
+    },
+    "B": {
+     "candidates": 129317,
+     "failing_sets": 546
+    },
+    "D": {
+     "candidates": 110000,
+     "failing_sets": 331
+    },
+    "S": {
+     "candidates": 80145,
+     "failing_sets": 0
+    },
+    "T": {
+     "candidates": 490,
+     "failing_sets": 0
+    }
+   },
+   "by_weight": {
+    "1": {
+     "candidates": 80145,
+     "failing_sets": 0
+    },
+    "2": {
+     "candidates": 371,
+     "failing_sets": 0
+    },
+    "3": {
+     "candidates": 25050,
+     "failing_sets": 0
+    },
+    "4": {
+     "candidates": 176027,
+     "failing_sets": 333
+    },
+    "5": {
+     "candidates": 107477,
+     "failing_sets": 1764
+    },
+    "6": {
+     "candidates": 110882,
+     "failing_sets": 19928
+    }
+   },
+   "candidates": 499952,
+   "certified_at_both_p": 584,
+   "code_hash_of_src_and_vm": "52f84a9b0479799e2e45869f1d51b3118e8943c4953ffcf69652f1ad5306412b",
+   "detectors": {
+    "X": 2184,
+    "Z": 2184
+   },
+   "exact_weights": {
+    "does_not_hold": 12,
+    "holds": 19824,
+    "not_reached": 24214,
+    "pairs_set_p": 44050
+   },
+   "failing_sets_in_double_precision": 22025,
+   "first_run": {
+    "note": "ended when the process of the interval certificate ran out of memory; the second run reused its search, its certificates and its ledger",
+    "record": {
+     "graphics_card": "Tesla T4 (CUDA compute capability 7.5)",
+     "minutes": 261.6,
+     "plan_sha256": "0ef808920f5d2e307fedbc7c8e38d9a4b3ce55e2554a10010ccd63655e786305",
+     "python": "3.13.16",
+     "rules_accepted": true,
+     "rules_sha256": "e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a",
+     "session_exit_code": 14,
+     "started_utc": "2026-11-20T12:36:56Z",
+     "status": "SESSION ENDED WITH INCOMPLETE STEPS: the search was cut by its time limit, or R4.2 / R4.3 / R4.4 did not complete; some verdicts are 'not decided' (read the flags in SESSION4_SUMMARY.txt)",
+     "torch": "2.11.0+cu130",
+     "written_utc": "2026-11-20T16:58:34Z"
+    },
+    "run": "resultados/2026-11-20_182753_sesion4/ideaA_results_small"
+   },
+   "interval_certificate": {
+    "fails": 0,
+    "holds": 1929,
+    "not_reached": 20096,
+    "seconds": 9767.93670630455,
+    "seconds_of_the_first_run": 1898.8347249031067,
+    "starts_of_its_process_in_the_second_run": 12
+   },
+   "mechanisms": {
+    "X": 40073,
+    "Z": 40072
+   },
+   "passes_that_are_not_candidates": {
+    "confirm_hits_my_copy_f64": 4000,
+    "nvidia_compile_warmup_rows": 8,
+    "nvidia_hooked_rows": 24000,
+    "nvidia_unmodified_program_rows": 16000,
+    "port_check_f64": 2000,
+    "port_check_screen": 2000,
+    "r43_passes": 3246,
+    "rule2_zero_syndrome_f64": 2,
+    "rule2_zero_syndrome_port": 2,
+    "rule4_reevaluation": 6576
+   },
+   "path_subsets_by_weight": {
+    "3": {
+     "candidates": 11640,
+     "failing_sets": 0
+    },
+    "4": {
+     "candidates": 28956,
+     "failing_sets": 0
+    },
+    "5": {
+     "candidates": 57685,
+     "failing_sets": 1463
+    },
+    "6": {
+     "candidates": 81719,
+     "failing_sets": 19685
+    }
+   },
+   "pymatching_alone_failures": {
+    "X": {
+     "0.003": 7,
+     "0.006": 11
+    },
+    "Z": {
+     "0.003": 0,
+     "0.006": 5
+    }
+   },
+   "record": {
+    "graphics_card": "Tesla T4 (CUDA compute capability 7.5)",
+    "minutes": 227.8,
+    "plan_sha256": "0ef808920f5d2e307fedbc7c8e38d9a4b3ce55e2554a10010ccd63655e786305",
+    "python": "3.13.16",
+    "rules_accepted": true,
+    "rules_sha256": "e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a",
+    "session_exit_code": 21,
+    "started_utc": "2026-11-20T17:59:59Z",
+    "status": "SESSION FINISHED: RULE 5(a) HOLDS: A DEMONSTRATED CASE IN THE ACCURATE MODEL (read SESSION4_SUMMARY.txt)",
+    "torch": "2.11.0+cu130",
+    "written_utc": "2026-11-20T21:47:48Z"
+   },
+   "reevaluated_in_double_precision": 42591,
+   "rule5a": true,
+   "run": "resultados/2026-11-20_225137_sesion4/ideaA_results_small",
+   "session": 4,
+   "smallest_weight_of_a_logical_path_at_0.006": {
+    "X": 48.553358341762845,
+    "Z": 49.0789843568228
+   },
+   "vendor_code": {
+    "confirmed_as_shipped": 3998,
+    "sets_submitted": 4000
+   },
+   "what": "search for failing sets of one to six faults, Accurate model, d = 13; the three certificates on its failing sets"
+  },
+  {
+   "record": null,
+   "run": null,
+   "session": 5,
+   "what": "planned (rules/PLAN_SESION_5.md), NOT RUN when this file was built"
+  }
+ ],
+ "sources": [
+  {
+   "path": "results/resultados/2026-11-17_154931/ideaA_results_small/STATUS.json",
+   "sha256": "fbb48d04509e83b0e419a87eaa6b9d9e02b161b480ec6958ea97f84c31e3be04"
+  },
+  {
+   "path": "results/resultados/2026-11-17_154931/ideaA_results_small/work/session1/compare_fast_d9/compare_summary.json",
+   "sha256": "cca2a5a4c20ae082ad5f8e79b165b16d475931e0a2128425267d0de9b52c0433"
+  },
+  {
+   "path": "results/resultados/2026-11-17_154931/ideaA_results_small/work/session1/compare_accurate_d13/compare_summary.json",
+   "sha256": "cb993891657342a98a568525c0992813fcb87a601eeede091967b1c908c06690"
+  },
+  {
+   "path": "results/resultados/2026-11-17_154931/ideaA_results_small/work/session1/scan_fast_d9/fast_d9_T9_summary.json",
+   "sha256": "32563a4323ca58a26afef67a49280d2a16fe4d3085e44db340231a78da571deb"
+  },
+  {
+   "path": "results/resultados/2026-11-18_144215_sesion2/ideaA_results_small/work/session2/search_fast_d9/fast_d9_T9_multi_summary.json",
+   "sha256": "fa904d51c72445e7e7fc77507027c980a459da8a529468bf4cac463a87b3a14e"
+  },
+  {
+   "path": "results/resultados/2026-11-18_144215_sesion2/ideaA_results_small/STATUS.json",
+   "sha256": "bf3b1e5fdb354157f0846fd5e698b38f7c2752de5117731f9feb8aa4f9355568"
+  },
+  {
+   "path": "results/resultados/2026-11-18_144215_sesion2/ideaA_results_small/work/session2/search_fast_d9/fast_d9_T9_multi_X_paths.json",
+   "sha256": "7d35aa17eea3ff6c2af2c6f25b4ad213859e8911ad2fa0b181d60c112913e3a8"
+  },
+  {
+   "path": "results/resultados/2026-11-18_144215_sesion2/ideaA_results_small/work/session2/search_fast_d9/fast_d9_T9_multi_Z_paths.json",
+   "sha256": "d71b86e433531db78044ddc3e1b2daa660f59aacdf2ff52b1488aa7057b082f5"
+  },
+  {
+   "path": "results/resultados/2026-11-19_211645_sesion3/ideaA_results_small/work/session3/session3_summary.json",
+   "sha256": "3a084b1e512ba1672cb0667b11aa17e4324b8942377a458977d32c586fa32b07"
+  },
+  {
+   "path": "results/resultados/2026-11-19_211645_sesion3/ideaA_results_small/work/session3/transfer_results.json",
+   "sha256": "e32e5a511cfef57564027a13add4e06b54c59b9394253075f24680487483847d"
+  },
+  {
+   "path": "results/resultados/2026-11-19_211645_sesion3/ideaA_results_small/STATUS.json",
+   "sha256": "bf9cb5c75ac9d1aacb3c90be352a9efb61b44cba49487b6627596f1011b921ee"
+  },
+  {
+   "path": "results/resultados/2026-11-19_204218_sesion3/ideaA_results_small/STATUS.json",
+   "sha256": "2c2469aba77dfbbc89448f837e6ac2ac66cccfe6c4916bd2c1de74157c20a177"
+  },
+  {
+   "path": "results/resultados/2026-11-20_225137_sesion4/ideaA_results_small/work/session4/session4_summary.json",
+   "sha256": "d5d34fb2d1844068d0f24612e34b8bf317c05bc8dd0428af492bce8bd3d7a664"
+  },
+  {
+   "path": "results/resultados/2026-11-20_225137_sesion4/ideaA_results_small/work/session4/search/s4_accurate_d13_summary.json",
+   "sha256": "8089b6ea54a53d6015939a0a910f3792cc2001396312ad9a85b81b4118c39c9e"
+  },
+  {
+   "path": "results/resultados/2026-11-20_225137_sesion4/ideaA_results_small/work/session4/confirm_nvidia/confirm_summary.json",
+   "sha256": "b0c12bf15f61bb3f04b4543ae3df96e33287c65b800289aacc982188738cd8b0"
+  },
+  {
+   "path": "results/resultados/2026-11-20_225137_sesion4/ideaA_results_small/work/session4/rule4/r43_starts.json",
+   "sha256": "4c452f7b37815bdc2326fc165aa192aaac6f09d74c931ec4b446c0547357cbff"
+  },
+  {
+   "path": "results/resultados/2026-11-20_182753_sesion4/ideaA_results_small/work/session4/search/s4_accurate_d13_summary.json",
+   "sha256": "e620488fdc19ff57d86ba67ec7d908714441686718f9a91a08fa04c4a2d46392"
+  },
+  {
+   "path": "results/resultados/2026-11-20_225137_sesion4/ideaA_results_small/STATUS.json",
+   "sha256": "204e690fc6ba9960f95f9b4eb746ecedf2e1d068e879dd667e6cc52228863dee"
+  },
+  {
+   "path": "results/resultados/2026-11-20_182753_sesion4/ideaA_results_small/STATUS.json",
+   "sha256": "a06047d129ffed2600c455eedc0d514c1ee87dd35775ea4145646cb007aeeae3"
+  }
+ ]
+}

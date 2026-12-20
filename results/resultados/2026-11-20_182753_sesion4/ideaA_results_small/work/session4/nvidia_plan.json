@@ -1,0 +1,33 @@
+{
+  "bases": "X,Z",
+  "distinct_hits_sent": 4000,
+  "emulation": false,
+  "emulation_note": "confirm_hits.py's 16-bit emulation is information only; it is skipped above 600 distinct hits to keep R4.2 within its 45 minutes",
+  "file": "s4_accurate_d13_hits_for_nvidia.npz",
+  "file_sha256": "3feeab68aca401517d25fdc6c5a4640dcb77fdd253198985952aa9fd7e7fe07a",
+  "hits_per_basis": {
+    "X": 11061,
+    "Z": 10964
+  },
+  "hits_sent_per_basis": {
+    "X": 2000,
+    "Z": 2000
+  },
+  "n_rows": 2000,
+  "nvidia_passes_planned": 40000,
+  "nvidia_passes_planned_meaning": "rows x bases x 2 p x 5 (fp64, asshipped, asshipped_nocompile, the unmodified program with and without torch.compile), plus the compile warm-ups: a PLAN; what ran is counted from NVIDIA's own records after the runs (session4.py nvidia-passes), apart, never in the ledger",
+  "passes_counted": {
+    "confirm_hits_emulation_fp16": 0,
+    "confirm_hits_my_copy_f64": 4000,
+    "nvidia_compile_warmup_rows": 8,
+    "nvidia_hooked_rows": 24000,
+    "nvidia_runs_not_finished": 0,
+    "nvidia_unmodified_program_rows": 16000
+  },
+  "passes_notes": [],
+  "run": true,
+  "truncated": {
+    "X": true,
+    "Z": true
+  }
+}

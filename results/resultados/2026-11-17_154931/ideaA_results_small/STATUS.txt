@@ -1,0 +1,16 @@
+IDEA A, SESSION 1 ON KAGGLE -- STATUS
+status            : SESSION FINISHED WITH FLAGS (read SESSION1_SUMMARY.txt)
+reason            : -
+session exit code : 3   (0 = finished, nothing flagged; 3 = finished with flags; 10 = stopped by a stop rule or a failed step, which includes 'stop rule 1 not passed for the Fast model, or the cap of rule 1b fired: fault scan not run'; 11 = ended with stop rule 1 not passed for the Accurate model (incomplete or not evaluated), the fault scan of the Fast model was run; None = the session did not run)
+set-up exit code  : 0
+minutes           : 122.5
+graphics card     : Tesla T4 (CUDA compute capability 7.5)
+Python / PyTorch  : 3.13.16 / 2.11.0+cu130
+rules file SHA-256: e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a
+rules accepted    : yes   (> **Aceptación:** ACEPTADO por el autor el 16-11-2026)
+rule text (block) : SHA-256 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d; identical to the text pinned in the code: yes
+large outputs     : written to /kaggle/temp/ideaA_work; in the notebook output: ['/kaggle/working/ideaA_large_outputs/compare_accurate_d13.tar (0.84 GB)', '/kaggle/working/ideaA_large_outputs/compare_fast_d9.tar (1.00 GB)', '/kaggle/working/ideaA_large_outputs/logs.tar (0.00 GB)', '/kaggle/working/ideaA_large_outputs/ref_accurate_d13.tar (2.35 GB)', '/kaggle/working/ideaA_large_outputs/ref_fast_d9.tar (2.83 GB)', '/kaggle/working/ideaA_large_outputs/scan_fast_d9.tar (0.05 GB)', '/kaggle/working/ideaA_large_outputs/smoke_compare_d3.tar (0.00 GB)', '/kaggle/working/ideaA_large_outputs/smoke_ref_d3.tar (0.00 GB)', '/kaggle/working/ideaA_large_outputs/smoke_scan_d3.tar (0.00 GB)', '/kaggle/working/ideaA_large_outputs/steps.tar (0.00 GB)']
+
+Kaggle's own status 'complete' only says that the notebook ended.  Whether the stop rules passed is in
+SESSION1_SUMMARY.txt (in this folder, when the session ran).
+Nothing was shut down or deleted.

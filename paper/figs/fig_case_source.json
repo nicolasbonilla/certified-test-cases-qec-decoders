@@ -1,0 +1,714 @@
+{
+ "T": 9,
+ "basis": "Z",
+ "case": "Z:11602",
+ "consistency_checks": {
+  "flips_observable == XOR of the members'": true,
+  "n_decisions_on == listed decisions": true,
+  "pre_L recomputed (pipeline.py:82-85) == stored pre_L_f64": true,
+  "residual recomputed from stored symptom + decisions (pipeline.py:46-86) == stored residual": true,
+  "residual_weight": true,
+  "session 3 decision_margin_f64 == session 2 margin_f64": true,
+  "session 3 members == session 2 members": true,
+  "session 3 r44[0.003].events_s == symptom": true,
+  "session 3 r44[0.003].events_sp == residual": true,
+  "session 3 r44[0.003]: obs, pre_L as session 2": true,
+  "session 3 r44[0.006].events_s == symptom": true,
+  "session 3 r44[0.006].events_sp == residual": true,
+  "session 3 r44[0.006]: obs, pre_L as session 2": true,
+  "symptom == XOR of the members' detectors": true,
+  "symptom_weight": true
+ },
+ "d": 9,
+ "derived_not_stored": {
+  "coordinates of data qubits": "q = i*d + j at (2i+1, 2j+1), circuit.py:16",
+  "correction links": "the stabiliser positions a data correction toggles, pipeline.py:67-68 with circuit.py:141-152",
+  "fault round and stage": "from the flattened instruction offset and the structure of circuit.py:223-337",
+  "measurement_flip_next_round": "a measurement flip predicted at round t enters the residual of rounds t and t+1, pipeline.py:71-74"
+ },
+ "files_read (relative to L_decoder_audit/kaggle)": {
+  "session2_confirm": {
+   "path": "resultados/2026-11-18_144215_sesion2/ideaA_results_small/work/session2/confirm_hits/confirm_hits.csv",
+   "sha256": "f3cef411d21cc5ff931c4759ba04ff5ee6a502e1e378234e48832f0981f013b0"
+  },
+  "session2_hits": {
+   "path": "resultados/2026-11-18_144215_sesion2/ideaA_results_small/work/session2/search_fast_d9/fast_d9_T9_multi_hits.json",
+   "sha256": "4577e9eca6a5ae08e9cdc2d504a9e23e40d9273e45d6e1c9f6b8366840f7052b"
+  },
+  "session3_section1": {
+   "path": "resultados/2026-11-19_211645_sesion3/ideaA_results_small/work/session3/section1_results.json",
+   "sha256": "843b3f74f5682663cb951c5c3c0b5b91cb5b5186b22c093ea2ee9ebacb9eebb3"
+  }
+ },
+ "model": "Fast (NVIDIA Ising-Decoding pre-decoder, open weights)",
+ "parsed": {
+  "decisions": [
+   {
+    "col": 5,
+    "pauli": "Z",
+    "q": 32,
+    "read_only": false,
+    "round": 2,
+    "row": 3,
+    "text": "Z correction on data qubit 32 (row 3, col 5), round 2",
+    "type": "data",
+    "x": 7,
+    "y": 11
+   },
+   {
+    "col": 0,
+    "pauli": "X",
+    "q": 0,
+    "read_only": false,
+    "round": 1,
+    "row": 0,
+    "text": "X correction on data qubit 0 (row 0, col 0), round 1",
+    "type": "data",
+    "x": 1,
+    "y": 1
+   },
+   {
+    "col": 1,
+    "pauli": "X",
+    "q": 1,
+    "read_only": false,
+    "round": 1,
+    "row": 0,
+    "text": "X correction on data qubit 1 (row 0, col 1), round 1",
+    "type": "data",
+    "x": 1,
+    "y": 3
+   },
+   {
+    "col": 5,
+    "kind": "Z",
+    "read_only": false,
+    "round": 2,
+    "row": 3,
+    "stab": 22,
+    "text": "measurement flip of Z stabiliser 22 (cell row 3, col 5), round 2",
+    "type": "mflip",
+    "x": 8,
+    "y": 10
+   }
+  ],
+  "members": [
+   {
+    "detectors": [
+     {
+      "det": 85,
+      "kind": "Z",
+      "readout": false,
+      "round": 1,
+      "stab": 5,
+      "x": 2,
+      "y": 4
+     },
+     {
+      "det": 91,
+      "kind": "Z",
+      "readout": false,
+      "round": 1,
+      "stab": 11,
+      "x": 4,
+      "y": 6
+     }
+    ],
+    "fault": {
+     "gate": "PAULI_CHANNEL_2",
+     "instruction_offset": 16,
+     "paulis": [
+      {
+       "pauli": "X",
+       "qubit": 11,
+       "role": "data",
+       "x": 3,
+       "y": 5
+      }
+     ],
+     "round_of_the_fault (derived)": 0,
+     "stage (derived)": "two-qubit Pauli channel after CNOT layer 3 of 4",
+     "text": "X11 at flattened instruction 16 (PAULI_CHANNEL_2)"
+    },
+    "flips_observable": false,
+    "index": 1980,
+    "number": 1,
+    "probability": {
+     "0.003": 0.003790172567094765,
+     "0.006": 0.0075607404655731875
+    }
+   },
+   {
+    "detectors": [
+     {
+      "det": 91,
+      "kind": "Z",
+      "readout": false,
+      "round": 1,
+      "stab": 11,
+      "x": 4,
+      "y": 6
+     },
+     {
+      "det": 176,
+      "kind": "Z",
+      "readout": false,
+      "round": 2,
+      "stab": 16,
+      "x": 6,
+      "y": 8
+     }
+    ],
+    "fault": {
+     "gate": "PAULI_CHANNEL_2",
+     "instruction_offset": 77,
+     "paulis": [
+      {
+       "pauli": "X",
+       "qubit": 21,
+       "role": "data",
+       "x": 5,
+       "y": 7
+      }
+     ],
+     "round_of_the_fault (derived)": 1,
+     "stage (derived)": "two-qubit Pauli channel after CNOT layer 2 of 4",
+     "text": "X21 at flattened instruction 77 (PAULI_CHANNEL_2)"
+    },
+    "flips_observable": false,
+    "index": 2043,
+    "number": 2,
+    "probability": {
+     "0.003": 0.00039992,
+     "0.006": 0.0007996800000000001
+    }
+   },
+   {
+    "detectors": [
+     {
+      "det": 132,
+      "kind": "X",
+      "readout": false,
+      "round": 2,
+      "stab": 12,
+      "x": 6,
+      "y": 10
+     },
+     {
+      "det": 138,
+      "kind": "X",
+      "readout": false,
+      "round": 2,
+      "stab": 18,
+      "x": 8,
+      "y": 12
+     },
+     {
+      "det": 176,
+      "kind": "Z",
+      "readout": false,
+      "round": 2,
+      "stab": 16,
+      "x": 6,
+      "y": 8
+     },
+     {
+      "det": 262,
+      "kind": "Z",
+      "readout": false,
+      "round": 3,
+      "stab": 22,
+      "x": 8,
+      "y": 10
+     }
+    ],
+    "fault": {
+     "gate": "PAULI_CHANNEL_2",
+     "instruction_offset": 182,
+     "paulis": [
+      {
+       "pauli": "Y",
+       "qubit": 31,
+       "role": "data",
+       "x": 7,
+       "y": 9
+      },
+      {
+       "pauli": "Z",
+       "qubit": 143,
+       "role": "Z ancilla",
+       "stab": 22,
+       "x": 8,
+       "y": 10
+      }
+     ],
+     "round_of_the_fault (derived)": 2,
+     "stage (derived)": "two-qubit Pauli channel after CNOT layer 2 of 4",
+     "text": "Y31 Z143 at flattened instruction 182 (PAULI_CHANNEL_2)"
+    },
+    "flips_observable": false,
+    "index": 2677,
+    "number": 3,
+    "probability": {
+     "0.003": 0.0002,
+     "0.006": 0.0004
+    }
+   }
+  ],
+  "panels_rounds": [
+   1,
+   2,
+   3
+  ],
+  "residual": [
+   {
+    "det": 182,
+    "kind": "Z",
+    "readout": false,
+    "round": 2,
+    "stab": 22,
+    "x": 8,
+    "y": 10
+   }
+  ],
+  "symptom": [
+   {
+    "det": 85,
+    "kind": "Z",
+    "readout": false,
+    "round": 1,
+    "stab": 5,
+    "x": 2,
+    "y": 4
+   },
+   {
+    "det": 132,
+    "kind": "X",
+    "readout": false,
+    "round": 2,
+    "stab": 12,
+    "x": 6,
+    "y": 10
+   },
+   {
+    "det": 138,
+    "kind": "X",
+    "readout": false,
+    "round": 2,
+    "stab": 18,
+    "x": 8,
+    "y": 12
+   },
+   {
+    "det": 262,
+    "kind": "Z",
+    "readout": false,
+    "round": 3,
+    "stab": 22,
+    "x": 8,
+    "y": 10
+   }
+  ]
+ },
+ "pre_L_recomputed": 1,
+ "residual_recomputed": [
+  182
+ ],
+ "selection": "largest margin_f64 among the 3-fault cases with stored details",
+ "stored_session2_nvidia_module": [
+  {
+   "asshipped": "True",
+   "asshipped_nocompile": "True",
+   "basis": "Z",
+   "confirmed_as_shipped": "True",
+   "copies_agree": "True",
+   "members": "1980 2043 2677",
+   "mine_f64": "True",
+   "nvidia_fp64": "True",
+   "p": "0.003",
+   "record": "11602",
+   "runner_compile0": "True",
+   "runner_compile1": "True"
+  },
+  {
+   "asshipped": "True",
+   "asshipped_nocompile": "True",
+   "basis": "Z",
+   "confirmed_as_shipped": "True",
+   "copies_agree": "True",
+   "members": "1980 2043 2677",
+   "mine_f64": "True",
+   "nvidia_fp64": "True",
+   "p": "0.006",
+   "record": "11602",
+   "runner_compile0": "True",
+   "runner_compile1": "True"
+  }
+ ],
+ "stored_session2_record": {
+  "basis": "Z",
+  "decisions_f64": [
+   "Z correction on data qubit 32 (row 3, col 5), round 2",
+   "X correction on data qubit 0 (row 0, col 0), round 1",
+   "X correction on data qubit 1 (row 0, col 1), round 1",
+   "measurement flip of Z stabiliser 22 (cell row 3, col 5), round 2"
+  ],
+  "emulation": {
+   "bias_mode": "separate",
+   "decisions_differ_from_f64": 0,
+   "mode": "fp16",
+   "per_p_pipeline_fails_where_pymatching_alone_succeeds": {
+    "0.003": true,
+    "0.006": true
+   }
+  },
+  "family": "B",
+  "flips_observable": false,
+  "margin_f64": 0.5665627332721561,
+  "members": [
+   {
+    "detectors": [
+     "D85(Z-stab 5 @(2,4), round 1)",
+     "D91(Z-stab 11 @(4,6), round 1)"
+    ],
+    "flips_observable": false,
+    "index": 1980,
+    "probability": {
+     "0.003": 0.003790172567094765,
+     "0.006": 0.0075607404655731875
+    },
+    "representative_circuit_fault": "X11 at flattened instruction 16 (PAULI_CHANNEL_2)"
+   },
+   {
+    "detectors": [
+     "D91(Z-stab 11 @(4,6), round 1)",
+     "D176(Z-stab 16 @(6,8), round 2)"
+    ],
+    "flips_observable": false,
+    "index": 2043,
+    "probability": {
+     "0.003": 0.00039992,
+     "0.006": 0.0007996800000000001
+    },
+    "representative_circuit_fault": "X21 at flattened instruction 77 (PAULI_CHANNEL_2)"
+   },
+   {
+    "detectors": [
+     "D132(X-stab 12 @(6,10), round 2)",
+     "D138(X-stab 18 @(8,12), round 2)",
+     "D176(Z-stab 16 @(6,8), round 2)",
+     "D262(Z-stab 22 @(8,10), round 3)"
+    ],
+    "flips_observable": false,
+    "index": 2677,
+    "probability": {
+     "0.003": 0.0002,
+     "0.006": 0.0004
+    },
+    "representative_circuit_fault": "Y31 Z143 at flattened instruction 182 (PAULI_CHANNEL_2)"
+   }
+  ],
+  "n_decisions_off_symptom": 2,
+  "n_decisions_on": 4,
+  "per_p": {
+   "0.003": {
+    "HIT": true,
+    "both_fail": false,
+    "pipeline_f64_correct": false,
+    "pymatching_alone_correct": true
+   },
+   "0.006": {
+    "HIT": true,
+    "both_fail": false,
+    "pipeline_f64_correct": false,
+    "pymatching_alone_correct": true
+   }
+  },
+  "pre_L_f64": 1,
+  "record": 11602,
+  "residual_f64": [
+   "D182(Z-stab 22 @(8,10), round 2)"
+  ],
+  "residual_weight": 1,
+  "score_s": -1,
+  "symptom": [
+   "D85(Z-stab 5 @(2,4), round 1)",
+   "D132(X-stab 12 @(6,10), round 2)",
+   "D138(X-stab 18 @(8,12), round 2)",
+   "D262(Z-stab 22 @(8,10), round 3)"
+  ],
+  "symptom_weight": 4
+ },
+ "stored_session3": {
+  "decision_margin_f64": 0.5665627332721561,
+  "demonstrated_at": [
+   "0.006",
+   "0.003"
+  ],
+  "id": "Z:11602",
+  "members": [
+   1980,
+   2043,
+   2677
+  ],
+  "pre_L": 1,
+  "r42": {
+   "0.003": true,
+   "0.006": true
+  },
+  "r44": {
+   "0.003": {
+    "W_s_right": 22.005149689499493,
+    "W_s_wrong": 30.71063634081889,
+    "W_sp_right": 22.51208715896737,
+    "W_sp_wrong": 17.3286335362598,
+    "crosscheck_information": {
+     "s": {
+      "classes_agree": true,
+      "edges_boundary_is_the_symptom": true,
+      "edges_parity_is_pm_class": true,
+      "pm_class": 0,
+      "pm_weight": 22.005149502694177,
+      "weight_agrees": true
+     },
+     "s_prime": {
+      "classes_agree": true,
+      "edges_boundary_is_the_symptom": true,
+      "edges_parity_is_pm_class": true,
+      "pm_class": 0,
+      "pm_weight": 17.328633759505255,
+      "weight_agrees": true
+     }
+    },
+    "decided": true,
+    "delta_fallback_information": 3.071063634081889e-05,
+    "delta_s": 3.4373564574964793e-06,
+    "delta_source": "derived from PyMatching 2.4.0's source",
+    "delta_sp": 2.5978320511865398e-06,
+    "events_s": [
+     85,
+     132,
+     138,
+     262
+    ],
+    "events_sp": [
+     182
+    ],
+    "gap_s": 8.705486651319397,
+    "gap_sp": 5.183453622707567,
+    "holds": true,
+    "matching_s": [
+     [
+      [
+       85,
+       262,
+       0
+      ],
+      [
+       132,
+       138,
+       0
+      ]
+     ],
+     [
+      [
+       85,
+       -1,
+       1
+      ],
+      [
+       132,
+       138,
+       0
+      ],
+      [
+       262,
+       -1,
+       0
+      ]
+     ]
+    ],
+    "matching_sp": [
+     [
+      [
+       182,
+       -1,
+       0
+      ]
+     ],
+     [
+      [
+       182,
+       -1,
+       1
+      ]
+     ]
+    ],
+    "n_events_s": 4,
+    "n_events_sp": 1,
+    "obs": 0,
+    "pre_L": 1,
+    "reason": null,
+    "right_class_s": 0,
+    "right_class_sp": 1,
+    "s_right_strictly_lighter": true,
+    "sp_wrong_strictly_lighter": true
+   },
+   "0.006": {
+    "W_s_right": 19.230449958152942,
+    "W_s_wrong": 25.85289211864461,
+    "W_sp_right": 19.041896386209917,
+    "W_sp_wrong": 14.55310930310751,
+    "crosscheck_information": {
+     "s": {
+      "classes_agree": true,
+      "edges_boundary_is_the_symptom": true,
+      "edges_parity_is_pm_class": true,
+      "pm_class": 0,
+      "pm_weight": 19.230449933497532,
+      "weight_agrees": true
+     },
+     "s_prime": {
+      "classes_agree": true,
+      "edges_boundary_is_the_symptom": true,
+      "edges_parity_is_pm_class": true,
+      "pm_class": 0,
+      "pm_weight": 14.553109382667042,
+      "weight_agrees": true
+     }
+    },
+    "decided": true,
+    "delta_fallback_information": 2.585289211864461e-05,
+    "delta_s": 3.370188490375607e-06,
+    "delta_source": "derived from PyMatching 2.4.0's source",
+    "delta_sp": 2.5113821711658516e-06,
+    "events_s": [
+     85,
+     132,
+     138,
+     262
+    ],
+    "events_sp": [
+     182
+    ],
+    "gap_s": 6.622442160491669,
+    "gap_sp": 4.488787083102407,
+    "holds": true,
+    "matching_s": [
+     [
+      [
+       85,
+       262,
+       0
+      ],
+      [
+       132,
+       138,
+       0
+      ]
+     ],
+     [
+      [
+       85,
+       -1,
+       1
+      ],
+      [
+       132,
+       138,
+       0
+      ],
+      [
+       262,
+       -1,
+       0
+      ]
+     ]
+    ],
+    "matching_sp": [
+     [
+      [
+       182,
+       -1,
+       0
+      ]
+     ],
+     [
+      [
+       182,
+       -1,
+       1
+      ]
+     ]
+    ],
+    "n_events_s": 4,
+    "n_events_sp": 1,
+    "obs": 0,
+    "pre_L": 1,
+    "reason": null,
+    "right_class_s": 0,
+    "right_class_sp": 1,
+    "s_right_strictly_lighter": true,
+    "sp_wrong_strictly_lighter": true
+   }
+  },
+  "reevaluation": {
+   "0.003": {
+    "agrees_with_session2": true,
+    "hit": true,
+    "pipeline_correct": false,
+    "pymatching_alone_correct": true
+   },
+   "0.006": {
+    "agrees_with_session2": true,
+    "hit": true,
+    "pipeline_correct": false,
+    "pymatching_alone_correct": true
+   }
+  }
+ },
+ "stored_session3_r43_summary": {
+  "holds": true,
+  "max_radius": 7.664876328314971e-08,
+  "min_abs_centre": 0.5665627332868135,
+  "min_gap": 0.5665626825646082,
+  "n_certified_negative": 2093,
+  "n_certified_positive": 4,
+  "n_decision_voxels": 2097,
+  "n_uncertain": 0
+ },
+ "three_fault_cases_by_margin": [
+  {
+   "case": "Z:11602",
+   "margin_f64": 0.5665627332721561
+  },
+  {
+   "case": "Z:19028",
+   "margin_f64": 0.4331952532179477
+  },
+  {
+   "case": "X:1847",
+   "margin_f64": 0.40245590591516645
+  },
+  {
+   "case": "X:10072",
+   "margin_f64": 0.3528334063241716
+  },
+  {
+   "case": "X:3111",
+   "margin_f64": 0.21049436653225095
+  },
+  {
+   "case": "X:10985",
+   "margin_f64": 0.043471824326759556
+  },
+  {
+   "case": "X:2032",
+   "margin_f64": 0.021412867991329243
+  },
+  {
+   "case": "Z:16744",
+   "margin_f64": 0.021144128816240615
+  }
+ ]
+}

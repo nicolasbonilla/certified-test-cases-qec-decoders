@@ -1,0 +1,7204 @@
+{
+ "program": "e1_certified.py",
+ "model": "A4_1103",
+ "model_info": {
+  "file": "A4_1103__ema_fp16.safetensors",
+  "file_sha256": "e1625d431751e059bb1ab287c1c8a84706c460d81829e9c74c5698e5f4071757",
+  "fp16_rounded_weights_sha256": "9158ac2bd39ba6f4b5a250f89806df940d0fce646957935ba98a3a73ae28cb05",
+  "was_fp16_exact": true
+ },
+ "summary": {
+  "d11": {
+   "n": 11,
+   "fixed": 11,
+   "candidate_fixed": 11,
+   "proof_not_concluded": 0
+  },
+  "d13_seen": {
+   "n": 146,
+   "fixed": 120,
+   "candidate_fixed": 120,
+   "proof_not_concluded": 0
+  },
+  "d13_c": {
+   "n": 13,
+   "fixed": 7,
+   "candidate_fixed": 7,
+   "proof_not_concluded": 0
+  },
+  "d13_heldout": {
+   "n": 24,
+   "fixed": 13,
+   "candidate_fixed": 13,
+   "proof_not_concluded": 0
+  },
+  "d21": {
+   "n": 66,
+   "fixed": 60,
+   "candidate_fixed": 60,
+   "proof_not_concluded": 0
+  }
+ },
+ "results": [
+  {
+   "id": "certified_fast_d11.json:X:61@d11",
+   "collection": "d11",
+   "basis": "X",
+   "d": 11,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 7.46
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d11.json:X:71@d11",
+   "collection": "d11",
+   "basis": "X",
+   "d": 11,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 7.11
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d11.json:X:91@d11",
+   "collection": "d11",
+   "basis": "X",
+   "d": 11,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 6.92
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d11.json:X:92@d11",
+   "collection": "d11",
+   "basis": "X",
+   "d": 11,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 7.22
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d11.json:X:95@d11",
+   "collection": "d11",
+   "basis": "X",
+   "d": 11,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 7.25
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d11.json:X:112@d11",
+   "collection": "d11",
+   "basis": "X",
+   "d": 11,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 6.41
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d11.json:X:113@d11",
+   "collection": "d11",
+   "basis": "X",
+   "d": 11,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 7.16
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d11.json:X:114@d11",
+   "collection": "d11",
+   "basis": "X",
+   "d": 11,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 7.57
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d11.json:Z:61@d11",
+   "collection": "d11",
+   "basis": "Z",
+   "d": 11,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 7.09
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d11.json:Z:71@d11",
+   "collection": "d11",
+   "basis": "Z",
+   "d": 11,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 6.87
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d11.json:Z:91@d11",
+   "collection": "d11",
+   "basis": "Z",
+   "d": 11,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 7.03
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13.json:X:95@d13",
+   "collection": "d13_seen",
+   "basis": "X",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 9.39
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:X:2020",
+   "collection": "d13_seen",
+   "basis": "X",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 9.15
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:X:3099",
+   "collection": "d13_seen",
+   "basis": "X",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 10.45
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:X:3887",
+   "collection": "d13_seen",
+   "basis": "X",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 9.77
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:X:5257",
+   "collection": "d13_seen",
+   "basis": "X",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 8.1
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:X:6045",
+   "collection": "d13_seen",
+   "basis": "X",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 9.72
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:X:6854",
+   "collection": "d13_seen",
+   "basis": "X",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 10.51
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:X:6866",
+   "collection": "d13_seen",
+   "basis": "X",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 10.74
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:X:7137",
+   "collection": "d13_seen",
+   "basis": "X",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 9.91
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:X:7257",
+   "collection": "d13_seen",
+   "basis": "X",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": false
+   },
+   "candidate_fixed": false,
+   "fixed": false,
+   "reason": "pipeline still wrong at a certified p"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:X:7722",
+   "collection": "d13_seen",
+   "basis": "X",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 8.6
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:X:8294",
+   "collection": "d13_seen",
+   "basis": "X",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 10.42
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:X:9124",
+   "collection": "d13_seen",
+   "basis": "X",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 9.72
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:X:9864",
+   "collection": "d13_c",
+   "basis": "X",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": false,
+    "0.006": false
+   },
+   "candidate_fixed": false,
+   "fixed": false,
+   "reason": "pipeline still wrong at a certified p"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:X:10262",
+   "collection": "d13_seen",
+   "basis": "X",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 9.6
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:X:10828",
+   "collection": "d13_seen",
+   "basis": "X",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 10.89
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:X:11401",
+   "collection": "d13_seen",
+   "basis": "X",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 10.18
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:X:11666",
+   "collection": "d13_seen",
+   "basis": "X",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": false,
+    "0.006": false
+   },
+   "candidate_fixed": false,
+   "fixed": false,
+   "reason": "pipeline still wrong at a certified p"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:X:11690",
+   "collection": "d13_seen",
+   "basis": "X",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 10.01
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:X:11785",
+   "collection": "d13_seen",
+   "basis": "X",
+   "d": 13,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": false
+   },
+   "candidate_fixed": false,
+   "fixed": false,
+   "reason": "pipeline still wrong at a certified p"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:X:12533",
+   "collection": "d13_seen",
+   "basis": "X",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 10.72
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:X:13080",
+   "collection": "d13_seen",
+   "basis": "X",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 10.16
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:X:13092",
+   "collection": "d13_seen",
+   "basis": "X",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 9.15
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:X:13382",
+   "collection": "d13_seen",
+   "basis": "X",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 9.13
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:X:13671",
+   "collection": "d13_seen",
+   "basis": "X",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 9.87
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:X:14212",
+   "collection": "d13_seen",
+   "basis": "X",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 10.75
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:X:14224",
+   "collection": "d13_seen",
+   "basis": "X",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 8.95
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:X:15241",
+   "collection": "d13_heldout",
+   "basis": "X",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 10.16
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:X:15369",
+   "collection": "d13_seen",
+   "basis": "X",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 10.3
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:X:15910",
+   "collection": "d13_seen",
+   "basis": "X",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 10.83
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:X:15935",
+   "collection": "d13_seen",
+   "basis": "X",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 10.11
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:X:16193",
+   "collection": "d13_seen",
+   "basis": "X",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 10.0
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:X:16765",
+   "collection": "d13_seen",
+   "basis": "X",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 10.22
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:X:16879",
+   "collection": "d13_seen",
+   "basis": "X",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 10.53
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:X:17162",
+   "collection": "d13_seen",
+   "basis": "X",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 9.64
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:X:18294",
+   "collection": "d13_seen",
+   "basis": "X",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 9.89
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:X:19143",
+   "collection": "d13_seen",
+   "basis": "X",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": false
+   },
+   "candidate_fixed": false,
+   "fixed": false,
+   "reason": "pipeline still wrong at a certified p"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:X:19426",
+   "collection": "d13_seen",
+   "basis": "X",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": false
+   },
+   "candidate_fixed": false,
+   "fixed": false,
+   "reason": "pipeline still wrong at a certified p"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:X:19589",
+   "collection": "d13_seen",
+   "basis": "X",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 10.59
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:X:19897",
+   "collection": "d13_seen",
+   "basis": "X",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 10.39
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:X:20274",
+   "collection": "d13_seen",
+   "basis": "X",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 9.6
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:X:20733",
+   "collection": "d13_seen",
+   "basis": "X",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 10.12
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:X:20739",
+   "collection": "d13_seen",
+   "basis": "X",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 10.12
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:X:21013",
+   "collection": "d13_seen",
+   "basis": "X",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 10.54
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:X:21293",
+   "collection": "d13_seen",
+   "basis": "X",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 9.92
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:X:21852",
+   "collection": "d13_seen",
+   "basis": "X",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 10.01
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:X:23234",
+   "collection": "d13_seen",
+   "basis": "X",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 8.51
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:X:23513",
+   "collection": "d13_seen",
+   "basis": "X",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 9.91
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:X:23532",
+   "collection": "d13_seen",
+   "basis": "X",
+   "d": 13,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 10.78
+   },
+   "r44r": {
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:X:23792",
+   "collection": "d13_seen",
+   "basis": "X",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 9.45
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:X:23906",
+   "collection": "d13_seen",
+   "basis": "X",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": false
+   },
+   "candidate_fixed": false,
+   "fixed": false,
+   "reason": "pipeline still wrong at a certified p"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:X:26024",
+   "collection": "d13_seen",
+   "basis": "X",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 10.39
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:X:26417",
+   "collection": "d13_seen",
+   "basis": "X",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 9.11
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:X:27065",
+   "collection": "d13_heldout",
+   "basis": "X",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 9.69
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:X:27711",
+   "collection": "d13_seen",
+   "basis": "X",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 9.77
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:X:28256",
+   "collection": "d13_seen",
+   "basis": "X",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 9.77
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:X:28827",
+   "collection": "d13_seen",
+   "basis": "X",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 10.99
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:X:29544",
+   "collection": "d13_c",
+   "basis": "X",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": false,
+    "0.006": false
+   },
+   "candidate_fixed": false,
+   "fixed": false,
+   "reason": "pipeline still wrong at a certified p"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:X:29645",
+   "collection": "d13_seen",
+   "basis": "X",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 9.53
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:X:29765",
+   "collection": "d13_seen",
+   "basis": "X",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 9.37
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:X:30488",
+   "collection": "d13_seen",
+   "basis": "X",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 9.76
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:X:30761",
+   "collection": "d13_seen",
+   "basis": "X",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 9.95
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:X:31718",
+   "collection": "d13_seen",
+   "basis": "X",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": false
+   },
+   "candidate_fixed": false,
+   "fixed": false,
+   "reason": "pipeline still wrong at a certified p"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:X:32175",
+   "collection": "d13_seen",
+   "basis": "X",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 10.12
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:X:32726",
+   "collection": "d13_seen",
+   "basis": "X",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 9.71
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:X:33563",
+   "collection": "d13_seen",
+   "basis": "X",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 9.56
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:X:33950",
+   "collection": "d13_seen",
+   "basis": "X",
+   "d": 13,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 8.65
+   },
+   "r44r": {
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:X:34667",
+   "collection": "d13_seen",
+   "basis": "X",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 8.48
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:X:34965",
+   "collection": "d13_seen",
+   "basis": "X",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 9.48
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:X:35504",
+   "collection": "d13_seen",
+   "basis": "X",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 9.03
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:X:42649",
+   "collection": "d13_heldout",
+   "basis": "X",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": false,
+    "0.006": false
+   },
+   "candidate_fixed": false,
+   "fixed": false,
+   "reason": "pipeline still wrong at a certified p"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:X:43712",
+   "collection": "d13_heldout",
+   "basis": "X",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 7.81
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:X:44243",
+   "collection": "d13_heldout",
+   "basis": "X",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 9.54
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:6235",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 9.42
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:6417",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 8.84
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:6496",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 9.79
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:6855",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": false,
+    "0.006": false
+   },
+   "candidate_fixed": false,
+   "fixed": false,
+   "reason": "pipeline still wrong at a certified p"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:6856",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 9.03
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:7312",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 8.97
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:7453",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 8.91
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:7519",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": false,
+    "0.006": false
+   },
+   "candidate_fixed": false,
+   "fixed": false,
+   "reason": "pipeline still wrong at a certified p"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:7945",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": false,
+    "0.006": false
+   },
+   "candidate_fixed": false,
+   "fixed": false,
+   "reason": "pipeline still wrong at a certified p"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:8638",
+   "collection": "d13_heldout",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 11.18
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:8674",
+   "collection": "d13_heldout",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 9.7
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:8928",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 8.64
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:8933",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 10.0
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:9052",
+   "collection": "d13_heldout",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": false,
+    "0.006": false
+   },
+   "candidate_fixed": false,
+   "fixed": false,
+   "reason": "pipeline still wrong at a certified p"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:9466",
+   "collection": "d13_heldout",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": false,
+    "0.006": false
+   },
+   "candidate_fixed": false,
+   "fixed": false,
+   "reason": "pipeline still wrong at a certified p"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:9796",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 10.22
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:10077",
+   "collection": "d13_c",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 11.18
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:10582",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 10.91
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:10624",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 9.53
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:10708",
+   "collection": "d13_heldout",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 10.27
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:11003",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 10.36
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:11245",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 10.67
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:11616",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 9.67
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:11624",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 9.94
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:12085",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": false,
+    "0.006": false
+   },
+   "candidate_fixed": false,
+   "fixed": false,
+   "reason": "pipeline still wrong at a certified p"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:12694",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": false,
+    "0.006": false
+   },
+   "candidate_fixed": false,
+   "fixed": false,
+   "reason": "pipeline still wrong at a certified p"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:12866",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 10.48
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:12913",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": false,
+    "0.006": false
+   },
+   "candidate_fixed": false,
+   "fixed": false,
+   "reason": "pipeline still wrong at a certified p"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:13090",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 10.51
+   },
+   "r44r": {
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:13273",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 9.08
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:13687",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 10.49
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:14056",
+   "collection": "d13_heldout",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 10.77
+   },
+   "r44r": {
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:14284",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 10.6
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:14315",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 9.65
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:14350",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 10.37
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:14522",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 9.83
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:14631",
+   "collection": "d13_c",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 10.68
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:14776",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": false,
+    "0.006": false
+   },
+   "candidate_fixed": false,
+   "fixed": false,
+   "reason": "pipeline still wrong at a certified p"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:14929",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 10.09
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:15342",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 10.25
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:15960",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 8.57
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:16121",
+   "collection": "d13_heldout",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 10.71
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:16173",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 9.1
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:16220",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": false,
+    "0.006": false
+   },
+   "candidate_fixed": false,
+   "fixed": false,
+   "reason": "pipeline still wrong at a certified p"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:16435",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 10.1
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:16487",
+   "collection": "d13_c",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 9.05
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:16788",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 10.14
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:16962",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 8.8
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:17351",
+   "collection": "d13_heldout",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": false,
+    "0.006": false
+   },
+   "candidate_fixed": false,
+   "fixed": false,
+   "reason": "pipeline still wrong at a certified p"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:17599",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 9.43
+   },
+   "r44r": {
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:17919",
+   "collection": "d13_c",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 10.03
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:18413",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 9.47
+   },
+   "r44r": {
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:19239",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 9.59
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:19478",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 9.78
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:19551",
+   "collection": "d13_c",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 10.23
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:19959",
+   "collection": "d13_c",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": false,
+    "0.006": false
+   },
+   "candidate_fixed": false,
+   "fixed": false,
+   "reason": "pipeline still wrong at a certified p"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:20659",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 10.02
+   },
+   "r44r": {
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:20667",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 9.86
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:21839",
+   "collection": "d13_heldout",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 10.27
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:21860",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": false,
+    "0.006": false
+   },
+   "candidate_fixed": false,
+   "fixed": false,
+   "reason": "pipeline still wrong at a certified p"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:22247",
+   "collection": "d13_heldout",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": false,
+    "0.006": false
+   },
+   "candidate_fixed": false,
+   "fixed": false,
+   "reason": "pipeline still wrong at a certified p"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:22292",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 9.92
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:23084",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 10.76
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:23336",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 11.08
+   },
+   "r44r": {
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:23427",
+   "collection": "d13_c",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 11.08
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:23720",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 10.47
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:24140",
+   "collection": "d13_c",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": false,
+    "0.006": false
+   },
+   "candidate_fixed": false,
+   "fixed": false,
+   "reason": "pipeline still wrong at a certified p"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:24386",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": false,
+    "0.006": false
+   },
+   "candidate_fixed": false,
+   "fixed": false,
+   "reason": "pipeline still wrong at a certified p"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:24752",
+   "collection": "d13_c",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": false,
+    "0.006": false
+   },
+   "candidate_fixed": false,
+   "fixed": false,
+   "reason": "pipeline still wrong at a certified p"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:24782",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 10.34
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:25307",
+   "collection": "d13_heldout",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": false
+   },
+   "candidate_fixed": false,
+   "fixed": false,
+   "reason": "pipeline still wrong at a certified p"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:25406",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": false,
+    "0.006": false
+   },
+   "candidate_fixed": false,
+   "fixed": false,
+   "reason": "pipeline still wrong at a certified p"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:25919",
+   "collection": "d13_heldout",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": false,
+    "0.006": false
+   },
+   "candidate_fixed": false,
+   "fixed": false,
+   "reason": "pipeline still wrong at a certified p"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:26028",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 9.83
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:26426",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": false,
+    "0.006": false
+   },
+   "candidate_fixed": false,
+   "fixed": false,
+   "reason": "pipeline still wrong at a certified p"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:26895",
+   "collection": "d13_c",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": false,
+    "0.006": false
+   },
+   "candidate_fixed": false,
+   "fixed": false,
+   "reason": "pipeline still wrong at a certified p"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:27392",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 10.94
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:27551",
+   "collection": "d13_heldout",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": false,
+    "0.006": false
+   },
+   "candidate_fixed": false,
+   "fixed": false,
+   "reason": "pipeline still wrong at a certified p"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:27650",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": false,
+    "0.006": false
+   },
+   "candidate_fixed": false,
+   "fixed": false,
+   "reason": "pipeline still wrong at a certified p"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:27799",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 10.2
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:28272",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 10.93
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:28466",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": false,
+    "0.006": false
+   },
+   "candidate_fixed": false,
+   "fixed": false,
+   "reason": "pipeline still wrong at a certified p"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:29228",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 9.83
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:29270",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 10.24
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:29432",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": false
+   },
+   "candidate_fixed": false,
+   "fixed": false,
+   "reason": "pipeline still wrong at a certified p"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:29439",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 11.57
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:29643",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 10.65
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:30459",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 9.01
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:30815",
+   "collection": "d13_heldout",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 9.76
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:30836",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": false,
+    "0.006": false
+   },
+   "candidate_fixed": false,
+   "fixed": false,
+   "reason": "pipeline still wrong at a certified p"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:31118",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": false,
+    "0.006": false
+   },
+   "candidate_fixed": false,
+   "fixed": false,
+   "reason": "pipeline still wrong at a certified p"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:31514",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 9.35
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:31718",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 10.71
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:31922",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 11.35
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:32060",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 8.58
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:33146",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": false,
+    "0.006": false
+   },
+   "candidate_fixed": false,
+   "fixed": false,
+   "reason": "pipeline still wrong at a certified p"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:33308",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 9.85
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:33362",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": false,
+    "0.006": false
+   },
+   "candidate_fixed": false,
+   "fixed": false,
+   "reason": "pipeline still wrong at a certified p"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:33423",
+   "collection": "d13_c",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 10.49
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:33467",
+   "collection": "d13_heldout",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": false,
+    "0.006": false
+   },
+   "candidate_fixed": false,
+   "fixed": false,
+   "reason": "pipeline still wrong at a certified p"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:33927",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 10.33
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:34124",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 9.89
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:34166",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 9.72
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:34249",
+   "collection": "d13_heldout",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 8.11
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:35024",
+   "collection": "d13_heldout",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 8.23
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:35248",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 9.52
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:35348",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 8.61
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:35915",
+   "collection": "d13_heldout",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": false,
+    "0.006": false
+   },
+   "candidate_fixed": false,
+   "fixed": false,
+   "reason": "pipeline still wrong at a certified p"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:36014",
+   "collection": "d13_seen",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 7.76
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d13_search.json:d13:Z:36119",
+   "collection": "d13_heldout",
+   "basis": "Z",
+   "d": 13,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": false,
+    "0.006": false
+   },
+   "candidate_fixed": false,
+   "fixed": false,
+   "reason": "pipeline still wrong at a certified p"
+  },
+  {
+   "id": "certified_fast_d21.json:d21:X:164",
+   "collection": "d21",
+   "basis": "X",
+   "d": 21,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 22.68
+   },
+   "r44r": {
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d21.json:d21:X:173",
+   "collection": "d21",
+   "basis": "X",
+   "d": 21,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 24.94
+   },
+   "r44r": {
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d21.json:d21:X:2",
+   "collection": "d21",
+   "basis": "X",
+   "d": 21,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 23.28
+   },
+   "r44r": {
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d21.json:d21:X:6",
+   "collection": "d21",
+   "basis": "X",
+   "d": 21,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 25.7
+   },
+   "r44r": {
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d21.json:d21:X:10",
+   "collection": "d21",
+   "basis": "X",
+   "d": 21,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 28.21
+   },
+   "r44r": {
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d21.json:d21:X:14",
+   "collection": "d21",
+   "basis": "X",
+   "d": 21,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 26.42
+   },
+   "r44r": {
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d21.json:d21:X:18",
+   "collection": "d21",
+   "basis": "X",
+   "d": 21,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 23.76
+   },
+   "r44r": {
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d21.json:d21:X:22",
+   "collection": "d21",
+   "basis": "X",
+   "d": 21,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 24.76
+   },
+   "r44r": {
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d21.json:d21:X:26",
+   "collection": "d21",
+   "basis": "X",
+   "d": 21,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 27.27
+   },
+   "r44r": {
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d21.json:d21:X:30",
+   "collection": "d21",
+   "basis": "X",
+   "d": 21,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 27.02
+   },
+   "r44r": {
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d21.json:d21:X:34",
+   "collection": "d21",
+   "basis": "X",
+   "d": 21,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 20.35
+   },
+   "r44r": {
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d21.json:d21:X:38",
+   "collection": "d21",
+   "basis": "X",
+   "d": 21,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 30.32
+   },
+   "r44r": {
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d21.json:d21:X:42",
+   "collection": "d21",
+   "basis": "X",
+   "d": 21,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 27.62
+   },
+   "r44r": {
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d21.json:d21:X:46",
+   "collection": "d21",
+   "basis": "X",
+   "d": 21,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 26.4
+   },
+   "r44r": {
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d21.json:d21:X:50",
+   "collection": "d21",
+   "basis": "X",
+   "d": 21,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": false
+   },
+   "candidate_fixed": false,
+   "fixed": false,
+   "reason": "pipeline still wrong at a certified p"
+  },
+  {
+   "id": "certified_fast_d21.json:d21:X:54",
+   "collection": "d21",
+   "basis": "X",
+   "d": 21,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": false
+   },
+   "candidate_fixed": false,
+   "fixed": false,
+   "reason": "pipeline still wrong at a certified p"
+  },
+  {
+   "id": "certified_fast_d21.json:d21:X:58",
+   "collection": "d21",
+   "basis": "X",
+   "d": 21,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 26.83
+   },
+   "r44r": {
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d21.json:d21:X:62",
+   "collection": "d21",
+   "basis": "X",
+   "d": 21,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 27.42
+   },
+   "r44r": {
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d21.json:d21:X:66",
+   "collection": "d21",
+   "basis": "X",
+   "d": 21,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 28.15
+   },
+   "r44r": {
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d21.json:d21:X:70",
+   "collection": "d21",
+   "basis": "X",
+   "d": 21,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 24.68
+   },
+   "r44r": {
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d21.json:d21:X:74",
+   "collection": "d21",
+   "basis": "X",
+   "d": 21,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 27.09
+   },
+   "r44r": {
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d21.json:d21:X:78",
+   "collection": "d21",
+   "basis": "X",
+   "d": 21,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 23.21
+   },
+   "r44r": {
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d21.json:d21:X:82",
+   "collection": "d21",
+   "basis": "X",
+   "d": 21,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 28.25
+   },
+   "r44r": {
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d21.json:d21:X:165",
+   "collection": "d21",
+   "basis": "X",
+   "d": 21,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 25.66
+   },
+   "r44r": {
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d21.json:d21:X:166",
+   "collection": "d21",
+   "basis": "X",
+   "d": 21,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 27.05
+   },
+   "r44r": {
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d21.json:d21:X:167",
+   "collection": "d21",
+   "basis": "X",
+   "d": 21,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 24.24
+   },
+   "r44r": {
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d21.json:d21:X:168",
+   "collection": "d21",
+   "basis": "X",
+   "d": 21,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 27.76
+   },
+   "r44r": {
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d21.json:d21:X:169",
+   "collection": "d21",
+   "basis": "X",
+   "d": 21,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 24.71
+   },
+   "r44r": {
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d21.json:d21:X:170",
+   "collection": "d21",
+   "basis": "X",
+   "d": 21,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 26.26
+   },
+   "r44r": {
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d21.json:d21:X:171",
+   "collection": "d21",
+   "basis": "X",
+   "d": 21,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 25.22
+   },
+   "r44r": {
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d21.json:d21:X:172",
+   "collection": "d21",
+   "basis": "X",
+   "d": 21,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 27.6
+   },
+   "r44r": {
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d21.json:d21:Z:174",
+   "collection": "d21",
+   "basis": "Z",
+   "d": 21,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 26.98
+   },
+   "r44r": {
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d21.json:d21:Z:175",
+   "collection": "d21",
+   "basis": "Z",
+   "d": 21,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 21.27
+   },
+   "r44r": {
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d21.json:d21:Z:187",
+   "collection": "d21",
+   "basis": "Z",
+   "d": 21,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 25.5
+   },
+   "r44r": {
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d21.json:d21:Z:188",
+   "collection": "d21",
+   "basis": "Z",
+   "d": 21,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 25.18
+   },
+   "r44r": {
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d21.json:d21:Z:86",
+   "collection": "d21",
+   "basis": "Z",
+   "d": 21,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 23.95
+   },
+   "r44r": {
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d21.json:d21:Z:90",
+   "collection": "d21",
+   "basis": "Z",
+   "d": 21,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": false
+   },
+   "candidate_fixed": false,
+   "fixed": false,
+   "reason": "pipeline still wrong at a certified p"
+  },
+  {
+   "id": "certified_fast_d21.json:d21:Z:94",
+   "collection": "d21",
+   "basis": "Z",
+   "d": 21,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 27.41
+   },
+   "r44r": {
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d21.json:d21:Z:98",
+   "collection": "d21",
+   "basis": "Z",
+   "d": 21,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": false
+   },
+   "candidate_fixed": false,
+   "fixed": false,
+   "reason": "pipeline still wrong at a certified p"
+  },
+  {
+   "id": "certified_fast_d21.json:d21:Z:102",
+   "collection": "d21",
+   "basis": "Z",
+   "d": 21,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 25.41
+   },
+   "r44r": {
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d21.json:d21:Z:106",
+   "collection": "d21",
+   "basis": "Z",
+   "d": 21,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 28.29
+   },
+   "r44r": {
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d21.json:d21:Z:110",
+   "collection": "d21",
+   "basis": "Z",
+   "d": 21,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 28.67
+   },
+   "r44r": {
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d21.json:d21:Z:114",
+   "collection": "d21",
+   "basis": "Z",
+   "d": 21,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 22.68
+   },
+   "r44r": {
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d21.json:d21:Z:118",
+   "collection": "d21",
+   "basis": "Z",
+   "d": 21,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 27.07
+   },
+   "r44r": {
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d21.json:d21:Z:122",
+   "collection": "d21",
+   "basis": "Z",
+   "d": 21,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 27.79
+   },
+   "r44r": {
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d21.json:d21:Z:126",
+   "collection": "d21",
+   "basis": "Z",
+   "d": 21,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 25.86
+   },
+   "r44r": {
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d21.json:d21:Z:130",
+   "collection": "d21",
+   "basis": "Z",
+   "d": 21,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 21.68
+   },
+   "r44r": {
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d21.json:d21:Z:134",
+   "collection": "d21",
+   "basis": "Z",
+   "d": 21,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 28.91
+   },
+   "r44r": {
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d21.json:d21:Z:138",
+   "collection": "d21",
+   "basis": "Z",
+   "d": 21,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 27.91
+   },
+   "r44r": {
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d21.json:d21:Z:142",
+   "collection": "d21",
+   "basis": "Z",
+   "d": 21,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 27.26
+   },
+   "r44r": {
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d21.json:d21:Z:146",
+   "collection": "d21",
+   "basis": "Z",
+   "d": 21,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 28.74
+   },
+   "r44r": {
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d21.json:d21:Z:150",
+   "collection": "d21",
+   "basis": "Z",
+   "d": 21,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 27.26
+   },
+   "r44r": {
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d21.json:d21:Z:154",
+   "collection": "d21",
+   "basis": "Z",
+   "d": 21,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 27.31
+   },
+   "r44r": {
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d21.json:d21:Z:158",
+   "collection": "d21",
+   "basis": "Z",
+   "d": 21,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 27.41
+   },
+   "r44r": {
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d21.json:d21:Z:162",
+   "collection": "d21",
+   "basis": "Z",
+   "d": 21,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 25.11
+   },
+   "r44r": {
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d21.json:d21:Z:176",
+   "collection": "d21",
+   "basis": "Z",
+   "d": 21,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 26.36
+   },
+   "r44r": {
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d21.json:d21:Z:177",
+   "collection": "d21",
+   "basis": "Z",
+   "d": 21,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 26.5
+   },
+   "r44r": {
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d21.json:d21:Z:178",
+   "collection": "d21",
+   "basis": "Z",
+   "d": 21,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 21.88
+   },
+   "r44r": {
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d21.json:d21:Z:179",
+   "collection": "d21",
+   "basis": "Z",
+   "d": 21,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 26.96
+   },
+   "r44r": {
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d21.json:d21:Z:180",
+   "collection": "d21",
+   "basis": "Z",
+   "d": 21,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 26.6
+   },
+   "r44r": {
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d21.json:d21:Z:181",
+   "collection": "d21",
+   "basis": "Z",
+   "d": 21,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": false
+   },
+   "candidate_fixed": false,
+   "fixed": false,
+   "reason": "pipeline still wrong at a certified p"
+  },
+  {
+   "id": "certified_fast_d21.json:d21:Z:182",
+   "collection": "d21",
+   "basis": "Z",
+   "d": 21,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 19.19
+   },
+   "r44r": {
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d21.json:d21:Z:183",
+   "collection": "d21",
+   "basis": "Z",
+   "d": 21,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 27.92
+   },
+   "r44r": {
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d21.json:d21:Z:184",
+   "collection": "d21",
+   "basis": "Z",
+   "d": 21,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 27.79
+   },
+   "r44r": {
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "certified_fast_d21.json:d21:Z:185",
+   "collection": "d21",
+   "basis": "Z",
+   "d": 21,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": false
+   },
+   "candidate_fixed": false,
+   "fixed": false,
+   "reason": "pipeline still wrong at a certified p"
+  },
+  {
+   "id": "certified_fast_d21.json:d21:Z:186",
+   "collection": "d21",
+   "basis": "Z",
+   "d": 21,
+   "certified_ps": [
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 17.57
+   },
+   "r44r": {
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  }
+ ],
+ "seconds": 947.0
+}

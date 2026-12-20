@@ -1,0 +1,657 @@
+
+\makeatletter
+\providecommand{\RTbase}{retraining/}%
+\providecommand{\RTdir}{\RTbase}%
+\providecommand{\PENDING}[1]{\textcolor{red}{[PENDING: #1]}}%
+\providecommand{\PENDINGkey}[1]{\textcolor{red}{[PENDING: \detokenize{#1}]}}%
+\providecommand{\RT}[1]{\@ifundefined{RT@#1}{\PENDINGkey{#1}}{\csname RT@#1\endcsname}}
+\providecommand{\RTtable}[2]{\IfFileExists{\RTdir tables/#1.tex}{\input{\RTdir tables/#1.tex}}%
+  {\begin{table}[tbp]\caption{#2\ \PENDINGkey{table #1 (make_retraining_tables.py)}}\end{table}}}
+\providecommand{\RTauditsec}[1]{Sec.~\ref{#1}}%
+\makeatother
+\InputIfFileExists{\RTdir data/numbers.tex}{}{}
+
+\providecommand*{\RTpart}{all}
+\providecommand*{\RTmethodstitle}{Methods}
+\def\RTpartmain{main}\def\RTpartmethods{methods}
+\providecommand*{\RTcut}{all}
+\def\RTcutshort{short}\def\RTcutrest{rest}
+\providecommand*{\RTinSM}[1]{the Supplemental Material}
+\providecommand*{\RTarmsinmain}{no}\def\RTyes{yes}
+\providecommand{\RTarmstable}{%
+\begin{table*}[tbp]
+\caption{\textbf{Arms of the study.} $f$: fraction of the training examples that are fixed certified (or control)
+rows. All fine-tuned arms start from A0 and use the same settings, budget and data stream per seed.}
+\label{tab:rt_arms}
+\footnotesize
+\begin{ruledtabular}
+\begin{tabular}{lll}
+Arm & Training noise & Fixed rows \\
+\hline
+A0 & released model, no training & -- \\
+A0+W & A0 with the fallback rule, no training & -- \\
+A1 & NVIDIA's training noise & none \\
+A2 & noise mix & none \\
+A3 & noise mix & 294 training cases, fraction $f$ \\
+A4 & NVIDIA's training noise & 294 training cases, fraction $f$ \\
+A5 & noise mix & 207 matched non-failing controls, fraction $f$ \\
+A3-L2SP, A3-PCT & as A3, with an added loss term & as A3 (seeds 1101--1103) \\
+WiSE-FT & no training: mixture of A0 and A3 & -- (seeds 1101--1103) \\
+\end{tabular}
+\end{ruledtabular}
+\end{table*}}
+\ifx\RTpart\RTpartmethods\else
+
+\ifx\RTcut\RTcutrest\else%
+\section{Fine-tuning the released model on certified failing sets}
+\label{sec:retrain}
+
+The certified failing sets of this paper are small, exact and cheap to evaluate. Can they also be used to improve
+the model they were found on? We fine-tuned NVIDIA's released Fast model with NVIDIA's own training code, mixing training
+examples built from certified sets of $d=9$ into the training batches. We asked whether this fixes failing sets that
+were not used in training more often than the same fine-tuning without them, and whether it lowers the sampled
+logical error rate at $p=0.001$ and $0.0015$ without raising it by more than 5\,\% at $p=0.003$ and $0.006$. The design, the tests, their order and level,
+the guards and the sentence allowed for each outcome were registered before any model of the study was
+trained~\cite{p6registration}. This section reports the study as registered; departures from the registration are
+listed \ifx\RTcut\RTcutshort in Table~\ref{tab:rt_deviations} of the Supplemental Material\else at the end of the Methods (Sec.~\ref{sec:rt_methods})\fi.
+
+The 490 sets from which the training cases are drawn are certified in the sense of \RTauditsec{sec:cert}. The other
+sets of this section, namely the sets of the H1 collection and the new failures of the fine-tuned models, are
+\emph{certified by the two proofs}: the interval enclosure and the exact class weights hold for them, but NVIDIA's
+code as shipped, the first check of the audit, was not run on them.
+
+\subsection{Design in brief}
+\label{sec:rt_design}
+
+Every model of the study is the released Fast model, called A0, fine-tuned once with NVIDIA's training code. An
+\emph{arm} is a recipe, run with six seeds (1101 to 1106); Table~\ref{tab:rt_arms} lists the arms. Two things vary.
+The first is the \emph{noise change}: A1 and A4 train at NVIDIA's training noise, and A2, A3 and A5 on a mix of five
+noise strengths from $p=0.001$ to $0.006$. The second is the \emph{certified rows}: in A3 and A4 a fraction
+$f={}$\RT{design.f} of the training examples is built from 294 of the 490 certified sets of $d=9$, and A5 has in their
+place 207 matched sets on which the pipeline does not fail. A2 is thus the control of A3, and A1 that of A4.
+
+A0+W is A0 with a fallback rule and no training: PyMatching alone decodes the shot whenever the pre-decoder leaves
+at most one detection event. At low noise this rule decides most shots. A0 leaves on average 0.192 detection events
+per shot at $p=0.001$ and 0.979 at $p=0.003$ (Table~\ref{tab:rt_guards}), so by Markov's inequality at least 90\,\% of the shots at
+$p=0.001$ and at least 51\,\% at $p=0.003$ are decoded by PyMatching alone; the fraction itself was not recorded.
+
+A model \emph{fixes} a failing set of A0 when its pipeline is right on the set at every $p$ at which the set is
+certified for A0, and both proofs certify that verdict. The \emph{H1 set} holds 600 failing sets of A0 that a
+separate search found before training and that the two proofs certify. Each shares at most one fault with any
+training case, and each is taken from a different \emph{group} of related sets; a group is \emph{tied} when A3 and
+A2 fix it in the same number of seeds. Logical error rates (LER) are sampled at $d=T=9$ on one shot list per seed and
+$p$, shared by all arms: $3\times10^7$ shots at $p=0.001$, and at the other points as many as A0 needs to make
+$1\,000$ logical errors ($p=0.0015$) or $2\,600$ ($p=0.003$ and $0.006$).
+
+Four tests were registered. H1, the primary test: A3 fixes more sets of the H1 set than A2. Then, in this order and
+each only if the one before is rejected: H2a, A3 makes fewer logical errors than A0 at $p=0.001$ and $0.0015$; H2c,
+the same against A2; H2b, the upper $97.5\%$ limit of the ratio of A3's LER to A0's is below 1.05 at $p=0.003$ and at
+$0.006$. Three \emph{guards} check, on the same shots, that A3 does not remove failures by correcting less than A0.
+Section~\ref{sec:rt_methods} gives the methods in full.
+\RTarmstable
+
+\subsection{Results}
+\label{sec:rt_results}
+
+
+\paragraph{Outcome.} The registered tests give outcome \RT{outcome.code} of the outcome map
+(Sec.~\ref{sec:rt_methods}, ``Outcome map''). The sentence registered for it, with the definition of new families
+that the registration requires next to that term, reads:
+\begin{quote}
+\RT{outcome.sentence}
+\end{quote}
+\fi
+
+\ifx\RTcut\RTcutshort\else%
+\paragraph{Training runs.} \RT{runs.verified} training runs verified and entered evaluation, out of
+\RT{runs.attempts} attempts in all; \RT{runs.failed} attempts failed and \RT{runs.preemptions} Spot preemptions
+were resumed from a checkpoint (Table~\ref{tab:rt_runs}). Of the failed attempts, 216 ended before a machine
+existed, because the cloud region had no free GPU; no training happened in them. The one failed attempt listed for
+the second-venue run of A3, seed 1102, is a record that the queue wrote after that run had verified. The rule for $f$ chose $f={}$\RT{design.f}. Each certified
+training example of A3 was shown on average \RT{design.E_A3_X} ($X$) and \RT{design.E_A3_Z} ($Z$) times per run.
+\RTtable{tab_rt_runs}{Training runs.}
+\fi
+
+\ifx\RTcut\RTcutrest\else%
+\paragraph{Primary test H1: new families.} %
+On the 600 groups of the H1 set, A3 fixed \RT{h1.fixed_A3_pct} of the failing sets in new families (failing sets
+that share at most one fault with any training case), and A2, trained with the same noise change but without
+certified rows, \RT{h1.fixed_A2_pct} (means over the six seeds; Table~\ref{tab:rt_h1}). \RT{h1.nontied} of the
+600 groups were not tied. The mean of $\Delta_g$ over the non-tied groups was \RT{h1.mean_delta_nontied}, and over
+all groups \RT{h1.mean_delta_all} (bootstrap $95\%$ interval \RT{h1.ci}). The one-sided sign-flip test gave
+$p={}$\RT{h1.p}, the smallest value that its $10^5$ permutations can give: the null hypothesis of H1 is
+\RT{h1.verdict} at $\alpha=0.025$, that is, A3 fixed more sets of the H1 collection than A2. Without the 30 sets that share one identical mechanism with
+a training case, the mean of $\Delta_g$ over the \RT{h1.noov_groups} remaining groups was \RT{h1.noov_mean_delta}.
+At the level of seeds, A3 fixed more H1 sets than A2 in \RT{h1.seed_wins} of six seeds (sign test with ties
+against, $p={}$\RT{h1.seed_p}). The registered test permutes the groups of sets and takes the twelve models as
+given; what it says about a new training run rests on the six seeds.
+\ifx\RTcut\RTcutshort Descriptively, the other arms fixed fewer of the H1 sets than A3: A1 17.7\,\%, A4 35.8\,\% and
+A5 35.6\,\% (Table~\ref{tab:rt_e1}).\fi
+\RTtable{tab_rt_h1}{Primary test H1.}
+
+\paragraph{Logical error rates: H2a, H2c and H2b.} %
+At $p=0.001$ and $0.0015$, pooled over the twelve strata of seed and $p$, A3 was wrong alone on \RT{h2a.b} shots and
+A0 alone on \RT{h2a.c} (one-sided $p>0.999$): the null hypothesis of H2a is \RT{h2a.verdict}. No reduction was
+shown; A3 made more logical errors than A0 in each of the twelve strata. By the registered order, H2c and H2b were
+therefore \RT{h2c.verdict}, and their values are descriptive: against A2, the counts were \RT{h2c.b} and
+\RT{h2c.c}; at $p=0.003$ the ratio $\mathrm{LER}(\mathrm{A3})/\mathrm{LER}(\mathrm{A0})$ was \RT{h2b.ratio_0.003}
+with upper $97.5\%$ limit \RT{h2b.upper_0.003}, and at $p=0.006$ \RT{h2b.ratio_0.006} with upper limit
+\RT{h2b.upper_0.006} (Table~\ref{tab:rt_h2}).
+\ifx\RTcut\RTcutshort Descriptively, at $p=0.001$ and $0.0015$ the ratio of A3's logical error rate to A0's was 1.070
+and 1.037. The noise change alone (A2) gave 0.942 and 0.943, matched sets that do not fail (A5) 0.935 and 0.950, the
+certified rows without the noise change (A4) 1.081 and 1.013, and their control (A1) 0.999 and 0.990.
+The ratio of A3's rate to A2's was 1.136 and 1.100 at these two points, and 1.037 and 1.020 at $p=0.003$ and $0.006$
+(Tables~\ref{tab:rt_e2} and~\ref{tab:rt_secondary}).\fi
+\RTtable{tab_rt_h2}{Tests H2a, H2c, H2b.}
+\fi
+
+\ifx\RTcut\RTcutshort\else%
+\paragraph{Guards.} %
+Against A0 on the same shots, A3's syndrome density reduction, fraction of empty outputs and residual load
+(Table~\ref{tab:rt_guards}): the guards \RT{guards.verdict} (at $p=0.001$: \RT{guards.ok_0.001}; $0.003$:
+\RT{guards.ok_0.003}; $0.006$: \RT{guards.ok_0.006}).
+\RTtable{tab_rt_guards}{Guards.}
+\fi
+
+\ifx\RTcut\RTcutrest\else%
+\paragraph{Comparison with the fallback rule.} %
+At $p=0.006$, pooled over the six lists, A3's logical error rate was \RT{a0w.ler_A3} and that of A0 with the
+fallback rule (A0+W) \RT{a0w.ler_A0W}; the difference was \RT{a0w.diff} (Newcombe's paired $95\%$ interval
+\RT{a0w.diff_ci}). This is a point estimate with one comparator, not a test.
+\ifx\RTcut\RTcutshort At $p=0.001$ and $0.0015$, where the rule leaves most shots to PyMatching alone
+(Sec.~\ref{sec:rt_design}), A3's logical error rate was 1.445 and 1.221 times that of A0+W; at $p=0.003$ and
+$0.006$ the ratios were 0.996 and 1.001, with intervals that contain 1 (Table~\ref{tab:rt_secondary}; descriptive).
+A0+W itself made more logical errors than PyMatching alone at $p=0.001$ and $0.0015$, and slightly more than A0
+at $p=0.003$ and $0.006$ (counts in \RTauditsec{sec:recommend}).\fi
+\fi
+
+\ifx\RTcut\RTcutshort\else%
+\paragraph{Held-out variants of the trained motifs (H1b, descriptive).} %
+On the held-out $d=9$ cases, which all share at least one fault with a training case, A3 fixed \RT{h1b.A3_s1_pct}
+of the 28 test cases of stratum 1 and \RT{h1b.A3_s2_pct} of the 69 of stratum 2 (validation: \RT{h1b.A3_val_s1_pct}
+and \RT{h1b.A3_val_s2_pct}; Table~\ref{tab:rt_e1}). In stratum 2 the oracle shared-fault baseline already fixes
+every case, so these fixes are not evidence of learning. On the training split A3 fixed \RT{h1b.A3_train_pct}, and
+on the 13 sets of $d=13$ that have no $d=9$ image, \RT{h1b.A3_d13c_pct}.
+\RTtable{tab_rt_e1}{E1 by collection.}
+
+\paragraph{Every measured point.} %
+Table~\ref{tab:rt_e2} gives the logical error rates of every arm at the four values of $p$ at $d=9$, with the
+negative flips of E4; every per-seed value, with the exact McNemar test and Newcombe's interval, is in
+\RTinSM{app:rt_per_seed}. At $p=0.001$ and $0.0015$, A3's logical error rate was above A0's in each of the six seeds
+(pooled ratios 1.070 and 1.037), and A2's was below A0's in each of the six (0.942 and 0.943). At $p=0.003$, A3's
+rate was close to A0's (1.003; above in four seeds, below in two), and at $p=0.006$ it was above A0's in five seeds
+(1.013); A2's was below A0's in all six seeds at both points (0.967 and 0.993; at $p=0.006$ the interval reaches 1).
+A2's rate was thus below A0's at every point, and A3's was above A2's at every point (ratios 1.136, 1.100, 1.037 and
+1.020; Table~\ref{tab:rt_secondary}); both comparisons are descriptive. At the two lowest $p$, PyMatching alone had
+a lower logical error rate than A0 and each of the five fine-tuned arms, and A0+W lay between; at $p=0.006$
+PyMatching alone had the highest.
+On these lists A0 made 1.98 and 1.44 times as many logical errors as PyMatching alone at $p=0.001$ and $0.0015$
+($1\,901$ against 959, and $6\,027$ against $4\,181$), inside the intervals of the audit's confirmation
+(\RTauditsec{sec:rates}). The fallback rule lowered A0's count at these two points (to $1\,408$ and $5\,117$) and
+raised it slightly at $p=0.003$ and $0.006$ ($16\,122$ against $16\,016$, and $19\,961$ against $19\,739$).
+The intervals of Table~\ref{tab:rt_e2} are descriptive; the tests are those of \ifx\RTcut\RTcutrest Sec.~\ref{sec:retrain}\else the paragraphs above\fi.
+At $p=0.003$ and $0.006$ the pooled rates of A1, A4 and A5 were not above A0's: the ratios to A0 were 0.993 and
+0.994 for A1, 0.987 and 0.992 for A4, and 0.972 and 0.999 for A5 (intervals in Table~\ref{tab:rt_e2}). At these two
+points A3 is thus the only fine-tuned arm whose pooled rate was above A0's.
+At $p=0.001$ and $0.0015$, A5's rate was below A0's in each of the six seeds (0.935 and 0.950), as A2's was.
+A4's rate was above A0's in each of the six seeds at $p=0.001$ (1.081, interval 1.045 to 1.118) and in four of the
+six at $p=0.0015$ (1.013, 0.995 to 1.030, an interval that contains 1). A1's rate was close to A0's at both points:
+below it in four of the six seeds at each, with pooled ratios 0.999 (0.976 to 1.024) and 0.990 (0.978 to 1.003),
+both intervals containing 1. At these two points the arms trained on the certified rows, A3 and A4, were thus the
+only fine-tuned arms whose pooled rate was above A0's, and only A3's interval lies above 1 at both.
+\RTtable{tab_rt_e2}{E2 and E4 at d = 9.}
+\fi
+
+\ifx\RTcut\RTcutrest\else%
+\paragraph{New failures.} %
+On the registered list of local sets, each A3 model failed on 171 to 184 sets per basis, where A0 fails on 219 ($X$)
+and 215 ($Z$). Summed over the six A3 models, $1\,174$ of the $2\,604$ model--set pairs on which A0 fails no longer
+failed, and \RT{e3.new_total_A3} pairs failed on which A0 does not (Table~\ref{tab:rt_e3}). For comparison, the A2
+models no longer failed on 779 and newly failed on 386, and the A5 models on $1\,019$ and 561. The six models of A3,
+A2 and A5 thus fail on $2\,145$, $2\,211$ and $2\,146$ sets in all, against $2\,604$ for six copies of A0, and on
+181, 125 and 149 sets of three faults, against 210. On this list, which was not chosen for A0's failures, fine-tuning
+with certified rows left about as many failing sets as the noise change alone or as matched rows that do not fail,
+and more failing sets of three faults than the noise change alone.
+
+The two proofs of the audit, applied with each model's own network, hold for every one of the
+\RT{e3.new_total_A3} new failures of the A3 models: 105 sets of three faults and 610 of four, 115 to 121 per model.
+Each A3 model thus has 16 to 19 failing sets of three faults on this list, certified by the two proofs, that the
+released model does not have. The proofs hold as well for every new failure of the other fine-tuned models
+\ifx\RTcut\RTcutshort ($2\,259$ sets, 278 of three faults; per arm in the column ``New'' of Table~\ref{tab:rt_e3}).\else: all 386
+of the A2 models (27 of three faults, 359 of four), all 514 of A1 (48 and 466), all 798 of A4 (126 and 672) and all
+561 of A5 (77 and 484).\fi
+
+Of the 490 certified $d=9$ sets, on all of which A0 fails, each A3 model still failed on 12 to 14, each A4 model on
+25 to 28, each A5 model on 187 to 200, each A2 model on 410 to 421 and each A1 model on 438 to 443
+(Table~\ref{tab:rt_e3b}). The fixes carry over to shifted copies of these sets only in part. A copy replaces
+every mechanism of a set by the mechanism of the detector error model whose detectors are those of the original,
+moved by the shift; it exists when every such mechanism does. The copies are evaluated in double precision, not
+certified, and are a wider construction than the audit's translations in time (38 of those exist, against
+$1\,546$ copies moved in time). Counting a copy as
+failing when it fails at $p=0.003$ or $0.006$: of the $1\,546$ copies moved in time only, A0 fails on $1\,306$
+and the A3 models on 504 to 534; of the $3\,886$ moved in space only, on $2\,301$ and on 216 to 227; of the
+$11\,167$ moved in both, on $7\,026$ and on $3\,753$ to $3\,953$. No
+single fault and no pair of faults fails at $d=9$ for A3 or A2 of seed 1101 (E3c: all $141\,562\,404$ pairs of
+each, as for the released model); neither was evaluated for the other models.
+\RTtable{tab_rt_e3}{E3a and E5.}
+\fi
+\ifx\RTcut\RTcutshort\else%
+\RTtable{tab_rt_e3b}{E3b and E3c.}
+
+\paragraph{Secondary comparisons.} %
+Without the noise change, the certified rows had the same kind of effect (Table~\ref{tab:rt_secondary}): A4 fixed
+18.1 percentage points more of the H1 sets than its control A1 (interval 16.6 to 19.6), 90.8 points more of the
+training split and 75.1 more of the held-out $d=9$ cases. Trained on matched sets
+that do not fail in place of the failing motif sets, A5 fixed 11.8 points fewer of the H1 sets than A3 (10.2 to
+13.4), and about 37 points fewer of the training split and of the held-out cases. On the 13 sets of $d=13$ that have
+no $d=9$ image, A3 and A5 differed in two of the 78 set--seed pairs, both fixed by A3 only (2.6 points, $-2.8$ to
+8.9), and for A4 against A1 the interval contains zero (1.3 points, $-10.3$ to 12.8). On sampled shots at $p=0.003$
+and $0.006$, the ratio of A4's logical error rate to A1's was 0.994 and 0.998 (intervals 0.985 to 1.002 and 0.992 to
+1.005, both containing 1), and the ratio of A3's to A5's was 1.032 and 1.013 (1.021 to 1.043 and 1.005 to 1.022).
+At $p=0.001$ and $0.0015$, where A3's rate was above A0's, the ratio of A3's to A5's was 1.145 and 1.092 (1.104 to
+1.186 and 1.071 to 1.112). Of the two arms that add sets to the noise mix, only the one trained on the failing motif
+sets thus had a higher rate than A0 at these two points.
+The ratio of A4's rate to A1's at these two points was 1.082 and 1.022 (1.048 to 1.116 and 1.006 to 1.039): without
+the noise change, too, the arm trained on the certified rows had a higher rate than its control, as A3 had against
+A2 (1.136 and 1.100).
+The intervals of Table~\ref{tab:rt_secondary} pool sets and seeds and so treat
+the models of an arm as independent; for A3 against A2 on the H1 sets they give 18.6 to 22.0, where the bootstrap
+over groups of Table~\ref{tab:rt_h1} gives 16.6 to 23.9.
+
+The fallback rule needs no training, and on the H1 set, failing sets that share at most one fault with any
+training case, it did more than the fine-tuning. A0+W fixes
+332 of the 600 H1 sets (55.3\,\%), 8.0 percentage points more than A3 (interval 5.7 to 10.2), and the two fix
+different sets: pooled over the six seeds, 723 set--seed pairs were fixed by A3 only and $1\,010$ by A0+W only. On
+the sets that A3 was trained on and on their held-out variants the order is the reverse: A3 fixed 28.9 points more
+of the training split than A0+W (which fixes 208 of 294), 36.4 points more of the held-out $d=9$ cases (113 of 196)
+and 48.7 points more of the 13 sets of $d=13$ without a $d=9$ image (6 of 13). On sampled shots, A3's logical error
+rate was 1.445 times that of A0+W at $p=0.001$ and 1.221 times at $p=0.0015$; at $p=0.003$ and $0.006$ the ratios
+were 0.996 and 1.001, and their intervals contain 1. A0+W's fixed sets are computed with a program written before unblinding
+(Sec.~\ref{sec:rt_methods}); a set counts as fixed by A0+W when A0's residual has at most one detection event at
+every $p$ at which the set is certified.
+\RTtable{tab_rt_secondary}{Secondary comparisons.}
+
+\paragraph{Larger distances.} %
+At $p=0.003$ and $d=11$, $13$, $17$ and $21$, on one list of $10^{6}$ shots per seed for seeds 1101--1103
+(Table~\ref{tab:rt_dge11}), the three A3 models made $1\,817$, 841, 120 and 33 logical errors in $3\,145\,728$
+shots, against $1\,817$, 865, 124 and 33 for A0, $1\,824$, 863, 124 and 33 for A0+W, and $1\,768$, 831, 116 and 31
+for the three A2 models. The ratio of the logical error rate at one distance to that at the next was 2.11 to 2.12
+from $d=9$ to $11$ for all four, and 2.10 (A0), 2.11 (A0+W), 2.13 (A2) and 2.16 (A3) from $d=11$ to $13$. These
+counts are descriptive; we make no fit and no extrapolation in $d$.
+\RTtable{tab_rt_dge11}{E2 across distances.}
+
+\paragraph{Anti-forgetting variants (secondary).} %
+With the L2-SP penalty, the model fixed 42\,\% of the H1 sets in each of the three seeds (A3 at the same seeds: 46
+to 48\,\%) and kept nearly all of A3's fixes on the training split (99 to 100\,\%) and on the held-out $d=9$ cases (91 to 93\,\%;
+Table~\ref{tab:rt_variants}). With the distillation term (A3-PCT) it fixed 26 to 27\,\% of the H1 sets, 84 to 86\,\%
+of the training split and 58 to 59\,\% of the held-out cases. WiSE-FT, whose mixing weight is chosen by validation
+loss, fixed 26\,\% of the H1 sets at $w=0.50$ (seed 1101) and 14 to 15\,\% at $w=0.25$ (seeds 1102 and 1103).
+On sampled shots at $d=9$ and $p=0.003$ and $0.006$, the two points at which the registration measures the
+variants, their logical error rates were equal to A3's or at most about 2\,\% below: pooled over the three seeds,
+the ratio to A3 was 0.99 at both points for A3-L2SP (intervals 0.97 to 1.00), 1.00 and 0.99 for A3-PCT (0.99 to
+1.02 and 0.98 to 1.01), and 0.98 at both points for WiSE-FT (0.97 to 0.99). The registration does not measure the
+variants at $p=0.001$ and $0.0015$, where A3's rate is above A0's.
+\RTtable{tab_rt_variants}{Anti-forgetting variants.}
+
+\paragraph{Cross-venue check.} %
+Retrained on the other venue, the H1 effect was checked against the main venue by the two pre-declared criteria
+(Table~\ref{tab:rt_crossvenue}): \RT{cv.sentence}. The check does not change the registered verdicts, which come
+from the main venue.
+\RTtable{tab_rt_crossvenue}{Cross-venue check.}
+
+\paragraph{Public hardware data (E6, exploratory).} %
+The registered comparison on Google's public surface-code data, at $d\leq7$ and so below the Fast model's offered
+range, where a prior study found the released model worse than PyMatching~\cite{manor2026sim}, starts with a check:
+the detectors of the hardware circuits, reordered to NVIDIA's input, must have exactly the detector graph of the
+reference circuit at the same distance and number of rounds, otherwise the comparison is dropped. No experiment of
+either dataset passed, and E6 was dropped; no model was run on a hardware shot. In the 2023
+data~\cite{google2023suppressingdata} ($d=3$ and 5), the detectors map onto the reference layout once the device
+coordinates are turned by $45^\circ$, and the detector graph of the hardware circuit contains every edge of the
+reference, but also 16 further edges at $d=3$ and 62 at $d=5$, all in the last two rounds, in each of the 120
+experiments with 3 to 25 rounds (the ten experiments with one round have no reference circuit). In the 2025
+data~\cite{google2025belowdata} ($d=3$, 5 and 7 at 10, 13, 30 and 50 rounds, 112 experiments), the detectors of the
+final round are placed at positions that no detector of the other rounds uses, and the registered check finds no
+mapping onto the reference layout.
+\fi
+
+\ifx\RTcut\RTcutrest\else%
+\paragraph{Exploratory analyses after unblinding (not registered).} %
+Two analyses were added after unblinding, with the results above known. They are not registered and test nothing;
+the Supplemental Material lists them among the changes from the registration.
+
+The first applies the fallback rule to the fine-tuned models, from the outcome that the evaluation program stores
+for every model and shot (Table~\ref{tab:rt_explore_w}). With the rule, the A3 models made
+about as many logical errors as the released model with the rule, or slightly more: the ratios of A3+W to A0+W were
+1.004, 1.017, 1.005 and 1.012 at $p=0.001$, $0.0015$, $0.003$ and $0.006$, and only the last interval excludes 1
+(1.002 to 1.021). The A2 models, fine-tuned with the noise change alone, made fewer logical errors with the rule
+than A0+W: the ratios were 0.955, 0.961, 0.979 and 0.994, below A0+W in five of the six seeds at $p=0.001$ and in
+all six at the other three points, and the first three intervals exclude 1. The A5 models lay between the two at
+every $p$ (ratios 0.970, 0.967, 0.985 and 0.999), and A1+W and A4+W were close to A0+W (0.993 to 1.013). At
+$p=0.001$ and $0.0015$ each of
+these pipelines still made more logical errors than PyMatching alone (A2+W: $1\,344$ against 959, and $4\,919$
+against $4\,181$). At $p=0.003$ and $0.006$ the rule raised the number of logical errors of every model, the
+released one included. Of the pipelines with a pre-decoder measured on all six seeds, A2+W thus made the fewest
+logical errors at the two lowest $p$; this comparison was chosen after the results were seen.
+\RTtable{tab_rt_explore_w}{Exploratory: the fallback rule on fine-tuned models.}
+\fi
+
+\ifx\RTcut\RTcutshort\else%
+\ifx\RTcut\RTcutrest\paragraph{Exploratory analysis after unblinding (not registered): A3-L2SP at $p=0.001$ and $0.0015$.}
+Of the two analyses added after unblinding, the first, the fallback rule read for the fine-tuned models, is in Sec.~\ref{sec:retrain}. \fi
+The second measures A3-L2SP, the variant that kept most of A3's fixes, at $p=0.001$ and $0.0015$, where the
+registration does not measure the variants and where A3's logical error rate was above A0's.
+On the shot lists of seeds 1101--1103 (Table~\ref{tab:rt_explore_l2sp}), A3-L2SP made 918 logical errors at
+$p=0.001$ and $2\,994$ at $p=0.0015$, where A0 made 924 and $3\,013$ and A3 made 968 and $3\,124$ on the same
+shots. Its rate was below A3's (ratios 0.948 and 0.958, intervals 0.910 to 0.989 and 0.936 to 0.981) and close to
+A0's (0.994 at both points, 0.943 to 1.047 and 0.967 to 1.022). On these three seeds A3's own ratio to A0 was 1.048
+and 1.037 (0.994 to 1.104 and 1.008 to 1.067; the first interval contains 1). PyMatching alone made 493 and
+$2\,105$ logical errors on the same shots, so A3-L2SP made 1.86 and 1.42 times as many. With the fallback rule,
+A3-L2SP made 683 and $2\,585$, against 705 and $2\,598$ for A0+W (ratios 0.969 and 0.995, both intervals
+containing 1). On three seeds, in a measurement chosen after the results were seen, the variant with the penalty
+towards the released weights thus did not show A3's rise of the logical error rate at low $p$, while it fixed
+42\,\% of the H1 sets (Table~\ref{tab:rt_variants}); its rate was not below the released model's. This tests
+nothing.
+\RTtable{tab_rt_explore_l2sp}{Exploratory: A3-L2SP at the two lowest p.}
+\fi
+\ifx\RTcut\RTcutshort The second measured the variant A3-L2SP at $p=0.001$ and $0.0015$ on three seeds: its logical
+error rate was below A3's (ratios 0.948 and 0.958) and close to A0's (0.994 at both points; Sec.~\ref{sec:rt_further}).\fi
+
+\ifx\RTcut\RTcutrest\else%
+\subsection{Discussion}
+\label{sec:rt_discussion}
+
+\paragraph{What the outcome allows.} The outcome is \RT{outcome.code}: the null hypothesis of the primary test is
+rejected and the guards hold; H2a did not show a reduction of the logical error rate, so H2c and H2b were not tested.
+The registered sentence says what was shown. Of the failing sets that share at most one fault with any training
+case, found by an independent search, fine-tuning with certified rows fixed \RT{h1.fixed_A3_pct}, and the same
+fine-tuning without them \RT{h1.fixed_A2_pct}. Training on the list thus removed failures that the list does not
+contain. It did so on sets chosen because the released model fails on them. On the registered list of local sets,
+which was not chosen in that way, it left as many failing sets as training on matched sets that do not fail, and
+more failing sets of three faults than the noise change alone (Table~\ref{tab:rt_e3}).
+
+The sentence also says what was not shown. The sampled logical error rate at $p=0.001$ and $0.0015$ was not reduced;
+it was above the released model's in every seed, by 7 and 4\,\% over the pooled lists. With matched sets that do not
+fail in place of the failing motif sets (A5) it was below the released model's in every seed, by 6.5 and 5.0\,\%. The upper limits of the ratio
+at $p=0.003$ and $0.006$ (\RT{h2b.upper_0.003} and \RT{h2b.upper_0.006}) lie below the registered margin of 1.05,
+but H2b was not tested and they are descriptive values. A fallback rule that needs no training fixed more of the H1
+sets than A3 (55.3\,\%) and made fewer logical errors at $p=0.001$ and $0.0015$; at $p=0.006$, A3 was not below it.
+Fixing sets does not restore a guarantee: more than half of the H1 sets were not fixed, each A3 model still fails on
+12 to 14 of the 490 certified sets, and each has failing sets of its own.
+\fi
+
+\ifx\RTcut\RTcutshort\else%
+\paragraph{Side effects.} Fine-tuning with certified rows changed the model's decisions on inputs other than the
+training cases. On sampled shots at $d=9$, A3 was wrong where A0 is right more often than the reverse at every
+$p$ (E4, Table~\ref{tab:rt_e2}: 736 shots against 603 at $p=0.001$, and $4\,452$ against $4\,204$ at $p=0.006$; for
+A2, 221 against 332, and $2\,556$ against $2\,694$). On
+the registered list of local sets, the six A3 models together no longer failed on $1\,174$ sets on which A0 fails
+and failed on \RT{e3.new_total_A3} on which it does not, each of them certified by the two proofs
+(Table~\ref{tab:rt_e3}). The guards
+hold: A3 leaves no more
+outputs empty than A0, and the ``corrects less'' index is below $0.001\,\%$ at every $p$. Its residual load is 2 to
+4\,\% above A0's and its syndrome density reduction 2 to 4\,\% below, inside the registered margins of 5\,\%
+(Table~\ref{tab:rt_guards}).
+\fi
+
+\ifx\RTcut\RTcutrest\else%
+\paragraph{Limits.} The study fine-tunes one released model, with about \RT{outcome.share} of NVIDIA's training
+examples, at one distance and one noise family; it says nothing about what NVIDIA's training at its scale would do, and
+any regression is attributed to our fine-tuning, not to the released model or NVIDIA's recipe. Results hold at the
+points measured, in our implementation; we do not extrapolate in $d$ or $p$. One dose was measured: with
+$f={}$\RT{design.f}, each training example built from a certified set was shown on average \RT{design.E_A3_X} ($X$)
+and \RT{design.E_A3_Z} ($Z$) times in a run of A3. No arm trains on sampled failing shots,
+so the study cannot say whether certification adds value over failures found by other means. The training cases are
+concentrated on one motif, which reflects where our search looked (Sec.~\ref{sec:rt_methods}), and the held-out $d=9$ cases share
+faults with them; they are held-out variants of the trained motifs. A fine-tuned model is a new function, with
+failing sets of its own to be searched and certified again. The new failures, certified by the two proofs, bound
+the smallest failing weight of each A3 model from above by three. For A3 of seed 1101 no single fault and no pair of
+faults fails, so its smallest failing weight is three (an exhaustive evaluation in our implementation, not a proof,
+as for the released model); for the other five A3 models neither was evaluated, so it lies between one and three.
+For A2 of seed 1101 it is three as well: no single fault and no pair of faults fails, and three of its certified new
+failures have three faults.
+
+\paragraph{Relation to concurrent work.}
+Rahman and Arafat~\cite{rahman2026certified} fine-tune the two released models at $d=5$, a distance at which every
+pair of faults can be evaluated. Their hard cases are the complete list of failing pairs, computed again after every
+round of training, and training stops when the list is empty. They report that the Fast model went from 452 failing
+pairs to none in two of three runs, with ten left in the third after ten rounds, and the Accurate model from 280 to
+none; that the runs which reached zero had $2.0$ to $5.5\%$ more failures on held-out sampled shots at $p=0.002$ to
+$0.004$; and that fine-tuning without the hard cases left 364 failing pairs of the Fast model. That study asks
+whether a class of failures that can be enumerated can be removed; the list of failing pairs is its training signal
+and, computed again, its measure of success. Our question is asked at $d=9$, the receptive field of the Fast model, where no pair of faults is a
+failing set of the released pipeline, in our implementation, and the failing sets known are those that a search
+found and certified, not a class that can be enumerated. Only a list can be trained on, so the registered primary
+test asks what a list cannot guarantee: whether failing sets that share at most one fault with any training case are
+fixed more often than under the same fine-tuning without certified rows (H1). Whether the sampled logical error rate
+falls is tested on the same shots against the released model and against that control (H2a, H2c), and whether it
+rises by more than 5\,\% against the released model (H2b). The design was registered on 5~December 2026, two days before that preprint
+was posted; departures from it are listed in \ifx\RTcut\RTcutshort Table~\ref{tab:rt_deviations} of the Supplemental Material\else Sec.~\ref{sec:rt_methods}\fi. In our study, the certified rows fixed
+almost every set they were built from and \RT{h1.fixed_A3_pct} of the failing sets that share at most one fault
+with any training case, with a sampled logical error rate 7 and 4\,\% above the released model's at $p=0.001$ and
+$0.0015$, and ratios to it of 1.003 (0.992 to 1.014) and 1.013 (1.003 to 1.022) at $p=0.003$ and $0.006$. Their cost
+figures are at $d=5$, in single precision, with matching weights from $p=0.001$,
+so the two sets of numbers cannot be compared point by point.
+\fi
+
+\ifx\RTcut\RTcutshort\else%
+\paragraph{Outlook.} The outcome leaves two questions that the same tools can answer. The first is whether the fixes
+of sets that training did not see can be kept without the rise in sampled logical error rate at $p=0.001$ and
+$0.0015$: there, the rates of the noise-change control and of the models trained on matched sets that do not fail
+were below the released model's, and those of the two arms trained on the failing motif sets above it (A4, without
+the noise change, with an interval above 1 at $p=0.001$ only). In the exploratory measurement on three seeds, a
+penalty towards the released weights kept most of the fixes with a rate close to the released model's; whether that
+holds in a registered test is open. The second is whether a cycle of search, certification and training, repeated, shrinks
+the failing sets of a model or only moves them: each A3 model has failing sets, certified by the two proofs, that
+the released model does not have. Neither question is answered here.
+\fi
+
+\fi
+\ifx\RTpart\RTpartmain\else
+\subsection{\RTmethodstitle}
+\label{sec:rt_methods}
+
+\paragraph{Registration and blindness.} %
+The study was registered on the Open Science Framework on 5 December 2026, before any model of the study had been
+trained~\cite{p6registration}. Code, data and run outputs are identified there by SHA-256. Training steps run
+before registration started from the released weights and were discarded; none was evaluated with the study's
+evaluation programs. The evaluation programs were written and tested on A0, the released model, on A0 with the
+fallback rule and on synthetic data, then frozen and hashed before any fine-tuned model existed. The test sets are
+stored by hash. No test result was looked at before every training run had ended; notes in
+\RTinSM{app:rt_deviations} record run-time information of evaluation jobs that became visible before that. The registered tests were
+computed on 14~December 2026. Measured or computed after that day's unblinding, and so with the outcome known: the
+fallback rule on the E1 collections, the proofs for the new failures, E1 of the sixth seed of A4 and A5, the
+logical error rates of A1, A4, A5 and of the variants, those at $d\geq11$, and the pairs of E3c. Two analyses were
+decided after unblinding and are not registered: the fallback rule read for the fine-tuned models, and A3-L2SP at
+$p=0.001$ and $0.0015$; they are reported in a paragraph of their own as exploratory. The tables of this
+section are written by a program from the stored outputs, through the frozen analysis code. Any change to the registered plan
+was written as a dated deviation note before the affected step was run (below).
+
+\paragraph{Model and training code.} %
+The starting model, A0, is NVIDIA's released Fast pre-decoder (model 1, receptive field 9, $912\,772$ parameters,
+16-bit weights)~\cite{chamberland2026fast}; it is the model audited in this paper. We trained with NVIDIA's own
+training code at commit 2747f529, each file checked against its git hash; the audit pins another commit of the
+same repository for its runs of NVIDIA's code, and in this study NVIDIA's code is used for training only. NVIDIA's model, loss (binary cross-entropy),
+optimiser (Lion), exponential moving average (EMA) of the weights, canonical form of the targets and the logic of its
+data generator are unchanged. The recorded patches set the learning rate to $3\times10^{-5}$, switch on 16-bit
+automatic mixed precision, seed every batch as a function of seed, rank and step (so that every arm of a seed sees
+the identical data stream), use a batch of $2\,048$ per GPU from the first step, set the arm's training noise,
+fix the validation stream, insert the certified rows, make the run exactly resumable and deterministic, run two
+ranks on one GPU, and add the loss terms of two variants. The evaluated model of every run is the EMA weights at the
+end of the run, rounded to 16 bits. The registered secondary column for the 32-bit weights was not produced: the
+frozen evaluation programs round every weight file to 16 bits. NVIDIA's weights are not part of our release; of
+NVIDIA's code, which is under the Apache~2.0 licence, the release holds only the lines that surround each of our
+changes in the recorded patches.
+
+\paragraph{Training examples from certified sets.} %
+The training cases come from the 490 certified failing sets of the Fast model at $d=9$ (283 $X$, 207 $Z$), with
+$T=9$ rounds, NVIDIA's training window. Each fault of a set was mapped to a circuit fault and to NVIDIA's fault
+enumeration, and NVIDIA's generator built the input and its canonical target. When Stim merges several circuit faults
+into one mechanism, every candidate was converted; if their targets differ, the fault with the largest probability
+in NVIDIA's noise model was used. Every example passed three checks: NVIDIA's input equals, bit for bit, NVIDIA's
+transform of the stored syndrome; the target, used as the pre-decoder's output, leaves no residual detection event
+and gives the stored logical flip, by NVIDIA's evaluation module and by ours; and A0 fails on it as trained, in our
+double-precision implementation and through NVIDIA's loader. All 490 passed.
+
+Of the 490 three- and four-fault sets at $d=9$ on which we certified that the Fast pipeline fails while PyMatching
+alone succeeds, 431 (88\,\%) contain a single data-qubit error between the first two syndrome rounds on one diagonal
+of the data grid --- a $Z$ error on the main diagonal for $X$-basis memory (251 of 283), an $X$ error on the adjacent
+diagonal for $Z$-basis memory (180 of 207), most often on qubit (4,4) (132 sets) or (2,3) (103 sets) --- which
+reflects where our search looked: moved to later rounds, 84\,\% of the movable sets still fail (1,301 of 1,546 at
+$p=0.003$), and moved across the patch 59\,\% do (2,298 of 3,886), with no preference for moves along the diagonal.
+The search was seeded from subsets of one near-minimum-weight logical path per basis and from local mutations of
+them; this, not the model, explains the concentration. No split of this pool, found by our search, can therefore test
+generalisation to unseen failure mechanisms; the primary test therefore uses failing sets that share at most one
+fault with any training case (new families, defined below).
+
+Two sets of the same basis \emph{share a fault} when a member of one maps onto a member of the other by one
+space-time translation (and, conservatively, the identity or a rotation by $180^\circ$). The split puts whole
+components of the graph ``share at least three faults'' into training, validation and test, in the proportions
+60/20/20 per basis (fixed seed). It gives 294 training cases ($X$ 170, $Z$ 124), and no held-out case shares three
+faults with a training case. Every held-out case shares at least one: 28 test cases share one fault (stratum~1) and
+69 share two (stratum~2); for validation, 18 and 81. We therefore report the held-out cases only as
+\emph{held-out variants of the trained motifs}.
+
+\paragraph{New families: the H1 set.} %
+The primary test uses failing sets found by a search made for this study, before training, and independent of the
+training cases. The search drew sets of three or four mechanisms of the $d=9$ detector error model: the first
+uniformly among all mechanisms of the basis, the others among those whose first detector lies within 4 coordinate
+units in $x$ and $y$ and one round of the first's. It screened $84\,148\,224$ sets on A0 on one T4 card with NVIDIA's
+model and evaluation module; $10\,388$ ($X$) and $8\,708$ ($Z$) failures were confirmed in double precision. A
+\emph{new-family set} is a confirmed failing set that shares at most one fault (translation and symmetry) with every
+training case and is not a certified set of the audit. Its \emph{group} is its component of the graph ``share at
+least three faults'' (translation only) among the new-family sets. One set was taken per group, the groups were put in
+an order fixed by two seeds before any certificate was computed, and the first 300 certified groups per basis form
+the H1 set. All 600 drawn sets were certified with both proofs of the audit (\RTauditsec{sec:cert}) at $p=0.003$ or
+$0.006$, so none had to be replaced. Of the 600, 30 share one identical mechanism with a training case (none shares
+two); H1 is also reported without them. Throughout, ``new families'' means failing sets that share at most one fault
+with any training case. These families are unrelated to the families S, A, B, C, T and D of candidates defined in the
+audit.
+
+\paragraph{Matched controls and baselines.} %
+Arm A5 trains on non-failing sets matched to the training cases: each member is replaced by a mechanism of the same
+round, time slot, kind and diagonal flag, with a fixed difference in syndrome weight, under which the pipeline and
+PyMatching alone are both right at $p=0.003$ and $0.006$. 207 of the 294 training cases have a control ($X$ 110,
+$Z$ 97); A3 against A5 is stated only as failing motif sets against matched non-failing sets. Two baselines need no
+training. A0+W is A0 with a fallback rule: PyMatching alone whenever the residual has at most one detection event; it
+fixes 321 of the 490 certified sets. The oracle shared-fault baseline applies the true targets of the faults that a
+held-out case shares with a training case; it fixes every case of stratum~2 (69 of 69 test, 81 of 81 validation), so
+only stratum~1 can show more than copying.
+
+\paragraph{Arms.} %
+Table~\ref{tab:rt_arms}\ifx\RTarmsinmain\RTyes{} of the main text\fi{} lists the arms. A1 and A4 train at NVIDIA's training noise: the configuration model at
+$p=0.003$ upscaled to a largest group of $6\times10^{-3}$. A2, A3 and A5 train on a noise mix: for each optimiser
+update one value of $p\in\{0.001, 0.0015, 0.002, 0.003, 0.006\}$, chosen by a hash of seed and step and identical in
+all mixed arms of a seed, scales the configuration model by NVIDIA's own rule. The member at $p=0.006$ equals A1's
+noise bit for bit. No arm trains on sampled failing shots: such shots carry many faults over all rounds and cannot be
+matched to sparse sets of three or four faults.
+
+
+\paragraph{Fixed rows and the fraction $f$.} %
+The fraction $f$ counts the examples of the whole run: step $s$ receives
+$\lfloor f\,(c(s)+B_sW)\rfloor-\lfloor f\,c(s)\rfloor$ certified rows, where $c(s)$ samples precede it and $B_sW$ are
+drawn in it, so a run holds exactly $\lfloor f N_{\mathrm{run}}\rfloor$ of them; the rows chosen are a function of
+seed and step only. $f$ was fixed by a written rule on a pilot (seed 1100; A1, A2, and A3 at $f=1\%$ and $5\%$):
+$f=5\%$ if A3 at $5\%$ has a final validation loss at $p=0.003$ within $2\%$ of A1's and fixes at least $90\%$ of
+the 294 training cases (E1 definition, below), otherwise $f=1\%$. The pilot's E1 was accepted only with exit code
+0, all 294 cases and the evaluated file equal to the run's; nothing else entered the choice, and pilot models are not
+results. The rule gave $f={}$\RT{design.f}, used by A3, A4, A5 and the variants.
+
+\paragraph{Budget and settings.} %
+Every run is one epoch of $N=2\times10^{7}$ samples: per-GPU batch $2\,048$, two ranks, two accumulation steps, so
+$4\,882$ micro-batches per rank, $2\,441$ update attempts and $N_{\mathrm{run}}=19\,996\,672$ samples (effective
+batch $8\,192$). NVIDIA's warm-up of 100 updates and its decay schedule are kept. The final model is the last one
+after the fixed budget; there is no early stopping, and NVIDIA's validation loss is logged, never used to select.
+The study seeds are 1101--1106; for a seed, every arm receives the identical data stream, and only the inserted rows
+and the noise schedule differ.
+
+\paragraph{Venue and run control.} %
+All study runs ran on one venue, chosen before registration: a Google Cloud machine with one NVIDIA L4 card, on which
+the two ranks share the GPU and communicate through gloo. A shared-GPU test showed, before registration, that each
+rank draws exactly the batches of a true two-GPU run, and a resume test showed that a run killed twice and resumed
+from its checkpoints equals an uninterrupted run bit for bit. A run counts only if its final record verifies:
+weights and their hashes, arm, seed, $f$, budget, venue, settings, the code package and the training pool all equal
+to the registered ones. Every attempt, failed or not, is kept and reported. Forty training runs were registered:
+the four pilot runs, A1--A5 for six seeds, and two variants for three seeds.
+
+\paragraph{Anti-forgetting variants.} %
+Three standard ways of limiting forgetting were run as secondary arms, at seeds 1101--1103 with A3's data stream:
+A3-L2SP adds $\lambda\lVert\theta-\theta_0\rVert^2$ to the loss, $\lambda=0.01$~\cite{li2018explicit}; A3-PCT adds a
+distillation term towards A0, weighted up where A0 is right ($\alpha=1$, $\beta=5$)~\cite{yan2021positive}; WiSE-FT
+needs no training and mixes the weights, $(1-w)\theta_0+w\,\theta_{\mathrm{A3}}$, with $w\in\{0.25,0.5,0.75,1\}$
+chosen per seed by the validation loss~\cite{wortsman2022robust}. They are reported in one separate table, with
+intervals and no test, and nothing in the hypotheses or outcome sentences depends on them.
+
+\paragraph{Evaluation.} %
+Six frozen programs evaluate the models, with the double-precision implementation of the pipeline and the two
+proofs of the audit (\RTauditsec{sec:copy}); NVIDIA's code is used for training only. One shot list per seed and
+point is shared by all arms of that seed and by A0.
+\emph{E1} evaluates certified sets, collection by collection (H1 set; held-out $d=9$ cases by stratum; training
+split; certified sets at $d=11$--$21$). A set is \emph{fixed} when the pipeline is right at every $p$ at which the set
+is certified for A0 and both proofs certify that verdict there; a proof that does not conclude counts as not fixed.
+\emph{E2} samples logical error rates at $d=9$ on per-seed lists sized by A0's errors: at $p=0.003$ and $0.006$ until
+A0 makes at least $2\,600$ errors, at $p=0.0015$ at least $1\,000$, and at $p=0.001$ on $3\times10^7$ shots; at
+$d=11$, 13, 17 and 21 and $p=0.003$, $10^6$ shots per list for seeds 1101--1103. Per shot it stores whether the
+pipeline, PyMatching alone and A0+W are wrong, whether the pre-decoder's output is empty, and the raw and residual
+detection events. Every decision equals the double-precision decision: a 32-bit port of the network on the GPU is
+recomputed in double precision on every shot with a decision near zero, and each run checks its calibration.
+\emph{E3a} evaluates a registered list of $10^6$ local sets per basis, drawn by the generator of the H1 search with
+disjoint seeds, on every model; \emph{E3b} re-evaluates the 490 certified sets and their shifted images;
+\emph{E3c} evaluates all single faults at $d=9$ for A3 and A2 of seed 1101, and all pairs of faults
+($141\,562\,404$ per model) with the audit's exhaustive pair program, unchanged except for the weight file it pins
+(\RTauditsec{sec:pairs}); the pairs ran last, after every registered test. For A3 of seed 1101 all 568 blocks of
+pairs were evaluated: the screen marked no pair as failing at $p=0.003$ or $0.006$, and none of the $1\,582\,177$
+pairs evaluated again in double precision, among them every pair with a decision inside the calibrated margin, is
+a failing set. The same holds for A2 of seed 1101, with $1\,550\,491$ pairs evaluated again; 238 of its blocks were
+evaluated twice, in separate runs, with identical results. \emph{E4}
+counts negative flips: shots on which A0 is right and the model wrong. \emph{E5} is the failing fraction on the E3a
+list per model and weight, with Clopper--Pearson intervals, following the failure spectrum of
+Ref.~\cite{beverland2025fail} restricted to local sets. \emph{E6} is an exploratory comparison on public hardware
+data~\cite{google2023suppressingdata,google2025belowdata} at $d\leq7$, after a check that the hardware detectors map
+onto NVIDIA's input.
+
+\paragraph{Hypotheses and tests.} %
+H1 (primary): A3 fixes more sets of the H1 set than A2. For each group $g$, $\Delta_g$ is the mean over the six
+seeds of $\mathrm{fixed}(\mathrm{A3})-\mathrm{fixed}(\mathrm{A2})$. The test is a one-sided sign-flip permutation
+test of the mean of $\Delta_g$ over the non-tied groups ($10^5$ permutations), with a bootstrap $95\%$ interval
+over groups; H1 is testable only if at least ten groups are not tied, and is otherwise declared not testable. Its
+power exceeds $99\%$ for a true mean difference of one seed in six. H2a: at $d=9$ and $p\in\{0.001,0.0015\}$, A3 makes
+fewer logical errors than A0, by one Mantel--Haenszel test on discordant shots over the twelve strata of seed and $p$;
+for 1:1 matched shots this is the exact conditional binomial test on the summed discordant counts. H2c: the same
+against A2. H2b: at $p=0.003$ and at $p=0.006$ separately, the upper one-sided $97.5\%$ limit of
+$\mathrm{LER}(\mathrm{A3})/\mathrm{LER}(\mathrm{A0})$, pooled over the six lists, is below $1.05$; the limit is the
+exact conditional one of the audit (\RTauditsec{sec:ratesmethod}). H1 is tested at $\alpha=0.025$. Separately, and
+whatever H1 gives, H2a, H2c and H2b are tested in this order at $\alpha=0.025$ each, each only if the previous one is
+rejected. The family-wise error is at most $0.05$. The seed-level sign test of H1 and every other statistic are
+descriptive. In this section ``H is rejected'' is short for ``the null hypothesis of the test of H is rejected'', so
+a rejected H1 means that A3 fixed more; a hypothesis that the order did not reach is ``not tested''.
+
+\paragraph{Guards.} %
+A model can remove failures by correcting less. Three guards compare A3 with A0 on the same shots at $d=9$ and
+$p=0.001$, $0.003$ and $0.006$, pooled over the six lists: the syndrome density reduction must be at least $0.95$
+times A0's, the fraction of shots with an empty pre-decoder output at most A0's plus one percentage point, and the
+mean residual load at most $1.05$ times A0's. All must hold for H1, H2a and H2c to count.
+
+\paragraph{Descriptive statistics.} %
+Every measured point is reported, favourable or not, with all six per-seed values, the exact McNemar test (mid-$p$
+secondary) and Newcombe's interval for paired proportions~\cite{newcombe1998improved,fagerland2014recommended};
+fractions of sets with Wilson intervals; ratios of logical error rates with the exact conditional interval taken
+two-sided.
+
+\paragraph{Outcome map.} %
+Each outcome allows one registered sentence, which carries the prefix ``\RT{outcome.prefix}''. R1: H1, H2a, H2c,
+H2b and the guards hold, and A3's logical error rate at $p=0.006$ is below that of A0+W. R1b: H1 is rejected and the
+guards hold, but not all of the rest. R1$'$: H1 is not testable. R2: H2a holds and H2c fails. R3: H1 is tested and
+not rejected. R5: a guard fails. New failures (R4) are reported whatever else holds.
+
+\paragraph{Cross-venue check.} %
+A2 and A3 of seeds 1101 and 1102 were retrained on a second venue (Kaggle, two T4 GPUs, NCCL) and never enter the
+registered analyses. With $D_s$ the mean over the 600 H1 groups of
+$\mathrm{fixed}_s(\mathrm{A3})-\mathrm{fixed}_s(\mathrm{A2})$, the check is consistent if (a) the mean of the two
+other-venue $D_s$ lies within $m_D\pm h$, where $m_D$ and $s_D$ are the mean and standard deviation of $D_s$ over
+seeds 1103--1106 of the main venue and $h=3.182\,s_D\sqrt{1/4+1/2}$ (with the sign of $m_D$ when $|m_D|>h$), and (b)
+for each of the two seeds the difference between venues is at most $1/12$ in absolute value. Fixed fractions and
+logical error rates on both venues, and a re-evaluation of the main-venue A3 models on the other card type, are
+reported without entering the rule.
+
+\input{\RTbase deviations}
+\fi

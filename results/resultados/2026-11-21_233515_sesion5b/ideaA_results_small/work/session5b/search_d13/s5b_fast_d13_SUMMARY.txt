@@ -1,0 +1,19 @@
+SESSION 5, PART B: THE FAST MODEL'S SEARCH AT d' = 13 (PLAN_SESION_5.md sections 2-3) -- s5b_fast_d13
+exit code 8; ended: True; stop reason: None; all families ended: True; the allowance of the distance ended: None; cap of rule 3 reached: False; cut by its time limit (never continued): None
+numbers as the plan fixes them: True
+weights SHA-256: 22db7ad25b584d7588493d6ef815381c8d1263cfb29f212391a591b285ad0a05; margin 0.014380839148401492; start: fresh
+rule 3 (Fast model): prior 132857, started in this run 98070, allowance left 263930; double precision at this distance: {"allowance": 15000, "left": 10530, "used_at_this_distance": 4470, "used_in_this_run": 4470}
+stop rule 2, basis X: decisions equal to 1 on the zero syndrome: my copy 0, the port 0
+stop rule 2, basis Z: decisions equal to 1 on the zero syndrome: my copy 0, the port 0
+family T' basis X: 283 of budget 283 evaluated (budget used)
+family T' basis Z: 207 of budget 207 evaluated (budget used)
+family A' basis X: 6000 of budget 6000 evaluated (budget used)
+family A' basis Z: 6000 of budget 6000 evaluated (budget used)
+family D' basis X: 30000 of budget 30000 evaluated (budget used)
+family D' basis Z: 30000 of budget 30000 evaluated (budget used)
+family B' basis X: 8755 of budget 8755 evaluated (budget used)
+family B' basis Z: 8755 of budget 8755 evaluated (budget used)
+basis X: 45038 evaluated; HITS 74; PyMatching alone fails 0 (both fail 0); inside the margin 1594
+basis Z: 44962 evaluated; HITS 110; PyMatching alone fails 0 (both fail 0); inside the margin 1850
+screen: re-evaluated 4470 (screen hits 184, inside the margin 3445, 1 % sample 885); screened, not re-evaluated: {"allowance_ended": null, "by_cause": {}, "total": 0}; Delta_near largest 3.08536001045745e-05, Delta_all largest 6.594662748682367e-05
+HITS IN ALL: 184; on the list of section 4: {"X": 74, "Z": 110} (each is only a candidate for a certified set: rule 4 asks for the demonstration)

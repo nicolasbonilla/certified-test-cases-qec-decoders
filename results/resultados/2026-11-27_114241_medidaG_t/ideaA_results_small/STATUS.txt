@@ -1,0 +1,20 @@
+IDEA A, MEASUREMENT G, RUN G-T ON KAGGLE -- STATUS
+status            : THE RUN FINISHED: every order ran to its number of shots (whether each order has the vendor's outcomes, and what its outcome is called, is in G_SUMMARY.txt)
+reason            : -
+run exit code     : 0   (0 = THE RUN FINISHED: every order ran to its number of shots (whether each order has the vendor's outcomes, and what its outcome is called, is in G_SUMMARY.txt); 10 = THE RUN STOPPED EARLY: a refused start, a failed set-up or self-check (not a run: may be sent again), a cap, a signal, a kill, a defect or an unexpected error (G_SUMMARY.txt says which, and what each order gets); 11 = THE RUN WAS STOPPED BY RULE 1 OR BY STOP RULE 2: a check on NVIDIA's rows failed, or the zero syndrome gives a correction; 'no result' for every order of this run; it is a run and is not sent again; 14 = THE RUN FINISHED; AT LEAST ONE ORDER WAS CUT BY THE CLOCK (it is given with the shots made, the cut said); 15 = THE RUN STOPPED: THE 32-BIT SCREEN DISAGREES WITH MY COPY: 'no result' for every order of this run; None = the run script did not run)
+set-up exit code  : 0
+started (UTC)     : 2026-11-27T10:31:27Z
+minutes           : 9.7
+graphics card     : Tesla T4 (CUDA compute capability 7.5)
+Python / PyTorch  : 3.13.16 / 2.11.0+cu130
+rules file SHA-256: e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a
+rules accepted    : yes   (> **Aceptación:** ACEPTADO por el autor el 16-11-2026)
+plan file SHA-256 : 2f2e7074dc8843084355978d5f2a7900e11001a5f7dcbd7c762207154a208d02   (PLAN_MEDIDA_G.md of the code dataset; pinned in src/g_core.py: 2f2e7074dc8843084355978d5f2a7900e11001a5f7dcbd7c762207154a208d02; equal: yes)
+ledgers of runs already made (g_prior/ of the code dataset): none
+the ledger of THIS run, to copy into g_prior/ of the code dataset (kaggle/PASOS_KAGGLE_G.md, step 8): g_ledger.json in this folder (the same file as g_ledger_T.json; in live/ if the notebook was killed)
+work folder       : /kaggle/working/ideaA_work
+last copy made while running: 2026-11-27T10:34:32Z
+
+Kaggle's own status 'complete' only says that the notebook ended.  What the run found is in
+G_SUMMARY.txt and g_results.json (in this folder, when the run script ran).  Nothing is resumed or repeated.
+Nothing was shut down or deleted.

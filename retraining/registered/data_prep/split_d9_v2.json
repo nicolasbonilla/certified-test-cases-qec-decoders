@@ -1,0 +1,3208 @@
+{
+ "schema": "split-d9/2",
+ "source": {
+  "certified": "085670736a9b042f699284841498089cba8d9afbc45342e1c84b6fa399b1867c",
+  "members_all": "9aaf94db61cfa1fe35109943af0b38dfd9137a744eb085e73fb1ab487fda5ee5"
+ },
+ "seed": 20261130,
+ "unit": "k = 3 component (translation + symmetry)",
+ "method": "per basis: components sorted by first case id, random.Random(seed).shuffle, then stably sorted largest first; each component goes to the part with the largest case deficit to 60/20/20",
+ "strata": {
+  "X": {
+   "train": {
+    "components": 12,
+    "cases": 170
+   },
+   "val": {
+    "components": 27,
+    "cases": 57
+   },
+   "test": {
+    "components": 26,
+    "cases": 56
+   }
+  },
+  "Z": {
+   "train": {
+    "components": 23,
+    "cases": 124
+   },
+   "val": {
+    "components": 25,
+    "cases": 42
+   },
+   "test": {
+    "components": 24,
+    "cases": 41
+   }
+  }
+ },
+ "cases": {
+  "X:1000": "train",
+  "X:10072": "train",
+  "X:10079": "train",
+  "X:101": "train",
+  "X:10101": "val",
+  "X:1012": "train",
+  "X:1013": "val",
+  "X:1017": "train",
+  "X:10191": "train",
+  "X:102": "train",
+  "X:10259": "train",
+  "X:1028": "train",
+  "X:10322": "val",
+  "X:10348": "train",
+  "X:10393": "test",
+  "X:104": "train",
+  "X:10812": "train",
+  "X:10816": "test",
+  "X:10949": "train",
+  "X:10983": "test",
+  "X:10985": "train",
+  "X:10993": "val",
+  "X:111": "train",
+  "X:112": "train",
+  "X:11202": "test",
+  "X:113": "train",
+  "X:1139": "train",
+  "X:114": "train",
+  "X:115": "train",
+  "X:11610": "test",
+  "X:117": "train",
+  "X:11740": "val",
+  "X:1175": "train",
+  "X:118": "train",
+  "X:11858": "train",
+  "X:11879": "train",
+  "X:11928": "train",
+  "X:11937": "test",
+  "X:12036": "val",
+  "X:121": "train",
+  "X:1215": "train",
+  "X:12174": "test",
+  "X:122": "train",
+  "X:12202": "val",
+  "X:123": "train",
+  "X:12329": "test",
+  "X:12633": "val",
+  "X:12720": "val",
+  "X:12807": "test",
+  "X:12839": "test",
+  "X:12865": "test",
+  "X:12965": "val",
+  "X:12977": "val",
+  "X:13153": "train",
+  "X:13176": "test",
+  "X:13183": "train",
+  "X:13204": "test",
+  "X:13305": "train",
+  "X:1340": "train",
+  "X:13566": "val",
+  "X:13609": "test",
+  "X:13627": "val",
+  "X:13637": "test",
+  "X:13674": "test",
+  "X:13728": "train",
+  "X:13780": "val",
+  "X:13865": "val",
+  "X:13875": "test",
+  "X:13930": "val",
+  "X:14026": "test",
+  "X:1406": "train",
+  "X:14087": "val",
+  "X:1419": "train",
+  "X:14196": "train",
+  "X:14204": "test",
+  "X:14224": "test",
+  "X:14364": "test",
+  "X:14475": "train",
+  "X:14502": "test",
+  "X:14510": "val",
+  "X:14513": "val",
+  "X:14634": "train",
+  "X:1468": "train",
+  "X:14734": "test",
+  "X:14767": "test",
+  "X:15056": "test",
+  "X:15314": "val",
+  "X:15402": "val",
+  "X:15495": "train",
+  "X:15584": "test",
+  "X:15639": "train",
+  "X:15661": "val",
+  "X:15734": "test",
+  "X:1585": "train",
+  "X:15891": "train",
+  "X:15903": "train",
+  "X:15937": "val",
+  "X:16043": "test",
+  "X:16133": "val",
+  "X:1622": "train",
+  "X:16438": "train",
+  "X:16441": "train",
+  "X:1649": "train",
+  "X:1653": "train",
+  "X:1663": "train",
+  "X:16746": "test",
+  "X:1694": "train",
+  "X:17114": "train",
+  "X:17180": "test",
+  "X:17252": "train",
+  "X:17505": "test",
+  "X:17510": "test",
+  "X:17676": "val",
+  "X:18043": "val",
+  "X:18053": "test",
+  "X:18096": "val",
+  "X:18103": "train",
+  "X:1820": "train",
+  "X:18241": "val",
+  "X:18358": "train",
+  "X:18378": "test",
+  "X:18384": "val",
+  "X:1842": "train",
+  "X:1847": "train",
+  "X:1851": "train",
+  "X:18729": "train",
+  "X:18922": "val",
+  "X:18925": "test",
+  "X:1900": "train",
+  "X:19041": "test",
+  "X:19168": "train",
+  "X:19200": "test",
+  "X:19208": "val",
+  "X:19415": "test",
+  "X:19523": "val",
+  "X:19577": "train",
+  "X:19620": "val",
+  "X:19721": "train",
+  "X:19814": "val",
+  "X:20119": "val",
+  "X:20236": "val",
+  "X:2032": "val",
+  "X:20384": "train",
+  "X:2046": "train",
+  "X:20520": "train",
+  "X:2055": "train",
+  "X:20699": "train",
+  "X:2074": "train",
+  "X:20848": "train",
+  "X:20918": "test",
+  "X:21": "train",
+  "X:21296": "test",
+  "X:21356": "train",
+  "X:21417": "test",
+  "X:21485": "train",
+  "X:21583": "val",
+  "X:21613": "test",
+  "X:22": "train",
+  "X:22127": "train",
+  "X:22132": "val",
+  "X:22245": "val",
+  "X:22393": "test",
+  "X:22471": "test",
+  "X:2261": "train",
+  "X:2262": "train",
+  "X:22650": "test",
+  "X:22664": "val",
+  "X:22697": "test",
+  "X:23001": "test",
+  "X:23144": "train",
+  "X:252": "train",
+  "X:254": "train",
+  "X:2571": "test",
+  "X:2630": "train",
+  "X:264": "train",
+  "X:2664": "train",
+  "X:2803": "val",
+  "X:285": "train",
+  "X:2850": "train",
+  "X:2993": "train",
+  "X:300": "train",
+  "X:303": "train",
+  "X:3038": "train",
+  "X:304": "train",
+  "X:3057": "train",
+  "X:307": "train",
+  "X:309": "train",
+  "X:3111": "train",
+  "X:3145": "train",
+  "X:3458": "val",
+  "X:3496": "train",
+  "X:36": "train",
+  "X:3656": "train",
+  "X:3689": "train",
+  "X:3775": "test",
+  "X:3811": "train",
+  "X:3833": "train",
+  "X:3879": "train",
+  "X:4022": "train",
+  "X:4187": "train",
+  "X:419": "train",
+  "X:4256": "train",
+  "X:4310": "train",
+  "X:4343": "train",
+  "X:456": "train",
+  "X:4561": "train",
+  "X:4585": "train",
+  "X:463": "train",
+  "X:476": "train",
+  "X:4768": "train",
+  "X:4774": "train",
+  "X:4792": "train",
+  "X:4933": "train",
+  "X:509": "train",
+  "X:5164": "train",
+  "X:532": "train",
+  "X:5388": "val",
+  "X:5484": "train",
+  "X:5530": "train",
+  "X:56": "train",
+  "X:5647": "test",
+  "X:5661": "val",
+  "X:57": "train",
+  "X:5703": "train",
+  "X:5819": "test",
+  "X:5876": "val",
+  "X:6": "train",
+  "X:6044": "val",
+  "X:609": "train",
+  "X:61": "train",
+  "X:6173": "test",
+  "X:6318": "train",
+  "X:6393": "train",
+  "X:6435": "train",
+  "X:6454": "train",
+  "X:6504": "train",
+  "X:660": "train",
+  "X:6674": "val",
+  "X:6773": "val",
+  "X:6861": "test",
+  "X:6919": "val",
+  "X:7020": "val",
+  "X:7036": "test",
+  "X:71": "train",
+  "X:72": "train",
+  "X:7249": "train",
+  "X:7259": "train",
+  "X:7277": "train",
+  "X:7446": "test",
+  "X:7567": "train",
+  "X:7573": "train",
+  "X:7584": "train",
+  "X:7730": "train",
+  "X:7739": "val",
+  "X:7822": "val",
+  "X:7826": "train",
+  "X:7906": "train",
+  "X:8038": "test",
+  "X:8062": "train",
+  "X:8085": "val",
+  "X:8101": "train",
+  "X:813": "train",
+  "X:826": "train",
+  "X:8369": "train",
+  "X:8508": "train",
+  "X:8530": "train",
+  "X:855": "train",
+  "X:8670": "train",
+  "X:8718": "train",
+  "X:899": "train",
+  "X:91": "train",
+  "X:92": "train",
+  "X:93": "train",
+  "X:9451": "train",
+  "X:9485": "train",
+  "X:95": "train",
+  "X:9500": "val",
+  "X:9601": "val",
+  "X:9624": "train",
+  "X:964": "train",
+  "X:9809": "train",
+  "X:984": "val",
+  "X:993": "train",
+  "Z:10047": "train",
+  "Z:10083": "val",
+  "Z:101": "train",
+  "Z:1012": "train",
+  "Z:102": "train",
+  "Z:1059": "train",
+  "Z:1078": "train",
+  "Z:11014": "train",
+  "Z:11039": "test",
+  "Z:11097": "test",
+  "Z:111": "train",
+  "Z:11117": "test",
+  "Z:11136": "train",
+  "Z:11168": "test",
+  "Z:112": "train",
+  "Z:11261": "train",
+  "Z:113": "train",
+  "Z:114": "train",
+  "Z:11421": "train",
+  "Z:11422": "train",
+  "Z:11476": "train",
+  "Z:115": "train",
+  "Z:11571": "val",
+  "Z:11602": "test",
+  "Z:117": "train",
+  "Z:11731": "train",
+  "Z:11765": "val",
+  "Z:11774": "test",
+  "Z:118": "train",
+  "Z:1189": "train",
+  "Z:11934": "val",
+  "Z:121": "train",
+  "Z:122": "train",
+  "Z:1222": "train",
+  "Z:123": "train",
+  "Z:12573": "test",
+  "Z:12608": "test",
+  "Z:12710": "val",
+  "Z:12744": "test",
+  "Z:1292": "train",
+  "Z:1293": "train",
+  "Z:12954": "train",
+  "Z:13156": "test",
+  "Z:13320": "test",
+  "Z:13380": "test",
+  "Z:13778": "test",
+  "Z:13863": "train",
+  "Z:14111": "test",
+  "Z:14205": "train",
+  "Z:14277": "val",
+  "Z:14300": "val",
+  "Z:1463": "train",
+  "Z:1469": "train",
+  "Z:14900": "val",
+  "Z:15109": "test",
+  "Z:15229": "val",
+  "Z:15354": "test",
+  "Z:15525": "train",
+  "Z:15831": "train",
+  "Z:1603": "train",
+  "Z:16051": "val",
+  "Z:16568": "val",
+  "Z:16721": "val",
+  "Z:16744": "val",
+  "Z:1687": "val",
+  "Z:17031": "test",
+  "Z:17064": "test",
+  "Z:17193": "test",
+  "Z:17500": "test",
+  "Z:1766": "train",
+  "Z:17754": "val",
+  "Z:17812": "train",
+  "Z:18050": "train",
+  "Z:1809": "train",
+  "Z:18553": "val",
+  "Z:18587": "train",
+  "Z:1870": "val",
+  "Z:18763": "val",
+  "Z:19028": "train",
+  "Z:19301": "val",
+  "Z:19610": "train",
+  "Z:19715": "val",
+  "Z:19883": "test",
+  "Z:19989": "val",
+  "Z:20225": "test",
+  "Z:20274": "train",
+  "Z:2042": "train",
+  "Z:20480": "test",
+  "Z:20615": "val",
+  "Z:2073": "train",
+  "Z:20757": "test",
+  "Z:20809": "test",
+  "Z:21": "train",
+  "Z:21214": "train",
+  "Z:21239": "val",
+  "Z:2158": "train",
+  "Z:21878": "test",
+  "Z:22": "train",
+  "Z:2216": "train",
+  "Z:22198": "test",
+  "Z:22383": "test",
+  "Z:22469": "test",
+  "Z:22520": "val",
+  "Z:22534": "val",
+  "Z:2256": "train",
+  "Z:22715": "val",
+  "Z:22799": "train",
+  "Z:22888": "train",
+  "Z:2289": "train",
+  "Z:22901": "train",
+  "Z:23238": "test",
+  "Z:23263": "train",
+  "Z:23268": "val",
+  "Z:23372": "val",
+  "Z:23463": "val",
+  "Z:23554": "test",
+  "Z:2370": "train",
+  "Z:23703": "train",
+  "Z:23746": "val",
+  "Z:23958": "train",
+  "Z:24259": "train",
+  "Z:24334": "train",
+  "Z:24423": "val",
+  "Z:2540": "train",
+  "Z:26": "train",
+  "Z:2779": "val",
+  "Z:3006": "train",
+  "Z:312": "train",
+  "Z:316": "train",
+  "Z:319": "train",
+  "Z:3283": "train",
+  "Z:340": "train",
+  "Z:3407": "train",
+  "Z:3410": "test",
+  "Z:3591": "train",
+  "Z:36": "train",
+  "Z:3793": "train",
+  "Z:3848": "val",
+  "Z:3877": "test",
+  "Z:392": "train",
+  "Z:400": "train",
+  "Z:4039": "test",
+  "Z:4071": "train",
+  "Z:434": "train",
+  "Z:4372": "train",
+  "Z:4450": "val",
+  "Z:4451": "train",
+  "Z:4774": "test",
+  "Z:4778": "train",
+  "Z:4940": "train",
+  "Z:4951": "train",
+  "Z:4985": "train",
+  "Z:5147": "train",
+  "Z:56": "train",
+  "Z:5684": "train",
+  "Z:57": "train",
+  "Z:578": "train",
+  "Z:5793": "val",
+  "Z:5864": "train",
+  "Z:5874": "train",
+  "Z:5883": "train",
+  "Z:589": "train",
+  "Z:5916": "train",
+  "Z:592": "train",
+  "Z:5926": "train",
+  "Z:594": "train",
+  "Z:6": "train",
+  "Z:6051": "train",
+  "Z:61": "train",
+  "Z:6133": "train",
+  "Z:62": "train",
+  "Z:6234": "train",
+  "Z:6241": "train",
+  "Z:6275": "train",
+  "Z:6332": "test",
+  "Z:654": "test",
+  "Z:6820": "test",
+  "Z:71": "train",
+  "Z:7151": "train",
+  "Z:72": "train",
+  "Z:7319": "train",
+  "Z:7522": "val",
+  "Z:7561": "train",
+  "Z:7638": "val",
+  "Z:7802": "train",
+  "Z:784": "train",
+  "Z:81": "train",
+  "Z:8167": "train",
+  "Z:8301": "train",
+  "Z:866": "val",
+  "Z:8687": "test",
+  "Z:873": "train",
+  "Z:8742": "train",
+  "Z:9008": "train",
+  "Z:91": "train",
+  "Z:9157": "val",
+  "Z:9161": "train",
+  "Z:9374": "train",
+  "Z:9491": "val",
+  "Z:95": "train",
+  "Z:9515": "test",
+  "Z:9682": "train",
+  "Z:9692": "train",
+  "Z:9761": "val",
+  "Z:9853": "val",
+  "Z:9874": "test",
+  "Z:997": "train"
+ },
+ "heldout_overlap": {
+  "X:10101": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:1000",
+   "symmetry": "id",
+   "shared_member_positions": [
+    1,
+    2
+   ],
+   "shared_members": [
+    803,
+    986
+   ],
+   "max_shared_same_index": 2
+  },
+  "X:1013": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:1175",
+   "symmetry": "id",
+   "shared_member_positions": [
+    0,
+    3
+   ],
+   "shared_members": [
+    360,
+    1169
+   ],
+   "max_shared_same_index": 2
+  },
+  "X:10322": {
+   "max_shared_with_train": 1,
+   "nearest_train_case": "X:10949",
+   "symmetry": "id",
+   "shared_member_positions": [
+    2
+   ],
+   "shared_members": [
+    1208
+   ],
+   "max_shared_same_index": 1
+  },
+  "X:10393": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:1585",
+   "symmetry": "id",
+   "shared_member_positions": [
+    2,
+    3
+   ],
+   "shared_members": [
+    255,
+    1169
+   ],
+   "max_shared_same_index": 2
+  },
+  "X:10816": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:10072",
+   "symmetry": "id",
+   "shared_member_positions": [
+    1,
+    2
+   ],
+   "shared_members": [
+    986,
+    1182
+   ],
+   "max_shared_same_index": 2
+  },
+  "X:10983": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:1585",
+   "symmetry": "id",
+   "shared_member_positions": [
+    1,
+    2
+   ],
+   "shared_members": [
+    255,
+    1169
+   ],
+   "max_shared_same_index": 2
+  },
+  "X:10993": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:15495",
+   "symmetry": "id",
+   "shared_member_positions": [
+    1,
+    3
+   ],
+   "shared_members": [
+    111,
+    1169
+   ],
+   "max_shared_same_index": 2
+  },
+  "X:11202": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:11879",
+   "symmetry": "id",
+   "shared_member_positions": [
+    2,
+    3
+   ],
+   "shared_members": [
+    986,
+    1172
+   ],
+   "max_shared_same_index": 1
+  },
+  "X:11610": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:1585",
+   "symmetry": "id",
+   "shared_member_positions": [
+    1,
+    2
+   ],
+   "shared_members": [
+    255,
+    1169
+   ],
+   "max_shared_same_index": 2
+  },
+  "X:11740": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:10191",
+   "symmetry": "id",
+   "shared_member_positions": [
+    0,
+    1
+   ],
+   "shared_members": [
+    986,
+    1002
+   ],
+   "max_shared_same_index": 2
+  },
+  "X:11937": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:10812",
+   "symmetry": "id",
+   "shared_member_positions": [
+    1,
+    2
+   ],
+   "shared_members": [
+    509,
+    1352
+   ],
+   "max_shared_same_index": 2
+  },
+  "X:12036": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:11879",
+   "symmetry": "id",
+   "shared_member_positions": [
+    0,
+    1
+   ],
+   "shared_members": [
+    806,
+    986
+   ],
+   "max_shared_same_index": 2
+  },
+  "X:12174": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:14634",
+   "symmetry": "id",
+   "shared_member_positions": [
+    0,
+    1
+   ],
+   "shared_members": [
+    363,
+    1169
+   ],
+   "max_shared_same_index": 2
+  },
+  "X:12202": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:15495",
+   "symmetry": "id",
+   "shared_member_positions": [
+    1,
+    3
+   ],
+   "shared_members": [
+    111,
+    1169
+   ],
+   "max_shared_same_index": 2
+  },
+  "X:12329": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:14634",
+   "symmetry": "id",
+   "shared_member_positions": [
+    0,
+    1
+   ],
+   "shared_members": [
+    450,
+    1352
+   ],
+   "max_shared_same_index": 2
+  },
+  "X:12633": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:15495",
+   "symmetry": "id",
+   "shared_member_positions": [
+    0,
+    3
+   ],
+   "shared_members": [
+    1352,
+    1745
+   ],
+   "max_shared_same_index": 2
+  },
+  "X:12720": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:10191",
+   "symmetry": "id",
+   "shared_member_positions": [
+    0,
+    1
+   ],
+   "shared_members": [
+    1352,
+    1368
+   ],
+   "max_shared_same_index": 2
+  },
+  "X:12807": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:10259",
+   "symmetry": "id",
+   "shared_member_positions": [
+    1,
+    2
+   ],
+   "shared_members": [
+    995,
+    1169
+   ],
+   "max_shared_same_index": 2
+  },
+  "X:12839": {
+   "max_shared_with_train": 1,
+   "nearest_train_case": "X:1028",
+   "symmetry": "id",
+   "shared_member_positions": [
+    3
+   ],
+   "shared_members": [
+    1874
+   ],
+   "max_shared_same_index": 1
+  },
+  "X:12865": {
+   "max_shared_with_train": 1,
+   "nearest_train_case": "X:10985",
+   "symmetry": "id",
+   "shared_member_positions": [
+    2
+   ],
+   "shared_members": [
+    998
+   ],
+   "max_shared_same_index": 1
+  },
+  "X:12965": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:1585",
+   "symmetry": "id",
+   "shared_member_positions": [
+    0,
+    1
+   ],
+   "shared_members": [
+    168,
+    602
+   ],
+   "max_shared_same_index": 1
+  },
+  "X:12977": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:1000",
+   "symmetry": "id",
+   "shared_member_positions": [
+    1,
+    2
+   ],
+   "shared_members": [
+    986,
+    1352
+   ],
+   "max_shared_same_index": 2
+  },
+  "X:13176": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:10072",
+   "symmetry": "id",
+   "shared_member_positions": [
+    1,
+    2
+   ],
+   "shared_members": [
+    986,
+    1182
+   ],
+   "max_shared_same_index": 2
+  },
+  "X:13204": {
+   "max_shared_with_train": 1,
+   "nearest_train_case": "X:11858",
+   "symmetry": "id",
+   "shared_member_positions": [
+    3
+   ],
+   "shared_members": [
+    1388
+   ],
+   "max_shared_same_index": 1
+  },
+  "X:13566": {
+   "max_shared_with_train": 1,
+   "nearest_train_case": "X:10949",
+   "symmetry": "id",
+   "shared_member_positions": [
+    2
+   ],
+   "shared_members": [
+    1208
+   ],
+   "max_shared_same_index": 1
+  },
+  "X:13609": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:10072",
+   "symmetry": "id",
+   "shared_member_positions": [
+    1,
+    2
+   ],
+   "shared_members": [
+    986,
+    1182
+   ],
+   "max_shared_same_index": 2
+  },
+  "X:13627": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:1000",
+   "symmetry": "id",
+   "shared_member_positions": [
+    0,
+    2
+   ],
+   "shared_members": [
+    1352,
+    1535
+   ],
+   "max_shared_same_index": 2
+  },
+  "X:13637": {
+   "max_shared_with_train": 1,
+   "nearest_train_case": "X:10072",
+   "symmetry": "id",
+   "shared_member_positions": [
+    1
+   ],
+   "shared_members": [
+    816
+   ],
+   "max_shared_same_index": 1
+  },
+  "X:13674": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:10072",
+   "symmetry": "id",
+   "shared_member_positions": [
+    2,
+    3
+   ],
+   "shared_members": [
+    1169,
+    1365
+   ],
+   "max_shared_same_index": 2
+  },
+  "X:13780": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:1000",
+   "symmetry": "id",
+   "shared_member_positions": [
+    1,
+    2
+   ],
+   "shared_members": [
+    803,
+    986
+   ],
+   "max_shared_same_index": 2
+  },
+  "X:13865": {
+   "max_shared_with_train": 1,
+   "nearest_train_case": "X:1012",
+   "symmetry": "id",
+   "shared_member_positions": [
+    2
+   ],
+   "shared_members": [
+    2989
+   ],
+   "max_shared_same_index": 0
+  },
+  "X:13875": {
+   "max_shared_with_train": 1,
+   "nearest_train_case": "X:10072",
+   "symmetry": "id",
+   "shared_member_positions": [
+    3
+   ],
+   "shared_members": [
+    3112
+   ],
+   "max_shared_same_index": 1
+  },
+  "X:13930": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:1000",
+   "symmetry": "id",
+   "shared_member_positions": [
+    0,
+    2
+   ],
+   "shared_members": [
+    1352,
+    1535
+   ],
+   "max_shared_same_index": 2
+  },
+  "X:14026": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:10259",
+   "symmetry": "id",
+   "shared_member_positions": [
+    2,
+    3
+   ],
+   "shared_members": [
+    995,
+    1169
+   ],
+   "max_shared_same_index": 2
+  },
+  "X:14087": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:1000",
+   "symmetry": "id",
+   "shared_member_positions": [
+    2,
+    3
+   ],
+   "shared_members": [
+    803,
+    986
+   ],
+   "max_shared_same_index": 2
+  },
+  "X:14204": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:10072",
+   "symmetry": "id",
+   "shared_member_positions": [
+    1,
+    2
+   ],
+   "shared_members": [
+    986,
+    1182
+   ],
+   "max_shared_same_index": 2
+  },
+  "X:14224": {
+   "max_shared_with_train": 1,
+   "nearest_train_case": "X:1585",
+   "symmetry": "id",
+   "shared_member_positions": [
+    2
+   ],
+   "shared_members": [
+    255
+   ],
+   "max_shared_same_index": 1
+  },
+  "X:14364": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:1340",
+   "symmetry": "id",
+   "shared_member_positions": [
+    0,
+    2
+   ],
+   "shared_members": [
+    988,
+    1352
+   ],
+   "max_shared_same_index": 2
+  },
+  "X:14502": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:14634",
+   "symmetry": "id",
+   "shared_member_positions": [
+    0,
+    1
+   ],
+   "shared_members": [
+    363,
+    1169
+   ],
+   "max_shared_same_index": 2
+  },
+  "X:14510": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:10191",
+   "symmetry": "id",
+   "shared_member_positions": [
+    0,
+    1
+   ],
+   "shared_members": [
+    1352,
+    1368
+   ],
+   "max_shared_same_index": 2
+  },
+  "X:14513": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:10191",
+   "symmetry": "id",
+   "shared_member_positions": [
+    0,
+    1
+   ],
+   "shared_members": [
+    986,
+    1002
+   ],
+   "max_shared_same_index": 2
+  },
+  "X:14734": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:1000",
+   "symmetry": "id",
+   "shared_member_positions": [
+    1,
+    3
+   ],
+   "shared_members": [
+    804,
+    1169
+   ],
+   "max_shared_same_index": 2
+  },
+  "X:14767": {
+   "max_shared_with_train": 1,
+   "nearest_train_case": "X:10985",
+   "symmetry": "id",
+   "shared_member_positions": [
+    1
+   ],
+   "shared_members": [
+    998
+   ],
+   "max_shared_same_index": 1
+  },
+  "X:15056": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:10191",
+   "symmetry": "id",
+   "shared_member_positions": [
+    1,
+    2
+   ],
+   "shared_members": [
+    1368,
+    1535
+   ],
+   "max_shared_same_index": 2
+  },
+  "X:15314": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:1000",
+   "symmetry": "id",
+   "shared_member_positions": [
+    1,
+    2
+   ],
+   "shared_members": [
+    986,
+    1352
+   ],
+   "max_shared_same_index": 2
+  },
+  "X:15402": {
+   "max_shared_with_train": 1,
+   "nearest_train_case": "X:1000",
+   "symmetry": "id",
+   "shared_member_positions": [
+    1
+   ],
+   "shared_members": [
+    804
+   ],
+   "max_shared_same_index": 1
+  },
+  "X:15584": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:1000",
+   "symmetry": "id",
+   "shared_member_positions": [
+    1,
+    3
+   ],
+   "shared_members": [
+    804,
+    1169
+   ],
+   "max_shared_same_index": 2
+  },
+  "X:15661": {
+   "max_shared_with_train": 1,
+   "nearest_train_case": "X:10072",
+   "symmetry": "id",
+   "shared_member_positions": [
+    1
+   ],
+   "shared_members": [
+    999
+   ],
+   "max_shared_same_index": 1
+  },
+  "X:15734": {
+   "max_shared_with_train": 1,
+   "nearest_train_case": "X:10985",
+   "symmetry": "id",
+   "shared_member_positions": [
+    1
+   ],
+   "shared_members": [
+    998
+   ],
+   "max_shared_same_index": 1
+  },
+  "X:15937": {
+   "max_shared_with_train": 1,
+   "nearest_train_case": "X:1000",
+   "symmetry": "id",
+   "shared_member_positions": [
+    1
+   ],
+   "shared_members": [
+    1353
+   ],
+   "max_shared_same_index": 1
+  },
+  "X:16043": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:10072",
+   "symmetry": "id",
+   "shared_member_positions": [
+    2,
+    3
+   ],
+   "shared_members": [
+    986,
+    1182
+   ],
+   "max_shared_same_index": 2
+  },
+  "X:16133": {
+   "max_shared_with_train": 1,
+   "nearest_train_case": "X:10949",
+   "symmetry": "id",
+   "shared_member_positions": [
+    1
+   ],
+   "shared_members": [
+    1208
+   ],
+   "max_shared_same_index": 1
+  },
+  "X:16746": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:15903",
+   "symmetry": "id",
+   "shared_member_positions": [
+    2,
+    3
+   ],
+   "shared_members": [
+    1352,
+    1719
+   ],
+   "max_shared_same_index": 2
+  },
+  "X:17180": {
+   "max_shared_with_train": 1,
+   "nearest_train_case": "X:10812",
+   "symmetry": "id",
+   "shared_member_positions": [
+    0
+   ],
+   "shared_members": [
+    509
+   ],
+   "max_shared_same_index": 1
+  },
+  "X:17505": {
+   "max_shared_with_train": 1,
+   "nearest_train_case": "X:1000",
+   "symmetry": "id",
+   "shared_member_positions": [
+    2
+   ],
+   "shared_members": [
+    1353
+   ],
+   "max_shared_same_index": 1
+  },
+  "X:17510": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:10259",
+   "symmetry": "id",
+   "shared_member_positions": [
+    2,
+    3
+   ],
+   "shared_members": [
+    995,
+    1169
+   ],
+   "max_shared_same_index": 2
+  },
+  "X:17676": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:10949",
+   "symmetry": "id",
+   "shared_member_positions": [
+    2,
+    3
+   ],
+   "shared_members": [
+    1169,
+    1351
+   ],
+   "max_shared_same_index": 2
+  },
+  "X:18043": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:1000",
+   "symmetry": "id",
+   "shared_member_positions": [
+    1,
+    2
+   ],
+   "shared_members": [
+    986,
+    1352
+   ],
+   "max_shared_same_index": 2
+  },
+  "X:18053": {
+   "max_shared_with_train": 1,
+   "nearest_train_case": "X:10259",
+   "symmetry": "id",
+   "shared_member_positions": [
+    2
+   ],
+   "shared_members": [
+    1339
+   ],
+   "max_shared_same_index": 0
+  },
+  "X:18096": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:14634",
+   "symmetry": "id",
+   "shared_member_positions": [
+    0,
+    3
+   ],
+   "shared_members": [
+    363,
+    1169
+   ],
+   "max_shared_same_index": 2
+  },
+  "X:18241": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:10191",
+   "symmetry": "id",
+   "shared_member_positions": [
+    1,
+    2
+   ],
+   "shared_members": [
+    1352,
+    1368
+   ],
+   "max_shared_same_index": 2
+  },
+  "X:18378": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:20699",
+   "symmetry": "id",
+   "shared_member_positions": [
+    0,
+    3
+   ],
+   "shared_members": [
+    1352,
+    1750
+   ],
+   "max_shared_same_index": 2
+  },
+  "X:18384": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:1340",
+   "symmetry": "id",
+   "shared_member_positions": [
+    0,
+    2
+   ],
+   "shared_members": [
+    805,
+    1169
+   ],
+   "max_shared_same_index": 2
+  },
+  "X:18922": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:10191",
+   "symmetry": "id",
+   "shared_member_positions": [
+    0,
+    1
+   ],
+   "shared_members": [
+    986,
+    1002
+   ],
+   "max_shared_same_index": 2
+  },
+  "X:18925": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:1340",
+   "symmetry": "id",
+   "shared_member_positions": [
+    1,
+    3
+   ],
+   "shared_members": [
+    988,
+    1352
+   ],
+   "max_shared_same_index": 2
+  },
+  "X:19041": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:10072",
+   "symmetry": "id",
+   "shared_member_positions": [
+    1,
+    2
+   ],
+   "shared_members": [
+    986,
+    1182
+   ],
+   "max_shared_same_index": 2
+  },
+  "X:19200": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:14634",
+   "symmetry": "id",
+   "shared_member_positions": [
+    0,
+    1
+   ],
+   "shared_members": [
+    450,
+    1352
+   ],
+   "max_shared_same_index": 2
+  },
+  "X:19208": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:1340",
+   "symmetry": "id",
+   "shared_member_positions": [
+    0,
+    2
+   ],
+   "shared_members": [
+    805,
+    1169
+   ],
+   "max_shared_same_index": 2
+  },
+  "X:19415": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:15903",
+   "symmetry": "id",
+   "shared_member_positions": [
+    0,
+    2
+   ],
+   "shared_members": [
+    986,
+    1353
+   ],
+   "max_shared_same_index": 2
+  },
+  "X:19523": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:1585",
+   "symmetry": "id",
+   "shared_member_positions": [
+    0,
+    1
+   ],
+   "shared_members": [
+    168,
+    602
+   ],
+   "max_shared_same_index": 2
+  },
+  "X:19620": {
+   "max_shared_with_train": 1,
+   "nearest_train_case": "X:1000",
+   "symmetry": "id",
+   "shared_member_positions": [
+    0
+   ],
+   "shared_members": [
+    1353
+   ],
+   "max_shared_same_index": 1
+  },
+  "X:19814": {
+   "max_shared_with_train": 1,
+   "nearest_train_case": "X:11879",
+   "symmetry": "id",
+   "shared_member_positions": [
+    1
+   ],
+   "shared_members": [
+    1355
+   ],
+   "max_shared_same_index": 1
+  },
+  "X:20119": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:264",
+   "symmetry": "id",
+   "shared_member_positions": [
+    0,
+    2
+   ],
+   "shared_members": [
+    816,
+    1169
+   ],
+   "max_shared_same_index": 2
+  },
+  "X:20236": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:1000",
+   "symmetry": "id",
+   "shared_member_positions": [
+    1,
+    2
+   ],
+   "shared_members": [
+    1169,
+    1535
+   ],
+   "max_shared_same_index": 2
+  },
+  "X:2032": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:1000",
+   "symmetry": "id",
+   "shared_member_positions": [
+    1,
+    2
+   ],
+   "shared_members": [
+    1535,
+    1718
+   ],
+   "max_shared_same_index": 2
+  },
+  "X:20918": {
+   "max_shared_with_train": 1,
+   "nearest_train_case": "X:10985",
+   "symmetry": "id",
+   "shared_member_positions": [
+    1
+   ],
+   "shared_members": [
+    998
+   ],
+   "max_shared_same_index": 1
+  },
+  "X:21296": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:15903",
+   "symmetry": "id",
+   "shared_member_positions": [
+    0,
+    1
+   ],
+   "shared_members": [
+    602,
+    804
+   ],
+   "max_shared_same_index": 1
+  },
+  "X:21417": {
+   "max_shared_with_train": 1,
+   "nearest_train_case": "X:10812",
+   "symmetry": "id",
+   "shared_member_positions": [
+    1
+   ],
+   "shared_members": [
+    509
+   ],
+   "max_shared_same_index": 1
+  },
+  "X:21583": {
+   "max_shared_with_train": 1,
+   "nearest_train_case": "X:1012",
+   "symmetry": "id",
+   "shared_member_positions": [
+    3
+   ],
+   "shared_members": [
+    2989
+   ],
+   "max_shared_same_index": 0
+  },
+  "X:21613": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:10072",
+   "symmetry": "id",
+   "shared_member_positions": [
+    2,
+    3
+   ],
+   "shared_members": [
+    986,
+    1182
+   ],
+   "max_shared_same_index": 2
+  },
+  "X:22132": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:10191",
+   "symmetry": "id",
+   "shared_member_positions": [
+    0,
+    1
+   ],
+   "shared_members": [
+    986,
+    1002
+   ],
+   "max_shared_same_index": 2
+  },
+  "X:22245": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:264",
+   "symmetry": "id",
+   "shared_member_positions": [
+    1,
+    3
+   ],
+   "shared_members": [
+    816,
+    1169
+   ],
+   "max_shared_same_index": 2
+  },
+  "X:22393": {
+   "max_shared_with_train": 1,
+   "nearest_train_case": "X:10072",
+   "symmetry": "id",
+   "shared_member_positions": [
+    1
+   ],
+   "shared_members": [
+    816
+   ],
+   "max_shared_same_index": 1
+  },
+  "X:22471": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:10259",
+   "symmetry": "id",
+   "shared_member_positions": [
+    2,
+    3
+   ],
+   "shared_members": [
+    995,
+    1169
+   ],
+   "max_shared_same_index": 2
+  },
+  "X:22650": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:20699",
+   "symmetry": "id",
+   "shared_member_positions": [
+    1,
+    3
+   ],
+   "shared_members": [
+    1352,
+    1750
+   ],
+   "max_shared_same_index": 2
+  },
+  "X:22664": {
+   "max_shared_with_train": 1,
+   "nearest_train_case": "X:10072",
+   "symmetry": "id",
+   "shared_member_positions": [
+    1
+   ],
+   "shared_members": [
+    999
+   ],
+   "max_shared_same_index": 1
+  },
+  "X:22697": {
+   "max_shared_with_train": 1,
+   "nearest_train_case": "X:10259",
+   "symmetry": "id",
+   "shared_member_positions": [
+    3
+   ],
+   "shared_members": [
+    3131
+   ],
+   "max_shared_same_index": 1
+  },
+  "X:23001": {
+   "max_shared_with_train": 1,
+   "nearest_train_case": "X:10985",
+   "symmetry": "id",
+   "shared_member_positions": [
+    1
+   ],
+   "shared_members": [
+    998
+   ],
+   "max_shared_same_index": 1
+  },
+  "X:2571": {
+   "max_shared_with_train": 1,
+   "nearest_train_case": "X:1028",
+   "symmetry": "id",
+   "shared_member_positions": [
+    2
+   ],
+   "shared_members": [
+    1874
+   ],
+   "max_shared_same_index": 1
+  },
+  "X:2803": {
+   "max_shared_with_train": 1,
+   "nearest_train_case": "X:10072",
+   "symmetry": "id",
+   "shared_member_positions": [
+    3
+   ],
+   "shared_members": [
+    3280
+   ],
+   "max_shared_same_index": 0
+  },
+  "X:3458": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:10191",
+   "symmetry": "id",
+   "shared_member_positions": [
+    1,
+    2
+   ],
+   "shared_members": [
+    1352,
+    1368
+   ],
+   "max_shared_same_index": 2
+  },
+  "X:3775": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:1000",
+   "symmetry": "id",
+   "shared_member_positions": [
+    2,
+    3
+   ],
+   "shared_members": [
+    1353,
+    1535
+   ],
+   "max_shared_same_index": 2
+  },
+  "X:5388": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:1000",
+   "symmetry": "id",
+   "shared_member_positions": [
+    0,
+    1
+   ],
+   "shared_members": [
+    1170,
+    1352
+   ],
+   "max_shared_same_index": 2
+  },
+  "X:5647": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:1012",
+   "symmetry": "id",
+   "shared_member_positions": [
+    1,
+    2
+   ],
+   "shared_members": [
+    986,
+    1003
+   ],
+   "max_shared_same_index": 1
+  },
+  "X:5661": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:1900",
+   "symmetry": "id",
+   "shared_member_positions": [
+    0,
+    1
+   ],
+   "shared_members": [
+    512,
+    1174
+   ],
+   "max_shared_same_index": 1
+  },
+  "X:5819": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:1012",
+   "symmetry": "id",
+   "shared_member_positions": [
+    1,
+    2
+   ],
+   "shared_members": [
+    986,
+    1003
+   ],
+   "max_shared_same_index": 1
+  },
+  "X:5876": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:264",
+   "symmetry": "id",
+   "shared_member_positions": [
+    0,
+    2
+   ],
+   "shared_members": [
+    816,
+    1169
+   ],
+   "max_shared_same_index": 2
+  },
+  "X:6044": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:17114",
+   "symmetry": "id",
+   "shared_member_positions": [
+    2,
+    3
+   ],
+   "shared_members": [
+    1169,
+    1380
+   ],
+   "max_shared_same_index": 2
+  },
+  "X:6173": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:11879",
+   "symmetry": "id",
+   "shared_member_positions": [
+    1,
+    2
+   ],
+   "shared_members": [
+    1169,
+    1355
+   ],
+   "max_shared_same_index": 2
+  },
+  "X:6674": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:1175",
+   "symmetry": "id",
+   "shared_member_positions": [
+    2,
+    3
+   ],
+   "shared_members": [
+    986,
+    1176
+   ],
+   "max_shared_same_index": 1
+  },
+  "X:6773": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:10985",
+   "symmetry": "id",
+   "shared_member_positions": [
+    1,
+    3
+   ],
+   "shared_members": [
+    1352,
+    1547
+   ],
+   "max_shared_same_index": 2
+  },
+  "X:6861": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:1012",
+   "symmetry": "id",
+   "shared_member_positions": [
+    1,
+    2
+   ],
+   "shared_members": [
+    986,
+    1003
+   ],
+   "max_shared_same_index": 2
+  },
+  "X:6919": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:10072",
+   "symmetry": "id",
+   "shared_member_positions": [
+    1,
+    2
+   ],
+   "shared_members": [
+    986,
+    1182
+   ],
+   "max_shared_same_index": 2
+  },
+  "X:7020": {
+   "max_shared_with_train": 1,
+   "nearest_train_case": "X:11928",
+   "symmetry": "id",
+   "shared_member_positions": [
+    1
+   ],
+   "shared_members": [
+    1549
+   ],
+   "max_shared_same_index": 1
+  },
+  "X:7036": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:11879",
+   "symmetry": "id",
+   "shared_member_positions": [
+    2,
+    3
+   ],
+   "shared_members": [
+    1169,
+    1355
+   ],
+   "max_shared_same_index": 2
+  },
+  "X:7446": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:14475",
+   "symmetry": "id",
+   "shared_member_positions": [
+    2,
+    3
+   ],
+   "shared_members": [
+    1169,
+    1361
+   ],
+   "max_shared_same_index": 2
+  },
+  "X:7739": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:264",
+   "symmetry": "id",
+   "shared_member_positions": [
+    1,
+    3
+   ],
+   "shared_members": [
+    816,
+    1169
+   ],
+   "max_shared_same_index": 2
+  },
+  "X:7822": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:1175",
+   "symmetry": "id",
+   "shared_member_positions": [
+    2,
+    3
+   ],
+   "shared_members": [
+    986,
+    1176
+   ],
+   "max_shared_same_index": 1
+  },
+  "X:8038": {
+   "max_shared_with_train": 1,
+   "nearest_train_case": "X:1012",
+   "symmetry": "id",
+   "shared_member_positions": [
+    3
+   ],
+   "shared_members": [
+    1512
+   ],
+   "max_shared_same_index": 1
+  },
+  "X:8085": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:10985",
+   "symmetry": "id",
+   "shared_member_positions": [
+    1,
+    2
+   ],
+   "shared_members": [
+    1352,
+    1547
+   ],
+   "max_shared_same_index": 2
+  },
+  "X:9500": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:15495",
+   "symmetry": "id",
+   "shared_member_positions": [
+    1,
+    3
+   ],
+   "shared_members": [
+    1352,
+    1745
+   ],
+   "max_shared_same_index": 2
+  },
+  "X:9601": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:1000",
+   "symmetry": "id",
+   "shared_member_positions": [
+    0,
+    1
+   ],
+   "shared_members": [
+    803,
+    986
+   ],
+   "max_shared_same_index": 2
+  },
+  "X:984": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "X:1000",
+   "symmetry": "id",
+   "shared_member_positions": [
+    0,
+    1
+   ],
+   "shared_members": [
+    602,
+    986
+   ],
+   "max_shared_same_index": 2
+  },
+  "Z:10083": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "Z:10047",
+   "symmetry": "id",
+   "shared_member_positions": [
+    2,
+    3
+   ],
+   "shared_members": [
+    1980,
+    2035
+   ],
+   "max_shared_same_index": 2
+  },
+  "Z:11039": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "Z:113",
+   "symmetry": "id",
+   "shared_member_positions": [
+    2,
+    3
+   ],
+   "shared_members": [
+    1950,
+    2138
+   ],
+   "max_shared_same_index": 2
+  },
+  "Z:11097": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "Z:1469",
+   "symmetry": "id",
+   "shared_member_positions": [
+    0,
+    3
+   ],
+   "shared_members": [
+    661,
+    2084
+   ],
+   "max_shared_same_index": 2
+  },
+  "Z:11117": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "Z:11422",
+   "symmetry": "id",
+   "shared_member_positions": [
+    2,
+    3
+   ],
+   "shared_members": [
+    1422,
+    2138
+   ],
+   "max_shared_same_index": 2
+  },
+  "Z:11168": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "Z:13863",
+   "symmetry": "id",
+   "shared_member_positions": [
+    0,
+    3
+   ],
+   "shared_members": [
+    327,
+    2035
+   ],
+   "max_shared_same_index": 2
+  },
+  "Z:11571": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "Z:101",
+   "symmetry": "id",
+   "shared_member_positions": [
+    2,
+    3
+   ],
+   "shared_members": [
+    1931,
+    2035
+   ],
+   "max_shared_same_index": 2
+  },
+  "Z:11602": {
+   "max_shared_with_train": 1,
+   "nearest_train_case": "Z:10047",
+   "symmetry": "id",
+   "shared_member_positions": [
+    0
+   ],
+   "shared_members": [
+    1980
+   ],
+   "max_shared_same_index": 1
+  },
+  "Z:11765": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "Z:10047",
+   "symmetry": "id",
+   "shared_member_positions": [
+    2,
+    3
+   ],
+   "shared_members": [
+    1980,
+    2035
+   ],
+   "max_shared_same_index": 2
+  },
+  "Z:11774": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "Z:9374",
+   "symmetry": "id",
+   "shared_member_positions": [
+    1,
+    3
+   ],
+   "shared_members": [
+    233,
+    1024
+   ],
+   "max_shared_same_index": 2
+  },
+  "Z:11934": {
+   "max_shared_with_train": 1,
+   "nearest_train_case": "Z:10047",
+   "symmetry": "id",
+   "shared_member_positions": [
+    1
+   ],
+   "shared_members": [
+    2084
+   ],
+   "max_shared_same_index": 1
+  },
+  "Z:12573": {
+   "max_shared_with_train": 1,
+   "nearest_train_case": "Z:11422",
+   "symmetry": "id",
+   "shared_member_positions": [
+    0
+   ],
+   "shared_members": [
+    319
+   ],
+   "max_shared_same_index": 1
+  },
+  "Z:12608": {
+   "max_shared_with_train": 1,
+   "nearest_train_case": "Z:10047",
+   "symmetry": "id",
+   "shared_member_positions": [
+    2
+   ],
+   "shared_members": [
+    1980
+   ],
+   "max_shared_same_index": 1
+  },
+  "Z:12710": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "Z:19610",
+   "symmetry": "id",
+   "shared_member_positions": [
+    0,
+    2
+   ],
+   "shared_members": [
+    1414,
+    2138
+   ],
+   "max_shared_same_index": 2
+  },
+  "Z:12744": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "Z:11476",
+   "symmetry": "id",
+   "shared_member_positions": [
+    1,
+    3
+   ],
+   "shared_members": [
+    1379,
+    1980
+   ],
+   "max_shared_same_index": 2
+  },
+  "Z:13156": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "Z:1469",
+   "symmetry": "id",
+   "shared_member_positions": [
+    0,
+    3
+   ],
+   "shared_members": [
+    661,
+    2084
+   ],
+   "max_shared_same_index": 2
+  },
+  "Z:13320": {
+   "max_shared_with_train": 1,
+   "nearest_train_case": "Z:10047",
+   "symmetry": "id",
+   "shared_member_positions": [
+    3
+   ],
+   "shared_members": [
+    2138
+   ],
+   "max_shared_same_index": 1
+  },
+  "Z:13380": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "Z:11136",
+   "symmetry": "id",
+   "shared_member_positions": [
+    2,
+    3
+   ],
+   "shared_members": [
+    1379,
+    2187
+   ],
+   "max_shared_same_index": 2
+  },
+  "Z:13778": {
+   "max_shared_with_train": 1,
+   "nearest_train_case": "Z:11421",
+   "symmetry": "id",
+   "shared_member_positions": [
+    3
+   ],
+   "shared_members": [
+    2779
+   ],
+   "max_shared_same_index": 1
+  },
+  "Z:14111": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "Z:1469",
+   "symmetry": "id",
+   "shared_member_positions": [
+    0,
+    3
+   ],
+   "shared_members": [
+    661,
+    2084
+   ],
+   "max_shared_same_index": 2
+  },
+  "Z:14277": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "Z:1222",
+   "symmetry": "id",
+   "shared_member_positions": [
+    2,
+    3
+   ],
+   "shared_members": [
+    808,
+    2035
+   ],
+   "max_shared_same_index": 2
+  },
+  "Z:14300": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "Z:10047",
+   "symmetry": "id",
+   "shared_member_positions": [
+    2,
+    3
+   ],
+   "shared_members": [
+    1980,
+    2035
+   ],
+   "max_shared_same_index": 2
+  },
+  "Z:14900": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "Z:11421",
+   "symmetry": "id",
+   "shared_member_positions": [
+    2,
+    3
+   ],
+   "shared_members": [
+    989,
+    1980
+   ],
+   "max_shared_same_index": 2
+  },
+  "Z:15109": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "Z:11476",
+   "symmetry": "id",
+   "shared_member_positions": [
+    1,
+    2
+   ],
+   "shared_members": [
+    1379,
+    1980
+   ],
+   "max_shared_same_index": 2
+  },
+  "Z:15229": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "Z:10047",
+   "symmetry": "id",
+   "shared_member_positions": [
+    2,
+    3
+   ],
+   "shared_members": [
+    1980,
+    2035
+   ],
+   "max_shared_same_index": 2
+  },
+  "Z:15354": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "Z:1469",
+   "symmetry": "id",
+   "shared_member_positions": [
+    0,
+    3
+   ],
+   "shared_members": [
+    661,
+    2084
+   ],
+   "max_shared_same_index": 2
+  },
+  "Z:16051": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "Z:15831",
+   "symmetry": "id",
+   "shared_member_positions": [
+    1,
+    3
+   ],
+   "shared_members": [
+    181,
+    2084
+   ],
+   "max_shared_same_index": 1
+  },
+  "Z:16568": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "Z:11421",
+   "symmetry": "id",
+   "shared_member_positions": [
+    1,
+    3
+   ],
+   "shared_members": [
+    989,
+    1980
+   ],
+   "max_shared_same_index": 2
+  },
+  "Z:16721": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "Z:11421",
+   "symmetry": "id",
+   "shared_member_positions": [
+    2,
+    3
+   ],
+   "shared_members": [
+    989,
+    1980
+   ],
+   "max_shared_same_index": 2
+  },
+  "Z:16744": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "Z:10047",
+   "symmetry": "id",
+   "shared_member_positions": [
+    1,
+    2
+   ],
+   "shared_members": [
+    1980,
+    2035
+   ],
+   "max_shared_same_index": 2
+  },
+  "Z:1687": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "Z:10047",
+   "symmetry": "id",
+   "shared_member_positions": [
+    2,
+    3
+   ],
+   "shared_members": [
+    2084,
+    2138
+   ],
+   "max_shared_same_index": 2
+  },
+  "Z:17031": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "Z:1293",
+   "symmetry": "id",
+   "shared_member_positions": [
+    1,
+    3
+   ],
+   "shared_members": [
+    2089,
+    3543
+   ],
+   "max_shared_same_index": 1
+  },
+  "Z:17064": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "Z:10047",
+   "symmetry": "id",
+   "shared_member_positions": [
+    0,
+    2
+   ],
+   "shared_members": [
+    257,
+    1980
+   ],
+   "max_shared_same_index": 2
+  },
+  "Z:17193": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "Z:1469",
+   "symmetry": "id",
+   "shared_member_positions": [
+    0,
+    3
+   ],
+   "shared_members": [
+    661,
+    2084
+   ],
+   "max_shared_same_index": 2
+  },
+  "Z:17500": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "Z:1293",
+   "symmetry": "id",
+   "shared_member_positions": [
+    2,
+    3
+   ],
+   "shared_members": [
+    2089,
+    3543
+   ],
+   "max_shared_same_index": 1
+  },
+  "Z:17754": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "Z:18050",
+   "symmetry": "id",
+   "shared_member_positions": [
+    2,
+    3
+   ],
+   "shared_members": [
+    816,
+    2135
+   ],
+   "max_shared_same_index": 2
+  },
+  "Z:18553": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "Z:1012",
+   "symmetry": "id",
+   "shared_member_positions": [
+    1,
+    3
+   ],
+   "shared_members": [
+    1023,
+    2035
+   ],
+   "max_shared_same_index": 2
+  },
+  "Z:1870": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "Z:10047",
+   "symmetry": "id",
+   "shared_member_positions": [
+    2,
+    3
+   ],
+   "shared_members": [
+    1980,
+    2035
+   ],
+   "max_shared_same_index": 2
+  },
+  "Z:18763": {
+   "max_shared_with_train": 1,
+   "nearest_train_case": "Z:10047",
+   "symmetry": "id",
+   "shared_member_positions": [
+    2
+   ],
+   "shared_members": [
+    2187
+   ],
+   "max_shared_same_index": 1
+  },
+  "Z:19301": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "Z:11421",
+   "symmetry": "id",
+   "shared_member_positions": [
+    2,
+    3
+   ],
+   "shared_members": [
+    1183,
+    2035
+   ],
+   "max_shared_same_index": 2
+  },
+  "Z:19715": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "Z:1012",
+   "symmetry": "id",
+   "shared_member_positions": [
+    1,
+    3
+   ],
+   "shared_members": [
+    1023,
+    2035
+   ],
+   "max_shared_same_index": 2
+  },
+  "Z:19883": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "Z:1222",
+   "symmetry": "id",
+   "shared_member_positions": [
+    0,
+    3
+   ],
+   "shared_members": [
+    808,
+    2035
+   ],
+   "max_shared_same_index": 2
+  },
+  "Z:19989": {
+   "max_shared_with_train": 1,
+   "nearest_train_case": "Z:11422",
+   "symmetry": "id",
+   "shared_member_positions": [
+    2
+   ],
+   "shared_members": [
+    844
+   ],
+   "max_shared_same_index": 1
+  },
+  "Z:20225": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "Z:13863",
+   "symmetry": "id",
+   "shared_member_positions": [
+    0,
+    3
+   ],
+   "shared_members": [
+    327,
+    2035
+   ],
+   "max_shared_same_index": 2
+  },
+  "Z:20480": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "Z:5916",
+   "symmetry": "id",
+   "shared_member_positions": [
+    1,
+    3
+   ],
+   "shared_members": [
+    804,
+    1024
+   ],
+   "max_shared_same_index": 2
+  },
+  "Z:20615": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "Z:1469",
+   "symmetry": "id",
+   "shared_member_positions": [
+    1,
+    3
+   ],
+   "shared_members": [
+    856,
+    2035
+   ],
+   "max_shared_same_index": 2
+  },
+  "Z:20757": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "Z:1222",
+   "symmetry": "id",
+   "shared_member_positions": [
+    1,
+    3
+   ],
+   "shared_members": [
+    808,
+    2035
+   ],
+   "max_shared_same_index": 2
+  },
+  "Z:20809": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "Z:10047",
+   "symmetry": "id",
+   "shared_member_positions": [
+    2,
+    3
+   ],
+   "shared_members": [
+    2035,
+    2084
+   ],
+   "max_shared_same_index": 2
+  },
+  "Z:21239": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "Z:11421",
+   "symmetry": "id",
+   "shared_member_positions": [
+    2,
+    3
+   ],
+   "shared_members": [
+    797,
+    1980
+   ],
+   "max_shared_same_index": 2
+  },
+  "Z:21878": {
+   "max_shared_with_train": 1,
+   "nearest_train_case": "Z:10047",
+   "symmetry": "id",
+   "shared_member_positions": [
+    3
+   ],
+   "shared_members": [
+    2138
+   ],
+   "max_shared_same_index": 1
+  },
+  "Z:22198": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "Z:1222",
+   "symmetry": "id",
+   "shared_member_positions": [
+    0,
+    3
+   ],
+   "shared_members": [
+    808,
+    2035
+   ],
+   "max_shared_same_index": 2
+  },
+  "Z:22383": {
+   "max_shared_with_train": 1,
+   "nearest_train_case": "Z:1059",
+   "symmetry": "id",
+   "shared_member_positions": [
+    2
+   ],
+   "shared_members": [
+    1985
+   ],
+   "max_shared_same_index": 0
+  },
+  "Z:22469": {
+   "max_shared_with_train": 1,
+   "nearest_train_case": "Z:10047",
+   "symmetry": "id",
+   "shared_member_positions": [
+    3
+   ],
+   "shared_members": [
+    2138
+   ],
+   "max_shared_same_index": 1
+  },
+  "Z:22520": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "Z:101",
+   "symmetry": "id",
+   "shared_member_positions": [
+    2,
+    3
+   ],
+   "shared_members": [
+    1980,
+    2187
+   ],
+   "max_shared_same_index": 2
+  },
+  "Z:22534": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "Z:1469",
+   "symmetry": "id",
+   "shared_member_positions": [
+    0,
+    1
+   ],
+   "shared_members": [
+    1048,
+    2084
+   ],
+   "max_shared_same_index": 1
+  },
+  "Z:22715": {
+   "max_shared_with_train": 1,
+   "nearest_train_case": "Z:11422",
+   "symmetry": "id",
+   "shared_member_positions": [
+    2
+   ],
+   "shared_members": [
+    844
+   ],
+   "max_shared_same_index": 1
+  },
+  "Z:23238": {
+   "max_shared_with_train": 1,
+   "nearest_train_case": "Z:1012",
+   "symmetry": "id",
+   "shared_member_positions": [
+    3
+   ],
+   "shared_members": [
+    3108
+   ],
+   "max_shared_same_index": 0
+  },
+  "Z:23268": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "Z:1012",
+   "symmetry": "id",
+   "shared_member_positions": [
+    1,
+    3
+   ],
+   "shared_members": [
+    1023,
+    2035
+   ],
+   "max_shared_same_index": 2
+  },
+  "Z:23372": {
+   "max_shared_with_train": 1,
+   "nearest_train_case": "Z:10047",
+   "symmetry": "id",
+   "shared_member_positions": [
+    3
+   ],
+   "shared_members": [
+    3738
+   ],
+   "max_shared_same_index": 1
+  },
+  "Z:23463": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "Z:1469",
+   "symmetry": "id",
+   "shared_member_positions": [
+    1,
+    3
+   ],
+   "shared_members": [
+    1048,
+    2035
+   ],
+   "max_shared_same_index": 2
+  },
+  "Z:23554": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "Z:1222",
+   "symmetry": "id",
+   "shared_member_positions": [
+    0,
+    3
+   ],
+   "shared_members": [
+    1387,
+    2187
+   ],
+   "max_shared_same_index": 1
+  },
+  "Z:23746": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "Z:11421",
+   "symmetry": "id",
+   "shared_member_positions": [
+    2,
+    3
+   ],
+   "shared_members": [
+    989,
+    1980
+   ],
+   "max_shared_same_index": 2
+  },
+  "Z:24423": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "Z:11421",
+   "symmetry": "id",
+   "shared_member_positions": [
+    1,
+    2
+   ],
+   "shared_members": [
+    797,
+    1980
+   ],
+   "max_shared_same_index": 2
+  },
+  "Z:2779": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "Z:102",
+   "symmetry": "id",
+   "shared_member_positions": [
+    2,
+    3
+   ],
+   "shared_members": [
+    1941,
+    2035
+   ],
+   "max_shared_same_index": 2
+  },
+  "Z:3410": {
+   "max_shared_with_train": 1,
+   "nearest_train_case": "Z:10047",
+   "symmetry": "id",
+   "shared_member_positions": [
+    1
+   ],
+   "shared_members": [
+    1941
+   ],
+   "max_shared_same_index": 1
+  },
+  "Z:3848": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "Z:11731",
+   "symmetry": "id",
+   "shared_member_positions": [
+    1,
+    3
+   ],
+   "shared_members": [
+    169,
+    2084
+   ],
+   "max_shared_same_index": 2
+  },
+  "Z:3877": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "Z:13863",
+   "symmetry": "id",
+   "shared_member_positions": [
+    1,
+    3
+   ],
+   "shared_members": [
+    327,
+    2035
+   ],
+   "max_shared_same_index": 2
+  },
+  "Z:4039": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "Z:22901",
+   "symmetry": "id",
+   "shared_member_positions": [
+    0,
+    2
+   ],
+   "shared_members": [
+    804,
+    1203
+   ],
+   "max_shared_same_index": 2
+  },
+  "Z:4450": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "Z:10047",
+   "symmetry": "id",
+   "shared_member_positions": [
+    2,
+    3
+   ],
+   "shared_members": [
+    1980,
+    2035
+   ],
+   "max_shared_same_index": 2
+  },
+  "Z:4774": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "Z:10047",
+   "symmetry": "id",
+   "shared_member_positions": [
+    0,
+    3
+   ],
+   "shared_members": [
+    345,
+    2035
+   ],
+   "max_shared_same_index": 2
+  },
+  "Z:5793": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "Z:113",
+   "symmetry": "id",
+   "shared_member_positions": [
+    2,
+    3
+   ],
+   "shared_members": [
+    1950,
+    2138
+   ],
+   "max_shared_same_index": 2
+  },
+  "Z:6332": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "Z:24334",
+   "symmetry": "id",
+   "shared_member_positions": [
+    1,
+    2
+   ],
+   "shared_members": [
+    1038,
+    2138
+   ],
+   "max_shared_same_index": 1
+  },
+  "Z:654": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "Z:123",
+   "symmetry": "id",
+   "shared_member_positions": [
+    2,
+    3
+   ],
+   "shared_members": [
+    1941,
+    1950
+   ],
+   "max_shared_same_index": 2
+  },
+  "Z:6820": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "Z:10047",
+   "symmetry": "id",
+   "shared_member_positions": [
+    0,
+    1
+   ],
+   "shared_members": [
+    257,
+    1980
+   ],
+   "max_shared_same_index": 2
+  },
+  "Z:7522": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "Z:113",
+   "symmetry": "id",
+   "shared_member_positions": [
+    2,
+    3
+   ],
+   "shared_members": [
+    1950,
+    2084
+   ],
+   "max_shared_same_index": 2
+  },
+  "Z:7638": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "Z:102",
+   "symmetry": "id",
+   "shared_member_positions": [
+    1,
+    2
+   ],
+   "shared_members": [
+    1941,
+    2035
+   ],
+   "max_shared_same_index": 2
+  },
+  "Z:866": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "Z:10047",
+   "symmetry": "id",
+   "shared_member_positions": [
+    2,
+    3
+   ],
+   "shared_members": [
+    1980,
+    2035
+   ],
+   "max_shared_same_index": 2
+  },
+  "Z:8687": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "Z:11422",
+   "symmetry": "id",
+   "shared_member_positions": [
+    1,
+    3
+   ],
+   "shared_members": [
+    1422,
+    2138
+   ],
+   "max_shared_same_index": 2
+  },
+  "Z:9157": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "Z:11014",
+   "symmetry": "id",
+   "shared_member_positions": [
+    0,
+    3
+   ],
+   "shared_members": [
+    503,
+    2084
+   ],
+   "max_shared_same_index": 2
+  },
+  "Z:9491": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "Z:1012",
+   "symmetry": "id",
+   "shared_member_positions": [
+    2,
+    3
+   ],
+   "shared_members": [
+    1217,
+    2084
+   ],
+   "max_shared_same_index": 2
+  },
+  "Z:9515": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "Z:11261",
+   "symmetry": "id",
+   "shared_member_positions": [
+    0,
+    3
+   ],
+   "shared_members": [
+    572,
+    2138
+   ],
+   "max_shared_same_index": 2
+  },
+  "Z:9761": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "Z:12954",
+   "symmetry": "id",
+   "shared_member_positions": [
+    1,
+    3
+   ],
+   "shared_members": [
+    415,
+    1226
+   ],
+   "max_shared_same_index": 2
+  },
+  "Z:9853": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "Z:10047",
+   "symmetry": "id",
+   "shared_member_positions": [
+    2,
+    3
+   ],
+   "shared_members": [
+    1980,
+    2035
+   ],
+   "max_shared_same_index": 2
+  },
+  "Z:9874": {
+   "max_shared_with_train": 2,
+   "nearest_train_case": "Z:11136",
+   "symmetry": "id",
+   "shared_member_positions": [
+    2,
+    3
+   ],
+   "shared_members": [
+    1379,
+    2187
+   ],
+   "max_shared_same_index": 2
+  }
+ },
+ "leakage": {
+  "val": {
+   "cases": 99,
+   "max_shared_histogram": {
+    "1": 18,
+    "2": 81
+   },
+   "stratum_0_1": 18,
+   "stratum_2": 81,
+   "stratum_3_or_more": 0
+  },
+  "test": {
+   "cases": 97,
+   "max_shared_histogram": {
+    "1": 28,
+    "2": 69
+   },
+   "stratum_0_1": 28,
+   "stratum_2": 69,
+   "stratum_3_or_more": 0
+  }
+ }
+}

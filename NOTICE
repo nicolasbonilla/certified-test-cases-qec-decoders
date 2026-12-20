@@ -1,0 +1,47 @@
+NOTICE
+
+1. The audited models are NOT in this repository.
+
+   The two weight files belong to NVIDIA and are distributed by NVIDIA on Hugging Face under the NVIDIA Open
+   Model License. This repository identifies them by name, size and SHA-256 only:
+
+     ising_decoder_surface_code_1_fast_r9_v1.0.77_fp16.safetensors
+       1,826,360 bytes
+       SHA-256 22db7ad25b584d7588493d6ef815381c8d1263cfb29f212391a591b285ad0a05
+
+     ising_decoder_surface_code_1_accurate_r13_v1.0.86_fp16.safetensors
+       3,596,688 bytes
+       SHA-256 a78bc059543aca37a56ca6c7c4ebb791df7830f274a3bfc773e6605ce07e925b
+
+   Whoever wants to run level 2 of verify/verify.py, or the audit's runs themselves, obtains the files from
+   NVIDIA's own distribution, under NVIDIA's licence. The script checks the SHA-256 and refuses any other
+   file.
+
+2. NVIDIA's code is NOT in this repository.
+
+   The audit ran NVIDIA's public repository github.com/NVIDIA/Ising-Decoding, unmodified, at commit
+   12bbeb13c5cfc1a064171ac91b07aea61f2eaae8. No file of that repository is here, and no file made by copying
+   its content: the circuit text written by its generator, its configuration dumps and the output of its
+   launcher were removed from the stored results (results/EXCLUDED_FILES.tsv lists each removed file with its
+   SHA-256). What is kept is the audit's own comparison of its outputs with NVIDIA's (counts, verdicts,
+   digests) and a list of the names and git blob hashes of NVIDIA's files at that commit.
+
+   One exception, in the fine-tuning study only (retraining/): the patch files that record our changes to
+   NVIDIA's training code (the same repository at commit 2747f529d7056e20ec3d70870a107801fdc7fa3c) show the
+   lines of NVIDIA's files that surround each change and the lines that a change removes. That repository is
+   licensed under the Apache License, Version 2.0; retraining/licenses/ holds its LICENSE and NOTICE files as
+   they stand at that commit. The changes themselves are ours.
+
+   src/circuit.py, src/encode.py, src/model.py and src/pipeline.py are an independent implementation written
+   for this audit; their comments cite NVIDIA's files by name and line where a behaviour is reproduced.
+
+3. Third-party packages.
+
+   NumPy, Stim, PyMatching, gmpy2 (with MPFR), mpmath, PyTorch, python-flint and python-sat are used as
+   installed packages. None is redistributed here; each is under its own licence. The versions used are listed
+   in the Supplemental Material of the paper (paper/supplement_record.tex, "Objects audited").
+
+4. Names.
+
+   "NVIDIA" and the names of its models are used to identify what was audited. This work is independent of
+   NVIDIA and is not endorsed by it.

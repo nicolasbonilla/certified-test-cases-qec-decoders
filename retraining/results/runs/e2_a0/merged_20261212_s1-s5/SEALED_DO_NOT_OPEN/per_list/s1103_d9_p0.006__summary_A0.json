@@ -1,0 +1,48 @@
+{
+ "program": "e2_ler.py",
+ "role": "a0",
+ "model": "A0",
+ "model_info": {
+  "file": "ising_decoder_surface_code_1_fast_r9_v1.0.77_fp16.safetensors",
+  "file_sha256": "22db7ad25b584d7588493d6ef815381c8d1263cfb29f212391a591b285ad0a05",
+  "fp16_rounded_weights_sha256": "a6ad0d8df87adf6301b1ffde99c51db48b4e55bd4623b4fe6eec7dfced6046a7",
+  "was_fp16_exact": true
+ },
+ "points": {
+  "s1103_d9_p0.006": {
+   "shots": 131072,
+   "pipeline_errors": 3211,
+   "ler": 0.02449798583984375,
+   "raw_events": 8393518,
+   "res_events": 508563,
+   "sdr": 16.504381954644753,
+   "seconds": 658.9
+  }
+ },
+ "agreement_checks": {
+  "d9_X": {
+   "shots": 2048,
+   "differ": 0,
+   "engine": "cudnn",
+   "calibration": {
+    "shots": 2048,
+    "max_abs_delta": 8.678485473012643e-05,
+    "tau": 0.001,
+    "ok": true
+   }
+  },
+  "d9_Z": {
+   "shots": 2048,
+   "differ": 0,
+   "engine": "cudnn",
+   "calibration": {
+    "shots": 2048,
+    "max_abs_delta": 0.00011079530668922644,
+    "tau": 0.001,
+    "ok": true
+   }
+  }
+ },
+ "f64_rechecks": 1303,
+ "shots_evaluated": 135168
+}

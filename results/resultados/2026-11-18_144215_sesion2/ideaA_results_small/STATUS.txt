@@ -1,0 +1,18 @@
+IDEA A, SESSION 2 ON KAGGLE -- STATUS
+status            : SESSION ENDED: THE SEARCH FOUND AT LEAST ONE HIT; the confirmation with NVIDIA's module is in SESSION2_SUMMARY.txt
+reason            : -
+session exit code : 12   (0 = the search finished without any hit, nothing flagged; 3 = the same with flags; in both, SESSION2_SUMMARY.txt says whether the cap of rule 3 was reached; 10 = stopped: a refused start, stop rule 2, a failed step or a search that did not finish (on Kaggle a new push does NOT resume it); 11 = hits found and the confirmation with NVIDIA's module found a real difference, a correction on the zero syndrome or an inconsistency of its arrays: everything stops; 12 = the search found at least one hit, see the confirmation in SESSION2_SUMMARY.txt; None = the session did not run)
+set-up exit code  : 0
+minutes           : 78.2
+graphics card     : Tesla T4 (CUDA compute capability 7.5)
+Python / PyTorch  : 3.13.16 / 2.11.0+cu130
+rules file SHA-256: e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a
+rules accepted    : yes   (> **Aceptación:** ACEPTADO por el autor el 16-11-2026)
+rule text (block) : SHA-256 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d; identical to the text pinned in the code: yes
+plan file SHA-256 : 7fafe3edc345f7c33f4d32e48dae1d5a209290767b75744417222eeb9a49a62c   (PLAN_SESION_2.md of the code dataset)
+prior evaluations : 24152   (candidates of the Fast model counted toward rule 3 before this session; PLAN_SESION_2.md section 5, D1, fixes 24152)
+large outputs     : written to /kaggle/temp/ideaA_work; in the notebook output: ['/kaggle/working/ideaA_large_outputs/confirm_hits.tar (0.00 GB)', '/kaggle/working/ideaA_large_outputs/logs.tar (0.00 GB)', '/kaggle/working/ideaA_large_outputs/ref_hits.tar (0.06 GB)', '/kaggle/working/ideaA_large_outputs/search_fast_d9.tar (0.04 GB)', '/kaggle/working/ideaA_large_outputs/steps.tar (0.00 GB)']
+
+Kaggle's own status 'complete' only says that the notebook ended.  What the search found is in
+SESSION2_SUMMARY.txt (in this folder, when the session ran).
+Nothing was shut down or deleted.

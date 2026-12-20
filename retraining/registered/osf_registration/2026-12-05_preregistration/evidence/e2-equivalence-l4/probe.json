@@ -1,0 +1,81 @@
+{
+ "list": "s1101_d9_p0.003 (first half of seed 1101's registered list)",
+ "note": "seconds = the program's own per-point seconds (1 process) or the step's wall time (2 concurrent processes); they include start-up and calibration",
+ "rows": {
+  "p1": {
+   "identical_to_A0big": [
+    true
+   ],
+   "processes": 1,
+   "seconds": 725.3,
+   "shots": 1179648,
+   "shots_per_s": 1626.4,
+   "utilisation": {
+    "cpu_busy_pct_mean": 42.2,
+    "gpu_sm_pct_mean": 38.4,
+    "wall_s": 728
+   },
+   "what": "frozen e2_ler.py --role model, 1 process"
+  },
+  "p2": {
+   "identical_to_A0big": [
+    true,
+    true
+   ],
+   "processes": 2,
+   "seconds": 2319,
+   "shots": 2359296,
+   "shots_per_s": 1017.4,
+   "utilisation": {
+    "cpu_busy_pct_mean": 78.5,
+    "gpu_sm_pct_mean": 26.0,
+    "wall_s": 2319
+   },
+   "what": "frozen e2_ler.py --role model, 2 concurrent processes"
+  },
+  "p3": {
+   "identical_to_A0big": [
+    true
+   ],
+   "processes": 2,
+   "seconds": 528.1,
+   "shots": 1179648,
+   "shots_per_s": 2233.8,
+   "utilisation": {
+    "cpu_busy_pct_mean": 50.6,
+    "gpu_sm_pct_mean": 58.1,
+    "wall_s": 529
+   },
+   "what": "e2_ler_fast.py, 2 workers, threads = vCPUs/2 per worker"
+  },
+  "s2a": {
+   "identical_to_A0big": [],
+   "processes": 1,
+   "seconds": 724.8,
+   "shots": 1179648,
+   "shots_per_s": 1627.5,
+   "utilisation": {
+    "cpu_busy_pct_mean": 41.5,
+    "gpu_sm_pct_mean": 39.1,
+    "wall_s": 727
+   },
+   "what": "frozen e2_ler.py --role a0 (builds the list), 1 process"
+  },
+  "s2b": {
+   "identical_to_A0big": [
+    true
+   ],
+   "processes": 2,
+   "seconds": 1128.4,
+   "shots": 1179648,
+   "shots_per_s": 1045.4,
+   "utilisation": {
+    "cpu_busy_pct_mean": 79.6,
+    "gpu_sm_pct_mean": 27.6,
+    "wall_s": 1129
+   },
+   "what": "e2_ler_fast.py, 2 workers, default threads"
+  }
+ },
+ "vcpus": 8
+}

@@ -1,0 +1,789 @@
+{
+ "program": "e1_certified.py",
+ "model": "A0",
+ "model_info": {
+  "file": "ising_decoder_surface_code_1_fast_r9_v1.0.77_fp16.safetensors",
+  "file_sha256": "22db7ad25b584d7588493d6ef815381c8d1263cfb29f212391a591b285ad0a05",
+  "fp16_rounded_weights_sha256": "a6ad0d8df87adf6301b1ffde99c51db48b4e55bd4623b4fe6eec7dfced6046a7",
+  "was_fp16_exact": true
+ },
+ "summary": {
+  "controls_a5v3": {
+   "n": 24,
+   "fixed": 24,
+   "candidate_fixed": 24,
+   "proof_not_concluded": 0
+  }
+ },
+ "results": [
+  {
+   "id": "A5v3:X:2032",
+   "collection": "controls_a5v3",
+   "basis": "X",
+   "d": 9,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 5.09
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "A5v3:X:3111",
+   "collection": "controls_a5v3",
+   "basis": "X",
+   "d": 9,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 5.26
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "A5v3:X:10072",
+   "collection": "controls_a5v3",
+   "basis": "X",
+   "d": 9,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 5.27
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "A5v3:X:10985",
+   "collection": "controls_a5v3",
+   "basis": "X",
+   "d": 9,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 5.23
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "A5v3:X:254",
+   "collection": "controls_a5v3",
+   "basis": "X",
+   "d": 9,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 5.13
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "A5v3:X:285",
+   "collection": "controls_a5v3",
+   "basis": "X",
+   "d": 9,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 5.06
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "A5v3:X:303",
+   "collection": "controls_a5v3",
+   "basis": "X",
+   "d": 9,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 5.31
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "A5v3:X:304",
+   "collection": "controls_a5v3",
+   "basis": "X",
+   "d": 9,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 5.4
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "A5v3:X:456",
+   "collection": "controls_a5v3",
+   "basis": "X",
+   "d": 9,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 5.21
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "A5v3:X:476",
+   "collection": "controls_a5v3",
+   "basis": "X",
+   "d": 9,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 5.28
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "A5v3:X:826",
+   "collection": "controls_a5v3",
+   "basis": "X",
+   "d": 9,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 5.19
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "A5v3:X:855",
+   "collection": "controls_a5v3",
+   "basis": "X",
+   "d": 9,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 5.25
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "A5v3:X:964",
+   "collection": "controls_a5v3",
+   "basis": "X",
+   "d": 9,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 5.31
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "A5v3:X:1000",
+   "collection": "controls_a5v3",
+   "basis": "X",
+   "d": 9,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 5.16
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "A5v3:X:1012",
+   "collection": "controls_a5v3",
+   "basis": "X",
+   "d": 9,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 5.59
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "A5v3:X:1017",
+   "collection": "controls_a5v3",
+   "basis": "X",
+   "d": 9,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 5.27
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "A5v3:X:1175",
+   "collection": "controls_a5v3",
+   "basis": "X",
+   "d": 9,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 2.77
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "A5v3:X:1406",
+   "collection": "controls_a5v3",
+   "basis": "X",
+   "d": 9,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 2.52
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "A5v3:X:1468",
+   "collection": "controls_a5v3",
+   "basis": "X",
+   "d": 9,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 2.72
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "A5v3:X:1585",
+   "collection": "controls_a5v3",
+   "basis": "X",
+   "d": 9,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 2.71
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "A5v3:X:1649",
+   "collection": "controls_a5v3",
+   "basis": "X",
+   "d": 9,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 2.77
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "A5v3:X:1653",
+   "collection": "controls_a5v3",
+   "basis": "X",
+   "d": 9,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 2.74
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "A5v3:X:1663",
+   "collection": "controls_a5v3",
+   "basis": "X",
+   "d": 9,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 2.68
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  },
+  {
+   "id": "A5v3:X:1851",
+   "collection": "controls_a5v3",
+   "basis": "X",
+   "d": 9,
+   "certified_ps": [
+    "0.003",
+    "0.006"
+   ],
+   "pipeline_right": {
+    "0.003": true,
+    "0.006": true
+   },
+   "candidate_fixed": true,
+   "fixed": true,
+   "r43": {
+    "holds": true,
+    "n_uncertain": 0,
+    "seconds": 2.66
+   },
+   "r44r": {
+    "0.003": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    },
+    "0.006": {
+     "holds": true,
+     "detail": "pm right True, pipeline right True"
+    }
+   },
+   "reason": "fixed (both proofs)"
+  }
+ ],
+ "seconds": 41.3
+}

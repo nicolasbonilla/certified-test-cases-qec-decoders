@@ -1,0 +1,51 @@
+{
+ "fingerprint_backend": "gloo",
+ "fingerprint_shared_gpu": true,
+ "nvidia_smi_peak_MiB_per_pid": {
+  "10536": 6078,
+  "10537": 6078,
+  "2813": 6078,
+  "2814": 6078,
+  "3556": 6078,
+  "3557": 6080,
+  "4420": 6078,
+  "4421": 6078,
+  "7080": 6078,
+  "7081": 6078
+ },
+ "peak_cuda_memory_allocated_bytes_per_rank": {
+  "0": 5438325248,
+  "1": 5438313472
+ },
+ "reasons": [],
+ "resume_gate": {
+  "B_was_killed": null,
+  "exit_codes": {
+   "A": 0,
+   "A2": 0,
+   "B_attempt1_killed": 137,
+   "B_attempt2_killed": 137,
+   "B_attempt3_final": 0
+  },
+  "ops_flagged_nondeterministic_by_pytorch": {},
+  "reason": "B (killed twice, resumed from micro-steps [14, 42], the steps after each checkpoint recomputed) equals A and A2 bit for bit",
+  "verdict": "PASS"
+ },
+ "samples_per_s_runA": 2798.0,
+ "streams": {
+  "per_rank": {
+   "0": {
+    "equal_steps": 8,
+    "missing_in_run": []
+   },
+   "1": {
+    "equal_steps": 8,
+    "missing_in_run": []
+   }
+  },
+  "ranks_share_a_batch_at_steps": [],
+  "steps_compared": 8
+ },
+ "verdict": "PASS",
+ "what": "world size 2 as two ranks sharing one GPU (patch P7, gloo)"
+}

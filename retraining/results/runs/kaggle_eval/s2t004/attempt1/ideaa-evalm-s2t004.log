@@ -1,0 +1,97 @@
+[{"stream_name":"stdout","time":1.068632131,"data":"[   0.00 min] evaluation session s2t004, mode t4 (frozen programs; outputs sealed)\n"}
+,{"stream_name":"stdout","time":1.126095349,"data":"[   0.00 min] step machine: 4 CPU(s); GPUs: Tesla T4; Tesla T4\n"}
+,{"stream_name":"stdout","time":49.150279505,"data":"[   0.80 min] step code: package manifest 0ac2c6dbd6ec56202c0b03085307a2e0e3f78d34f60e0e758a8e8a489a153a0d = registered; 673 files verified\n"}
+,{"stream_name":"stdout","time":63.627560626,"data":"[   1.04 min] step pins: pip rc=0; versions {\"gmpy2\": \"IMPORT-ERROR ModuleNotFoundError\", \"mpmath\": \"1.3.0\", \"numpy\": \"2.1.3\", \"pymatching\": \"2.4.0\", \"python\": \"3.13.16\", \"scipy\": \"1.16.3\", \"stim\": \"1.16.0\", \"torch\": \"2.11.0+cu130\"}\n"}
+,{"stream_name":"stdout","time":63.627905285,"data":"[   1.04 min] step eval shim: sitecustomize.py 975f8812ef83a4678d3fae73b8366673950f1de05af549d515b73e4534bdc0e6\n"}
+,{"stream_name":"stdout","time":67.824877196,"data":"[   1.11 min] step inputs: 18 model file(s) and the lists file verified by SHA-256\n"}
+,{"stream_name":"stdout","time":68.097849371,"data":"[   1.12 min] step weight-load self-check (A1_1101, shim on): PASS\n"}
+,{"stream_name":"stdout","time":70.373139002,"data":"[   1.16 min] step gpu probe: process p0 sees Tesla T4\n"}
+,{"stream_name":"stdout","time":72.65480105,"data":"[   1.19 min] step gpu probe: process p1 sees Tesla T4\n"}
+,{"stream_name":"stdout","time":20422.500936667,"data":"task e3a__A3_1106: process p0, exit codes [0], status ok\n"}
+,{"stream_name":"stdout","time":20422.501025985,"data":"task e3a__A2_1102: process p0, exit codes [0], status ok\n"}
+,{"stream_name":"stdout","time":20422.501035718,"data":"task e3a__A2_1104: process p0, exit codes [0], status ok\n"}
+,{"stream_name":"stdout","time":20422.501081105,"data":"task e3a__A2_1106: process p0, exit codes [0], status ok\n"}
+,{"stream_name":"stdout","time":20422.501184315,"data":"task e3a__A1_1102: process p0, exit codes [0], status ok\n"}
+,{"stream_name":"stdout","time":20422.501194726,"data":"task e3a__A1_1104: process p0, exit codes [0], status ok\n"}
+,{"stream_name":"stdout","time":20422.5012409,"data":"task e3a__A1_1106: process p0, exit codes [0], status ok\n"}
+,{"stream_name":"stdout","time":20422.501293606,"data":"task e3a__A4_1102: process p0, exit codes [0], status ok\n"}
+,{"stream_name":"stdout","time":20422.501359467,"data":"task e3a__A4_1104: process p0, exit codes [0], status ok\n"}
+,{"stream_name":"stdout","time":20422.50137653,"data":"task e3a__A2_1101: process p1, exit codes [0], status ok\n"}
+,{"stream_name":"stdout","time":20422.501446761,"data":"task e3a__A2_1103: process p1, exit codes [0], status ok\n"}
+,{"stream_name":"stdout","time":20422.501488148,"data":"task e3a__A2_1105: process p1, exit codes [0], status ok\n"}
+,{"stream_name":"stdout","time":20422.50156347,"data":"task e3a__A1_1101: process p1, exit codes [0], status ok\n"}
+,{"stream_name":"stdout","time":20422.501636399,"data":"task e3a__A1_1103: process p1, exit codes [0], status ok\n"}
+,{"stream_name":"stdout","time":20422.501645799,"data":"task e3a__A1_1105: process p1, exit codes [0], status ok\n"}
+,{"stream_name":"stdout","time":20422.50171999,"data":"task e3a__A4_1101: process p1, exit codes [0], status ok\n"}
+,{"stream_name":"stdout","time":20422.501761127,"data":"task e3a__A4_1103: process p1, exit codes [0], status ok\n"}
+,{"stream_name":"stdout","time":20422.501811082,"data":"task e3a__A4_1105: process p1, exit codes [0], status ok\n"}
+,{"stream_name":"stdout","time":20422.504654376,"data":"sha256 f0f11e2e2a466cf52e8dd238e50f765f84b70d63a7e99a727aa0e5840ea5b67d  SEALED_DO_NOT_OPEN/e3a__A1_1101/e3a_A1_1101.json\n"}
+,{"stream_name":"stdout","time":20422.504668736,"data":"sha256 cf8a70fb7966e57321581ab5f029baaf13854e6cc5c2411860844702f1e977f1  SEALED_DO_NOT_OPEN/e3a__A1_1101/stdout.txt\n"}
+,{"stream_name":"stdout","time":20422.504730452,"data":"sha256 0eeddd00539c69dc984327d51d4d6ffdf1e85e96833e27d31530718456ad8818  SEALED_DO_NOT_OPEN/e3a__A1_1102/e3a_A1_1102.json\n"}
+,{"stream_name":"stdout","time":20422.505865268,"data":"sha256 6ed69c05d93ea13e2b5cca92ed00c8a619d2555cbcdeabaa361e8f51a187bafb  SEALED_DO_NOT_OPEN/e3a__A1_1102/stdout.txt\n"}
+,{"stream_name":"stdout","time":20422.505878423,"data":"sha256 6fcc4daca496fb70a1f3925cec88a7d54bde413fc5f2f2f0100bdc7eec98bb7f  SEALED_DO_NOT_OPEN/e3a__A1_1103/e3a_A1_1103.json\n"}
+,{"stream_name":"stdout","time":20422.505883063,"data":"sha256 6d3b51b3f6d8c8088e279bc45fea9a9931e2fc9c71b3e03b539fdd56d8921af8  SEALED_DO_NOT_OPEN/e3a__A1_1103/stdout.txt\n"}
+,{"stream_name":"stdout","time":20422.505887314,"data":"sha256 6eb845892555a7303380b9a325ada5ec6c44c1d55d3da3eb582c5c8cffb1d6b9  SEALED_DO_NOT_OPEN/e3a__A1_1104/e3a_A1_1104.json\n"}
+,{"stream_name":"stdout","time":20422.505892234,"data":"sha256 a274d6eb4c4683ac577d298955c448bbdcf5360a63442d8680d5316c197e649e  SEALED_DO_NOT_OPEN/e3a__A1_1104/stdout.txt\n"}
+,{"stream_name":"stdout","time":20422.505896933,"data":"sha256 6f4fdddc91ea28fc1e14e8f2665e3b388998b37bce162728db83711d0ff103d9  SEALED_DO_NOT_OPEN/e3a__A1_1105/e3a_A1_1105.json\n"}
+,{"stream_name":"stdout","time":20422.505900916,"data":"sha256 ec42b9207e4819534e6327b8f9b06d52b403e98396e07906e7bf9db4f1d11235  SEALED_DO_NOT_OPEN/e3a__A1_1105/stdout.txt\n"}
+,{"stream_name":"stdout","time":20422.505945278,"data":"sha256 3587d6c59715e1bcb02696f55b7d73eb8c9aaeaae141f3215781d847788d3901  SEALED_DO_NOT_OPEN/e3a__A1_1106/e3a_A1_1106.json\n"}
+,{"stream_name":"stdout","time":20422.505949597,"data":"sha256 42bc2306ee939453928c6c4adf27694cdd3749940b3ce7199d61df6568a3a6e0  SEALED_DO_NOT_OPEN/e3a__A1_1106/stdout.txt\n"}
+,{"stream_name":"stdout","time":20422.505953539,"data":"sha256 97b99e1ed90eb3c813813a953753de1643d2d597dad79231b08f4d18bcef47db  SEALED_DO_NOT_OPEN/e3a__A2_1101/e3a_A2_1101.json\n"}
+,{"stream_name":"stdout","time":20422.505958914,"data":"sha256 a8b3cfa3413ebae5c876398c8f30ca7b71ea784cf4423254e2087744fdb0f257  SEALED_DO_NOT_OPEN/e3a__A2_1101/stdout.txt\n"}
+,{"stream_name":"stdout","time":20422.505962912,"data":"sha256 52cd663948b3cb06db77e2c01da4dcce700b1ed07702b7f77f76471755dd36fe  SEALED_DO_NOT_OPEN/e3a__A2_1102/e3a_A2_1102.json\n"}
+,{"stream_name":"stdout","time":20422.505966513,"data":"sha256 6305fcb71279ae7a79fce300dcf4498adff6d9d0ca0a5ea3f4e5ba24261c11bd  SEALED_DO_NOT_OPEN/e3a__A2_1102/stdout.txt\n"}
+,{"stream_name":"stdout","time":20422.505970788,"data":"sha256 c9eeac20c795164588e9785581a7bf9fab7d93ca79ea7244c1cd1427a2ee5c03  SEALED_DO_NOT_OPEN/e3a__A2_1103/e3a_A2_1103.json\n"}
+,{"stream_name":"stdout","time":20422.505974737,"data":"sha256 b08eef498a0a90d4d4d94e961389035336c7ef1ae51d2cadb879a23ed8f96a40  SEALED_DO_NOT_OPEN/e3a__A2_1103/stdout.txt\n"}
+,{"stream_name":"stdout","time":20422.505978628,"data":"sha256 e2078bc15b1f387b559ccbc713f07b0c380376c78e959b2a290b9037a1326b6e  SEALED_DO_NOT_OPEN/e3a__A2_1104/e3a_A2_1104.json\n"}
+,{"stream_name":"stdout","time":20422.505982791,"data":"sha256 3071eb7601f70ea9b851f29a177664fbd62ef6f7bd4d2300dcb8213ff174b7ff  SEALED_DO_NOT_OPEN/e3a__A2_1104/stdout.txt\n"}
+,{"stream_name":"stdout","time":20422.505986929,"data":"sha256 491ebc5a9e5e0da8a9126d8f544f06c76bf48d79860ab89b38073099c7480a2a  SEALED_DO_NOT_OPEN/e3a__A2_1105/e3a_A2_1105.json\n"}
+,{"stream_name":"stdout","time":20422.505992074,"data":"sha256 32b74e279fb4c59a801bfddfc19c826a450daac2abce08284f1512a7a4acc06d  SEALED_DO_NOT_OPEN/e3a__A2_1105/stdout.txt\n"}
+,{"stream_name":"stdout","time":20422.505996306,"data":"sha256 9bec20c6f410d4133857c62eaa43d1249790ca0fb11d96cd578a2e3556747778  SEALED_DO_NOT_OPEN/e3a__A2_1106/e3a_A2_1106.json\n"}
+,{"stream_name":"stdout","time":20422.506002088,"data":"sha256 ceee3a883d22c96bfb5dd6a093ea98b36423b065856d9925bb895bd60bfaf02d  SEALED_DO_NOT_OPEN/e3a__A2_1106/stdout.txt\n"}
+,{"stream_name":"stdout","time":20422.506015303,"data":"sha256 6e9f5bcfdccca1f4485c939146ab2f0d2d25578c24a0acd53dafd566491a0c33  SEALED_DO_NOT_OPEN/e3a__A3_1106/e3a_A3_1106.json\n"}
+,{"stream_name":"stdout","time":20422.506019683,"data":"sha256 7a5e82c28ff842dc5178d499b6d89b9fba43869c239ee3288fabc8b52536c2c1  SEALED_DO_NOT_OPEN/e3a__A3_1106/stdout.txt\n"}
+,{"stream_name":"stdout","time":20422.506023521,"data":"sha256 aec1274b2792aa86cf231113dfb0b6694a480ce0089517955459249f5c7a6690  SEALED_DO_NOT_OPEN/e3a__A4_1101/e3a_A4_1101.json\n"}
+,{"stream_name":"stdout","time":20422.506027818,"data":"sha256 44719043a470f76fae2dc8eb476331210db79a36a37b69b345f57a23cead121f  SEALED_DO_NOT_OPEN/e3a__A4_1101/stdout.txt\n"}
+,{"stream_name":"stdout","time":20422.506032375,"data":"sha256 61ccadf2041299717a633b2e8b0bea4d9d90abfcb7d240b7ea787dcdf372c70a  SEALED_DO_NOT_OPEN/e3a__A4_1102/e3a_A4_1102.json\n"}
+,{"stream_name":"stdout","time":20422.506036394,"data":"sha256 f69000c374dbbac01daeaa7315a48954e3227e98a3a82d25cf70e491d6d10967  SEALED_DO_NOT_OPEN/e3a__A4_1102/stdout.txt\n"}
+,{"stream_name":"stdout","time":20422.506040321,"data":"sha256 c1863de7fde88a1d8b3c6fa3f3b1a0f4e7519e760db51e50c00f15407e2bdd98  SEALED_DO_NOT_OPEN/e3a__A4_1103/e3a_A4_1103.json\n"}
+,{"stream_name":"stdout","time":20422.506044128,"data":"sha256 2bd028590bcbe4a58ec4f2f37cb2551691404335f908a5f3fdc0c35283ba6130  SEALED_DO_NOT_OPEN/e3a__A4_1103/stdout.txt\n"}
+,{"stream_name":"stdout","time":20422.506049851,"data":"sha256 48fc5b0eec9aeb6e98d0efe32a2783c6fb147261ba090eb3f38f7fd9478e9e7f  SEALED_DO_NOT_OPEN/e3a__A4_1104/e3a_A4_1104.json\n"}
+,{"stream_name":"stdout","time":20422.506053989,"data":"sha256 53b5943825d9dbf9e59b8cf5c582d68937826949573b48e2d54b82227320bac5  SEALED_DO_NOT_OPEN/e3a__A4_1104/stdout.txt\n"}
+,{"stream_name":"stdout","time":20422.506057843,"data":"sha256 be859e2cb3ea4b32fe31659f1089a6879e953e80f1e2eb281287c8713b3c7546  SEALED_DO_NOT_OPEN/e3a__A4_1105/e3a_A4_1105.json\n"}
+,{"stream_name":"stdout","time":20422.506061899,"data":"sha256 8cd1584e02ce26ac0bae33b16e2eb72f8d900e47a8499a7411ea767850ece853  SEALED_DO_NOT_OPEN/e3a__A4_1105/stdout.txt\n"}
+,{"stream_name":"stdout","time":20422.506066004,"data":"sha256 1665469d27e6d3c2c7a3997a2641e2a719017739872ef233d341635dc1e36ba6  SESSION_MANIFEST.json\n"}
+,{"stream_name":"stdout","time":20422.506069746,"data":"sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  diagnostics/e3a__A1_1101.stderr.txt\n"}
+,{"stream_name":"stdout","time":20422.506074584,"data":"sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  diagnostics/e3a__A1_1102.stderr.txt\n"}
+,{"stream_name":"stdout","time":20422.506079179,"data":"sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  diagnostics/e3a__A1_1103.stderr.txt\n"}
+,{"stream_name":"stdout","time":20422.506083328,"data":"sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  diagnostics/e3a__A1_1104.stderr.txt\n"}
+,{"stream_name":"stdout","time":20422.506087251,"data":"sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  diagnostics/e3a__A1_1105.stderr.txt\n"}
+,{"stream_name":"stdout","time":20422.506091014,"data":"sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  diagnostics/e3a__A1_1106.stderr.txt\n"}
+,{"stream_name":"stdout","time":20422.506096989,"data":"sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  diagnostics/e3a__A2_1101.stderr.txt\n"}
+,{"stream_name":"stdout","time":20422.506101085,"data":"sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  diagnostics/e3a__A2_1102.stderr.txt\n"}
+,{"stream_name":"stdout","time":20422.506108647,"data":"sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  diagnostics/e3a__A2_1103.stderr.txt\n"}
+,{"stream_name":"stdout","time":20422.506147332,"data":"sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  diagnostics/e3a__A2_1104.stderr.txt\n"}
+,{"stream_name":"stdout","time":20422.506192266,"data":"sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  diagnostics/e3a__A2_1105.stderr.txt\n"}
+,{"stream_name":"stdout","time":20422.506339621,"data":"sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  diagnostics/e3a__A2_1106.stderr.txt\n"}
+,{"stream_name":"stdout","time":20422.506388352,"data":"sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  diagnostics/e3a__A3_1106.stderr.txt\n"}
+,{"stream_name":"stdout","time":20422.50643471,"data":"sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  diagnostics/e3a__A4_1101.stderr.txt\n"}
+,{"stream_name":"stdout","time":20422.506490127,"data":"sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  diagnostics/e3a__A4_1102.stderr.txt\n"}
+,{"stream_name":"stdout","time":20422.506562331,"data":"sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  diagnostics/e3a__A4_1103.stderr.txt\n"}
+,{"stream_name":"stdout","time":20422.506620826,"data":"sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  diagnostics/e3a__A4_1104.stderr.txt\n"}
+,{"stream_name":"stdout","time":20422.506705995,"data":"sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  diagnostics/e3a__A4_1105.stderr.txt\n"}
+,{"stream_name":"stdout","time":20422.506783492,"data":"sha256 71625a287e39bb48588bbb7369625fc5b03194a6441ba8962cffdcb10ce6a04d  diagnostics/gpu_probe_0.txt\n"}
+,{"stream_name":"stdout","time":20422.506842605,"data":"sha256 02966935fbca307043142f8811c46e75337d8f802ca71f75a68399f521f05b54  diagnostics/gpu_probe_1.txt\n"}
+,{"stream_name":"stdout","time":20422.506906632,"data":"sha256 06b822bbf9e5adf4cc60a6f51eb34551f15880c86c5a65e8cea9fd0f958ca110  diagnostics/nvidia_smi.txt\n"}
+,{"stream_name":"stdout","time":20422.506939773,"data":"sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  diagnostics/pip_install.txt\n"}
+,{"stream_name":"stdout","time":20422.50701259,"data":"sha256 48a1e49bf553d44bd0125f6fd3702e0f1af58f01168c807b0fde6f6c43459dde  diagnostics/versions_probe.txt\n"}
+,{"stream_name":"stdout","time":20422.507032475,"data":"sha256 b7dd96e17624da415c251d4569b56ebfcc27fbbf8c4ef4d9c3a2557f43f63fd6  diagnostics/weight_load_selfcheck.txt\n"}
+,{"stream_name":"stdout","time":20422.507142301,"data":"session status: DONE\n"}
+,{"stream_name":"stdout","time":20422.507152647,"data":"END\n"}
+,{"stream_name":"stderr","time":20424.581663761,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":20424.581689438,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":20424.803017066,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":20424.803038452,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":20425.551190673,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":20426.646855517,"data":"[NbConvertApp] Writing 482904 bytes to __results__.html\n"}
+]

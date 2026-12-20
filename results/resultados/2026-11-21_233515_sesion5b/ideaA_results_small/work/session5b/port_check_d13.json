@@ -1,0 +1,129 @@
+{
+  "bases": {
+    "X": {
+      "circuit_sha256": {
+        "0.003": "5031c3136af9197d9f41613f7f76ef76adcef52567a5a886821d90bf72cf04d9",
+        "0.006": "497e212e7596ee9facd2030210d8d0a7886bd567de56102114f4d596123601ca"
+      },
+      "decisions_differing_inside_the_margin": 0,
+      "decisions_differing_outside_the_margin": 0,
+      "delta_all": {
+        "largest": 5.148100198226757e-05,
+        "median": 3.30463768669631e-05,
+        "n": 300,
+        "q999": 5.1117497350912114e-05
+      },
+      "delta_near": {
+        "largest": 2.348237901972361e-05,
+        "median": 4.1416065098554e-06,
+        "n": 300,
+        "q999": 2.167186353016439e-05
+      },
+      "inputs": 300,
+      "inputs_violating_a_limit": 0,
+      "inputs_with_a_screen_decision_inside_the_margin": 41,
+      "kinds": {
+        "set": 99,
+        "shot p=0.003": 100,
+        "shot p=0.006": 100,
+        "zero syndrome": 1
+      },
+      "non_finite_screen_logits": 0,
+      "num_mechanisms": 40073,
+      "seconds_my_copy": 34.747474670410156,
+      "seconds_screen": 0.8798863887786865,
+      "seed": 20262471,
+      "violations": [],
+      "zero_syndrome_decisions_on": {
+        "my_copy_f64": 0,
+        "screen": 0
+      }
+    },
+    "Z": {
+      "circuit_sha256": {
+        "0.003": "80fc9ab72879016efdd95f037952a2ca5b582625ac84bd4be315d202db5ab40e",
+        "0.006": "c944e5f37b91a00de5d1c084e4c5d260c621e5b0c5ec16f54323c8724cd30fa3"
+      },
+      "decisions_differing_inside_the_margin": 0,
+      "decisions_differing_outside_the_margin": 0,
+      "delta_all": {
+        "largest": 5.048171481902841e-05,
+        "median": 3.581302617838844e-05,
+        "n": 300,
+        "q999": 5.029825019057201e-05
+      },
+      "delta_near": {
+        "largest": 1.5978468201671703e-05,
+        "median": 3.5681340012638785e-06,
+        "n": 300,
+        "q999": 1.4930832937018211e-05
+      },
+      "inputs": 300,
+      "inputs_violating_a_limit": 0,
+      "inputs_with_a_screen_decision_inside_the_margin": 42,
+      "kinds": {
+        "set": 99,
+        "shot p=0.003": 100,
+        "shot p=0.006": 100,
+        "zero syndrome": 1
+      },
+      "non_finite_screen_logits": 0,
+      "num_mechanisms": 40072,
+      "seconds_my_copy": 34.80666470527649,
+      "seconds_screen": 0.8884544372558594,
+      "seed": 20262472,
+      "violations": [],
+      "zero_syndrome_decisions_on": {
+        "my_copy_f64": 0,
+        "screen": 0
+      }
+    }
+  },
+  "distance": 13,
+  "finished_utc": "2026-11-21T19:46:18Z",
+  "limits": {
+    "delta_all": 0.01,
+    "delta_near": 0.001,
+    "near": 1.0
+  },
+  "margin": 0.014380839148401492,
+  "passed": true,
+  "plan": "PLAN_SESION_5.md section 3, the port check at d' = 13",
+  "screen": {
+    "block_shots_fixed": null,
+    "calls": 0,
+    "cols_bytes": 2000000000.0,
+    "cpu_fallback": false,
+    "device": "cuda",
+    "dtype": "float32",
+    "gpu_capability": [
+      7,
+      5
+    ],
+    "gpu_name": "Tesla T4",
+    "layers": 4,
+    "max_block_shots": 64,
+    "on_gpu": true,
+    "seconds_launching_and_waiting": 0.0,
+    "settings": {
+      "allow_tf32_cudnn": false,
+      "allow_tf32_matmul": false,
+      "cublas_workspace_config": ":4096:8",
+      "cuda_available": true,
+      "cuda_runtime": "13.0",
+      "cudnn_benchmark": false,
+      "cudnn_deterministic": true,
+      "cudnn_version": 92700,
+      "deterministic_algorithms": true,
+      "errors_while_setting": {},
+      "float32_matmul_precision": "highest",
+      "torch": "2.11.0+cu130"
+    },
+    "shots": 0,
+    "tf32_probe_exact": true,
+    "weights_sha256": "22db7ad25b584d7588493d6ef815381c8d1263cfb29f212391a591b285ad0a05",
+    "what": "PyTorch port of src/model.py (im2col + torch.matmul per block, bias added after, GELU tanh), written from model.py, not from NVIDIA's code; its decisions decide nothing by themselves"
+  },
+  "started_utc": "2026-11-21T19:45:06Z",
+  "statement": "the screen's soundness rests on measured differences, not on a proof"
+}

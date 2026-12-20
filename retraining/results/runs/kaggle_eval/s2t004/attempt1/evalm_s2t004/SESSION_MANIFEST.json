@@ -1,0 +1,892 @@
+{
+ "accelerated_program_used": false,
+ "code_manifest_sha256": "0ac2c6dbd6ec56202c0b03085307a2e0e3f78d34f60e0e758a8e8a489a153a0d",
+ "cpu_count": 4,
+ "deadline": {
+  "deadline_h": 10.25,
+  "grace_s": 300,
+  "quota_h_at_push": 10.75
+ },
+ "end_utc": "2026-12-14T03:08:06Z",
+ "eval_shim_sha256": "975f8812ef83a4678d3fae73b8366673950f1de05af549d515b73e4534bdc0e6",
+ "gpu_by_process": {
+  "p0": {
+   "CUDA_VISIBLE_DEVICES": "0",
+   "mem_gb": 14.6,
+   "name": "Tesla T4",
+   "uuid": "96edfe15-b6a3-dc26-d98c-1f706a11133a"
+  },
+  "p1": {
+   "CUDA_VISIBLE_DEVICES": "1",
+   "mem_gb": 14.6,
+   "name": "Tesla T4",
+   "uuid": "e477ef57-16dd-38d7-a183-29930e4fe3f7"
+  }
+ },
+ "gpus_nvidia_smi": [
+  [
+   "0",
+   "Tesla T4",
+   "580.178.04",
+   "15360 MiB",
+   "GPU-96edfe15-b6a3-dc26-d98c-1f706a11133a"
+  ],
+  [
+   "1",
+   "Tesla T4",
+   "580.178.04",
+   "15360 MiB",
+   "GPU-e477ef57-16dd-38d7-a183-29930e4fe3f7"
+  ]
+ ],
+ "lists_json_sha256": "46820654a54a820111f5849ed5eff2914157212f0d55bc1a5e9a37b0d8740ae6",
+ "lists_table": {
+  "file": "e2_lists__46820654a54a8201.dat",
+  "sha256": "46820654a54a820111f5849ed5eff2914157212f0d55bc1a5e9a37b0d8740ae6"
+ },
+ "mode": "t4",
+ "models": {
+  "A1_1101": {
+   "file": "A1_1101__ema_fp16.safetensors",
+   "kind": "finetuned",
+   "sha256": "465152e97e1b704b8a8dfc2f7f21d1ad0d8bfa36e478f3614616b9e98bcc3ef6"
+  },
+  "A1_1102": {
+   "file": "A1_1102__ema_fp16.safetensors",
+   "kind": "finetuned",
+   "sha256": "d5d465401c1e69e1cb7185f4a82c5533c3f354c91bb50c5ff5d6994245cfd45b"
+  },
+  "A1_1103": {
+   "file": "A1_1103__ema_fp16.safetensors",
+   "kind": "finetuned",
+   "sha256": "5fd088e2b8a5f8b07452dac8eae4744ac8fadf3e74e32f005e4bb8ac09165fa3"
+  },
+  "A1_1104": {
+   "file": "A1_1104__ema_fp16.safetensors",
+   "kind": "finetuned",
+   "sha256": "54137439be2bf3916760e5f5755da6a5aa71e89678753fa31b39e71d6a46143c"
+  },
+  "A1_1105": {
+   "file": "A1_1105__ema_fp16.safetensors",
+   "kind": "finetuned",
+   "sha256": "cc5d35686d1121ddb2788dd654d5acd5f7391015d4bef2fa8bda66220c4a7c79"
+  },
+  "A1_1106": {
+   "file": "A1_1106__ema_fp16.safetensors",
+   "kind": "finetuned",
+   "sha256": "88e2324c27efac2f8599c138d75c85d3529c50cf6b9803eeb71a9bc8ebf21e2b"
+  },
+  "A2_1101": {
+   "file": "A2_1101__ema_fp16.safetensors",
+   "kind": "finetuned",
+   "sha256": "507fe6f5d715cfabf39fa4075d9046f09df7ab2cbed61657026260c5c50eceed"
+  },
+  "A2_1102": {
+   "file": "A2_1102__ema_fp16.safetensors",
+   "kind": "finetuned",
+   "sha256": "fb8a40e69a4ac006487737ecccf2058bb8825a9ebecbd305468966f9003c7f4e"
+  },
+  "A2_1103": {
+   "file": "A2_1103__ema_fp16.safetensors",
+   "kind": "finetuned",
+   "sha256": "3a22538018f409355f3684cd397d6e9236f1ecc2d726c79da8fb911c2b601387"
+  },
+  "A2_1104": {
+   "file": "A2_1104__ema_fp16.safetensors",
+   "kind": "finetuned",
+   "sha256": "7f08a97898f006da4eb8876d7455d6ca640570cc68e4b22a2b84fb251c0d6de4"
+  },
+  "A2_1105": {
+   "file": "A2_1105__ema_fp16.safetensors",
+   "kind": "finetuned",
+   "sha256": "4898e0669d06e8171eef70622c096524ab2dbcd281f2d8cb9f1bae884734ba93"
+  },
+  "A2_1106": {
+   "file": "A2_1106__ema_fp16.safetensors",
+   "kind": "finetuned",
+   "sha256": "6fa5bf34522fa8947ab6e092685eab040cd2e5556d80e66d13f6cbc09b125352"
+  },
+  "A3_1106": {
+   "file": "A3_1106__ema_fp16.safetensors",
+   "kind": "finetuned",
+   "sha256": "c266edcc19f33e5d7e7d83a2f92acd437219fc4e0105a22b8fb7b6471a7198a4"
+  },
+  "A4_1101": {
+   "file": "A4_1101__ema_fp16.safetensors",
+   "kind": "finetuned",
+   "sha256": "03f11fbb0083d0cd09845fa24de4952484d1524e80c048f9d289b61a378be13c"
+  },
+  "A4_1102": {
+   "file": "A4_1102__ema_fp16.safetensors",
+   "kind": "finetuned",
+   "sha256": "e44f8ce5635cd962df43e9fd64c1c050905d7821ddf6408a8d2596c6293fc819"
+  },
+  "A4_1103": {
+   "file": "A4_1103__ema_fp16.safetensors",
+   "kind": "finetuned",
+   "sha256": "e1625d431751e059bb1ab287c1c8a84706c460d81829e9c74c5698e5f4071757"
+  },
+  "A4_1104": {
+   "file": "A4_1104__ema_fp16.safetensors",
+   "kind": "finetuned",
+   "sha256": "c6a131cefd90c5e39511064ef82cab462886bada90aaa141e964208a44ce39a6"
+  },
+  "A4_1105": {
+   "file": "A4_1105__ema_fp16.safetensors",
+   "kind": "finetuned",
+   "sha256": "c14079e193ae863305e8a0eac443d30a8558f7a23a5dc332a8e940150c2f07f6"
+  }
+ },
+ "models_table": {
+  "A1_1101": {
+   "file": "A1_1101__ema_fp16.safetensors",
+   "kind": "finetuned",
+   "sha256": "465152e97e1b704b8a8dfc2f7f21d1ad0d8bfa36e478f3614616b9e98bcc3ef6"
+  },
+  "A1_1102": {
+   "file": "A1_1102__ema_fp16.safetensors",
+   "kind": "finetuned",
+   "sha256": "d5d465401c1e69e1cb7185f4a82c5533c3f354c91bb50c5ff5d6994245cfd45b"
+  },
+  "A1_1103": {
+   "file": "A1_1103__ema_fp16.safetensors",
+   "kind": "finetuned",
+   "sha256": "5fd088e2b8a5f8b07452dac8eae4744ac8fadf3e74e32f005e4bb8ac09165fa3"
+  },
+  "A1_1104": {
+   "file": "A1_1104__ema_fp16.safetensors",
+   "kind": "finetuned",
+   "sha256": "54137439be2bf3916760e5f5755da6a5aa71e89678753fa31b39e71d6a46143c"
+  },
+  "A1_1105": {
+   "file": "A1_1105__ema_fp16.safetensors",
+   "kind": "finetuned",
+   "sha256": "cc5d35686d1121ddb2788dd654d5acd5f7391015d4bef2fa8bda66220c4a7c79"
+  },
+  "A1_1106": {
+   "file": "A1_1106__ema_fp16.safetensors",
+   "kind": "finetuned",
+   "sha256": "88e2324c27efac2f8599c138d75c85d3529c50cf6b9803eeb71a9bc8ebf21e2b"
+  },
+  "A2_1101": {
+   "file": "A2_1101__ema_fp16.safetensors",
+   "kind": "finetuned",
+   "sha256": "507fe6f5d715cfabf39fa4075d9046f09df7ab2cbed61657026260c5c50eceed"
+  },
+  "A2_1102": {
+   "file": "A2_1102__ema_fp16.safetensors",
+   "kind": "finetuned",
+   "sha256": "fb8a40e69a4ac006487737ecccf2058bb8825a9ebecbd305468966f9003c7f4e"
+  },
+  "A2_1103": {
+   "file": "A2_1103__ema_fp16.safetensors",
+   "kind": "finetuned",
+   "sha256": "3a22538018f409355f3684cd397d6e9236f1ecc2d726c79da8fb911c2b601387"
+  },
+  "A2_1104": {
+   "file": "A2_1104__ema_fp16.safetensors",
+   "kind": "finetuned",
+   "sha256": "7f08a97898f006da4eb8876d7455d6ca640570cc68e4b22a2b84fb251c0d6de4"
+  },
+  "A2_1105": {
+   "file": "A2_1105__ema_fp16.safetensors",
+   "kind": "finetuned",
+   "sha256": "4898e0669d06e8171eef70622c096524ab2dbcd281f2d8cb9f1bae884734ba93"
+  },
+  "A2_1106": {
+   "file": "A2_1106__ema_fp16.safetensors",
+   "kind": "finetuned",
+   "sha256": "6fa5bf34522fa8947ab6e092685eab040cd2e5556d80e66d13f6cbc09b125352"
+  },
+  "A3_1106": {
+   "file": "A3_1106__ema_fp16.safetensors",
+   "kind": "finetuned",
+   "sha256": "c266edcc19f33e5d7e7d83a2f92acd437219fc4e0105a22b8fb7b6471a7198a4"
+  },
+  "A4_1101": {
+   "file": "A4_1101__ema_fp16.safetensors",
+   "kind": "finetuned",
+   "sha256": "03f11fbb0083d0cd09845fa24de4952484d1524e80c048f9d289b61a378be13c"
+  },
+  "A4_1102": {
+   "file": "A4_1102__ema_fp16.safetensors",
+   "kind": "finetuned",
+   "sha256": "e44f8ce5635cd962df43e9fd64c1c050905d7821ddf6408a8d2596c6293fc819"
+  },
+  "A4_1103": {
+   "file": "A4_1103__ema_fp16.safetensors",
+   "kind": "finetuned",
+   "sha256": "e1625d431751e059bb1ab287c1c8a84706c460d81829e9c74c5698e5f4071757"
+  },
+  "A4_1104": {
+   "file": "A4_1104__ema_fp16.safetensors",
+   "kind": "finetuned",
+   "sha256": "c6a131cefd90c5e39511064ef82cab462886bada90aaa141e964208a44ce39a6"
+  },
+  "A4_1105": {
+   "file": "A4_1105__ema_fp16.safetensors",
+   "kind": "finetuned",
+   "sha256": "c14079e193ae863305e8a0eac443d30a8558f7a23a5dc332a8e940150c2f07f6"
+  }
+ },
+ "program_sha256": {
+  "audit/data_prep/eval_fp16.py": "57076e50cea305ea42e1082aa21140f134857865e1bac17c69cd3fed72d03b5a",
+  "audit/data_prep/h1_certified_sample.json": "017cfd8c4907b033f3664f6cab27529584cde2d8f4d36a78808f8ff8748d3389",
+  "audit/data_prep/kaggle_shift_test.py": "03ad3b398a268e59bfc99f011a03fd676a6b19f444b9992ba171996a4036502f",
+  "audit/data_prep/overlap_report_d9.json": "5ad1e86955d9025a181a6cffae7ee1a900749822b45304c0a60d301b544d8f36",
+  "audit/data_prep/split_d9_v2.json": "604c827c82453d5d3d54b0e1fcae56f175abf3978cd9bd96c89b64b5b2a6e5a9",
+  "audit/eval_programs/e1_certified.py": "4d5e104be5851aa2a64bc87a15e466be683d4fd45edfd6432f4a1a6b3ee31431",
+  "audit/eval_programs/e2_ler.py": "f21a8d93d0fa9b99d965af925592f1581af56fc853388e244e0ad28069054be3",
+  "audit/eval_programs/e3_search.py": "0a357ae2be07cb19e6b04880b2981528ca091497db229bc96724019e72193fa8",
+  "audit/eval_programs/eval_common.py": "a35c4d59c06a0e46e83098223f2ba5bf5bed2f648fbb092f3da95aedd326a0ed",
+  "audit/kaggle/resultados/2026-12-01_e3a_list/e3a/e3a_list_d9.npz": "fbbef6a16c322237e5d8acdb1a514fbb974f347032b0d24dd81df78a5b67cb5a",
+  "audit/release/data/certified_fast_d9.json": "085670736a9b042f699284841498089cba8d9afbc45342e1c84b6fa399b1867c"
+ },
+ "python": "3.13.16",
+ "script_path_runtime": "script.py",
+ "script_sha256_runtime": "355b88277a47fec8f5042ac17d95b248420da2c0c198cb3e3c81b91d82e329d5",
+ "session": "s2t004",
+ "start_utc": "2026-12-13T21:27:44Z",
+ "status": "DONE",
+ "task_table": {
+  "p0": [
+   {
+    "id": "e3a__A3_1106",
+    "kind": "e3a",
+    "label": "A3_1106"
+   },
+   {
+    "id": "e3a__A2_1102",
+    "kind": "e3a",
+    "label": "A2_1102"
+   },
+   {
+    "id": "e3a__A2_1104",
+    "kind": "e3a",
+    "label": "A2_1104"
+   },
+   {
+    "id": "e3a__A2_1106",
+    "kind": "e3a",
+    "label": "A2_1106"
+   },
+   {
+    "id": "e3a__A1_1102",
+    "kind": "e3a",
+    "label": "A1_1102"
+   },
+   {
+    "id": "e3a__A1_1104",
+    "kind": "e3a",
+    "label": "A1_1104"
+   },
+   {
+    "id": "e3a__A1_1106",
+    "kind": "e3a",
+    "label": "A1_1106"
+   },
+   {
+    "id": "e3a__A4_1102",
+    "kind": "e3a",
+    "label": "A4_1102"
+   },
+   {
+    "id": "e3a__A4_1104",
+    "kind": "e3a",
+    "label": "A4_1104"
+   }
+  ],
+  "p1": [
+   {
+    "id": "e3a__A2_1101",
+    "kind": "e3a",
+    "label": "A2_1101"
+   },
+   {
+    "id": "e3a__A2_1103",
+    "kind": "e3a",
+    "label": "A2_1103"
+   },
+   {
+    "id": "e3a__A2_1105",
+    "kind": "e3a",
+    "label": "A2_1105"
+   },
+   {
+    "id": "e3a__A1_1101",
+    "kind": "e3a",
+    "label": "A1_1101"
+   },
+   {
+    "id": "e3a__A1_1103",
+    "kind": "e3a",
+    "label": "A1_1103"
+   },
+   {
+    "id": "e3a__A1_1105",
+    "kind": "e3a",
+    "label": "A1_1105"
+   },
+   {
+    "id": "e3a__A4_1101",
+    "kind": "e3a",
+    "label": "A4_1101"
+   },
+   {
+    "id": "e3a__A4_1103",
+    "kind": "e3a",
+    "label": "A4_1103"
+   },
+   {
+    "id": "e3a__A4_1105",
+    "kind": "e3a",
+    "label": "A4_1105"
+   }
+  ]
+ },
+ "tasks": {
+  "e3a__A1_1101": {
+   "checks": {
+    "full_list_both_bases": true,
+    "program_label": true,
+    "registered_list": true,
+    "required_ok": true,
+    "weights_hash": true
+   },
+   "collections": null,
+   "exit_codes": [
+    0
+   ],
+   "files_sha256": {
+    "SEALED_DO_NOT_OPEN/e3a__A1_1101/e3a_A1_1101.json": "f0f11e2e2a466cf52e8dd238e50f765f84b70d63a7e99a727aa0e5840ea5b67d",
+    "SEALED_DO_NOT_OPEN/e3a__A1_1101/stdout.txt": "cf8a70fb7966e57321581ab5f029baaf13854e6cc5c2411860844702f1e977f1"
+   },
+   "gpu": {
+    "CUDA_VISIBLE_DEVICES": "1",
+    "mem_gb": 14.6,
+    "name": "Tesla T4",
+    "uuid": "e477ef57-16dd-38d7-a183-29930e4fe3f7"
+   },
+   "key": null,
+   "kind": "e3a",
+   "label": "A1_1101",
+   "process": "p1",
+   "status": "ok",
+   "weights_sha256": "465152e97e1b704b8a8dfc2f7f21d1ad0d8bfa36e478f3614616b9e98bcc3ef6"
+  },
+  "e3a__A1_1102": {
+   "checks": {
+    "full_list_both_bases": true,
+    "program_label": true,
+    "registered_list": true,
+    "required_ok": true,
+    "weights_hash": true
+   },
+   "collections": null,
+   "exit_codes": [
+    0
+   ],
+   "files_sha256": {
+    "SEALED_DO_NOT_OPEN/e3a__A1_1102/e3a_A1_1102.json": "0eeddd00539c69dc984327d51d4d6ffdf1e85e96833e27d31530718456ad8818",
+    "SEALED_DO_NOT_OPEN/e3a__A1_1102/stdout.txt": "6ed69c05d93ea13e2b5cca92ed00c8a619d2555cbcdeabaa361e8f51a187bafb"
+   },
+   "gpu": {
+    "CUDA_VISIBLE_DEVICES": "0",
+    "mem_gb": 14.6,
+    "name": "Tesla T4",
+    "uuid": "96edfe15-b6a3-dc26-d98c-1f706a11133a"
+   },
+   "key": null,
+   "kind": "e3a",
+   "label": "A1_1102",
+   "process": "p0",
+   "status": "ok",
+   "weights_sha256": "d5d465401c1e69e1cb7185f4a82c5533c3f354c91bb50c5ff5d6994245cfd45b"
+  },
+  "e3a__A1_1103": {
+   "checks": {
+    "full_list_both_bases": true,
+    "program_label": true,
+    "registered_list": true,
+    "required_ok": true,
+    "weights_hash": true
+   },
+   "collections": null,
+   "exit_codes": [
+    0
+   ],
+   "files_sha256": {
+    "SEALED_DO_NOT_OPEN/e3a__A1_1103/e3a_A1_1103.json": "6fcc4daca496fb70a1f3925cec88a7d54bde413fc5f2f2f0100bdc7eec98bb7f",
+    "SEALED_DO_NOT_OPEN/e3a__A1_1103/stdout.txt": "6d3b51b3f6d8c8088e279bc45fea9a9931e2fc9c71b3e03b539fdd56d8921af8"
+   },
+   "gpu": {
+    "CUDA_VISIBLE_DEVICES": "1",
+    "mem_gb": 14.6,
+    "name": "Tesla T4",
+    "uuid": "e477ef57-16dd-38d7-a183-29930e4fe3f7"
+   },
+   "key": null,
+   "kind": "e3a",
+   "label": "A1_1103",
+   "process": "p1",
+   "status": "ok",
+   "weights_sha256": "5fd088e2b8a5f8b07452dac8eae4744ac8fadf3e74e32f005e4bb8ac09165fa3"
+  },
+  "e3a__A1_1104": {
+   "checks": {
+    "full_list_both_bases": true,
+    "program_label": true,
+    "registered_list": true,
+    "required_ok": true,
+    "weights_hash": true
+   },
+   "collections": null,
+   "exit_codes": [
+    0
+   ],
+   "files_sha256": {
+    "SEALED_DO_NOT_OPEN/e3a__A1_1104/e3a_A1_1104.json": "6eb845892555a7303380b9a325ada5ec6c44c1d55d3da3eb582c5c8cffb1d6b9",
+    "SEALED_DO_NOT_OPEN/e3a__A1_1104/stdout.txt": "a274d6eb4c4683ac577d298955c448bbdcf5360a63442d8680d5316c197e649e"
+   },
+   "gpu": {
+    "CUDA_VISIBLE_DEVICES": "0",
+    "mem_gb": 14.6,
+    "name": "Tesla T4",
+    "uuid": "96edfe15-b6a3-dc26-d98c-1f706a11133a"
+   },
+   "key": null,
+   "kind": "e3a",
+   "label": "A1_1104",
+   "process": "p0",
+   "status": "ok",
+   "weights_sha256": "54137439be2bf3916760e5f5755da6a5aa71e89678753fa31b39e71d6a46143c"
+  },
+  "e3a__A1_1105": {
+   "checks": {
+    "full_list_both_bases": true,
+    "program_label": true,
+    "registered_list": true,
+    "required_ok": true,
+    "weights_hash": true
+   },
+   "collections": null,
+   "exit_codes": [
+    0
+   ],
+   "files_sha256": {
+    "SEALED_DO_NOT_OPEN/e3a__A1_1105/e3a_A1_1105.json": "6f4fdddc91ea28fc1e14e8f2665e3b388998b37bce162728db83711d0ff103d9",
+    "SEALED_DO_NOT_OPEN/e3a__A1_1105/stdout.txt": "ec42b9207e4819534e6327b8f9b06d52b403e98396e07906e7bf9db4f1d11235"
+   },
+   "gpu": {
+    "CUDA_VISIBLE_DEVICES": "1",
+    "mem_gb": 14.6,
+    "name": "Tesla T4",
+    "uuid": "e477ef57-16dd-38d7-a183-29930e4fe3f7"
+   },
+   "key": null,
+   "kind": "e3a",
+   "label": "A1_1105",
+   "process": "p1",
+   "status": "ok",
+   "weights_sha256": "cc5d35686d1121ddb2788dd654d5acd5f7391015d4bef2fa8bda66220c4a7c79"
+  },
+  "e3a__A1_1106": {
+   "checks": {
+    "full_list_both_bases": true,
+    "program_label": true,
+    "registered_list": true,
+    "required_ok": true,
+    "weights_hash": true
+   },
+   "collections": null,
+   "exit_codes": [
+    0
+   ],
+   "files_sha256": {
+    "SEALED_DO_NOT_OPEN/e3a__A1_1106/e3a_A1_1106.json": "3587d6c59715e1bcb02696f55b7d73eb8c9aaeaae141f3215781d847788d3901",
+    "SEALED_DO_NOT_OPEN/e3a__A1_1106/stdout.txt": "42bc2306ee939453928c6c4adf27694cdd3749940b3ce7199d61df6568a3a6e0"
+   },
+   "gpu": {
+    "CUDA_VISIBLE_DEVICES": "0",
+    "mem_gb": 14.6,
+    "name": "Tesla T4",
+    "uuid": "96edfe15-b6a3-dc26-d98c-1f706a11133a"
+   },
+   "key": null,
+   "kind": "e3a",
+   "label": "A1_1106",
+   "process": "p0",
+   "status": "ok",
+   "weights_sha256": "88e2324c27efac2f8599c138d75c85d3529c50cf6b9803eeb71a9bc8ebf21e2b"
+  },
+  "e3a__A2_1101": {
+   "checks": {
+    "full_list_both_bases": true,
+    "program_label": true,
+    "registered_list": true,
+    "required_ok": true,
+    "weights_hash": true
+   },
+   "collections": null,
+   "exit_codes": [
+    0
+   ],
+   "files_sha256": {
+    "SEALED_DO_NOT_OPEN/e3a__A2_1101/e3a_A2_1101.json": "97b99e1ed90eb3c813813a953753de1643d2d597dad79231b08f4d18bcef47db",
+    "SEALED_DO_NOT_OPEN/e3a__A2_1101/stdout.txt": "a8b3cfa3413ebae5c876398c8f30ca7b71ea784cf4423254e2087744fdb0f257"
+   },
+   "gpu": {
+    "CUDA_VISIBLE_DEVICES": "1",
+    "mem_gb": 14.6,
+    "name": "Tesla T4",
+    "uuid": "e477ef57-16dd-38d7-a183-29930e4fe3f7"
+   },
+   "key": null,
+   "kind": "e3a",
+   "label": "A2_1101",
+   "process": "p1",
+   "status": "ok",
+   "weights_sha256": "507fe6f5d715cfabf39fa4075d9046f09df7ab2cbed61657026260c5c50eceed"
+  },
+  "e3a__A2_1102": {
+   "checks": {
+    "full_list_both_bases": true,
+    "program_label": true,
+    "registered_list": true,
+    "required_ok": true,
+    "weights_hash": true
+   },
+   "collections": null,
+   "exit_codes": [
+    0
+   ],
+   "files_sha256": {
+    "SEALED_DO_NOT_OPEN/e3a__A2_1102/e3a_A2_1102.json": "52cd663948b3cb06db77e2c01da4dcce700b1ed07702b7f77f76471755dd36fe",
+    "SEALED_DO_NOT_OPEN/e3a__A2_1102/stdout.txt": "6305fcb71279ae7a79fce300dcf4498adff6d9d0ca0a5ea3f4e5ba24261c11bd"
+   },
+   "gpu": {
+    "CUDA_VISIBLE_DEVICES": "0",
+    "mem_gb": 14.6,
+    "name": "Tesla T4",
+    "uuid": "96edfe15-b6a3-dc26-d98c-1f706a11133a"
+   },
+   "key": null,
+   "kind": "e3a",
+   "label": "A2_1102",
+   "process": "p0",
+   "status": "ok",
+   "weights_sha256": "fb8a40e69a4ac006487737ecccf2058bb8825a9ebecbd305468966f9003c7f4e"
+  },
+  "e3a__A2_1103": {
+   "checks": {
+    "full_list_both_bases": true,
+    "program_label": true,
+    "registered_list": true,
+    "required_ok": true,
+    "weights_hash": true
+   },
+   "collections": null,
+   "exit_codes": [
+    0
+   ],
+   "files_sha256": {
+    "SEALED_DO_NOT_OPEN/e3a__A2_1103/e3a_A2_1103.json": "c9eeac20c795164588e9785581a7bf9fab7d93ca79ea7244c1cd1427a2ee5c03",
+    "SEALED_DO_NOT_OPEN/e3a__A2_1103/stdout.txt": "b08eef498a0a90d4d4d94e961389035336c7ef1ae51d2cadb879a23ed8f96a40"
+   },
+   "gpu": {
+    "CUDA_VISIBLE_DEVICES": "1",
+    "mem_gb": 14.6,
+    "name": "Tesla T4",
+    "uuid": "e477ef57-16dd-38d7-a183-29930e4fe3f7"
+   },
+   "key": null,
+   "kind": "e3a",
+   "label": "A2_1103",
+   "process": "p1",
+   "status": "ok",
+   "weights_sha256": "3a22538018f409355f3684cd397d6e9236f1ecc2d726c79da8fb911c2b601387"
+  },
+  "e3a__A2_1104": {
+   "checks": {
+    "full_list_both_bases": true,
+    "program_label": true,
+    "registered_list": true,
+    "required_ok": true,
+    "weights_hash": true
+   },
+   "collections": null,
+   "exit_codes": [
+    0
+   ],
+   "files_sha256": {
+    "SEALED_DO_NOT_OPEN/e3a__A2_1104/e3a_A2_1104.json": "e2078bc15b1f387b559ccbc713f07b0c380376c78e959b2a290b9037a1326b6e",
+    "SEALED_DO_NOT_OPEN/e3a__A2_1104/stdout.txt": "3071eb7601f70ea9b851f29a177664fbd62ef6f7bd4d2300dcb8213ff174b7ff"
+   },
+   "gpu": {
+    "CUDA_VISIBLE_DEVICES": "0",
+    "mem_gb": 14.6,
+    "name": "Tesla T4",
+    "uuid": "96edfe15-b6a3-dc26-d98c-1f706a11133a"
+   },
+   "key": null,
+   "kind": "e3a",
+   "label": "A2_1104",
+   "process": "p0",
+   "status": "ok",
+   "weights_sha256": "7f08a97898f006da4eb8876d7455d6ca640570cc68e4b22a2b84fb251c0d6de4"
+  },
+  "e3a__A2_1105": {
+   "checks": {
+    "full_list_both_bases": true,
+    "program_label": true,
+    "registered_list": true,
+    "required_ok": true,
+    "weights_hash": true
+   },
+   "collections": null,
+   "exit_codes": [
+    0
+   ],
+   "files_sha256": {
+    "SEALED_DO_NOT_OPEN/e3a__A2_1105/e3a_A2_1105.json": "491ebc5a9e5e0da8a9126d8f544f06c76bf48d79860ab89b38073099c7480a2a",
+    "SEALED_DO_NOT_OPEN/e3a__A2_1105/stdout.txt": "32b74e279fb4c59a801bfddfc19c826a450daac2abce08284f1512a7a4acc06d"
+   },
+   "gpu": {
+    "CUDA_VISIBLE_DEVICES": "1",
+    "mem_gb": 14.6,
+    "name": "Tesla T4",
+    "uuid": "e477ef57-16dd-38d7-a183-29930e4fe3f7"
+   },
+   "key": null,
+   "kind": "e3a",
+   "label": "A2_1105",
+   "process": "p1",
+   "status": "ok",
+   "weights_sha256": "4898e0669d06e8171eef70622c096524ab2dbcd281f2d8cb9f1bae884734ba93"
+  },
+  "e3a__A2_1106": {
+   "checks": {
+    "full_list_both_bases": true,
+    "program_label": true,
+    "registered_list": true,
+    "required_ok": true,
+    "weights_hash": true
+   },
+   "collections": null,
+   "exit_codes": [
+    0
+   ],
+   "files_sha256": {
+    "SEALED_DO_NOT_OPEN/e3a__A2_1106/e3a_A2_1106.json": "9bec20c6f410d4133857c62eaa43d1249790ca0fb11d96cd578a2e3556747778",
+    "SEALED_DO_NOT_OPEN/e3a__A2_1106/stdout.txt": "ceee3a883d22c96bfb5dd6a093ea98b36423b065856d9925bb895bd60bfaf02d"
+   },
+   "gpu": {
+    "CUDA_VISIBLE_DEVICES": "0",
+    "mem_gb": 14.6,
+    "name": "Tesla T4",
+    "uuid": "96edfe15-b6a3-dc26-d98c-1f706a11133a"
+   },
+   "key": null,
+   "kind": "e3a",
+   "label": "A2_1106",
+   "process": "p0",
+   "status": "ok",
+   "weights_sha256": "6fa5bf34522fa8947ab6e092685eab040cd2e5556d80e66d13f6cbc09b125352"
+  },
+  "e3a__A3_1106": {
+   "checks": {
+    "full_list_both_bases": true,
+    "program_label": true,
+    "registered_list": true,
+    "required_ok": true,
+    "weights_hash": true
+   },
+   "collections": null,
+   "exit_codes": [
+    0
+   ],
+   "files_sha256": {
+    "SEALED_DO_NOT_OPEN/e3a__A3_1106/e3a_A3_1106.json": "6e9f5bcfdccca1f4485c939146ab2f0d2d25578c24a0acd53dafd566491a0c33",
+    "SEALED_DO_NOT_OPEN/e3a__A3_1106/stdout.txt": "7a5e82c28ff842dc5178d499b6d89b9fba43869c239ee3288fabc8b52536c2c1"
+   },
+   "gpu": {
+    "CUDA_VISIBLE_DEVICES": "0",
+    "mem_gb": 14.6,
+    "name": "Tesla T4",
+    "uuid": "96edfe15-b6a3-dc26-d98c-1f706a11133a"
+   },
+   "key": null,
+   "kind": "e3a",
+   "label": "A3_1106",
+   "process": "p0",
+   "status": "ok",
+   "weights_sha256": "c266edcc19f33e5d7e7d83a2f92acd437219fc4e0105a22b8fb7b6471a7198a4"
+  },
+  "e3a__A4_1101": {
+   "checks": {
+    "full_list_both_bases": true,
+    "program_label": true,
+    "registered_list": true,
+    "required_ok": true,
+    "weights_hash": true
+   },
+   "collections": null,
+   "exit_codes": [
+    0
+   ],
+   "files_sha256": {
+    "SEALED_DO_NOT_OPEN/e3a__A4_1101/e3a_A4_1101.json": "aec1274b2792aa86cf231113dfb0b6694a480ce0089517955459249f5c7a6690",
+    "SEALED_DO_NOT_OPEN/e3a__A4_1101/stdout.txt": "44719043a470f76fae2dc8eb476331210db79a36a37b69b345f57a23cead121f"
+   },
+   "gpu": {
+    "CUDA_VISIBLE_DEVICES": "1",
+    "mem_gb": 14.6,
+    "name": "Tesla T4",
+    "uuid": "e477ef57-16dd-38d7-a183-29930e4fe3f7"
+   },
+   "key": null,
+   "kind": "e3a",
+   "label": "A4_1101",
+   "process": "p1",
+   "status": "ok",
+   "weights_sha256": "03f11fbb0083d0cd09845fa24de4952484d1524e80c048f9d289b61a378be13c"
+  },
+  "e3a__A4_1102": {
+   "checks": {
+    "full_list_both_bases": true,
+    "program_label": true,
+    "registered_list": true,
+    "required_ok": true,
+    "weights_hash": true
+   },
+   "collections": null,
+   "exit_codes": [
+    0
+   ],
+   "files_sha256": {
+    "SEALED_DO_NOT_OPEN/e3a__A4_1102/e3a_A4_1102.json": "61ccadf2041299717a633b2e8b0bea4d9d90abfcb7d240b7ea787dcdf372c70a",
+    "SEALED_DO_NOT_OPEN/e3a__A4_1102/stdout.txt": "f69000c374dbbac01daeaa7315a48954e3227e98a3a82d25cf70e491d6d10967"
+   },
+   "gpu": {
+    "CUDA_VISIBLE_DEVICES": "0",
+    "mem_gb": 14.6,
+    "name": "Tesla T4",
+    "uuid": "96edfe15-b6a3-dc26-d98c-1f706a11133a"
+   },
+   "key": null,
+   "kind": "e3a",
+   "label": "A4_1102",
+   "process": "p0",
+   "status": "ok",
+   "weights_sha256": "e44f8ce5635cd962df43e9fd64c1c050905d7821ddf6408a8d2596c6293fc819"
+  },
+  "e3a__A4_1103": {
+   "checks": {
+    "full_list_both_bases": true,
+    "program_label": true,
+    "registered_list": true,
+    "required_ok": true,
+    "weights_hash": true
+   },
+   "collections": null,
+   "exit_codes": [
+    0
+   ],
+   "files_sha256": {
+    "SEALED_DO_NOT_OPEN/e3a__A4_1103/e3a_A4_1103.json": "c1863de7fde88a1d8b3c6fa3f3b1a0f4e7519e760db51e50c00f15407e2bdd98",
+    "SEALED_DO_NOT_OPEN/e3a__A4_1103/stdout.txt": "2bd028590bcbe4a58ec4f2f37cb2551691404335f908a5f3fdc0c35283ba6130"
+   },
+   "gpu": {
+    "CUDA_VISIBLE_DEVICES": "1",
+    "mem_gb": 14.6,
+    "name": "Tesla T4",
+    "uuid": "e477ef57-16dd-38d7-a183-29930e4fe3f7"
+   },
+   "key": null,
+   "kind": "e3a",
+   "label": "A4_1103",
+   "process": "p1",
+   "status": "ok",
+   "weights_sha256": "e1625d431751e059bb1ab287c1c8a84706c460d81829e9c74c5698e5f4071757"
+  },
+  "e3a__A4_1104": {
+   "checks": {
+    "full_list_both_bases": true,
+    "program_label": true,
+    "registered_list": true,
+    "required_ok": true,
+    "weights_hash": true
+   },
+   "collections": null,
+   "exit_codes": [
+    0
+   ],
+   "files_sha256": {
+    "SEALED_DO_NOT_OPEN/e3a__A4_1104/e3a_A4_1104.json": "48fc5b0eec9aeb6e98d0efe32a2783c6fb147261ba090eb3f38f7fd9478e9e7f",
+    "SEALED_DO_NOT_OPEN/e3a__A4_1104/stdout.txt": "53b5943825d9dbf9e59b8cf5c582d68937826949573b48e2d54b82227320bac5"
+   },
+   "gpu": {
+    "CUDA_VISIBLE_DEVICES": "0",
+    "mem_gb": 14.6,
+    "name": "Tesla T4",
+    "uuid": "96edfe15-b6a3-dc26-d98c-1f706a11133a"
+   },
+   "key": null,
+   "kind": "e3a",
+   "label": "A4_1104",
+   "process": "p0",
+   "status": "ok",
+   "weights_sha256": "c6a131cefd90c5e39511064ef82cab462886bada90aaa141e964208a44ce39a6"
+  },
+  "e3a__A4_1105": {
+   "checks": {
+    "full_list_both_bases": true,
+    "program_label": true,
+    "registered_list": true,
+    "required_ok": true,
+    "weights_hash": true
+   },
+   "collections": null,
+   "exit_codes": [
+    0
+   ],
+   "files_sha256": {
+    "SEALED_DO_NOT_OPEN/e3a__A4_1105/e3a_A4_1105.json": "be859e2cb3ea4b32fe31659f1089a6879e953e80f1e2eb281287c8713b3c7546",
+    "SEALED_DO_NOT_OPEN/e3a__A4_1105/stdout.txt": "8cd1584e02ce26ac0bae33b16e2eb72f8d900e47a8499a7411ea767850ece853"
+   },
+   "gpu": {
+    "CUDA_VISIBLE_DEVICES": "1",
+    "mem_gb": 14.6,
+    "name": "Tesla T4",
+    "uuid": "e477ef57-16dd-38d7-a183-29930e4fe3f7"
+   },
+   "key": null,
+   "kind": "e3a",
+   "label": "A4_1105",
+   "process": "p1",
+   "status": "ok",
+   "weights_sha256": "c14079e193ae863305e8a0eac443d30a8558f7a23a5dc332a8e940150c2f07f6"
+  }
+ },
+ "venue": "kaggle-t4x2",
+ "versions": {
+  "gmpy2": "IMPORT-ERROR ModuleNotFoundError",
+  "mpmath": "1.3.0",
+  "numpy": "2.1.3",
+  "pymatching": "2.4.0",
+  "python": "3.13.16",
+  "scipy": "1.16.3",
+  "stim": "1.16.0",
+  "torch": "2.11.0+cu130"
+ },
+ "weight_like_files_removed_from_output": 0,
+ "weight_load_selfcheck": {
+  "four_convolutions": true,
+  "fp16_exact": true,
+  "label": "A1_1101",
+  "loaded_file_is_the_expected_one": true,
+  "ok": true,
+  "shim_active_in_this_process": true
+ },
+ "what": "evaluation of fine-tuned models with the frozen programs (preregistration 2026-12-05)"
+}

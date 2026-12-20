@@ -1,0 +1,1965 @@
+{
+  "cases": {
+    "fast_d21_T21_p0.0060/X": {
+      "basis": "X",
+      "p": 0.006,
+      "runs": {
+        "asshipped": {
+          "counts_as_shipped": true,
+          "decisions_differing_from_my_f64": 0,
+          "deployed_arithmetic": true,
+          "logits_dtype": "torch.float16",
+          "of_which_inside_the_margin": 0,
+          "of_which_outside_the_margin": 0,
+          "pipeline_failures": 256,
+          "status": "ok",
+          "torch_compile_confirmed": true,
+          "zero_syndrome_decisions_equal_to_1": null
+        },
+        "asshipped_nocompile": {
+          "counts_as_shipped": true,
+          "decisions_differing_from_my_f64": 0,
+          "deployed_arithmetic": true,
+          "logits_dtype": "torch.float16",
+          "of_which_inside_the_margin": 0,
+          "of_which_outside_the_margin": 0,
+          "pipeline_failures": 256,
+          "status": "ok",
+          "torch_compile_confirmed": null,
+          "zero_syndrome_decisions_equal_to_1": null
+        },
+        "fp64": {
+          "decisions_differing_from_my_f64": 0,
+          "deployed_arithmetic": false,
+          "largest_logit_difference": 1.4352963262354024e-12,
+          "logits_dtype": "torch.float64",
+          "of_which_inside_the_margin": 0,
+          "of_which_outside_the_margin": 0,
+          "pipeline_failures": 256,
+          "status": "ok",
+          "torch_compile_confirmed": null,
+          "zero_syndrome_decisions_equal_to_1": null
+        },
+        "mine_f64": {
+          "distinct_rows_computed": 31,
+          "pipeline_failures": 256,
+          "status": "ok"
+        },
+        "runner_compile0": {
+          "compile_reported_on": false,
+          "counts_as_shipped": true,
+          "method": "launcher",
+          "pipeline_failures": 256,
+          "pymatching_alone_differs_from_the_driver": 0,
+          "residual_rows_differing_from_hooked_asshipped_nocompile (information)": 0,
+          "status": "ok"
+        },
+        "runner_compile1": {
+          "compile_reported_on": true,
+          "counts_as_shipped": true,
+          "method": "launcher",
+          "pipeline_failures": 256,
+          "pymatching_alone_differs_from_the_driver": 0,
+          "residual_rows_differing_from_hooked_asshipped (information)": 0,
+          "status": "ok"
+        }
+      }
+    },
+    "fast_d21_T21_p0.0060/Z": {
+      "basis": "Z",
+      "p": 0.006,
+      "runs": {
+        "asshipped": {
+          "counts_as_shipped": true,
+          "decisions_differing_from_my_f64": 0,
+          "deployed_arithmetic": true,
+          "logits_dtype": "torch.float16",
+          "of_which_inside_the_margin": 0,
+          "of_which_outside_the_margin": 0,
+          "pipeline_failures": 256,
+          "status": "ok",
+          "torch_compile_confirmed": true,
+          "zero_syndrome_decisions_equal_to_1": null
+        },
+        "asshipped_nocompile": {
+          "counts_as_shipped": true,
+          "decisions_differing_from_my_f64": 0,
+          "deployed_arithmetic": true,
+          "logits_dtype": "torch.float16",
+          "of_which_inside_the_margin": 0,
+          "of_which_outside_the_margin": 0,
+          "pipeline_failures": 256,
+          "status": "ok",
+          "torch_compile_confirmed": null,
+          "zero_syndrome_decisions_equal_to_1": null
+        },
+        "fp64": {
+          "decisions_differing_from_my_f64": 0,
+          "deployed_arithmetic": false,
+          "largest_logit_difference": 1.5205614545266144e-12,
+          "logits_dtype": "torch.float64",
+          "of_which_inside_the_margin": 0,
+          "of_which_outside_the_margin": 0,
+          "pipeline_failures": 256,
+          "status": "ok",
+          "torch_compile_confirmed": null,
+          "zero_syndrome_decisions_equal_to_1": null
+        },
+        "mine_f64": {
+          "distinct_rows_computed": 35,
+          "pipeline_failures": 256,
+          "status": "ok"
+        },
+        "runner_compile0": {
+          "compile_reported_on": false,
+          "counts_as_shipped": true,
+          "method": "launcher",
+          "pipeline_failures": 256,
+          "pymatching_alone_differs_from_the_driver": 0,
+          "residual_rows_differing_from_hooked_asshipped_nocompile (information)": 0,
+          "status": "ok"
+        },
+        "runner_compile1": {
+          "compile_reported_on": true,
+          "counts_as_shipped": true,
+          "method": "launcher",
+          "pipeline_failures": 256,
+          "pymatching_alone_differs_from_the_driver": 0,
+          "residual_rows_differing_from_hooked_asshipped (information)": 0,
+          "status": "ok"
+        }
+      }
+    }
+  },
+  "code_fingerprint": "2184574ca7c441038564a16463f80d5e0aedb10ff92252196041bb25aa2bc52d",
+  "dump": "/kaggle/temp/ideaA_work/session7b/nvidia_d21/ref_nvidia",
+  "errors": [],
+  "exit_code": 30,
+  "expected_ps": [
+    "0.006"
+  ],
+  "finished_utc": "2026-11-26T14:26:50Z",
+  "flags": [],
+  "hard": [],
+  "hits": {
+    "X": [
+      {
+        "confirmed_as_shipped_at_some_p": true,
+        "copies": 9,
+        "members": [
+          7655,
+          8078,
+          8501,
+          9770,
+          10193,
+          10616,
+          11462
+        ],
+        "per_p": {
+          "0.006": {
+            "asshipped": true,
+            "asshipped_nocompile": true,
+            "confirmed_as_shipped": true,
+            "copies_agree": true,
+            "mine_f64": true,
+            "nvidia_fp64": true,
+            "runner_compile0": true,
+            "runner_compile1": true
+          }
+        },
+        "record": 164
+      },
+      {
+        "confirmed_as_shipped_at_some_p": true,
+        "copies": 9,
+        "members": [
+          7655,
+          8078,
+          8501,
+          9770,
+          10193,
+          10616,
+          11810
+        ],
+        "per_p": {
+          "0.006": {
+            "asshipped": true,
+            "asshipped_nocompile": true,
+            "confirmed_as_shipped": true,
+            "copies_agree": true,
+            "mine_f64": true,
+            "nvidia_fp64": true,
+            "runner_compile0": true,
+            "runner_compile1": true
+          }
+        },
+        "record": 173
+      },
+      {
+        "confirmed_as_shipped_at_some_p": true,
+        "copies": 9,
+        "members": [
+          3782,
+          3811,
+          5117,
+          5540,
+          6386,
+          6809,
+          7232,
+          7655
+        ],
+        "per_p": {
+          "0.006": {
+            "asshipped": true,
+            "asshipped_nocompile": true,
+            "confirmed_as_shipped": true,
+            "copies_agree": true,
+            "mine_f64": true,
+            "nvidia_fp64": true,
+            "runner_compile0": true,
+            "runner_compile1": true
+          }
+        },
+        "record": 2
+      },
+      {
+        "confirmed_as_shipped_at_some_p": true,
+        "copies": 9,
+        "members": [
+          3811,
+          4271,
+          5117,
+          5540,
+          6386,
+          6809,
+          7232,
+          7655
+        ],
+        "per_p": {
+          "0.006": {
+            "asshipped": true,
+            "asshipped_nocompile": true,
+            "confirmed_as_shipped": true,
+            "copies_agree": true,
+            "mine_f64": true,
+            "nvidia_fp64": true,
+            "runner_compile0": true,
+            "runner_compile1": true
+          }
+        },
+        "record": 6
+      },
+      {
+        "confirmed_as_shipped_at_some_p": true,
+        "copies": 9,
+        "members": [
+          3811,
+          4271,
+          5117,
+          5963,
+          6386,
+          6809,
+          7232,
+          7655
+        ],
+        "per_p": {
+          "0.006": {
+            "asshipped": true,
+            "asshipped_nocompile": true,
+            "confirmed_as_shipped": true,
+            "copies_agree": true,
+            "mine_f64": true,
+            "nvidia_fp64": true,
+            "runner_compile0": true,
+            "runner_compile1": true
+          }
+        },
+        "record": 10
+      },
+      {
+        "confirmed_as_shipped_at_some_p": true,
+        "copies": 9,
+        "members": [
+          3811,
+          4694,
+          5117,
+          5540,
+          6386,
+          6809,
+          7232,
+          7655
+        ],
+        "per_p": {
+          "0.006": {
+            "asshipped": true,
+            "asshipped_nocompile": true,
+            "confirmed_as_shipped": true,
+            "copies_agree": true,
+            "mine_f64": true,
+            "nvidia_fp64": true,
+            "runner_compile0": true,
+            "runner_compile1": true
+          }
+        },
+        "record": 14
+      },
+      {
+        "confirmed_as_shipped_at_some_p": true,
+        "copies": 9,
+        "members": [
+          3811,
+          4694,
+          5117,
+          5963,
+          6386,
+          6809,
+          7232,
+          7655
+        ],
+        "per_p": {
+          "0.006": {
+            "asshipped": true,
+            "asshipped_nocompile": true,
+            "confirmed_as_shipped": true,
+            "copies_agree": true,
+            "mine_f64": true,
+            "nvidia_fp64": true,
+            "runner_compile0": true,
+            "runner_compile1": true
+          }
+        },
+        "record": 18
+      },
+      {
+        "confirmed_as_shipped_at_some_p": true,
+        "copies": 9,
+        "members": [
+          3782,
+          4271,
+          5117,
+          5540,
+          6386,
+          6809,
+          7232,
+          7655
+        ],
+        "per_p": {
+          "0.006": {
+            "asshipped": true,
+            "asshipped_nocompile": true,
+            "confirmed_as_shipped": true,
+            "copies_agree": true,
+            "mine_f64": true,
+            "nvidia_fp64": true,
+            "runner_compile0": true,
+            "runner_compile1": true
+          }
+        },
+        "record": 22
+      },
+      {
+        "confirmed_as_shipped_at_some_p": true,
+        "copies": 8,
+        "members": [
+          3782,
+          4271,
+          5117,
+          5963,
+          6386,
+          6809,
+          7232,
+          7655
+        ],
+        "per_p": {
+          "0.006": {
+            "asshipped": true,
+            "asshipped_nocompile": true,
+            "confirmed_as_shipped": true,
+            "copies_agree": true,
+            "mine_f64": true,
+            "nvidia_fp64": true,
+            "runner_compile0": true,
+            "runner_compile1": true
+          }
+        },
+        "record": 26
+      },
+      {
+        "confirmed_as_shipped_at_some_p": true,
+        "copies": 8,
+        "members": [
+          3782,
+          4694,
+          5117,
+          5540,
+          6386,
+          6809,
+          7232,
+          7655
+        ],
+        "per_p": {
+          "0.006": {
+            "asshipped": true,
+            "asshipped_nocompile": true,
+            "confirmed_as_shipped": true,
+            "copies_agree": true,
+            "mine_f64": true,
+            "nvidia_fp64": true,
+            "runner_compile0": true,
+            "runner_compile1": true
+          }
+        },
+        "record": 30
+      },
+      {
+        "confirmed_as_shipped_at_some_p": true,
+        "copies": 8,
+        "members": [
+          3782,
+          4694,
+          5117,
+          5963,
+          6386,
+          6809,
+          7232,
+          7655
+        ],
+        "per_p": {
+          "0.006": {
+            "asshipped": true,
+            "asshipped_nocompile": true,
+            "confirmed_as_shipped": true,
+            "copies_agree": true,
+            "mine_f64": true,
+            "nvidia_fp64": true,
+            "runner_compile0": true,
+            "runner_compile1": true
+          }
+        },
+        "record": 34
+      },
+      {
+        "confirmed_as_shipped_at_some_p": true,
+        "copies": 8,
+        "members": [
+          7655,
+          8078,
+          8501,
+          8924,
+          9347,
+          10193,
+          10616,
+          11462
+        ],
+        "per_p": {
+          "0.006": {
+            "asshipped": true,
+            "asshipped_nocompile": true,
+            "confirmed_as_shipped": true,
+            "copies_agree": true,
+            "mine_f64": true,
+            "nvidia_fp64": true,
+            "runner_compile0": true,
+            "runner_compile1": true
+          }
+        },
+        "record": 38
+      },
+      {
+        "confirmed_as_shipped_at_some_p": true,
+        "copies": 8,
+        "members": [
+          7655,
+          8078,
+          8501,
+          8924,
+          9347,
+          10193,
+          10616,
+          11810
+        ],
+        "per_p": {
+          "0.006": {
+            "asshipped": true,
+            "asshipped_nocompile": true,
+            "confirmed_as_shipped": true,
+            "copies_agree": true,
+            "mine_f64": true,
+            "nvidia_fp64": true,
+            "runner_compile0": true,
+            "runner_compile1": true
+          }
+        },
+        "record": 42
+      },
+      {
+        "confirmed_as_shipped_at_some_p": true,
+        "copies": 8,
+        "members": [
+          7655,
+          8078,
+          8501,
+          8924,
+          9347,
+          10193,
+          11039,
+          11462
+        ],
+        "per_p": {
+          "0.006": {
+            "asshipped": true,
+            "asshipped_nocompile": true,
+            "confirmed_as_shipped": true,
+            "copies_agree": true,
+            "mine_f64": true,
+            "nvidia_fp64": true,
+            "runner_compile0": true,
+            "runner_compile1": true
+          }
+        },
+        "record": 46
+      },
+      {
+        "confirmed_as_shipped_at_some_p": true,
+        "copies": 8,
+        "members": [
+          7655,
+          8078,
+          8501,
+          8924,
+          9347,
+          10193,
+          11039,
+          11810
+        ],
+        "per_p": {
+          "0.006": {
+            "asshipped": true,
+            "asshipped_nocompile": true,
+            "confirmed_as_shipped": true,
+            "copies_agree": true,
+            "mine_f64": true,
+            "nvidia_fp64": true,
+            "runner_compile0": true,
+            "runner_compile1": true
+          }
+        },
+        "record": 50
+      },
+      {
+        "confirmed_as_shipped_at_some_p": true,
+        "copies": 8,
+        "members": [
+          7655,
+          8078,
+          8501,
+          8924,
+          9347,
+          10193,
+          11462,
+          11810
+        ],
+        "per_p": {
+          "0.006": {
+            "asshipped": true,
+            "asshipped_nocompile": true,
+            "confirmed_as_shipped": true,
+            "copies_agree": true,
+            "mine_f64": true,
+            "nvidia_fp64": true,
+            "runner_compile0": true,
+            "runner_compile1": true
+          }
+        },
+        "record": 54
+      },
+      {
+        "confirmed_as_shipped_at_some_p": true,
+        "copies": 8,
+        "members": [
+          7655,
+          8078,
+          8501,
+          8924,
+          9347,
+          10616,
+          11039,
+          11462
+        ],
+        "per_p": {
+          "0.006": {
+            "asshipped": true,
+            "asshipped_nocompile": true,
+            "confirmed_as_shipped": true,
+            "copies_agree": true,
+            "mine_f64": true,
+            "nvidia_fp64": true,
+            "runner_compile0": true,
+            "runner_compile1": true
+          }
+        },
+        "record": 58
+      },
+      {
+        "confirmed_as_shipped_at_some_p": true,
+        "copies": 8,
+        "members": [
+          7655,
+          8078,
+          8501,
+          8924,
+          9347,
+          10616,
+          11039,
+          11810
+        ],
+        "per_p": {
+          "0.006": {
+            "asshipped": true,
+            "asshipped_nocompile": true,
+            "confirmed_as_shipped": true,
+            "copies_agree": true,
+            "mine_f64": true,
+            "nvidia_fp64": true,
+            "runner_compile0": true,
+            "runner_compile1": true
+          }
+        },
+        "record": 62
+      },
+      {
+        "confirmed_as_shipped_at_some_p": true,
+        "copies": 8,
+        "members": [
+          7655,
+          8078,
+          8501,
+          8924,
+          9770,
+          10193,
+          10616,
+          11462
+        ],
+        "per_p": {
+          "0.006": {
+            "asshipped": true,
+            "asshipped_nocompile": true,
+            "confirmed_as_shipped": true,
+            "copies_agree": true,
+            "mine_f64": true,
+            "nvidia_fp64": true,
+            "runner_compile0": true,
+            "runner_compile1": true
+          }
+        },
+        "record": 66
+      },
+      {
+        "confirmed_as_shipped_at_some_p": true,
+        "copies": 8,
+        "members": [
+          7655,
+          8078,
+          8501,
+          8924,
+          9770,
+          10193,
+          10616,
+          11810
+        ],
+        "per_p": {
+          "0.006": {
+            "asshipped": true,
+            "asshipped_nocompile": true,
+            "confirmed_as_shipped": true,
+            "copies_agree": true,
+            "mine_f64": true,
+            "nvidia_fp64": true,
+            "runner_compile0": true,
+            "runner_compile1": true
+          }
+        },
+        "record": 70
+      },
+      {
+        "confirmed_as_shipped_at_some_p": true,
+        "copies": 8,
+        "members": [
+          7655,
+          8078,
+          8501,
+          8924,
+          9770,
+          10193,
+          11039,
+          11462
+        ],
+        "per_p": {
+          "0.006": {
+            "asshipped": true,
+            "asshipped_nocompile": true,
+            "confirmed_as_shipped": true,
+            "copies_agree": true,
+            "mine_f64": true,
+            "nvidia_fp64": true,
+            "runner_compile0": true,
+            "runner_compile1": true
+          }
+        },
+        "record": 74
+      },
+      {
+        "confirmed_as_shipped_at_some_p": true,
+        "copies": 8,
+        "members": [
+          7655,
+          8078,
+          8501,
+          8924,
+          9770,
+          10193,
+          11039,
+          11810
+        ],
+        "per_p": {
+          "0.006": {
+            "asshipped": true,
+            "asshipped_nocompile": true,
+            "confirmed_as_shipped": true,
+            "copies_agree": true,
+            "mine_f64": true,
+            "nvidia_fp64": true,
+            "runner_compile0": true,
+            "runner_compile1": true
+          }
+        },
+        "record": 78
+      },
+      {
+        "confirmed_as_shipped_at_some_p": true,
+        "copies": 8,
+        "members": [
+          7655,
+          8078,
+          8501,
+          8924,
+          9770,
+          10193,
+          11462,
+          11810
+        ],
+        "per_p": {
+          "0.006": {
+            "asshipped": true,
+            "asshipped_nocompile": true,
+            "confirmed_as_shipped": true,
+            "copies_agree": true,
+            "mine_f64": true,
+            "nvidia_fp64": true,
+            "runner_compile0": true,
+            "runner_compile1": true
+          }
+        },
+        "record": 82
+      },
+      {
+        "confirmed_as_shipped_at_some_p": true,
+        "copies": 8,
+        "members": [
+          5963,
+          7655,
+          8078,
+          8501,
+          9770,
+          10193,
+          10616,
+          11810
+        ],
+        "per_p": {
+          "0.006": {
+            "asshipped": true,
+            "asshipped_nocompile": true,
+            "confirmed_as_shipped": true,
+            "copies_agree": true,
+            "mine_f64": true,
+            "nvidia_fp64": true,
+            "runner_compile0": true,
+            "runner_compile1": true
+          }
+        },
+        "record": 165
+      },
+      {
+        "confirmed_as_shipped_at_some_p": true,
+        "copies": 8,
+        "members": [
+          5117,
+          7655,
+          8078,
+          8924,
+          9347,
+          10193,
+          10616,
+          11810
+        ],
+        "per_p": {
+          "0.006": {
+            "asshipped": true,
+            "asshipped_nocompile": true,
+            "confirmed_as_shipped": true,
+            "copies_agree": true,
+            "mine_f64": true,
+            "nvidia_fp64": true,
+            "runner_compile0": true,
+            "runner_compile1": true
+          }
+        },
+        "record": 166
+      },
+      {
+        "confirmed_as_shipped_at_some_p": true,
+        "copies": 8,
+        "members": [
+          3811,
+          4694,
+          5117,
+          5540,
+          5963,
+          6809,
+          7232,
+          8078
+        ],
+        "per_p": {
+          "0.006": {
+            "asshipped": true,
+            "asshipped_nocompile": true,
+            "confirmed_as_shipped": true,
+            "copies_agree": true,
+            "mine_f64": true,
+            "nvidia_fp64": true,
+            "runner_compile0": true,
+            "runner_compile1": true
+          }
+        },
+        "record": 167
+      },
+      {
+        "confirmed_as_shipped_at_some_p": true,
+        "copies": 8,
+        "members": [
+          3782,
+          3811,
+          4694,
+          5963,
+          6386,
+          6809,
+          7232,
+          8078
+        ],
+        "per_p": {
+          "0.006": {
+            "asshipped": true,
+            "asshipped_nocompile": true,
+            "confirmed_as_shipped": true,
+            "copies_agree": true,
+            "mine_f64": true,
+            "nvidia_fp64": true,
+            "runner_compile0": true,
+            "runner_compile1": true
+          }
+        },
+        "record": 168
+      },
+      {
+        "confirmed_as_shipped_at_some_p": true,
+        "copies": 8,
+        "members": [
+          7232,
+          7655,
+          8078,
+          8924,
+          9770,
+          10193,
+          10616,
+          11810
+        ],
+        "per_p": {
+          "0.006": {
+            "asshipped": true,
+            "asshipped_nocompile": true,
+            "confirmed_as_shipped": true,
+            "copies_agree": true,
+            "mine_f64": true,
+            "nvidia_fp64": true,
+            "runner_compile0": true,
+            "runner_compile1": true
+          }
+        },
+        "record": 169
+      },
+      {
+        "confirmed_as_shipped_at_some_p": true,
+        "copies": 8,
+        "members": [
+          6809,
+          7232,
+          8078,
+          8501,
+          9770,
+          10193,
+          10616,
+          11462
+        ],
+        "per_p": {
+          "0.006": {
+            "asshipped": true,
+            "asshipped_nocompile": true,
+            "confirmed_as_shipped": true,
+            "copies_agree": true,
+            "mine_f64": true,
+            "nvidia_fp64": true,
+            "runner_compile0": true,
+            "runner_compile1": true
+          }
+        },
+        "record": 170
+      },
+      {
+        "confirmed_as_shipped_at_some_p": true,
+        "copies": 8,
+        "members": [
+          7232,
+          8078,
+          8501,
+          9347,
+          9770,
+          10193,
+          11039,
+          11462
+        ],
+        "per_p": {
+          "0.006": {
+            "asshipped": true,
+            "asshipped_nocompile": true,
+            "confirmed_as_shipped": true,
+            "copies_agree": true,
+            "mine_f64": true,
+            "nvidia_fp64": true,
+            "runner_compile0": true,
+            "runner_compile1": true
+          }
+        },
+        "record": 171
+      },
+      {
+        "confirmed_as_shipped_at_some_p": true,
+        "copies": 8,
+        "members": [
+          6809,
+          7655,
+          8501,
+          9347,
+          9770,
+          10193,
+          10616,
+          11810
+        ],
+        "per_p": {
+          "0.006": {
+            "asshipped": true,
+            "asshipped_nocompile": true,
+            "confirmed_as_shipped": true,
+            "copies_agree": true,
+            "mine_f64": true,
+            "nvidia_fp64": true,
+            "runner_compile0": true,
+            "runner_compile1": true
+          }
+        },
+        "record": 172
+      }
+    ],
+    "Z": [
+      {
+        "confirmed_as_shipped_at_some_p": true,
+        "copies": 8,
+        "members": [
+          13037,
+          13151,
+          13260,
+          13483,
+          13820,
+          13929,
+          14133
+        ],
+        "per_p": {
+          "0.006": {
+            "asshipped": true,
+            "asshipped_nocompile": true,
+            "confirmed_as_shipped": true,
+            "copies_agree": true,
+            "mine_f64": true,
+            "nvidia_fp64": true,
+            "runner_compile0": true,
+            "runner_compile1": true
+          }
+        },
+        "record": 174
+      },
+      {
+        "confirmed_as_shipped_at_some_p": true,
+        "copies": 8,
+        "members": [
+          12054,
+          12259,
+          12368,
+          12591,
+          12814,
+          12928,
+          13037
+        ],
+        "per_p": {
+          "0.006": {
+            "asshipped": true,
+            "asshipped_nocompile": true,
+            "confirmed_as_shipped": true,
+            "copies_agree": true,
+            "mine_f64": true,
+            "nvidia_fp64": true,
+            "runner_compile0": true,
+            "runner_compile1": true
+          }
+        },
+        "record": 175
+      },
+      {
+        "confirmed_as_shipped_at_some_p": true,
+        "copies": 8,
+        "members": [
+          12045,
+          12144,
+          12368,
+          12591,
+          12705,
+          12928,
+          13037
+        ],
+        "per_p": {
+          "0.006": {
+            "asshipped": true,
+            "asshipped_nocompile": true,
+            "confirmed_as_shipped": true,
+            "copies_agree": true,
+            "mine_f64": true,
+            "nvidia_fp64": true,
+            "runner_compile0": true,
+            "runner_compile1": true
+          }
+        },
+        "record": 187
+      },
+      {
+        "confirmed_as_shipped_at_some_p": true,
+        "copies": 8,
+        "members": [
+          12045,
+          12259,
+          12368,
+          12591,
+          12705,
+          12928,
+          13037
+        ],
+        "per_p": {
+          "0.006": {
+            "asshipped": true,
+            "asshipped_nocompile": true,
+            "confirmed_as_shipped": true,
+            "copies_agree": true,
+            "mine_f64": true,
+            "nvidia_fp64": true,
+            "runner_compile0": true,
+            "runner_compile1": true
+          }
+        },
+        "record": 188
+      },
+      {
+        "confirmed_as_shipped_at_some_p": true,
+        "copies": 8,
+        "members": [
+          13037,
+          13151,
+          13260,
+          13374,
+          13597,
+          13706,
+          14043,
+          14133
+        ],
+        "per_p": {
+          "0.006": {
+            "asshipped": true,
+            "asshipped_nocompile": true,
+            "confirmed_as_shipped": true,
+            "copies_agree": true,
+            "mine_f64": true,
+            "nvidia_fp64": true,
+            "runner_compile0": true,
+            "runner_compile1": true
+          }
+        },
+        "record": 86
+      },
+      {
+        "confirmed_as_shipped_at_some_p": true,
+        "copies": 8,
+        "members": [
+          13037,
+          13151,
+          13260,
+          13374,
+          13483,
+          13706,
+          14043,
+          14133
+        ],
+        "per_p": {
+          "0.006": {
+            "asshipped": true,
+            "asshipped_nocompile": true,
+            "confirmed_as_shipped": true,
+            "copies_agree": true,
+            "mine_f64": true,
+            "nvidia_fp64": true,
+            "runner_compile0": true,
+            "runner_compile1": true
+          }
+        },
+        "record": 90
+      },
+      {
+        "confirmed_as_shipped_at_some_p": true,
+        "copies": 8,
+        "members": [
+          13037,
+          13151,
+          13260,
+          13374,
+          13597,
+          13706,
+          13929,
+          14133
+        ],
+        "per_p": {
+          "0.006": {
+            "asshipped": true,
+            "asshipped_nocompile": true,
+            "confirmed_as_shipped": true,
+            "copies_agree": true,
+            "mine_f64": true,
+            "nvidia_fp64": true,
+            "runner_compile0": true,
+            "runner_compile1": true
+          }
+        },
+        "record": 94
+      },
+      {
+        "confirmed_as_shipped_at_some_p": true,
+        "copies": 8,
+        "members": [
+          13037,
+          13151,
+          13260,
+          13374,
+          13483,
+          13706,
+          13929,
+          14133
+        ],
+        "per_p": {
+          "0.006": {
+            "asshipped": true,
+            "asshipped_nocompile": true,
+            "confirmed_as_shipped": true,
+            "copies_agree": true,
+            "mine_f64": true,
+            "nvidia_fp64": true,
+            "runner_compile0": true,
+            "runner_compile1": true
+          }
+        },
+        "record": 98
+      },
+      {
+        "confirmed_as_shipped_at_some_p": true,
+        "copies": 8,
+        "members": [
+          13037,
+          13151,
+          13260,
+          13374,
+          13597,
+          13706,
+          13820,
+          14133
+        ],
+        "per_p": {
+          "0.006": {
+            "asshipped": true,
+            "asshipped_nocompile": true,
+            "confirmed_as_shipped": true,
+            "copies_agree": true,
+            "mine_f64": true,
+            "nvidia_fp64": true,
+            "runner_compile0": true,
+            "runner_compile1": true
+          }
+        },
+        "record": 102
+      },
+      {
+        "confirmed_as_shipped_at_some_p": true,
+        "copies": 8,
+        "members": [
+          13037,
+          13151,
+          13260,
+          13374,
+          13483,
+          13706,
+          13820,
+          14133
+        ],
+        "per_p": {
+          "0.006": {
+            "asshipped": true,
+            "asshipped_nocompile": true,
+            "confirmed_as_shipped": true,
+            "copies_agree": true,
+            "mine_f64": true,
+            "nvidia_fp64": true,
+            "runner_compile0": true,
+            "runner_compile1": true
+          }
+        },
+        "record": 106
+      },
+      {
+        "confirmed_as_shipped_at_some_p": true,
+        "copies": 8,
+        "members": [
+          13037,
+          13151,
+          13260,
+          13374,
+          13597,
+          13706,
+          13929,
+          14043
+        ],
+        "per_p": {
+          "0.006": {
+            "asshipped": true,
+            "asshipped_nocompile": true,
+            "confirmed_as_shipped": true,
+            "copies_agree": true,
+            "mine_f64": true,
+            "nvidia_fp64": true,
+            "runner_compile0": true,
+            "runner_compile1": true
+          }
+        },
+        "record": 110
+      },
+      {
+        "confirmed_as_shipped_at_some_p": true,
+        "copies": 7,
+        "members": [
+          13037,
+          13151,
+          13260,
+          13374,
+          13483,
+          13706,
+          13929,
+          14043
+        ],
+        "per_p": {
+          "0.006": {
+            "asshipped": true,
+            "asshipped_nocompile": true,
+            "confirmed_as_shipped": true,
+            "copies_agree": true,
+            "mine_f64": true,
+            "nvidia_fp64": true,
+            "runner_compile0": true,
+            "runner_compile1": true
+          }
+        },
+        "record": 114
+      },
+      {
+        "confirmed_as_shipped_at_some_p": true,
+        "copies": 7,
+        "members": [
+          13037,
+          13151,
+          13260,
+          13374,
+          13597,
+          13706,
+          13820,
+          14043
+        ],
+        "per_p": {
+          "0.006": {
+            "asshipped": true,
+            "asshipped_nocompile": true,
+            "confirmed_as_shipped": true,
+            "copies_agree": true,
+            "mine_f64": true,
+            "nvidia_fp64": true,
+            "runner_compile0": true,
+            "runner_compile1": true
+          }
+        },
+        "record": 118
+      },
+      {
+        "confirmed_as_shipped_at_some_p": true,
+        "copies": 7,
+        "members": [
+          13037,
+          13151,
+          13260,
+          13374,
+          13483,
+          13706,
+          13820,
+          14043
+        ],
+        "per_p": {
+          "0.006": {
+            "asshipped": true,
+            "asshipped_nocompile": true,
+            "confirmed_as_shipped": true,
+            "copies_agree": true,
+            "mine_f64": true,
+            "nvidia_fp64": true,
+            "runner_compile0": true,
+            "runner_compile1": true
+          }
+        },
+        "record": 122
+      },
+      {
+        "confirmed_as_shipped_at_some_p": true,
+        "copies": 7,
+        "members": [
+          12045,
+          12259,
+          12368,
+          12591,
+          12705,
+          12814,
+          12928,
+          13037
+        ],
+        "per_p": {
+          "0.006": {
+            "asshipped": true,
+            "asshipped_nocompile": true,
+            "confirmed_as_shipped": true,
+            "copies_agree": true,
+            "mine_f64": true,
+            "nvidia_fp64": true,
+            "runner_compile0": true,
+            "runner_compile1": true
+          }
+        },
+        "record": 126
+      },
+      {
+        "confirmed_as_shipped_at_some_p": true,
+        "copies": 7,
+        "members": [
+          12054,
+          12259,
+          12368,
+          12591,
+          12705,
+          12814,
+          12928,
+          13037
+        ],
+        "per_p": {
+          "0.006": {
+            "asshipped": true,
+            "asshipped_nocompile": true,
+            "confirmed_as_shipped": true,
+            "copies_agree": true,
+            "mine_f64": true,
+            "nvidia_fp64": true,
+            "runner_compile0": true,
+            "runner_compile1": true
+          }
+        },
+        "record": 130
+      },
+      {
+        "confirmed_as_shipped_at_some_p": true,
+        "copies": 7,
+        "members": [
+          12045,
+          12144,
+          12368,
+          12591,
+          12705,
+          12814,
+          12928,
+          13037
+        ],
+        "per_p": {
+          "0.006": {
+            "asshipped": true,
+            "asshipped_nocompile": true,
+            "confirmed_as_shipped": true,
+            "copies_agree": true,
+            "mine_f64": true,
+            "nvidia_fp64": true,
+            "runner_compile0": true,
+            "runner_compile1": true
+          }
+        },
+        "record": 134
+      },
+      {
+        "confirmed_as_shipped_at_some_p": true,
+        "copies": 7,
+        "members": [
+          12054,
+          12144,
+          12368,
+          12591,
+          12705,
+          12814,
+          12928,
+          13037
+        ],
+        "per_p": {
+          "0.006": {
+            "asshipped": true,
+            "asshipped_nocompile": true,
+            "confirmed_as_shipped": true,
+            "copies_agree": true,
+            "mine_f64": true,
+            "nvidia_fp64": true,
+            "runner_compile0": true,
+            "runner_compile1": true
+          }
+        },
+        "record": 138
+      },
+      {
+        "confirmed_as_shipped_at_some_p": true,
+        "copies": 7,
+        "members": [
+          12045,
+          12054,
+          12368,
+          12591,
+          12705,
+          12814,
+          12928,
+          13037
+        ],
+        "per_p": {
+          "0.006": {
+            "asshipped": true,
+            "asshipped_nocompile": true,
+            "confirmed_as_shipped": true,
+            "copies_agree": true,
+            "mine_f64": true,
+            "nvidia_fp64": true,
+            "runner_compile0": true,
+            "runner_compile1": true
+          }
+        },
+        "record": 142
+      },
+      {
+        "confirmed_as_shipped_at_some_p": true,
+        "copies": 7,
+        "members": [
+          12045,
+          12259,
+          12368,
+          12482,
+          12705,
+          12814,
+          12928,
+          13037
+        ],
+        "per_p": {
+          "0.006": {
+            "asshipped": true,
+            "asshipped_nocompile": true,
+            "confirmed_as_shipped": true,
+            "copies_agree": true,
+            "mine_f64": true,
+            "nvidia_fp64": true,
+            "runner_compile0": true,
+            "runner_compile1": true
+          }
+        },
+        "record": 146
+      },
+      {
+        "confirmed_as_shipped_at_some_p": true,
+        "copies": 7,
+        "members": [
+          12054,
+          12259,
+          12368,
+          12482,
+          12705,
+          12814,
+          12928,
+          13037
+        ],
+        "per_p": {
+          "0.006": {
+            "asshipped": true,
+            "asshipped_nocompile": true,
+            "confirmed_as_shipped": true,
+            "copies_agree": true,
+            "mine_f64": true,
+            "nvidia_fp64": true,
+            "runner_compile0": true,
+            "runner_compile1": true
+          }
+        },
+        "record": 150
+      },
+      {
+        "confirmed_as_shipped_at_some_p": true,
+        "copies": 7,
+        "members": [
+          12045,
+          12144,
+          12368,
+          12482,
+          12705,
+          12814,
+          12928,
+          13037
+        ],
+        "per_p": {
+          "0.006": {
+            "asshipped": true,
+            "asshipped_nocompile": true,
+            "confirmed_as_shipped": true,
+            "copies_agree": true,
+            "mine_f64": true,
+            "nvidia_fp64": true,
+            "runner_compile0": true,
+            "runner_compile1": true
+          }
+        },
+        "record": 154
+      },
+      {
+        "confirmed_as_shipped_at_some_p": true,
+        "copies": 7,
+        "members": [
+          12054,
+          12144,
+          12368,
+          12482,
+          12705,
+          12814,
+          12928,
+          13037
+        ],
+        "per_p": {
+          "0.006": {
+            "asshipped": true,
+            "asshipped_nocompile": true,
+            "confirmed_as_shipped": true,
+            "copies_agree": true,
+            "mine_f64": true,
+            "nvidia_fp64": true,
+            "runner_compile0": true,
+            "runner_compile1": true
+          }
+        },
+        "record": 158
+      },
+      {
+        "confirmed_as_shipped_at_some_p": true,
+        "copies": 7,
+        "members": [
+          12045,
+          12054,
+          12368,
+          12482,
+          12705,
+          12814,
+          12928,
+          13037
+        ],
+        "per_p": {
+          "0.006": {
+            "asshipped": true,
+            "asshipped_nocompile": true,
+            "confirmed_as_shipped": true,
+            "copies_agree": true,
+            "mine_f64": true,
+            "nvidia_fp64": true,
+            "runner_compile0": true,
+            "runner_compile1": true
+          }
+        },
+        "record": 162
+      },
+      {
+        "confirmed_as_shipped_at_some_p": true,
+        "copies": 7,
+        "members": [
+          12045,
+          12144,
+          12368,
+          12591,
+          12705,
+          12928,
+          13037,
+          13260
+        ],
+        "per_p": {
+          "0.006": {
+            "asshipped": true,
+            "asshipped_nocompile": true,
+            "confirmed_as_shipped": true,
+            "copies_agree": true,
+            "mine_f64": true,
+            "nvidia_fp64": true,
+            "runner_compile0": true,
+            "runner_compile1": true
+          }
+        },
+        "record": 176
+      },
+      {
+        "confirmed_as_shipped_at_some_p": true,
+        "copies": 7,
+        "members": [
+          12054,
+          12144,
+          12259,
+          12482,
+          12814,
+          12928,
+          13037,
+          13374
+        ],
+        "per_p": {
+          "0.006": {
+            "asshipped": true,
+            "asshipped_nocompile": true,
+            "confirmed_as_shipped": true,
+            "copies_agree": true,
+            "mine_f64": true,
+            "nvidia_fp64": true,
+            "runner_compile0": true,
+            "runner_compile1": true
+          }
+        },
+        "record": 177
+      },
+      {
+        "confirmed_as_shipped_at_some_p": true,
+        "copies": 7,
+        "members": [
+          12054,
+          12144,
+          12368,
+          12482,
+          12591,
+          12814,
+          12928,
+          13151
+        ],
+        "per_p": {
+          "0.006": {
+            "asshipped": true,
+            "asshipped_nocompile": true,
+            "confirmed_as_shipped": true,
+            "copies_agree": true,
+            "mine_f64": true,
+            "nvidia_fp64": true,
+            "runner_compile0": true,
+            "runner_compile1": true
+          }
+        },
+        "record": 178
+      },
+      {
+        "confirmed_as_shipped_at_some_p": true,
+        "copies": 7,
+        "members": [
+          12045,
+          12259,
+          12368,
+          12591,
+          12705,
+          12928,
+          13037,
+          13374
+        ],
+        "per_p": {
+          "0.006": {
+            "asshipped": true,
+            "asshipped_nocompile": true,
+            "confirmed_as_shipped": true,
+            "copies_agree": true,
+            "mine_f64": true,
+            "nvidia_fp64": true,
+            "runner_compile0": true,
+            "runner_compile1": true
+          }
+        },
+        "record": 179
+      },
+      {
+        "confirmed_as_shipped_at_some_p": true,
+        "copies": 7,
+        "members": [
+          12705,
+          12814,
+          13151,
+          13374,
+          13483,
+          13706,
+          13820,
+          14133
+        ],
+        "per_p": {
+          "0.006": {
+            "asshipped": true,
+            "asshipped_nocompile": true,
+            "confirmed_as_shipped": true,
+            "copies_agree": true,
+            "mine_f64": true,
+            "nvidia_fp64": true,
+            "runner_compile0": true,
+            "runner_compile1": true
+          }
+        },
+        "record": 180
+      },
+      {
+        "confirmed_as_shipped_at_some_p": true,
+        "copies": 7,
+        "members": [
+          12928,
+          13151,
+          13260,
+          13374,
+          13483,
+          13706,
+          13929,
+          14133
+        ],
+        "per_p": {
+          "0.006": {
+            "asshipped": true,
+            "asshipped_nocompile": true,
+            "confirmed_as_shipped": true,
+            "copies_agree": true,
+            "mine_f64": true,
+            "nvidia_fp64": true,
+            "runner_compile0": true,
+            "runner_compile1": true
+          }
+        },
+        "record": 181
+      },
+      {
+        "confirmed_as_shipped_at_some_p": true,
+        "copies": 7,
+        "members": [
+          12928,
+          13151,
+          13260,
+          13483,
+          13597,
+          13820,
+          13929,
+          14133
+        ],
+        "per_p": {
+          "0.006": {
+            "asshipped": true,
+            "asshipped_nocompile": true,
+            "confirmed_as_shipped": true,
+            "copies_agree": true,
+            "mine_f64": true,
+            "nvidia_fp64": true,
+            "runner_compile0": true,
+            "runner_compile1": true
+          }
+        },
+        "record": 182
+      },
+      {
+        "confirmed_as_shipped_at_some_p": true,
+        "copies": 7,
+        "members": [
+          12928,
+          13151,
+          13260,
+          13374,
+          13483,
+          13706,
+          13820,
+          14043
+        ],
+        "per_p": {
+          "0.006": {
+            "asshipped": true,
+            "asshipped_nocompile": true,
+            "confirmed_as_shipped": true,
+            "copies_agree": true,
+            "mine_f64": true,
+            "nvidia_fp64": true,
+            "runner_compile0": true,
+            "runner_compile1": true
+          }
+        },
+        "record": 183
+      },
+      {
+        "confirmed_as_shipped_at_some_p": true,
+        "copies": 7,
+        "members": [
+          12482,
+          13037,
+          13151,
+          13374,
+          13483,
+          13706,
+          13820,
+          14133
+        ],
+        "per_p": {
+          "0.006": {
+            "asshipped": true,
+            "asshipped_nocompile": true,
+            "confirmed_as_shipped": true,
+            "copies_agree": true,
+            "mine_f64": true,
+            "nvidia_fp64": true,
+            "runner_compile0": true,
+            "runner_compile1": true
+          }
+        },
+        "record": 184
+      },
+      {
+        "confirmed_as_shipped_at_some_p": true,
+        "copies": 7,
+        "members": [
+          13037,
+          13151,
+          13260,
+          13374,
+          13483,
+          13820,
+          14043,
+          14133
+        ],
+        "per_p": {
+          "0.006": {
+            "asshipped": true,
+            "asshipped_nocompile": true,
+            "confirmed_as_shipped": true,
+            "copies_agree": true,
+            "mine_f64": true,
+            "nvidia_fp64": true,
+            "runner_compile0": true,
+            "runner_compile1": true
+          }
+        },
+        "record": 185
+      },
+      {
+        "confirmed_as_shipped_at_some_p": true,
+        "copies": 7,
+        "members": [
+          12928,
+          13151,
+          13260,
+          13483,
+          13597,
+          13706,
+          13820,
+          14043
+        ],
+        "per_p": {
+          "0.006": {
+            "asshipped": true,
+            "asshipped_nocompile": true,
+            "confirmed_as_shipped": true,
+            "copies_agree": true,
+            "mine_f64": true,
+            "nvidia_fp64": true,
+            "runner_compile0": true,
+            "runner_compile1": true
+          }
+        },
+        "record": 186
+      }
+    ]
+  },
+  "hits_confirmed_as_shipped": 66,
+  "hits_examined": 66,
+  "hits_file": "/kaggle/temp/ideaA_work/session7b/nvidia_d21/s7_fast_d21_hits_for_nvidia.npz",
+  "hits_file_sha256": "727c29eb03ad634fc61e1fbb7ae1e9af39dba419b2fb4c726c4db48f27da3cbd",
+  "incomplete": [],
+  "lp_bias": "separate",
+  "lp_mode": null,
+  "manifest": {
+    "calib_shots": 0,
+    "compiled_mode_confirmed": true,
+    "deployed_tier": "complete",
+    "device": "cuda",
+    "exact_tier_complete": true,
+    "nvidia_commit": "12bbeb13c5cfc1a064171ac91b07aea61f2eaae8",
+    "problems": [],
+    "shots": 256,
+    "shots_file": "/kaggle/temp/ideaA_work/session7b/nvidia_d21/s7_fast_d21_hits_for_nvidia.npz",
+    "shots_file_sha256": "727c29eb03ad634fc61e1fbb7ae1e9af39dba419b2fb4c726c4db48f27da3cbd",
+    "variants": [
+      "fp64",
+      "asshipped",
+      "asshipped_nocompile"
+    ]
+  },
+  "margin": 0.014380839148401492,
+  "no_zero_row": true,
+  "seconds": 39.43278360366821,
+  "started_utc": "2026-11-26T14:26:10Z",
+  "verdict": "AT LEAST ONE HIT HOLDS IN ALL FOUR OF NVIDIA'S AS-SHIPPED RUNS: still only a candidate for a case (rule 4 asks for steps 3 and 4 of the plan)",
+  "versions": {
+    "machine": "x86_64",
+    "mpmath": "1.3.0",
+    "numpy": "2.1.3",
+    "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+    "pymatching": "2.4.0",
+    "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+    "stim": "1.16.0"
+  },
+  "zero_syndrome_row": "not asked: NVIDIA's code ran on the hits only (PLAN_SESION_4.md section 3); stop rule 2 on NVIDIA's module stands from session 1"
+}

@@ -1,0 +1,43 @@
+[2026-11-27T10:34:33Z +     2.5s] part fast, d = T = 9: network of 4 convolutions, SHA-256 22db7ad25b584d7588493d6ef815381c8d1263cfb29f212391a591b285ad0a05; margin of rule 1b 0.0143808391484014919
+[2026-11-27T10:34:33Z +     2.5s] double precision: worker
+[2026-11-27T10:34:37Z +     6.6s] screen: cuda, float32, blocks of 64 shots
+[2026-11-27T10:34:37Z +     6.7s] circuits and matchers at d=9 T=9 for 2 order(s) and 2 bases (0.1 s)
+[2026-11-27T10:34:38Z +     7.1s] stop rule 2: no decision equals 1 on the zero syndrome (my copy and the screen; 4 case(s))
+[2026-11-27T10:34:41Z +    10.5s] port check p=0.0015 basis X: 100 inputs; largest difference near the threshold 6.437183345919806e-06, over all decisions 4.211433894596439e-05; 0 inputs violate a limit; 0 screen logits not finite; my copy 0.033 s per pass
+[2026-11-27T10:34:44Z +    14.0s] port check p=0.0015 basis Z: 100 inputs; largest difference near the threshold 7.5800048995322555e-06, over all decisions 4.588005987216093e-05; 0 inputs violate a limit; 0 screen logits not finite; my copy 0.033 s per pass
+[2026-11-27T10:34:48Z +    17.5s] port check p=0.001 basis X: 100 inputs; largest difference near the threshold 4.6796464157061735e-06, over all decisions 4.241956116146639e-05; 0 inputs violate a limit; 0 screen logits not finite; my copy 0.034 s per pass
+[2026-11-27T10:34:51Z +    20.9s] port check p=0.001 basis Z: 100 inputs; largest difference near the threshold 3.4636583816638478e-06, over all decisions 4.2701611306483755e-05; 0 inputs violate a limit; 0 screen logits not finite; my copy 0.033 s per pass
+[2026-11-27T10:34:51Z +    20.9s] port check passed: 400 inputs
+[2026-11-27T10:34:51Z +    20.9s] ===== p = 0.0015 (order 1): up to 1 blocks of 64 shots per basis, time limit 5 min =====
+[2026-11-27T10:34:51Z +    21.0s] order 1 p=0.0015 X block 0 (seed 40377000): 64 shots screened in 0.1 s; every shot goes to double precision (64 passes); the technical test reports no count by decoder
+[2026-11-27T10:34:52Z +    21.1s] order 1 p=0.0015 Z block 0 (seed 40427000): 64 shots screened in 0.1 s; every shot goes to double precision (64 passes); the technical test reports no count by decoder
+[2026-11-27T10:34:56Z +    25.5s] p = 0.0015: complete; shots made: X 64, Z 64; 0.1 min
+[2026-11-27T10:34:56Z +    25.5s] ===== p = 0.001 (order 2): up to 1 blocks of 64 shots per basis, time limit 5 min =====
+[2026-11-27T10:34:56Z +    25.6s] order 2 p=0.001 X block 0 (seed 40477000): 64 shots screened in 0.1 s; every shot goes to double precision (64 passes); the technical test reports no count by decoder
+[2026-11-27T10:34:56Z +    25.6s] order 2 p=0.001 Z block 0 (seed 40527000): 64 shots screened in 0.1 s; every shot goes to double precision (64 passes); the technical test reports no count by decoder
+[2026-11-27T10:35:01Z +    30.0s] p = 0.001: complete; shots made: X 64, Z 64; 0.1 min
+[2026-11-27T10:35:01Z +    30.2s] part fast, d = T = 11: network of 4 convolutions, SHA-256 22db7ad25b584d7588493d6ef815381c8d1263cfb29f212391a591b285ad0a05; margin of rule 1b 0.0143808391484014919
+[2026-11-27T10:35:01Z +    30.2s] double precision: worker
+[2026-11-27T10:35:01Z +    30.2s] screen: cuda, float32, blocks of 64 shots
+[2026-11-27T10:35:01Z +    30.3s] circuits and matchers at d=11 T=11 for 1 order(s) and 2 bases (0.1 s)
+[2026-11-27T10:35:01Z +    30.7s] stop rule 2: no decision equals 1 on the zero syndrome (my copy and the screen; 2 case(s))
+[2026-11-27T10:35:08Z +    37.9s] port check p=0.0015 basis X: 100 inputs; largest difference near the threshold 9.113254582526764e-06, over all decisions 8.815651050397832e-05; 0 inputs violate a limit; 0 screen logits not finite; my copy 0.070 s per pass
+[2026-11-27T10:35:15Z +    44.5s] port check p=0.0015 basis Z: 100 inputs; largest difference near the threshold 5.166254480215571e-06, over all decisions 8.498403522594344e-05; 0 inputs violate a limit; 0 screen logits not finite; my copy 0.064 s per pass
+[2026-11-27T10:35:15Z +    44.5s] port check passed: 200 inputs
+[2026-11-27T10:35:15Z +    44.5s] ===== p = 0.0015 (order 3): up to 1 blocks of 64 shots per basis, time limit 5 min =====
+[2026-11-27T10:35:15Z +    44.7s] order 3 p=0.0015 X block 0 (seed 40577000): 64 shots screened in 0.1 s; every shot goes to double precision (64 passes); the technical test reports no count by decoder
+[2026-11-27T10:35:15Z +    44.8s] order 3 p=0.0015 Z block 0 (seed 40627000): 64 shots screened in 0.1 s; every shot goes to double precision (64 passes); the technical test reports no count by decoder
+[2026-11-27T10:35:24Z +    53.2s] p = 0.0015: complete; shots made: X 64, Z 64; 0.1 min
+[2026-11-27T10:35:24Z +    53.4s] part accurate, d = T = 9: network of 6 convolutions, SHA-256 a78bc059543aca37a56ca6c7c4ebb791df7830f274a3bfc773e6605ce07e925b; margin of rule 1b 0.0140294394266238243
+[2026-11-27T10:35:24Z +    53.4s] double precision: worker
+[2026-11-27T10:35:24Z +    53.4s] screen: cuda, float32, blocks of 64 shots
+[2026-11-27T10:35:24Z +    53.5s] circuits and matchers at d=9 T=9 for 1 order(s) and 2 bases (0.1 s)
+[2026-11-27T10:35:25Z +    54.1s] stop rule 2: no decision equals 1 on the zero syndrome (my copy and the screen; 2 case(s))
+[2026-11-27T10:35:31Z +    60.4s] port check p=0.0015 basis X: 100 inputs; largest difference near the threshold 4.331628547182831e-06, over all decisions 3.273790954239075e-05; 0 inputs violate a limit; 0 screen logits not finite; my copy 0.061 s per pass
+[2026-11-27T10:35:37Z +    66.5s] port check p=0.0015 basis Z: 100 inputs; largest difference near the threshold 6.773382649760684e-06, over all decisions 3.786717766729453e-05; 0 inputs violate a limit; 0 screen logits not finite; my copy 0.059 s per pass
+[2026-11-27T10:35:37Z +    66.5s] port check passed: 200 inputs
+[2026-11-27T10:35:37Z +    66.5s] ===== p = 0.0015 (order 4): up to 1 blocks of 64 shots per basis, time limit 5 min =====
+[2026-11-27T10:35:37Z +    66.6s] order 4 p=0.0015 X block 0 (seed 40677000): 64 shots screened in 0.1 s; every shot goes to double precision (64 passes); the technical test reports no count by decoder
+[2026-11-27T10:35:37Z +    66.8s] order 4 p=0.0015 Z block 0 (seed 40727000): 64 shots screened in 0.1 s; every shot goes to double precision (64 passes); the technical test reports no count by decoder
+[2026-11-27T10:35:45Z +    74.4s] p = 0.0015: complete; shots made: X 64, Z 64; 0.1 min
+[2026-11-27T10:35:45Z +    74.5s] END: exit code 0 (every order of the run ran to its number of shots)

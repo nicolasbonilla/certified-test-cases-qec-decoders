@@ -1,0 +1,9 @@
+PLAN_SESION_5.md SHA-256 fdc0ebee66aadf5a99e6b78f228a8eafed9c2da8bf541b674c7b247626aaae9e (the pinned value)
+REGLAS_DE_PARADA.md SHA-256 e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a (the accepted file)
+inputs of sessions 2-4: 16 files with their pinned SHA-256 (the list of plan section 0)
+the deposit's copy: 484 files, 225673406 bytes; manifest SHA-256 7d4a084b9d3632616539172de35346b9937b460781ea53fbbf3be8d93bbbd08e (the pinned value); its copy of the plan is the pinned plan
+certified sets: Fast d=9 490 (8 with three faults, 480 at both p), d=11 11, d=13 1; Accurate d=13 584; two proofs only: 25 translations in time at d=9, 1337 sets of the Accurate model (and 8 more at one p only)
+A3: 26 + 9 pairs (set, p) of the flagged lists of sessions 2 and 4 (17 + 6 sets); 61 grid values
+A4: 32 sets in the plan's order; the seven drawn positions: [366, 450, 557, 210, 467, 569, 524] (numpy 2.1.3)
+rule 3, Fast model: prior 131291 (plan section 0) + 0 of earlier runs of part A (declared: 0); part A may still use 1566 of its 1566 passes; internal file certified_sets.json SHA-256 c09405a4d00181d830e7d541f1d544f7c0b350971240a8f4215cdaf1879bdce2
+RESULT: INPUTS OK

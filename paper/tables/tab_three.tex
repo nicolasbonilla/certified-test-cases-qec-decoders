@@ -1,0 +1,45 @@
+\begin{table*}[t]
+\caption{\textbf{The eight certified three-fault failing sets of the Fast pipeline at $d=9$.} Each is
+certified at $p=0.003$ and at $p=0.006$. The columns $|s|$ and $|s'|$ give the numbers of detection events of the set and
+of the residual syndrome that the pre-decoder leaves; $m$ is the smallest $|z_v|$ over the $2\,097$ decisions,
+in double precision. Each mechanism is shown by the circuit fault that Stim's explanation of the detector error
+model returns as its representative; the column ``Mechanism'' gives the index of the mechanism in the
+undecomposed model of the basis at $p=0.006$. The representative is a Pauli term of the two-qubit channel that
+follows a controlled-NOT: $P_{(x,y)}$ on the data qubit at $(x,y)$
+and $P_{\mathrm{a}C(x,y)}$ on the ancilla of the $C$-type check at $(x,y)$, in the coordinates of
+Fig.~\ref{fig:case} (the data qubit of row $i$ and column $j$ sits at $(2i+1,2j+1)$). The fault acts after
+the stated layer (1 to 4) of controlled-NOT gates of the stated round of checks (0 to 8). The last two columns
+give $n_{\mathrm{det}}$, the number of detectors that the mechanism flips, and $q$, its probability at $p=0.003$.}
+\label{tab:three}
+\footnotesize
+\begin{ruledtabular}
+\begin{tabular}{lcccclrccc}
+Set & $|s|$ & $|s'|$ & $m$ & Fault & Representative Pauli fault & Mechanism & Round, layer & $n_{\mathrm{det}}$ & $q$ at $p=0.003$ \\
+\hline
+X:1847 & 3 & 1 & 0.402 & 1 & $Z_{(5,5)}$ & 803 & 0, 3 & 2 & $3.59\times10^{-3}$ \\
+ & & & & 2 & $Z_{(7,7)}$ & 986 & 0, 3 & 2 & $3.59\times10^{-3}$ \\
+ & & & & 3 & $X_{(9,11)}\,Y_{\mathrm{a}Z(8,10)}$ & 1182 & 0, 3 & 3 & $2.00\times10^{-4}$ \\[2pt]
+X:2032 & 6 & 1 & 0.021 & 1 & $Y_{(11,13)}\,Z_{\mathrm{a}Z(10,12)}$ & 362 & 0, 3 & 4 & $2.00\times10^{-4}$ \\
+ & & & & 2 & $Z_{(13,13)}$ & 1535 & 0, 3 & 2 & $3.59\times10^{-3}$ \\
+ & & & & 3 & $Z_{(15,15)}$ & 1718 & 0, 3 & 2 & $3.79\times10^{-3}$ \\[2pt]
+X:3111 & 3 & 3 & 0.210 & 1 & $Z_{(5,7)}\,X_{\mathrm{a}Z(4,6)}$ & 112 & 0, 3 & 3 & $2.00\times10^{-4}$ \\
+ & & & & 2 & $Z_{(7,7)}$ & 986 & 0, 3 & 2 & $3.59\times10^{-3}$ \\
+ & & & & 3 & $Z_{(9,9)}$ & 1169 & 0, 3 & 2 & $3.59\times10^{-3}$ \\[2pt]
+X:10072 & 5 & 1 & 0.353 & 1 & $Z_{(5,5)}\,Y_{\mathrm{a}X(4,4)}$ & 807 & 1, 2 & 4 & $2.00\times10^{-4}$ \\
+ & & & & 2 & $Z_{(7,7)}$ & 986 & 0, 3 & 2 & $3.59\times10^{-3}$ \\
+ & & & & 3 & $X_{(9,11)}\,Y_{\mathrm{a}Z(8,10)}$ & 1182 & 0, 3 & 3 & $2.00\times10^{-4}$ \\[2pt]
+X:10985 & 3 & 1 & 0.043 & 1 & $Z_{(5,5)}$ & 803 & 0, 3 & 2 & $3.59\times10^{-3}$ \\
+ & & & & 2 & $Z_{(7,7)}$ & 986 & 0, 3 & 2 & $3.59\times10^{-3}$ \\
+ & & & & 3 & $Y_{(9,9)}\,X_{\mathrm{a}X(10,10)}$ & 1181 & 0, 3 & 3 & $2.00\times10^{-4}$ \\[2pt]
+Z:11602 & 4 & 1 & 0.567 & 1 & $X_{(3,5)}$ & 1980 & 0, 3 & 2 & $3.79\times10^{-3}$ \\
+ & & & & 2 & $X_{(5,7)}$ & 2043 & 1, 2 & 2 & $4.00\times10^{-4}$ \\
+ & & & & 3 & $Y_{(7,9)}\,Z_{\mathrm{a}Z(8,10)}$ & 2677 & 2, 2 & 4 & $2.00\times10^{-4}$ \\[2pt]
+Z:16744 & 4 & 1 & 0.021 & 1 & $Z_{(9,9)}\,X_{\mathrm{a}X(8,8)}$ & 1380 & 1, 2 & 4 & $2.00\times10^{-4}$ \\
+ & & & & 2 & $X_{(3,5)}$ & 1980 & 0, 3 & 2 & $3.79\times10^{-3}$ \\
+ & & & & 3 & $X_{(5,7)}$ & 2035 & 0, 3 & 2 & $3.59\times10^{-3}$ \\[2pt]
+Z:19028 & 6 & 3 & 0.433 & 1 & $X_{(3,3)}$ & 1986 & 1, 1 & 2 & $1.20\times10^{-3}$ \\
+ & & & & 2 & $X_{(5,7)}$ & 2043 & 1, 2 & 2 & $4.00\times10^{-4}$ \\
+ & & & & 3 & $Y_{(7,7)}\,Y_{\mathrm{a}X(8,8)}$ & 2828 & 2, 3 & 4 & $2.00\times10^{-4}$ \\
+\end{tabular}
+\end{ruledtabular}
+\end{table*}

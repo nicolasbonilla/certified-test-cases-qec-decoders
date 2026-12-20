@@ -1,0 +1,214 @@
+MEASUREMENT F (PLAN_MEDIDA_F.md) -- SUMMARY
+status            : THE MEASUREMENT ENDED; AT LEAST ONE VALUE OF p WAS CUT
+reason            : a p that was cut is given with the shots made (sentence F.04); a cut depends on the clock and on how many shots had to wait for double precision, never on which decoder erred
+exit code         : 14 (at least one value of p was cut)
+program's process : ended with exit code 14, as the run script saw it (124 and 137: the step's time limit or a kill)
+plan              : PLAN_MEDIDA_F.md; SHA-256 found 1ddfaa0d46b376f8a5d98c1fc4a55d21f8e9ee561fcb7e3cd1b4fd4890192a03; pinned in src/f_core.py 1ddfaa0d46b376f8a5d98c1fc4a55d21f8e9ee561fcb7e3cd1b4fd4890192a03; equal: yes
+rules file        : SHA-256 e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a
+code              : hash of src/ and vm/ 544e8549b1b143e878224e482199fe90fc5bfbc518f8283fc9e3daecc54aed20
+weights           : SHA-256 22db7ad25b584d7588493d6ef815381c8d1263cfb29f212391a591b285ad0a05
+versions          : Python 3.13.16; numpy 2.1.3; stim 1.16.0; pymatching 2.4.0; torch 2.11.0+cu130
+graphics card     : Tesla T4 (CUDA compute capability 7.5); the screen ran on: cuda
+double precision  : my copy (pipeline.run_network, mode f64); 24866 passes; run in: worker
+numbers as planned: yes
+minutes           : 468 of 540
+
+This measurement was decided and planned AFTER all the results of sessions 1 to 6 were seen, and because of them.  It is a separate study with its own rules, its own plan and its own count: it does not raise the cap of rule 3 and adds no candidate to the searches.  The passes of the Fast network made here (the port check and stop rule 2 included) are counted in the ledger of this measurement, not in the ledger of rule 3; the two ledgers are never added.  The independent reader's gate: reports/44 (run only with conditions).
+
+STOP RULE 2 (zero syndrome): no decision equals 1 (my copy in double precision and the screen, both bases)
+PORT CHECK at d = 9: passed; 800 inputs; largest difference over all decisions 4.594e-05 (limit 0.01), near the threshold 7.603e-06 (limit 0.001); decisions differing outside the margin 0, inside 0; logits not finite 0
+
+WHAT THE PLAN LETS THE RESULT SAY (section 4; per p, the two bases together; the sign test rejects when its
+p-value is below 0.05 / 4 = 0.0125; F.01 or F.02 needs it to reject, in the same direction, for the three pairs of
+discordant counts of plan section 2; intervals: exact, two-sided, 2.5 % in each tail)
+  After a stop (plan section 5): After exit 15 no sentence is said for any p.  After exit 10 (the cap of double-precision passes, a signal, the notebook killed from outside), a p whose status is "complete" or "cut" keeps its sentences, and the p that was in progress has none.  Nothing is resumed or repeated.  [An exit 10 of ANY OTHER cause -- a defect found by the program in its own bookkeeping, an unexpected error, a cause that is not recorded -- is treated as exit 15: no sentence for any p.]
+  F.01 p = 0.003  does not apply (sign test at the level 0.0125 on the three pairs: (i) n10 = 1654 against n01 = 1675, p-value 0.7289, does not reject; (ii) n10 = 1654 against n01 = 1675, p-value 0.7289, does not reject; (iii) n10 = 1654 against n01 = 1675, p-value 0.7289, does not reject: the three do not all reject in the same direction)
+  F.02 p = 0.003  does not apply (sign test at the level 0.0125 on the three pairs: (i) n10 = 1654 against n01 = 1675, p-value 0.7289, does not reject; (ii) n10 = 1654 against n01 = 1675, p-value 0.7289, does not reject; (iii) n10 = 1654 against n01 = 1675, p-value 0.7289, does not reject: the three do not all reject in the same direction)
+  F.03 p = 0.003  applies: at p = 0.003, the difference is not significant at this sample size: 2347 against 2368 in 1900000 shots (sign test on the three pairs of discordant counts, p-values: final 0.7289; the screen's alone 0.7289; with the changes implied by the sample 0.7289)
+  F.04 p = 0.003  applies: p = 0.003: 1900000 shots made of the 2000000 planned; cut by its time limit
+  F.01 p = 0.002  does not apply (sign test at the level 0.0125 on the three pairs: (i) n10 = 572 against n01 = 501, p-value 0.03255, does not reject; (ii) n10 = 572 against n01 = 501, p-value 0.03255, does not reject; (iii) n10 = 572 against n01 = 501, p-value 0.03255, does not reject: the three do not all reject in the same direction)
+  F.02 p = 0.002  does not apply (sign test at the level 0.0125 on the three pairs: (i) n10 = 572 against n01 = 501, p-value 0.03255, does not reject; (ii) n10 = 572 against n01 = 501, p-value 0.03255, does not reject; (iii) n10 = 572 against n01 = 501, p-value 0.03255, does not reject: the three do not all reject in the same direction)
+  F.03 p = 0.002  applies: at p = 0.002, the difference is not significant at this sample size: 729 against 658 in 3600000 shots (sign test on the three pairs of discordant counts, p-values: final 0.03255; the screen's alone 0.03255; with the changes implied by the sample 0.03255)
+  F.04 p = 0.002  applies: p = 0.002: 3600000 shots made of the 6000000 planned; cut by its time limit
+  F.01 p = 0.0015  applies: at p = 0.0015, d = 9, the Fast pipeline made more logical errors than PyMatching alone on the same shots: 387 against 276 in 6600000 shots; ratio 1.4 (95 % conditional interval 1.22 to 1.61)
+  F.02 p = 0.0015  does not apply (sign test at the level 0.0125 on the three pairs: (i) n10 = 322 against n01 = 211, p-value 1.744e-06, rejects (more); (ii) n10 = 322 against n01 = 211, p-value 1.744e-06, rejects (more); (iii) n10 = 322 against n01 = 211, p-value 1.744e-06, rejects (more): all three reject with n10 > n01)
+  F.03 p = 0.0015  does not apply (sign test at the level 0.0125 on the three pairs: (i) n10 = 322 against n01 = 211, p-value 1.744e-06, rejects (more); (ii) n10 = 322 against n01 = 211, p-value 1.744e-06, rejects (more); (iii) n10 = 322 against n01 = 211, p-value 1.744e-06, rejects (more): all three reject with n10 > n01)
+  F.04 p = 0.0015  applies: p = 0.0015: 6600000 shots made of the 12000000 planned; cut by its time limit
+  F.01 p = 0.001  applies: at p = 0.001, d = 9, the Fast pipeline made more logical errors than PyMatching alone on the same shots: 181 against 88 in 15600000 shots; ratio 2.06 (95 % conditional interval 1.62 to 2.6)
+  F.02 p = 0.001  does not apply (sign test at the level 0.0125 on the three pairs: (i) n10 = 161 against n01 = 68, p-value 7.086e-10, rejects (more); (ii) n10 = 161 against n01 = 68, p-value 7.086e-10, rejects (more); (iii) n10 = 161 against n01 = 68, p-value 7.086e-10, rejects (more): all three reject with n10 > n01)
+  F.03 p = 0.001  does not apply (sign test at the level 0.0125 on the three pairs: (i) n10 = 161 against n01 = 68, p-value 7.086e-10, rejects (more); (ii) n10 = 161 against n01 = 68, p-value 7.086e-10, rejects (more); (iii) n10 = 161 against n01 = 68, p-value 7.086e-10, rejects (more): all three reject with n10 > n01)
+  F.04 p = 0.001  applies: p = 0.001: 15600000 shots made of the 40000000 planned; cut by its time limit
+  F.05  does not apply (the pattern 'more logical errors (F.01) at the lower values of p, fewer or as many (n10 <= n01 in the three pairs) at the higher ones' does not hold)
+  F.05, the readings (only the strict one can make the sentence apply; the other two are descriptive, not a sentence): by_counts (descriptive, not a sentence): between p = 0.002 and p = 0.003; by_sentences (descriptive, not a sentence): between p = 0.0015 and p = 0.002; strict (the one applied): no
+
+THE COUNTS (those of double precision on the discordant shots, those of the screen elsewhere)
+
+p = 0.003 (order 1): CUT BY its time limit; 1900000 shots made of 2000000 planned; 31.81 min of 30; 1005 shots per second while screening
+  THE CUT, with the numbers that decided it: cut by its time limit; before Z block 9; this p had used 1892.74 s of its 1800 s; to the end of the step 28070.3 s; to the session's deadline 27590.3 s; passes waiting for double precision 444, at 0.04953 s per pass measured (8355 passes timed) = 21.9894 s; one more block 125.124 s; reserve 120 s; so one more block needed 267.114 s
+                                               two bases together                   basis X                   basis Z
+  shots made                                              1900000                   1000000                    900000
+  both right                                              1895978                    997929                    898049
+  pipeline wrong only (n10)                                  1654                       826                       828
+  matcher wrong only (n01)                                   1675                       894                       781
+  both wrong (n11)                                            693                       351                       342
+  logical errors, pipeline                                   2347                      1177                      1170
+    rate                                                 0.001235                  0.001177                    0.0013
+    exact 95 % interval                      0.001186 to 0.001286      0.001111 to 0.001246      0.001227 to 0.001377
+  logical errors, PyMatching alone                           2368                      1245                      1123
+    rate                                                 0.001246                  0.001245                  0.001248
+    exact 95 % interval                      0.001197 to 0.001298      0.001177 to 0.001316      0.001176 to 0.001323
+  sign test n10 against n01, p-value                       0.7289                    0.1062                    0.2515
+  ratio of the two rates                                   0.9911                    0.9454                     1.042
+    its 95 % CONDITIONAL interval                  0.9443 to 1.04           0.8833 to 1.012            0.972 to 1.117
+  discordant shots re-evaluated                              3329                      1720                      1609
+    of which the outcome changed                                0                         0                         0
+  by the screen alone: n10 / n01                      1654 / 1675                 826 / 894                 828 / 781
+  (the columns 'basis X' and 'basis Z', their sign tests included, are descriptive, not a sentence: only the two bases together decide; the ratio's interval is conditional on the number of discordant shots and on the number of shots on which both are wrong (their own sampling variation is not in it))
+  the three pairs of discordant counts (plan section 2: F.01 or F.02 is said only if the sign test rejects, in the same direction, for all three):
+    (i)   final                                      n10 = 1654, n01 = 1675; p-value 0.7289; does not reject
+    (ii)  the screen's alone                         n10 = 1654, n01 = 1675; p-value 0.7289; does not reject
+    (iii) final + the changes implied by the sample  n10 = 1654, n01 = 1675; p-value 0.7289; does not reject   [added to n10: 0, rounded to 0 (observed in the sample 0 + implied for the 50237 not re-evaluated 0); added to n01: 0, rounded to 0 (observed 0 + implied 0)]
+    decision for this p: not significant (F.03): the three do not all reject in the same direction
+  concordant shots with a screen decision inside the margin of rule 1b: 55707; re-evaluated: 5470 (the sample fixed by a hash of the shot, 1 in 10); outcome changed: 0
+    not re-evaluated: 50237; if the 50237 not re-evaluated change at the rate of the sample: about 0 of them (at most 33.87 with the upper end of the exact 95 % interval of that rate)
+  the screen against double precision on the 8799 re-evaluated shots of the closed blocks: largest difference over all decisions 4.964e-05, near the threshold 1.498e-05; decisions that differ inside the margin 0, outside 0
+  basis X: 10 blocks closed; seeds 20377000 to 20377009; zero-syndrome shots 2
+  basis Z: 9 blocks closed; seeds 20427000 to 20427008; zero-syndrome shots 0
+
+p = 0.002 (order 2): CUT BY its time limit; 3600000 shots made of 6000000 planned; 60.27 min of 60; 997.4 shots per second while screening
+  THE CUT, with the numbers that decided it: cut by its time limit; before X block 18; this p had used 3610.14 s of its 3600 s; to the end of the step 24444 s; to the session's deadline 23964 s; passes waiting for double precision 176, at 0.05025 s per pass measured (14227 passes timed) = 8.84366 s; one more block 109.839 s; reserve 120 s; so one more block needed 238.683 s
+                                               two bases together                   basis X                   basis Z
+  shots made                                              3600000                   1800000                   1800000
+  both right                                              3598770                   1799400                   1799370
+  pipeline wrong only (n10)                                   572                       275                       297
+  matcher wrong only (n01)                                    501                       255                       246
+  both wrong (n11)                                            157                        70                        87
+  logical errors, pipeline                                    729                       345                       384
+    rate                                                0.0002025                 0.0001917                 0.0002133
+    exact 95 % interval                    0.0001881 to 0.0002177      0.000172 to 0.000213    0.0001925 to 0.0002358
+  logical errors, PyMatching alone                            658                       325                       333
+    rate                                                0.0001828                 0.0001806                  0.000185
+    exact 95 % interval                    0.0001691 to 0.0001973    0.0001615 to 0.0002013     0.0001657 to 0.000206
+  sign test n10 against n01, p-value                      0.03255                    0.4092                    0.0318
+  ratio of the two rates                                    1.108                     1.062                     1.153
+    its 95 % CONDITIONAL interval                  1.008 to 1.217            0.925 to 1.218            1.012 to 1.313
+  discordant shots re-evaluated                              1073                       530                       543
+    of which the outcome changed                                0                         0                         0
+  by the screen alone: n10 / n01                        572 / 501                 275 / 255                 297 / 246
+  (the columns 'basis X' and 'basis Z', their sign tests included, are descriptive, not a sentence: only the two bases together decide; the ratio's interval is conditional on the number of discordant shots and on the number of shots on which both are wrong (their own sampling variation is not in it))
+  the three pairs of discordant counts (plan section 2: F.01 or F.02 is said only if the sign test rejects, in the same direction, for all three):
+    (i)   final                                      n10 = 572, n01 = 501; p-value 0.03255; does not reject
+    (ii)  the screen's alone                         n10 = 572, n01 = 501; p-value 0.03255; does not reject
+    (iii) final + the changes implied by the sample  n10 = 572, n01 = 501; p-value 0.03255; does not reject   [added to n10: 0, rounded to 0 (observed in the sample 0 + implied for the 41549 not re-evaluated 0); added to n01: 0, rounded to 0 (observed 0 + implied 0)]
+    decision for this p: not significant (F.03): the three do not all reject in the same direction
+  concordant shots with a screen decision inside the margin of rule 1b: 46080; re-evaluated: 4531 (the sample fixed by a hash of the shot, 1 in 10); outcome changed: 0
+    not re-evaluated: 41549; if the 41549 not re-evaluated change at the rate of the sample: about 0 of them (at most 33.81 with the upper end of the exact 95 % interval of that rate)
+  the screen against double precision on the 5604 re-evaluated shots of the closed blocks: largest difference over all decisions 5.243e-05, near the threshold 1.488e-05; decisions that differ inside the margin 0, outside 0
+  basis X: 18 blocks closed; seeds 20477000 to 20477017; zero-syndrome shots 90
+  basis Z: 18 blocks closed; seeds 20527000 to 20527017; zero-syndrome shots 102
+
+p = 0.0015 (order 3): CUT BY its time limit; 6600000 shots made of 12000000 planned; 110.4 min of 110; 996.6 shots per second while screening
+  THE CUT, with the numbers that decided it: cut by its time limit; before X block 33; this p had used 6623.94 s of its 6600 s; to the end of the step 17813.8 s; to the session's deadline 17333.8 s; passes waiting for double precision 78, at 0.0489 s per pass measured (19607 passes timed) = 3.81426 s; one more block 105.693 s; reserve 120 s; so one more block needed 229.507 s
+                                               two bases together                   basis X                   basis Z
+  shots made                                              6600000                   3300000                   3300000
+  both right                                              6599402                   3299704                   3299698
+  pipeline wrong only (n10)                                   322                       148                       174
+  matcher wrong only (n01)                                    211                       111                       100
+  both wrong (n11)                                             65                        37                        28
+  logical errors, pipeline                                    387                       185                       202
+    rate                                                5.864e-05                 5.606e-05                 6.121e-05
+    exact 95 % interval                    5.294e-05 to 6.478e-05    4.827e-05 to 6.475e-05    5.306e-05 to 7.026e-05
+  logical errors, PyMatching alone                            276                       148                       128
+    rate                                                4.182e-05                 4.485e-05                 3.879e-05
+    exact 95 % interval                    3.703e-05 to 4.705e-05    3.791e-05 to 5.268e-05    3.236e-05 to 4.612e-05
+  sign test n10 against n01, p-value                    1.744e-06                    0.0251                 9.186e-06
+  ratio of the two rates                                    1.402                      1.25                     1.578
+    its 95 % CONDITIONAL interval                  1.218 to 1.613            1.027 to 1.519            1.284 to 1.937
+  discordant shots re-evaluated                               533                       259                       274
+    of which the outcome changed                                0                         0                         0
+  by the screen alone: n10 / n01                        322 / 211                 148 / 111                 174 / 100
+  (the columns 'basis X' and 'basis Z', their sign tests included, are descriptive, not a sentence: only the two bases together decide; the ratio's interval is conditional on the number of discordant shots and on the number of shots on which both are wrong (their own sampling variation is not in it))
+  the three pairs of discordant counts (plan section 2: F.01 or F.02 is said only if the sign test rejects, in the same direction, for all three):
+    (i)   final                                      n10 = 322, n01 = 211; p-value 1.744e-06; rejects (more)
+    (ii)  the screen's alone                         n10 = 322, n01 = 211; p-value 1.744e-06; rejects (more)
+    (iii) final + the changes implied by the sample  n10 = 322, n01 = 211; p-value 1.744e-06; rejects (more)   [added to n10: 0, rounded to 0 (observed in the sample 0 + implied for the 42037 not re-evaluated 0); added to n01: 0, rounded to 0 (observed 0 + implied 0)]
+    decision for this p: MORE logical errors of the pipeline (F.01)
+  concordant shots with a screen decision inside the margin of rule 1b: 46786; re-evaluated: 4749 (the sample fixed by a hash of the shot, 1 in 10); outcome changed: 0
+    not re-evaluated: 42037; if the 42037 not re-evaluated change at the rate of the sample: about 0 of them (at most 32.64 with the upper end of the exact 95 % interval of that rate)
+  the screen against double precision on the 5282 re-evaluated shots of the closed blocks: largest difference over all decisions 4.821e-05, near the threshold 1.441e-05; decisions that differ inside the margin 0, outside 0
+  basis X: 33 blocks closed; seeds 20577000 to 20577032; zero-syndrome shots 2051
+  basis Z: 33 blocks closed; seeds 20627000 to 20627032; zero-syndrome shots 2063
+
+p = 0.001 (order 4): CUT BY its time limit; 15600000 shots made of 40000000 planned; 260.7 min of 260; 997.5 shots per second while screening
+  THE CUT, with the numbers that decided it: cut by its time limit; before X block 78; this p had used 15643.2 s of its 15600 s; to the end of the step 2167.78 s; to the session's deadline 1687.78 s; passes waiting for double precision 32, at 0.04843 s per pass measured (24834 passes timed) = 1.54969 s; one more block 102.648 s; reserve 120 s; so one more block needed 224.198 s
+                                               two bases together                   basis X                   basis Z
+  shots made                                             15600000                   7800000                   7800000
+  both right                                             15599751                   7799891                   7799860
+  pipeline wrong only (n10)                                   161                        69                        92
+  matcher wrong only (n01)                                     68                        30                        38
+  both wrong (n11)                                             20                        10                        10
+  logical errors, pipeline                                    181                        79                       102
+    rate                                                 1.16e-05                 1.013e-05                 1.308e-05
+    exact 95 % interval                    9.974e-06 to 1.342e-05    8.019e-06 to 1.262e-05    1.066e-05 to 1.587e-05
+  logical errors, PyMatching alone                             88                        40                        48
+    rate                                                5.641e-06                 5.128e-06                 6.154e-06
+    exact 95 % interval                     4.524e-06 to 6.95e-06    3.664e-06 to 6.983e-06    4.537e-06 to 8.159e-06
+  sign test n10 against n01, p-value                    7.086e-10                 0.0001109                 2.431e-06
+  ratio of the two rates                                    2.057                     1.975                     2.125
+    its 95 % CONDITIONAL interval                  1.622 to 2.604            1.382 to 2.808            1.534 to 2.941
+  discordant shots re-evaluated                               229                        99                       130
+    of which the outcome changed                                0                         0                         0
+  by the screen alone: n10 / n01                         161 / 68                   69 / 30                   92 / 38
+  (the columns 'basis X' and 'basis Z', their sign tests included, are descriptive, not a sentence: only the two bases together decide; the ratio's interval is conditional on the number of discordant shots and on the number of shots on which both are wrong (their own sampling variation is not in it))
+  the three pairs of discordant counts (plan section 2: F.01 or F.02 is said only if the sign test rejects, in the same direction, for all three):
+    (i)   final                                      n10 = 161, n01 = 68; p-value 7.086e-10; rejects (more)
+    (ii)  the screen's alone                         n10 = 161, n01 = 68; p-value 7.086e-10; rejects (more)
+    (iii) final + the changes implied by the sample  n10 = 161, n01 = 68; p-value 7.086e-10; rejects (more)   [added to n10: 0, rounded to 0 (observed in the sample 0 + implied for the 44556 not re-evaluated 0); added to n01: 0, rounded to 0 (observed 0 + implied 0)]
+    decision for this p: MORE logical errors of the pipeline (F.01)
+  concordant shots with a screen decision inside the margin of rule 1b: 49508; re-evaluated: 4952 (the sample fixed by a hash of the shot, 1 in 10); outcome changed: 0
+    not re-evaluated: 44556; if the 44556 not re-evaluated change at the rate of the sample: about 0 of them (at most 33.18 with the upper end of the exact 95 % interval of that rate)
+  the screen against double precision on the 5181 re-evaluated shots of the closed blocks: largest difference over all decisions 5.147e-05, near the threshold 1.517e-05; decisions that differ inside the margin 2, outside 0
+  basis X: 78 blocks closed; seeds 20677000 to 20677077; zero-syndrome shots 57599
+  basis Z: 78 blocks closed; seeds 20727000 to 20727077; zero-syndrome shots 57351
+
+THE LEDGER OF THE MEASUREMENT (f_ledger.json; NOT the ledger of rule 3, which is not read or written)
+  screened shots: 27700000 of the cap 60000000; double-precision passes: 25668 of the cap 400000 (of which the measurement 24866); screen passes apart, not in the cap: 802
+  p of order 1 (0.003): screened X 1000000, Z 900000; double precision X: discordant 1720, rest 0, sample 2819; Z: discordant 1609, rest 0, sample 2651
+  p of order 2 (0.002): screened X 1800000, Z 1800000; double precision X: discordant 530, rest 0, sample 2223; Z: discordant 543, rest 0, sample 2308
+  p of order 3 (0.0015): screened X 3300000, Z 3300000; double precision X: discordant 259, rest 0, sample 2346; Z: discordant 274, rest 0, sample 2403
+  p of order 4 (0.001): screened X 7800000, Z 7800000; double precision X: discordant 99, rest 0, sample 2423; Z: discordant 130, rest 0, sample 2529
+  the port check and stop rule 2, in this ledger too (plan section 3): port_check_f64 800, port_check_screen 800, rule2_f64 2, rule2_screen 2
+
+THE CLOCKS OF THE SESSION (what a cut is decided with: the clock and numbers of passes, never a count by decoder)
+  seconds per double-precision pass, measured: 0.04825 (24866 passes timed in 1199.89 s); one block: 101.002 s to screen, 34 passes; no new block while the passes waiting stand for more than 150 s; a block must be finished 120 s before the end of the step; launches of the screen that fell back to the synchronous path: 0
+
+SAID WITH THE RESULT (plan sections 2 and 4)
+  - the counts are those of my copy (double precision on the shots that the screen found discordant, single precision elsewhere), not of the vendor's 16-bit runner
+  - the interval of the ratio is conditional on the number of discordant shots and on the number of shots on which both are wrong
+  - the tests per basis are descriptive: only the test of the two bases together decides a sentence
+  - a cut depends on the clock and on how many shots had to wait for double precision (the discordant ones and the sampled in-margin ones), never on which of the two decoders erred; the sign test, conditional on the number of discordant shots, stays exact; the intervals of the two rates assume a number of shots fixed in advance and are nominal to that extent
+  - the 20,000 shots of rule 1 are not pooled with these
+  - one run: the measurement is not resumed and not repeated; Stim gives the same shots for a seed only on the same kind of machine (the SHA-256 of every block's shots is stored)
+
+NOT SAID, WHATEVER THE OUTCOME (plan section 4)
+  - anything about other distances, other models, other noise models or the vendor's deployed arithmetic (the vendor's 16-bit runner is not what is measured: rule 1 compared it with my copy at p = 0.006 and 0.003 only)
+  - that the certified failing sets cause the difference (the measurement does not identify the faults of a shot)
+  - any extrapolation in p or in d; no crossing point beyond a bracket between two values of p; no fitted curve
+  - (i) that this measurement meets, decides or redefines criterion (b) of rule 5, whose outcome stays as the paper's appendix gives it
+  - (ii) that it was foreseen by REGLAS_DE_PARADA.md or is a stage of the audit
+  - (iii) that every forward pass of the Fast network was counted against the cap
+  - (iv) anything drawn from a single shot: no shot of this measurement is turned into a fault set, a candidate, a hit or a certified case, and none seeds a search, in this paper
+  - (v) that a number published by the vendor is contradicted: its tables stop at p = 0.003, and three of the four values of p here lie below them
+
+FLAGS
+  none
+
+STEPS (name, exit code, seconds)
+  00_weights_fast  0  0
+  00_model_fast  0  0
+  01_selfcheck_base  0  25
+  01_selfcheck_f  0  217
+  02_measure  14  27834
+
+Per block (seed, SHA-256 of its shots, the four counts by the screen and after the re-evaluation, the shots
+re-evaluated and changed): f_results.json, 'per_p' -> p -> 'blocks'.

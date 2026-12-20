@@ -1,0 +1,479 @@
+[session 2026-11-21T19:42:30Z] Idea A, session 5, part B.  Output: /kaggle/temp/ideaA_work/session5b
+[session 2026-11-21T19:42:30Z] machine: 4 logical CPUs; Linux 6.18.55+; Kaggle: 1; session cap: 540 min, of which 0 already used
+               total        used        free      shared  buff/cache   available
+Mem:              31           1          24           0           5          30
+Swap:              0           0           0
+        | RULES GATE: file /kaggle/working/ideaA_code/REGLAS_DE_PARADA.md
+        | RULES GATE: SHA-256 e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a (11544 bytes)
+        | RULES GATE: text of the 'Segundo cambio' block without its last line (lines 37-109): SHA-256 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d; pinned in rules_gate.py: 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d; identical: yes
+        | RULES GATE: ACCEPTED: line 111 of the rules file is the last line of the 'Segundo cambio' block and reads '> **Aceptación:** ACEPTADO por el autor el 16-11-2026'; the text of the block without that line is the pinned text (SHA-256 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d) (date 2026-11-16)
+[session 2026-11-21T19:42:30Z] stop rules file: /kaggle/working/ideaA_code/REGLAS_DE_PARADA.md; SHA-256 e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a; rules_gate.py found the author's acceptance
+[session 2026-11-21T19:42:31Z] plan of the session: /kaggle/working/ideaA_code/PLAN_SESION_5.md; SHA-256 e14322188dc3b240d02d4ab6e4281ec1c5b5d9943489a821776fc43c3a6a9bb5; pinned in src/s5b_core.py: e14322188dc3b240d02d4ab6e4281ec1c5b5d9943489a821776fc43c3a6a9bb5
+[session 2026-11-21T19:42:31Z] earlier runs of part B declared: 0; session5b_prior/ present: 0
+[session 2026-11-21T19:42:31Z] START 00_gmpy2 (time limit 10 min); log: /kaggle/temp/ideaA_work/session5b/logs/00_gmpy2.log
+[session 2026-11-21T19:42:34Z] END   00_gmpy2: exit code 0 after 0 min 3 s
+        | Collecting gmpy2==2.2.1
+        |   Downloading gmpy2-2.2.1-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (2.8 kB)
+        | Downloading gmpy2-2.2.1-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (1.7 MB)
+        |    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.7/1.7 MB 13.7 MB/s  0:00:00
+        | Installing collected packages: gmpy2
+        | Successfully installed gmpy2-2.2.1
+[session 2026-11-21T19:42:34Z] gmpy2 2.2.1 (the pinned version): R4.3 uses MPFR
+        | PLAN_SESION_5.md SHA-256 e14322188dc3b240d02d4ab6e4281ec1c5b5d9943489a821776fc43c3a6a9bb5 (the pinned value)
+        | REGLAS_DE_PARADA.md SHA-256 e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a (the accepted file)
+        | inputs: compare_fast_d9_summary.json cca2a5a4c20a, s3_rule3_ledger_fast.json 8e51bbe50ba2, section1_results.json 843b3f74f568, transfer_results.json e32e5a511cfe
+        | patterns: 490 ({'X': 283, 'Z': 207}); three-fault patterns 8; session 3's images at d = 13: 48; rule 1 of the Fast model: PASS, margin 0.014380839148401492
+        | rule 3, Fast model: prior 132857 (session 3: 131291; reserved for part A: 1566; earlier runs of part B: 0 passes, 0 run(s); declared earlier runs: 0); already started in this folder: 0; allowed: 362000; planned for part B: 362000
+        | RESULT: INPUTS OK
+[session 2026-11-21T19:42:40Z] python: /usr/bin/python3; code hash: dafd3f02bc187a39652b10abf42a728cbb2999c361bd3d4a80c74806ba151b03; graphics card: Tesla T4 (CUDA compute capability 7.5); REQUIRE_GPU=1
+[session 2026-11-21T19:42:40Z] free disk space in the output folder: 2514 GB
+[session 2026-11-21T19:42:40Z] START 00_weights_fast (time limit 5 min); log: /kaggle/temp/ideaA_work/session5b/logs/00_weights_fast.log
+[session 2026-11-21T19:42:40Z] END   00_weights_fast: exit code 0 after 0 min 0 s
+        |     receptive_field    = 9
+        | tensors     : 8, 912772 elements in total
+        |     key                    dtype shape                    elements          min          max       max|v|
+        |     net.0.bias             F16   (128,)                        128   [three statistics of the weight file removed in the public deposit]
+        |     net.0.weight           F16   (128, 4, 3, 3, 3)           13824   [three statistics of the weight file removed in the public deposit]
+        |     net.3.bias             F16   (128,)                        128   [three statistics of the weight file removed in the public deposit]
+        |     net.3.weight           F16   (128, 128, 3, 3, 3)        442368   [three statistics of the weight file removed in the public deposit]
+        |     net.6.bias             F16   (128,)                        128   [three statistics of the weight file removed in the public deposit]
+        |     net.6.weight           F16   (128, 128, 3, 3, 3)        442368   [three statistics of the weight file removed in the public deposit]
+        |     net.9.bias             F16   (4,)                            4   [three statistics of the weight file removed in the public deposit]
+        |     net.9.weight           F16   (4, 128, 3, 3, 3)           13824   [three statistics of the weight file removed in the public deposit]
+        | RESULT: OK
+[session 2026-11-21T19:42:40Z] START 00_model_fast (time limit 5 min); log: /kaggle/temp/ideaA_work/session5b/logs/00_model_fast.log
+[session 2026-11-21T19:42:40Z] END   00_model_fast: exit code 0 after 0 min 0 s
+        | parameters       : 912772
+        | all values fp16  : True
+        |     layer         in   out       max|w|       max|b|     max_o sum|w|
+        |     net.0          4   128   [three statistics of the weight file removed in the public deposit]
+        |     net.3        128   128   [three statistics of the weight file removed in the public deposit]
+        |     net.6        128   128   [three statistics of the weight file removed in the public deposit]
+        |     net.9        128     4   [three statistics of the weight file removed in the public deposit]
+        | weights-only bound on |fp16 logit - exact logit| (the margin of the ORIGINAL stop rule 1,
+        | most favourable rounding model)           : 7.14148e+07
+        | weights-only bound on |logit|              : 1.76875e+10
+        | (compare_reference.py reports how many decisions such a margin would swallow)
+        | RESULT: OK
+[session 2026-11-21T19:42:40Z] START 01_selfcheck (time limit 12 min); log: /kaggle/temp/ideaA_work/session5b/logs/01_selfcheck.log
+[session 2026-11-21T19:44:05Z] END   01_selfcheck: exit code 0 after 1 min 25 s
+        | 
+        | FLAGS
+        |   (none)
+        | 
+        | Exit code of this summary: 0 (no hit).  0 no hit; 14 incomplete (no hit file after the search had started counting, so whether there are hits is not known; or the search's step limit was reached); 20 hits, none demonstrated; 21 rule 5(a) holds; 11 a real difference or stop rule 2; 13 a defect; 15 the 32-bit screen disagrees with my copy
+        | Nothing was shut down or deleted by the session.  Nothing was published.
+        | 
+        | pass  test_session4.test_the_step_limit_of_the_search_is_not_exhausted   0.00s
+        | pass  test_session4.test_the_verdicts_rule_5a_and_the_exit_codes_on_constructed_inputs   0.00s
+        | ------------------------------------------------------------------------------
+        | tests passed: 154   failed: 0   total time: 83.6s
+        | RESULT: OK
+[session 2026-11-21T19:44:05Z] START 01_selfcheck_5b (time limit 15 min); log: /kaggle/temp/ideaA_work/session5b/logs/01_selfcheck_5b.log
+[session 2026-11-21T19:44:56Z] END   01_selfcheck_5b: exit code 0 after 0 min 51 s
+        |   counted apart (stop rule 2, confirm_hits.py's own pass, what NVIDIA's records say ran): null
+        | 
+        | FLAGS
+        |   (none)
+        | 
+        | Exit code of this summary: 15 (the 32-bit screen disagrees with my copy).  0 no hit; 14 incomplete; 20 hits, none certified; 21 a certified failing set; 11 a real difference or stop rule 2; 13 a defect; 15 the 32-bit screen disagrees with my copy
+        | Nothing was shut down or deleted by the session.  Nothing was published.
+        | 
+        | pass  test_session5b.test_the_summary_and_the_readings_on_constructed_files         0.04s
+        | ------------------------------------------------------------------------------
+        | tests passed: 23   failed: 0   total time: 49.5s
+        | RESULT: OK
+[session 2026-11-21T19:44:56Z] START 01_port_check_d13 (time limit 42 min); log: /kaggle/temp/ideaA_work/session5b/logs/01_port_check_d13.log
+[session 2026-11-21T19:46:19Z] END   01_port_check_d13: exit code 0 after 1 min 23 s
+        | [2026-11-21T19:45:42Z +    45.9s] port check d'=13 basis X: 300 inputs; largest Delta_near 2.348237901972361e-05, Delta_all 5.148100198226757e-05; 0 inputs violate a limit; 0 screen logits not finite
+        | [2026-11-21T19:46:18Z +    81.6s] port check d'=13 basis Z: 300 inputs; largest Delta_near 1.5978468201671703e-05, Delta_all 5.048171481902841e-05; 0 inputs violate a limit; 0 screen logits not finite
+        | port check d' = 13: passed True; screen {'device': 'cuda', 'dtype': 'float32', 'gpu_name': 'Tesla T4', 'tf32_probe_exact': True}; zero syndrome (decisions equal to 1): {'X': {'screen': 0, 'my_copy_f64': 0}, 'Z': {'screen': 0, 'my_copy_f64': 0}}; screen logits not finite: {'X': 0, 'Z': 0}
+        | RESULT: PORT CHECK PASSED
+[session 2026-11-21T19:46:19Z] START 01_port_check_d17 (time limit 41 min); log: /kaggle/temp/ideaA_work/session5b/logs/01_port_check_d17.log
+[session 2026-11-21T19:49:14Z] END   01_port_check_d17: exit code 0 after 2 min 55 s
+        | [2026-11-21T19:47:54Z +    95.0s] port check d'=17 basis X: 300 inputs; largest Delta_near 1.3906538900210208e-05, Delta_all 9.347005894255744e-05; 0 inputs violate a limit; 0 screen logits not finite
+        | [2026-11-21T19:49:13Z +   174.4s] port check d'=17 basis Z: 300 inputs; largest Delta_near 1.4711620031082617e-05, Delta_all 9.876635908057096e-05; 0 inputs violate a limit; 0 screen logits not finite
+        | port check d' = 17: passed True; screen {'device': 'cuda', 'dtype': 'float32', 'gpu_name': 'Tesla T4', 'tf32_probe_exact': True}; zero syndrome (decisions equal to 1): {'X': {'screen': 0, 'my_copy_f64': 0}, 'Z': {'screen': 0, 'my_copy_f64': 0}}; screen logits not finite: {'X': 0, 'Z': 0}
+        | RESULT: PORT CHECK PASSED
+[session 2026-11-21T19:49:14Z] START 01_port_check_d21 (time limit 38 min); log: /kaggle/temp/ideaA_work/session5b/logs/01_port_check_d21.log
+[session 2026-11-21T19:54:36Z] END   01_port_check_d21: exit code 0 after 5 min 22 s
+        | [2026-11-21T19:52:08Z +   173.4s] port check d'=21 basis X: 300 inputs; largest Delta_near 2.0401894523125463e-05, Delta_all 9.725049187281343e-05; 0 inputs violate a limit; 0 screen logits not finite
+        | [2026-11-21T19:54:34Z +   319.7s] port check d'=21 basis Z: 300 inputs; largest Delta_near 2.0528207092196382e-05, Delta_all 6.439471591690449e-05; 0 inputs violate a limit; 0 screen logits not finite
+        | port check d' = 21: passed True; screen {'device': 'cuda', 'dtype': 'float32', 'gpu_name': 'Tesla T4', 'tf32_probe_exact': True}; zero syndrome (decisions equal to 1): {'X': {'screen': 0, 'my_copy_f64': 0}, 'Z': {'screen': 0, 'my_copy_f64': 0}}; screen logits not finite: {'X': 0, 'Z': 0}
+        | RESULT: PORT CHECK PASSED
+[session 2026-11-21T19:54:36Z] START 02_search_d13 (time limit 40 min); log: /kaggle/temp/ideaA_work/session5b/logs/02_search_d13.log
+[session 2026-11-21T20:13:06Z] END   02_search_d13: exit code 8 after 18 min 30 s
+        | family T' basis Z: 207 of budget 207 evaluated (budget used)
+        | family A' basis X: 6000 of budget 6000 evaluated (budget used)
+        | family A' basis Z: 6000 of budget 6000 evaluated (budget used)
+        | family D' basis X: 30000 of budget 30000 evaluated (budget used)
+        | family D' basis Z: 30000 of budget 30000 evaluated (budget used)
+        | family B' basis X: 8755 of budget 8755 evaluated (budget used)
+        | family B' basis Z: 8755 of budget 8755 evaluated (budget used)
+        | basis X: 45038 evaluated; HITS 74; PyMatching alone fails 0 (both fail 0); inside the margin 1594
+        | basis Z: 44962 evaluated; HITS 110; PyMatching alone fails 0 (both fail 0); inside the margin 1850
+        | screen: re-evaluated 4470 (screen hits 184, inside the margin 3445, 1 % sample 885); screened, not re-evaluated: {"allowance_ended": null, "by_cause": {}, "total": 0}; Delta_near largest 3.08536001045745e-05, Delta_all largest 6.594662748682367e-05
+        | HITS IN ALL: 184; on the list of section 4: {"X": 74, "Z": 110} (each is only a candidate for a certified set: rule 4 asks for the demonstration)
+        | [2026-11-21T20:13:05Z +  1109.1s] search d' = 13: exit code 8; ended True; hits 184
+[session 2026-11-21T20:13:07Z] START 03_search_d17 (time limit 80 min); log: /kaggle/temp/ideaA_work/session5b/logs/03_search_d17.log
+[session 2026-11-21T20:56:47Z] END   03_search_d17: exit code 0 after 43 min 40 s
+        | family T' basis Z: 207 of budget 207 evaluated (budget used)
+        | family A' basis X: 7000 of budget 7000 evaluated (budget used)
+        | family A' basis Z: 7000 of budget 7000 evaluated (budget used)
+        | family D' basis X: 33000 of budget 33000 evaluated (budget used)
+        | family D' basis Z: 33000 of budget 33000 evaluated (budget used)
+        | family B' basis X: 9755 of budget 9755 evaluated (budget used)
+        | family B' basis Z: 9755 of budget 9755 evaluated (budget used)
+        | basis X: 50038 evaluated; HITS 0; PyMatching alone fails 0 (both fail 0); inside the margin 1729
+        | basis Z: 49962 evaluated; HITS 0; PyMatching alone fails 0 (both fail 0); inside the margin 1962
+        | screen: re-evaluated 4660 (screen hits 0, inside the margin 3691, 1 % sample 1003); screened, not re-evaluated: {"allowance_ended": null, "by_cause": {}, "total": 0}; Delta_near largest 1.8544218805205404e-05, Delta_all largest 0.0001064389991860537
+        | HITS IN ALL: 0; on the list of section 4: {"X": 0, "Z": 0} (each is only a candidate for a certified set: rule 4 asks for the demonstration)
+        | [2026-11-21T20:56:46Z +  2619.4s] search d' = 17: exit code 0; ended True; hits 0
+[session 2026-11-21T20:56:48Z] START 04_search_d21 (time limit 130 min); log: /kaggle/temp/ideaA_work/session5b/logs/04_search_d21.log
+[session 2026-11-21T22:17:29Z] END   04_search_d21: exit code 0 after 80 min 41 s
+        | family T' basis Z: 207 of budget 207 evaluated (budget used)
+        | family A' basis X: 8000 of budget 8000 evaluated (budget used)
+        | family A' basis Z: 8000 of budget 8000 evaluated (budget used)
+        | family D' basis X: 33000 of budget 33000 evaluated (budget used)
+        | family D' basis Z: 33000 of budget 33000 evaluated (budget used)
+        | family B' basis X: 8755 of budget 8755 evaluated (budget used)
+        | family B' basis Z: 8755 of budget 8755 evaluated (budget used)
+        | basis X: 50038 evaluated; HITS 0; PyMatching alone fails 0 (both fail 0); inside the margin 1760
+        | basis Z: 49962 evaluated; HITS 0; PyMatching alone fails 0 (both fail 0); inside the margin 1788
+        | screen: re-evaluated 4533 (screen hits 0, inside the margin 3550, 1 % sample 1022); screened, not re-evaluated: {"allowance_ended": null, "by_cause": {}, "total": 0}; Delta_near largest 3.1055459538187336e-05, Delta_all largest 6.475334555489098e-05
+        | HITS IN ALL: 0; on the list of section 4: {"X": 0, "Z": 0} (each is only a candidate for a certified set: rule 4 asks for the demonstration)
+        | [2026-11-21T22:17:28Z +  4839.9s] search d' = 21: exit code 0; ended True; hits 0
+[session 2026-11-21T22:17:30Z] CUBLAS_WORKSPACE_CONFIG=:4096:8 was for the 32-bit screen only (steps 01-04); from now on the machine's own setting (not set)
+[session 2026-11-21T22:17:30Z] START 05a_nvidia_rows (time limit 3 min); log: /kaggle/temp/ideaA_work/session5b/logs/05a_nvidia_rows.log
+[session 2026-11-21T22:17:34Z] END   05a_nvidia_rows: exit code 0 after 0 min 4 s
+        | NO HIT d' = 21: no file of hits for NVIDIA's module at d' = 21 (no hit on the list): NVIDIA's code is not run at this distance
+        | NO HIT d' = 17: no file of hits for NVIDIA's module at d' = 17 (no hit on the list): NVIDIA's code is not run at this distance
+        | NVIDIA_ROWS 13 X,Z 256 184
+[session 2026-11-21T22:17:34Z] START 05b_setup_nvidia (time limit 10 min); log: /kaggle/temp/ideaA_work/session5b/logs/05b_setup_nvidia.log
+[session 2026-11-21T22:18:15Z] END   05b_setup_nvidia: exit code 0 after 0 min 41 s
+        | weight files (nothing is downloaded):
+        |   /kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-nvidia-ising-weights/ising_decoder_surface_code_1_fast_r9_v1.0.77_fp16.safetensors: present, sha256 matches the published value
+        |   /kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-nvidia-ising-weights/ising_decoder_surface_code_1_accurate_r13_v1.0.86_fp16.safetensors: present, sha256 matches the published value
+        | wrote /kaggle/temp/ideaA_work/setup_env.sh:
+        | # written by vm/setup.sh (mode hosted); read by vm/run_session1.sh.
+        | # Values already set in the environment win over these.
+        | : "${IDEA_A_PYTHON:=/usr/bin/python3}"
+        | : "${IDEA_A_NVIDIA_DIR:=/tmp/ideaA_nvidia/Ising-Decoding}"
+        | export IDEA_A_PYTHON IDEA_A_NVIDIA_DIR
+        | 
+        | ===== [setup 2026-11-21T22:18:15Z] done =====
+        | SETUP OK (part: nvidia)
+[session 2026-11-21T22:18:15Z] FLAG: NVIDIA's repository was cloned at the pinned commit because the searches found hits; NVIDIA's code runs on the hit rows of the list only (no zero-syndrome row, no calibration row), with the machine's own cuBLAS setting (CUBLAS_WORKSPACE_CONFIG not set)
+[session 2026-11-21T22:18:15Z] R4.2 at d' = 13: 184 distinct hits, 256 rows per basis (X,Z); 46 min of the window for this distance; NVIDIA's module 38 min, the comparison 4 min
+[session 2026-11-21T22:18:15Z] START 05c_reserve_d13 (time limit 2 min); log: /kaggle/temp/ideaA_work/session5b/logs/05c_reserve_d13.log
+[session 2026-11-21T22:18:19Z] END   05c_reserve_d13: exit code 0 after 0 min 4 s
+        | RESULT: RESERVED 5120 passes for NVIDIA's rows at d' = 13 (256 rows x 2 bases x 2 p x 5); ledger: 445240 counted, 49617 left
+[session 2026-11-21T22:18:19Z] START 05d_dump_d13 (time limit 38 min); log: /kaggle/temp/ideaA_work/session5b/logs/05d_dump_d13.log
+[session 2026-11-21T22:21:07Z] END   05d_dump_d13: exit code 0 after 2 min 48 s
+        | [2026-11-21T22:20:07Z +   107.8s]     asshipped Z: after the warm-up NVIDIA's module runs torch._dynamo.eval_frame.OptimizedModule; wrapped by torch.compile: CONFIRMED; graphs compiled during the warm-up (PyTorch's own counters, information): 0
+        | [2026-11-21T22:20:07Z +   107.9s]     ok: 256 shots in 0.2 s (0.0005 s per shot), logits torch.float16, torch.compile called=True (module wrapped after the warm-up: CONFIRMED), 238 logical errors (PyMatching alone: 0); zero syndrome: no zero-syndrome row (--no-zero-row)
+        | [2026-11-21T22:20:07Z +   107.9s]   basis Z: variant asshipped_nocompile on cuda
+        | [2026-11-21T22:20:07Z +   108.1s]     ok: 256 shots in 0.2 s (0.0005 s per shot), logits torch.float16, torch.compile called=False (module wrapped after the warm-up: not applicable), 238 logical errors (PyMatching alone: 0); zero syndrome: no zero-syndrome row (--no-zero-row)
+        | [2026-11-21T22:20:07Z +   108.1s]     NVIDIA's launcher (torch.compile=1), 256 shots per basis
+        | [2026-11-21T22:20:41Z +   142.2s]     unmodified program (compile1, launcher): {"X": {"baseline_mismatches": 0, "compared_on": 256, "compared_with": "asshipped", "final_mismatches": 0, "logical_errors_baseline": 0, "logical_errors_pipeline": 243, "n_shots": 256, "observables_mismatches": 0, "residual_shots_differing": 0}, "Z": {"baseline_mismatches": 0, "compared_on": 256, "compared_with": "asshipped", "final_mismatches": 0, "logical_errors_baseline": 0, "logical_errors_pipeline": 238, "n_shots": 256, "observables_mismatches": 0, "residual_shots_differing": 0}}
+        | [2026-11-21T22:20:41Z +   142.2s]     NVIDIA's launcher (torch.compile=0), 256 shots per basis
+        | [2026-11-21T22:21:05Z +   165.8s]     unmodified program (compile0, launcher): {"X": {"baseline_mismatches": 0, "compared_on": 256, "compared_with": "asshipped_nocompile", "final_mismatches": 0, "logical_errors_baseline": 0, "logical_errors_pipeline": 243, "n_shots": 256, "observables_mismatches": 0, "residual_shots_differing": 0}, "Z": {"baseline_mismatches": 0, "compared_on": 256, "compared_with": "asshipped_nocompile", "final_mismatches": 0, "logical_errors_baseline": 0, "logical_errors_pipeline": 238, "n_shots": 256, "observables_mismatches": 0, "residual_shots_differing": 0}}
+        | [2026-11-21T22:21:05Z +   165.8s] case fast_d13_T13_p0.0030: done in 1.2 min
+        | [2026-11-21T22:21:05Z +   165.8s] cases written: 2 of 2; problems recorded: 0
+        | [2026-11-21T22:21:05Z +   165.8s] deployed 16-bit tier (graphics card): complete
+        | [2026-11-21T22:21:05Z +   165.8s] RESULT: OK (exact tier complete)
+[session 2026-11-21T22:21:07Z] START 05e_confirm_d13 (time limit 6 min); log: /kaggle/temp/ideaA_work/session5b/logs/05e_confirm_d13.log
+[session 2026-11-21T22:21:33Z] END   05e_confirm_d13: exit code 30 after 0 min 26 s
+        | basis Z hit record 14929 members [31883, 35380, 35514, 35583]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+        | basis Z hit record 15342 members [28451, 31948, 32082, 32151]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+        | basis Z hit record 15960 members [38737, 39949, 39976, 39990]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+        | basis Z hit record 16121 members [6812, 11436, 11441, 13839]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+        | basis Z hit record 16173 members [28441, 31947, 32072, 32141]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+        | basis Z hit record 16220 members [36737, 38813, 38882, 39032]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+        | basis Z hit record 16435 members [35315, 36765, 37027, 38946]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+        | basis Z hit record 16487 members [5888, 6368, 11362, 11426]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+        | basis Z hit record 16788 members [18155, 21661, 21786, 21855]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+        | basis Z hit record 16962 members [4784, 7861, 7935, 8004]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+        | basis Z hit record 17351 members [20096, 25154, 25159, 27123]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+        | basis Z hit record 17599 members [7859, 11416, 11490, 11559]: p=0.003: asshipped=False, asshipped_nocompile=False, confirmed_as_shipped=False, copies_agree=True, mine_f64=False, nvidia_fp64=False, runner_compile0=False, runner_compile1=False; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+[session 2026-11-21T22:21:33Z] START 05f_nvidia_passes (time limit 1 min); log: /kaggle/temp/ideaA_work/session5b/logs/05f_nvidia_passes.log
+[session 2026-11-21T22:21:35Z] END   05f_nvidia_passes: exit code 0 after 0 min 2 s
+        | d' = 13: from the records (counted apart): {"confirm_hits_emulation_fp16": 0, "confirm_hits_my_copy_f64": 184, "nvidia_compile_warmup_rows": 8, "nvidia_hooked_rows": 3072, "nvidia_runs_not_finished": 0, "nvidia_unmodified_program_rows": 2048}; reserved in the ledger before the dump: 5120
+[session 2026-11-21T22:21:35Z] START 06_r43 (time limit 90 min); log: /kaggle/temp/ideaA_work/session5b/logs/06_r43.log
+[session 2026-11-21T22:30:19Z] END   06_r43: exit code 0 after 8 min 44 s
+        | [2026-11-21T22:21:38Z +     3.0s] R4.3: rigorous library gmpy2 2.2.1 (MPFR MPFR 4.2.1)
+        | [2026-11-21T22:21:39Z +     3.7s] d'=13 basis X: 2184 detectors, 40073 mechanisms, the search's circuits (0.7 s)
+        | [2026-11-21T22:22:05Z +    30.5s] R4.3 memory guard: the process holds 1.00 GB (limit 14.00 GB; machine's available memory 29.39 GB)
+        | [2026-11-21T22:23:30Z +   115.4s] R4.3 memory guard: the process holds 2.01 GB (limit 14.00 GB; machine's available memory 28.33 GB)
+        | [2026-11-21T22:24:54Z +   199.2s] R4.3 memory guard: the process holds 3.02 GB (limit 14.00 GB; machine's available memory 27.26 GB)
+        | [2026-11-21T22:24:58Z +   202.8s] d'=13 basis Z: 2184 detectors, 40072 mechanisms, the search's circuits (0.9 s)
+        | [2026-11-21T22:26:15Z +   280.5s] R4.3 memory guard: the process holds 4.02 GB (limit 14.00 GB; machine's available memory 26.25 GB)
+        | [2026-11-21T22:27:38Z +   363.2s] R4.3 memory guard: the process holds 5.01 GB (limit 14.00 GB; machine's available memory 25.23 GB)
+        | [2026-11-21T22:28:59Z +   444.2s] R4.3 memory guard: the process holds 6.01 GB (limit 14.00 GB; machine's available memory 24.17 GB)
+        | [2026-11-21T22:30:19Z +   523.7s] R4.3: 184 hits on the list; certified 184, failed 0, not decided 0 (not reached 0); 498 s of certificates; rigorous library: gmpy2
+        | [2026-11-21T22:30:19Z +   523.7s] R4.3 memory guard: peak resident memory 6.95 GB over 460 checks
+        | RESULT: R4.3 ended: certified 184, failed 0, not decided 0
+[session 2026-11-21T22:30:20Z] START 07_r44 (time limit 20 min); log: /kaggle/temp/ideaA_work/session5b/logs/07_r44.log
+[session 2026-11-21T22:30:38Z] END   07_r44: exit code 0 after 0 min 18 s
+        | [2026-11-21T22:30:23Z +     2.7s] R4.4: up to 24 events (memory available (MemAvailable of /proc/meminfo) >= 4 x the subset table's peak at 24 events (about 0.7 GB, PLAN_SESION_4.md section 3); else 20 events)
+        | [2026-11-21T22:30:24Z +     4.0s] R4.4 oracle d'=13 basis X p=0.006: 10872 edges, rebuild check True, derived from PyMatching 2.4.0's source, max events 24; components joining X and Z detectors 0 (1.3 s)
+        | /kaggle/working/ideaA_code/src/exact_matching.py:520: RuntimeWarning: invalid value encountered in subtract
+        |   num = np.abs(D - Dt)[both]
+        | [2026-11-21T22:30:26Z +     5.6s] R4.4 oracle d'=13 basis X p=0.003: 10872 edges, rebuild check True, derived from PyMatching 2.4.0's source, max events 24; components joining X and Z detectors 0 (1.5 s)
+        | [2026-11-21T22:30:30Z +    10.0s] R4.4 oracle d'=13 basis Z p=0.006: 10872 edges, rebuild check True, derived from PyMatching 2.4.0's source, max events 24; components joining X and Z detectors 0 (1.4 s)
+        | [2026-11-21T22:30:31Z +    11.4s] R4.4 oracle d'=13 basis Z p=0.003: 10872 edges, rebuild check True, derived from PyMatching 2.4.0's source, max events 24; components joining X and Z detectors 0 (1.3 s)
+        | [2026-11-21T22:30:37Z +    17.3s] R4.4: 368 (hit, p): holds 356, does not hold 12, not decided 0 (more than 24 events 0, not reached 0); A2 verdicts {'below': 368} (not reached inside the limit: 0; errors: 0)
+        | RESULT: R4.4 ended: holds 356, does not hold 12, not decided 0; A2 verdicts {"below": 368} (not reached inside the limit: 0)
+[session 2026-11-21T22:30:39Z] A2 inside R4.4 (after its certificates): s5a_radius.w_min_and_verdict (part A's module); verdicts {'below': 368}
+[session 2026-11-21T22:30:39Z] end of the sequence of steps after 168 min (steps.tsv says which steps ran); NVIDIA cloned: yes, at the pinned commit 12bbeb13c5cfc1a064171ac91b07aea61f2eaae8, because the searches found hits
+IDEA A -- SESSION 5, PART B SUMMARY (PLAN_SESION_5.md sections 2-7: the Fast model's search at d' = 13, 17, 21; rule 4 on the hits of the list)
+written (UTC): 2026-11-21T22:30:40Z
+status       : THE STEPS ENDED
+reason       : all steps of PLAN_SESION_5.md part B ran
+minutes used : 168 of 540; graphics card: Tesla T4 (CUDA compute capability 7.5)
+REGLAS_DE_PARADA.md SHA-256: e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a
+PLAN_SESION_5.md    SHA-256: e14322188dc3b240d02d4ab6e4281ec1c5b5d9943489a821776fc43c3a6a9bb5 (pinned in src/s5b_core.py: e14322188dc3b240d02d4ab6e4281ec1c5b5d9943489a821776fc43c3a6a9bb5)
+code: hash of src/ and vm/ dafd3f02bc187a39652b10abf42a728cbb2999c361bd3d4a80c74806ba151b03
+earlier runs of part B declared by the run script: 0
+input compare_fast_d9_summary.json: SHA-256 cca2a5a4c20ae082ad5f8e79b165b16d475931e0a2128425267d0de9b52c0433
+input s3_rule3_ledger_fast.json: SHA-256 8e51bbe50ba2acad89f8c07e705b1856a8297c6023e40d63074bb9aa44dcbde5
+input section1_results.json: SHA-256 843b3f74f5682663cb951c5c3c0b5b91cb5b5186b22c093ea2ee9ebacb9eebb3
+input transfer_results.json: SHA-256 e32e5a511cfef57564027a13add4e06b54c59b9394253075f24680487483847d
+
+STEPS AND TIMES (name, exit code, seconds; 124 = the step's time limit fired, 137 = killed after it, 125 = not started: the session cap; several rows 06_r43 = R4.3 started again inside its limit after its memory guard)
+  00_gmpy2    0    3
+  00_weights_fast    0    0
+  00_model_fast    0    0
+  01_selfcheck    0    85
+  01_selfcheck_5b    0    51
+  01_port_check_d13    0    83
+  01_port_check_d17    0    175
+  01_port_check_d21    0    322
+  02_search_d13    8    1110
+  03_search_d17    0    2620
+  04_search_d21    0    4841
+  05a_nvidia_rows    0    4
+  05b_setup_nvidia    0    41
+  05c_reserve_d13    0    4
+  05d_dump_d13    0    168
+  05e_confirm_d13    30    26
+  05f_nvidia_passes    0    2
+  06_r43    0    524
+  07_r44    0    18
+
+WHAT THE PLAN LETS THE RESULT SAY (section 5, read in advance; evaluated mechanically)
+  d' = 13: Four faults keep sufficing at d' = 13: 184 four-fault set(s) certified (R4.2, R4.3 and R4.4 hold at the same p), at p = 0.006, 0.003.
+  d' = 13: No 2-fault certified failing set was found at d' = 13.
+  d' = 13: No 3-fault certified failing set was found at d' = 13.
+  d' = 17: No four-fault set is certified at d' = 17: the sentence 'four faults keep sufficing at d'' is not written for it.
+  d' = 17: No 2-fault certified failing set was found at d' = 17.
+  d' = 17: No 3-fault certified failing set was found at d' = 17.
+  d' = 17: No failing set of at most four faults was found at d' = 17, in a search of 100000 candidates; it is not a proof that none exists.
+  d' = 17: At d' = 17 NVIDIA's code never ran: 'none found' is a statement about my copy, which was checked against NVIDIA's code at d = 9, 11 and 13 only.
+  d' = 21: No four-fault set is certified at d' = 21: the sentence 'four faults keep sufficing at d'' is not written for it.
+  d' = 21: No 2-fault certified failing set was found at d' = 21.
+  d' = 21: No 3-fault certified failing set was found at d' = 21.
+  d' = 21: No failing set of at most four faults was found at d' = 21, in a search of 100000 candidates; it is not a proof that none exists.
+  d' = 21: At d' = 21 NVIDIA's code never ran: 'none found' is a statement about my copy, which was checked against NVIDIA's code at d = 9, 11 and 13 only.
+  No certified four-fault set at d' = 17 or 21: the sets found at d <= 13 were not found again at larger distance within this budget.
+  Information: d' = 13 in this session: 184 certified four-fault set(s) (session 3 had certified one at d = 13 from the corner images).
+  Family D' has no control (placements of patterns that do not fail at d = 9): its fractions are descriptive; no claim that failing patterns transfer in general, and no trend in d' is tested statistically.
+  One further run, with no new candidate and the same code and order, may decide what was left 'not decided'; no other rerun after results are seen.
+  Nothing in session 5 is a statement about logical error rates.
+  hits in all 184; on the list 184; CERTIFIED FAILING SETS 184; smallest weight of a certified set: 4
+
+DISTANCE d' = 13 (T = 13)
+  search: exit code 8; ended True; cut: None; the allowance of the distance ended: None; cut by its time limit (not continued by a later run): None; numbers as planned True; start: fresh; 1101.8631134033203 s
+  circuits (SHA-256 per p) and mechanisms: {"X": {"0.003": "5031c3136af9197d9f41613f7f76ef76adcef52567a5a886821d90bf72cf04d9", "0.006": "497e212e7596ee9facd2030210d8d0a7886bd567de56102114f4d596123601ca"}, "Z": {"0.003": "80fc9ab72879016efdd95f037952a2ca5b582625ac84bd4be315d202db5ab40e", "0.006": "c944e5f37b91a00de5d1c084e4c5d260c621e5b0c5ec16f54323c8724cd30fa3"}}; {"X": 40073, "Z": 40072}
+  seeds: {"A": {"X": 20262421, "Z": 20262422}, "B": {"X": 20262431, "Z": 20262432}, "D": {"X": 20262441, "Z": 20262442}, "D_CHECK": {"X": 20262451, "Z": 20262452}, "PORT_CHECK": {"X": 20262471, "Z": 20262472}, "TWO_PATH": {"X": 20262461, "Z": 20262462}}
+  family T' basis X: 283 evaluated of budget 283 (budget used); by weight {"2": 0, "3": 5, "4": 278}; hits by weight {"2": 0, "3": 0, "4": 1}
+      images possible 283 of 283; not possible by reason {}
+  family T' basis Z: 207 evaluated of budget 207 (budget used); by weight {"2": 0, "3": 3, "4": 204}; hits by weight {"2": 0, "3": 0, "4": 0}
+      images possible 207 of 207; not possible by reason {}
+  family A' basis X: 6000 evaluated of budget 6000 (budget used); by weight {"2": 390, "3": 1430, "4": 4180}; hits by weight {"2": 0, "3": 0, "4": 5}
+      W_min 48.553358341762845; paths kept 12 (at W_min 1, above 11); largest weight used 48.55356655675465; dropped 0 + 0; 2000 runs, 12 distinct paths
+  family A' basis Z: 6000 evaluated of budget 6000 (budget used); by weight {"2": 295, "3": 1420, "4": 4285}; hits by weight {"2": 0, "3": 0, "4": 0}
+      W_min 49.0789843568228; paths kept 134 (at W_min 1, above 133); largest weight used 49.0790151070322; dropped 0 + 0; 2000 runs, 134 distinct paths
+  family D' basis X: 30000 evaluated of budget 30000 (budget used); by weight {"2": 0, "3": 535, "4": 29465}; hits by weight {"2": 0, "3": 0, "4": 65}
+      placements in the domains 154688 (T's own removed 283); looked at 35259, given 30000, duplicates skipped 1566, not possible by reason {"not in the explanation table": 39, "outside the patch": 3654}; depth {"given_max": 107, "given_max_not_exhausted": 107, "given_min": 48, "given_min_not_exhausted": 106, "patterns": 283, "patterns_exhausted": 4, "patterns_that_gave_nothing": 0}; generation 50 s
+  family D' basis Z: 30000 evaluated of budget 30000 (budget used); by weight {"2": 0, "3": 441, "4": 29559}; hits by weight {"2": 0, "3": 0, "4": 110}
+      placements in the domains 111757 (T's own removed 207); looked at 34086, given 30000, duplicates skipped 814, not possible by reason {"not in the explanation table": 56, "outside the patch": 3216}; depth {"given_max": 147, "given_max_not_exhausted": 147, "given_min": 43, "given_min_not_exhausted": 146, "patterns": 207, "patterns_exhausted": 3, "patterns_that_gave_nothing": 0}; generation 48 s
+  family B' basis X: 8755 evaluated of budget 8755 (budget used); by weight {"2": 249, "3": 2586, "4": 5920}; hits by weight {"2": 0, "3": 0, "4": 3}
+      steps made 25 of at most 400; chains 500; budget 8755 (the plan's 8755 + moved in {"A": 0, "D": 0, "T": 0}); kept moves 352
+  family B' basis Z: 8755 evaluated of budget 8755 (budget used); by weight {"2": 373, "3": 2687, "4": 5695}; hits by weight {"2": 0, "3": 0, "4": 0}
+      steps made 24 of at most 400; chains 500; budget 8755 (the plan's 8755 + moved in {"A": 0, "D": 0, "T": 0}); kept moves 325
+  hits 184 (on the list 184; beyond the list {"X": 0, "Z": 0}); PyMatching alone fails {"X": 0, "Z": 0} (both fail {"X": 0, "Z": 0}): every one is in <tag>_pm_fail.json with its members
+  CERTIFIED 184 (at both p 172): by weight {"4": 184} (p: {"4": ["0.006", "0.003"]}); by family and weight {"A', 4 faults": 5, "B', 4 faults": 3, "D', 4 faults": 175, "T', 4 faults": 1}; smallest weight 4
+  family A', fraction of candidates that are hits, by weight, over completed batches: {"X": {"2": {"candidates": 390, "fraction": 0.0, "hits": 0}, "3": {"candidates": 1430, "fraction": 0.0, "hits": 0}, "4": {"candidates": 4180, "fraction": 0.0011961722488038277, "hits": 5}}, "Z": {"2": {"candidates": 295, "fraction": 0.0, "hits": 0}, "3": {"candidates": 1420, "fraction": 0.0, "hits": 0}, "4": {"candidates": 4285, "fraction": 0.0, "hits": 0}}}
+  family D', fraction of candidates that are hits, by weight, over completed batches: {"X": {"2": {"candidates": 0, "fraction": null, "hits": 0}, "3": {"candidates": 535, "fraction": 0.0, "hits": 0}, "4": {"candidates": 29465, "fraction": 0.002206007127099949, "hits": 65}}, "Z": {"2": {"candidates": 0, "fraction": null, "hits": 0}, "3": {"candidates": 441, "fraction": 0.0, "hits": 0}, "4": {"candidates": 29559, "fraction": 0.0037213708176866605, "hits": 110}}}
+  family D', candidates and hits by time shift: {"X": {"candidates": {"-1": 35, "0": 2716, "1": 2670, "10": 2386, "11": 900, "2": 2655, "3": 2724, "4": 2681, "5": 2588, "6": 2622, "7": 2606, "8": 2683, "9": 2734}, "hits": {"0": 4, "1": 8, "10": 5, "11": 2, "2": 7, "3": 5, "4": 7, "5": 4, "6": 2, "7": 6, "8": 7, "9": 8}}, "Z": {"candidates": {"-1": 41, "0": 2637, "1": 2649, "10": 2486, "11": 960, "2": 2563, "3": 2675, "4": 2686, "5": 2644, "6": 2610, "7": 2643, "8": 2668, "9": 2738}, "hits": {"0": 5, "1": 7, "10": 17, "11": 3, "2": 7, "3": 7, "4": 10, "5": 15, "6": 13, "7": 7, "8": 9, "9": 10}}}
+  family D', candidates and hits by distance from the nearest boundary: {"X": {"candidates": {"0": 1361, "1": 7034, "10": 44, "11": 3, "2": 2736, "3": 6823, "4": 1933, "5": 4826, "6": 1278, "7": 2636, "8": 545, "9": 781}, "hits": {"1": 10, "3": 5, "4": 1, "5": 49}, "unit": "circuit.py's coordinates (one data-qubit step = 2); the smallest distance from a qubit the placed pattern's Pauli products act on to an edge of the patch"}, "Z": {"candidates": {"0": 1366, "1": 7258, "10": 45, "11": 13, "2": 2905, "3": 6653, "4": 2093, "5": 4580, "6": 1330, "7": 2509, "8": 608, "9": 640}, "hits": {"1": 3, "2": 5, "3": 20, "4": 13, "5": 69}, "unit": "circuit.py's coordinates (one data-qubit step = 2); the smallest distance from a qubit the placed pattern's Pauli products act on to an edge of the patch"}}
+  smallest margin: {"of_a_candidate": {"X": 1.1572622508726482e-05, "Z": 7.701165846807356e-06}, "of_a_hit": {"X": 0.0018007086253950533, "Z": 0.0030431908358119486}, "r43_smallest_abs_centre_of_a_certified_set": 0.0018007085619928809, "r43_smallest_margin_over_radius_of_a_certified_set": 43050.62120134913}
+  the certificates disagree on 12 (hit, p): [{"id": "d13:X:11785", "p": "0.003", "steps": {"R4.2": false, "R4.3": true, "R4.4": false, "hit": false}}, {"id": "d13:X:21410", "p": "0.003", "steps": {"R4.2": false, "R4.3": true, "R4.4": false, "hit": false}}, {"id": "d13:X:23532", "p": "0.003", "steps": {"R4.2": false, "R4.3": true, "R4.4": false, "hit": false}}, {"id": "d13:X:33950", "p": "0.003", "steps": {"R4.2": false, "R4.3": true, "R4.4": false, "hit": false}}, {"id": "d13:Z:13090", "p": "0.003", "steps": {"R4.2": false, "R4.3": true, "R4.4": false, "hit": false}}, {"id": "d13:Z:14056", "p": "0.003", "steps": {"R4.2": false, "R4.3": true, "R4.4": false, "hit": false}}, {"id": "d13:Z:17599", "p": "0.003", "steps": {"R4.2": false, "R4.3": true, "R4.4": false, "hit": false}}, {"id": "d13:Z:18413", "p": "0.003", "steps": {"R4.2": false, "R4.3": true, "R4.4": false, "hit": false}}, {"id": "d13:Z:20659", "p": "0.003", "steps": {"R4.2": false, "R4.3": true, "R4.4": false, "hit": false}}, {"id": "d13:Z:23336", "p": "0.003", "steps": {"R4.2": false, "R4.3": true, "R4.4": false, "hit": false}}]
+  not decided: 0 hits; steps not decided {}; by reason {}; failing steps {"R4.2 (NVIDIA's module as shipped) at p=0.003": 12, "R4.4 at p=0.003": 12, "a hit at this p in my copy (double precision) at p=0.003": 12}
+  A2 (the matcher's guarantee, right class): certified sets {"below": 356}; every decided (hit, p) {"below": 368}
+  screen: re-evaluated 4470 (screen hits 184, inside the margin 3445, the 1 % sample 885); screened, not re-evaluated {"allowance_ended": null, "by_cause": {}, "total": 0}; allowance {"allowance": 15000, "left": 10530, "used_at_this_distance": 4470, "used_in_this_run": 4470}
+      Delta_near (limit 1e-3): n 4470, largest 3.09e-05, 99.9% 1.96e-05, median 5.56e-06; Delta_all (limit 0.01): n 4470, largest 6.59e-05, 99.9% 6.1e-05, median 4.39e-05
+  port check: passed True; basis X: 300 inputs, Delta_near largest 2.348237901972361e-05, Delta_all largest 5.148100198226757e-05, 0 violating a limit; basis Z: 300 inputs, Delta_near largest 1.5978468201671703e-05, Delta_all largest 5.048171481902841e-05, 0 violating a limit
+  checks after the search (two paths: 200 per basis and every hit of the list; D': 500 per basis and every D' hit of the list): {"X": {"family_d_injection": {"checked": 563, "hits_checked": 65, "passed": true, "sample": 500, "seconds": 26.381754398345947, "seed": 20262451}, "two_paths": {"checked": 273, "hits_checked": 74, "how": "200 drawn with numpy default_rng(20262461) + every hit of the list", "passed": true, "sample": 200, "seconds": 12.13606595993042, "seed": 20262461}}, "Z": {"family_d_injection": {"checked": 609, "hits_checked": 110, "passed": true, "sample": 500, "seconds": 28.06338357925415, "seed": 20262452}, "two_paths": {"checked": 310, "hits_checked": 110, "how": "200 drawn with numpy default_rng(20262462) + every hit of the list", "passed": true, "sample": 200, "seconds": 13.576587915420532, "seed": 20262462}}}
+  R4.2: NVIDIA's code ran: True; rows 256 per basis (X,Z), reserved in the ledger before the dump: 5120; comparison: exit code 30; AT LEAST ONE HIT HOLDS IN ALL FOUR OF NVIDIA'S AS-SHIPPED RUNS: still only a candidate for a case (rule 4 asks for steps 3 and 4 of the plan); confirmed as shipped 184 of 184
+  the search's parts (s): {"f64": 487.0, "family_a_paths": 33.5, "matching": 7.5, "postprocess": 37.3, "record": 12.0, "screen": 269.8}
+    d13:X:17 CERTIFIED at 0.006,0.003 family T', 4 faults, members [1655, 1918, 2444, 2707] (pattern X:95, placement {"a": 0, "b": 0, "dt": 0}): p=0.003 certified; p=0.006 certified
+    d13:X:2020 CERTIFIED at 0.006,0.003 family A', 4 faults, members [19110, 19350, 19830, 20070]: p=0.003 certified; p=0.006 certified
+    d13:X:3099 CERTIFIED at 0.006,0.003 family A', 4 faults, members [8814, 9054, 9534, 9774]: p=0.003 certified; p=0.006 certified
+    d13:X:3887 CERTIFIED at 0.006,0.003 family A', 4 faults, members [22542, 22782, 23262, 23502]: p=0.003 certified; p=0.006 certified
+    d13:X:5257 CERTIFIED at 0.006,0.003 family A', 4 faults, members [25974, 26214, 26694, 26934]: p=0.003 certified; p=0.006 certified
+    d13:X:6045 CERTIFIED at 0.006,0.003 family A', 4 faults, members [15678, 15918, 16398, 16638]: p=0.003 certified; p=0.006 certified
+    d13:X:6854 CERTIFIED at 0.006,0.003 family D', 4 faults, members [12350, 15954, 16434, 16674] (pattern X:6, placement {"a": 2, "b": 4, "dt": 4}): p=0.003 certified; p=0.006 certified
+    d13:X:6866 CERTIFIED at 0.006,0.003 family D', 4 faults, members [22578, 22818, 23298, 23538] (pattern X:95, placement {"a": 0, "b": 2, "dt": 6}): p=0.003 certified; p=0.006 certified
+    d13:X:7137 CERTIFIED at 0.006,0.003 family D', 4 faults, members [12278, 15892, 16362, 16602] (pattern X:6, placement {"a": 2, "b": 0, "dt": 4}): p=0.003 certified; p=0.006 certified
+    d13:X:7257 CERTIFIED at 0.006,0.003 family D', 4 faults, members [8882, 12510, 13174, 13191] (pattern X:6504, placement {"a": 2, "b": 2, "dt": 3}): p=0.003 certified; p=0.006 certified
+    d13:X:7722 CERTIFIED at 0.006,0.003 family D', 4 faults, members [1735, 1998, 2524, 2787] (pattern X:114, placement {"a": -1, "b": 3, "dt": 0}): p=0.003 certified; p=0.006 certified
+    d13:X:8294 CERTIFIED at 0.006,0.003 family D', 4 faults, members [13544, 15750, 15990, 16470] (pattern X:123, placement {"a": -2, "b": 2, "dt": 4}): p=0.003 certified; p=0.006 certified
+    d13:X:9124 CERTIFIED at 0.006,0.003 family D', 4 faults, members [12318, 12558, 13038, 13278] (pattern X:61, placement {"a": 1, "b": 5, "dt": 3}): p=0.003 certified; p=0.006 certified
+    d13:X:9864 CERTIFIED at 0.006,0.003 family D', 4 faults, members [24810, 24967, 27091, 27775] (pattern X:12839, placement {"a": 3, "b": -5, "dt": 7}): p=0.003 certified; p=0.006 certified
+    d13:X:10262 CERTIFIED at 0.006,0.003 family D', 4 faults, members [26010, 26250, 26730, 26970] (pattern X:95, placement {"a": 0, "b": 2, "dt": 7}): p=0.003 certified; p=0.006 certified
+    d13:X:10828 CERTIFIED at 0.006,0.003 family D', 4 faults, members [29442, 29682, 30162, 30402] (pattern X:95, placement {"a": 0, "b": 2, "dt": 8}): p=0.003 certified; p=0.006 certified
+    d13:X:11401 CERTIFIED at 0.006,0.003 family D', 4 faults, members [5382, 5622, 6102, 6342] (pattern X:114, placement {"a": -1, "b": -1, "dt": 1}): p=0.003 certified; p=0.006 certified
+    d13:X:11666 CERTIFIED at 0.006,0.003 family D', 4 faults, members [2823, 6858, 7098, 7338] (pattern X:21, placement {"a": 6, "b": 8, "dt": 1}): p=0.003 certified; p=0.006 certified
+    d13:X:11690 CERTIFIED at 0.006,0.003 family D', 4 faults, members [6680, 8886, 9126, 9606] (pattern X:123, placement {"a": -2, "b": 2, "dt": 2}): p=0.003 certified; p=0.006 certified
+    d13:X:11785 CERTIFIED at 0.006 family D', 4 faults, members [30504, 34134, 34798, 34812] (pattern X:6504, placement {"a": 6, "b": 10, "dt": 9}): p=0.003 not certified (a hit at this p in my copy (double precision), R4.2 (NVIDIA's module as shipped), R4.4); p=0.006 certified
+    d13:X:12533 CERTIFIED at 0.006,0.003 family D', 4 faults, members [12282, 12522, 13002, 13242] (pattern X:114, placement {"a": -1, "b": 1, "dt": 3}): p=0.003 certified; p=0.006 certified
+    d13:X:13080 CERTIFIED at 0.006,0.003 family D', 4 faults, members [1691, 5596, 6066, 6306] (pattern X:6, placement {"a": 2, "b": 0, "dt": 1}): p=0.003 certified; p=0.006 certified
+    d13:X:13092 CERTIFIED at 0.006,0.003 family D', 4 faults, members [36306, 36546, 37026, 37266] (pattern X:95, placement {"a": 0, "b": 2, "dt": 10}): p=0.003 certified; p=0.006 certified
+    d13:X:13382 CERTIFIED at 0.006,0.003 family D', 4 faults, members [29406, 29646, 30126, 30366] (pattern X:114, placement {"a": -1, "b": -1, "dt": 8}): p=0.003 certified; p=0.006 certified
+    d13:X:13671 CERTIFIED at 0.006,0.003 family D', 4 faults, members [27200, 29406, 29646, 30126] (pattern X:123, placement {"a": -2, "b": -2, "dt": 8}): p=0.003 certified; p=0.006 certified
+    d13:X:14212 CERTIFIED at 0.006,0.003 family D', 4 faults, members [12386, 15990, 16470, 16710] (pattern X:6, placement {"a": 2, "b": 6, "dt": 4}): p=0.003 certified; p=0.006 certified
+    d13:X:14224 CERTIFIED at 0.006,0.003 family D', 4 faults, members [39522, 39562, 39644, 39686] (pattern X:95, placement {"a": 0, "b": 2, "dt": 11}): p=0.003 certified; p=0.006 certified
+    d13:X:15241 CERTIFIED at 0.006,0.003 family D', 4 faults, members [1341, 2759, 3028, 3789] (pattern X:12839, placement {"a": 3, "b": 3, "dt": 0}): p=0.003 certified; p=0.006 certified
+    d13:X:15369 CERTIFIED at 0.006,0.003 family D', 4 faults, members [30704, 32910, 33150, 33630] (pattern X:123, placement {"a": -2, "b": 2, "dt": 9}): p=0.003 certified; p=0.006 certified
+    d13:X:15910 CERTIFIED at 0.006,0.003 family D', 4 faults, members [8882, 12486, 12966, 13206] (pattern X:6, placement {"a": 2, "b": 2, "dt": 3}): p=0.003 certified; p=0.006 certified
+    d13:X:15935 CERTIFIED at 0.006,0.003 family D', 4 faults, members [6608, 8814, 9054, 9534] (pattern X:123, placement {"a": -2, "b": -2, "dt": 2}): p=0.003 certified; p=0.006 certified
+    d13:X:16193 CERTIFIED at 0.006,0.003 family D', 4 faults, members [5486, 9090, 9570, 9810] (pattern X:6, placement {"a": 2, "b": 4, "dt": 2}): p=0.003 certified; p=0.006 certified
+    d13:X:16765 CERTIFIED at 0.006,0.003 family D', 4 faults, members [8886, 9126, 9606, 9846] (pattern X:61, placement {"a": 1, "b": 5, "dt": 2}): p=0.003 certified; p=0.006 certified
+    d13:X:16879 CERTIFIED at 0.006,0.003 family D', 4 faults, members [15782, 19410, 20074, 20091] (pattern X:6504, placement {"a": 2, "b": 4, "dt": 5}): p=0.003 certified; p=0.006 certified
+    d13:X:17162 CERTIFIED at 0.006,0.003 family D', 4 faults, members [32978, 36606, 37270, 37287] (pattern X:6504, placement {"a": 2, "b": 6, "dt": 10}): p=0.003 certified; p=0.006 certified
+    d13:X:18294 CERTIFIED at 0.006,0.003 family D', 4 faults, members [5522, 9150, 9814, 9831] (pattern X:6504, placement {"a": 2, "b": 6, "dt": 2}): p=0.003 certified; p=0.006 certified
+    d13:X:19143 CERTIFIED at 0.006,0.003 family D', 4 faults, members [29510, 33138, 33802, 33819] (pattern X:6504, placement {"a": 2, "b": 4, "dt": 9}): p=0.003 certified; p=0.006 certified
+    d13:X:19426 CERTIFIED at 0.006,0.003 family D', 4 faults, members [15710, 19340, 20002, 20018] (pattern X:6504, placement {"a": 2, "b": 0, "dt": 5}): p=0.003 certified; p=0.006 certified
+    d13:X:19589 CERTIFIED at 0.006,0.003 family D', 4 faults, members [5450, 9054, 9534, 9774] (pattern X:6, placement {"a": 2, "b": 2, "dt": 2}): p=0.003 certified; p=0.006 certified
+    d13:X:19897 CERTIFIED at 0.006,0.003 family D', 4 faults, members [23768, 25974, 26214, 26694] (pattern X:123, placement {"a": -2, "b": -2, "dt": 7}): p=0.003 certified; p=0.006 certified
+
+DISTANCE d' = 17 (T = 17)
+  search: exit code 0; ended True; cut: None; the allowance of the distance ended: None; cut by its time limit (not continued by a later run): None; numbers as planned True; start: fresh; 2611.6627852916718 s
+  circuits (SHA-256 per p) and mechanisms: {"X": {"0.003": "4f03e697284c60746bba2b27d7f1d02bc06a9704f98e6837fd97a9dc31f6b451", "0.006": "e778f3e05345f9d5f951f877eda23667ca32b3246788bfaa6a069321af5f479a"}, "Z": {"0.003": "aae2f9c252a42cbda7b09e2d4100f320f737a1a5d0dca508bc123ced2bbe2929", "0.006": "ac7334d422179022d90024c00edfbfb33054b29afcbb9d8802606edf7696915e"}}; {"X": 94839, "Z": 94838}
+  seeds: {"A": {"X": 20262821, "Z": 20262822}, "B": {"X": 20262831, "Z": 20262832}, "D": {"X": 20262841, "Z": 20262842}, "D_CHECK": {"X": 20262851, "Z": 20262852}, "PORT_CHECK": {"X": 20262871, "Z": 20262872}, "TWO_PATH": {"X": 20262861, "Z": 20262862}}
+  family T' basis X: 283 evaluated of budget 283 (budget used); by weight {"2": 0, "3": 5, "4": 278}; hits by weight {"2": 0, "3": 0, "4": 0}
+      images possible 283 of 283; not possible by reason {}
+  family T' basis Z: 207 evaluated of budget 207 (budget used); by weight {"2": 0, "3": 3, "4": 204}; hits by weight {"2": 0, "3": 0, "4": 0}
+      images possible 207 of 207; not possible by reason {}
+  family A' basis X: 7000 evaluated of budget 7000 (budget used); by weight {"2": 272, "3": 1360, "4": 5368}; hits by weight {"2": 0, "3": 0, "4": 0}
+      W_min 64.03748875113983; paths kept 24 (at W_min 1, above 23); largest weight used 64.03769696613163; dropped 0 + 0; 2000 runs, 24 distinct paths
+  family A' basis Z: 7000 evaluated of budget 7000 (budget used); by weight {"2": 266, "3": 1356, "4": 5378}; hits by weight {"2": 0, "3": 0, "4": 0}
+      W_min 64.5631147661998; paths kept 200 (at W_min 1, above 199); largest weight used 64.5631455164092; dropped 0 + 0; 2000 runs, 238 distinct paths
+  family D' basis X: 33000 evaluated of budget 33000 (budget used); by weight {"2": 0, "3": 585, "4": 32415}; hits by weight {"2": 0, "3": 0, "4": 0}
+      placements in the domains 412602 (T's own removed 283); looked at 35824, given 33000, duplicates skipped 322, not possible by reason {"not in the explanation table": 19, "outside the patch": 2483}; depth {"given_max": 117, "given_max_not_exhausted": 117, "given_min": 96, "given_min_not_exhausted": 116, "patterns": 283, "patterns_exhausted": 4, "patterns_that_gave_nothing": 0}; generation 96 s
+  family D' basis Z: 33000 evaluated of budget 33000 (budget used); by weight {"2": 0, "3": 483, "4": 32517}; hits by weight {"2": 0, "3": 0, "4": 0}
+      placements in the domains 299399 (T's own removed 207); looked at 35587, given 33000, duplicates skipped 207, not possible by reason {"not in the explanation table": 52, "outside the patch": 2328}; depth {"given_max": 161, "given_max_not_exhausted": 161, "given_min": 89, "given_min_not_exhausted": 160, "patterns": 207, "patterns_exhausted": 3, "patterns_that_gave_nothing": 0}; generation 92 s
+  family B' basis X: 9755 evaluated of budget 9755 (budget used); by weight {"2": 203, "3": 2679, "4": 6873}; hits by weight {"2": 0, "3": 0, "4": 0}
+      steps made 28 of at most 400; chains 500; budget 9755 (the plan's 9755 + moved in {"A": 0, "D": 0, "T": 0}); kept moves 321
+  family B' basis Z: 9755 evaluated of budget 9755 (budget used); by weight {"2": 275, "3": 2734, "4": 6746}; hits by weight {"2": 0, "3": 0, "4": 0}
+      steps made 28 of at most 400; chains 500; budget 9755 (the plan's 9755 + moved in {"A": 0, "D": 0, "T": 0}); kept moves 291
+  hits 0 (on the list 0; beyond the list {"X": 0, "Z": 0}); PyMatching alone fails {"X": 0, "Z": 0} (both fail {"X": 0, "Z": 0}): every one is in <tag>_pm_fail.json with its members
+  CERTIFIED 0 (at both p 0): by weight {} (p: {}); by family and weight {}; smallest weight None
+  family A', fraction of candidates that are hits, by weight, over completed batches: {"X": {"2": {"candidates": 272, "fraction": 0.0, "hits": 0}, "3": {"candidates": 1360, "fraction": 0.0, "hits": 0}, "4": {"candidates": 5368, "fraction": 0.0, "hits": 0}}, "Z": {"2": {"candidates": 266, "fraction": 0.0, "hits": 0}, "3": {"candidates": 1356, "fraction": 0.0, "hits": 0}, "4": {"candidates": 5378, "fraction": 0.0, "hits": 0}}}
+  family D', fraction of candidates that are hits, by weight, over completed batches: {"X": {"2": {"candidates": 0, "fraction": null, "hits": 0}, "3": {"candidates": 585, "fraction": 0.0, "hits": 0}, "4": {"candidates": 32415, "fraction": 0.0, "hits": 0}}, "Z": {"2": {"candidates": 0, "fraction": null, "hits": 0}, "3": {"candidates": 483, "fraction": 0.0, "hits": 0}, "4": {"candidates": 32517, "fraction": 0.0, "hits": 0}}}
+  family D', candidates and hits by time shift: {"X": {"candidates": {"-1": 31, "0": 2506, "1": 2204, "10": 2204, "11": 2146, "12": 2122, "13": 2097, "14": 1861, "15": 680, "2": 2135, "3": 2146, "4": 2160, "5": 2121, "6": 2210, "7": 2098, "8": 2099, "9": 2180}, "hits": {}}, "Z": {"candidates": {"-1": 34, "0": 2369, "1": 2195, "10": 2179, "11": 2071, "12": 2208, "13": 2099, "14": 1992, "15": 786, "2": 2072, "3": 2104, "4": 2165, "5": 2192, "6": 2185, "7": 2150, "8": 2104, "9": 2095}, "hits": {}}}
+  family D', candidates and hits by distance from the nearest boundary: {"X": {"candidates": {"0": 1092, "1": 5531, "10": 723, "11": 1444, "12": 328, "13": 424, "14": 19, "15": 5, "2": 2190, "3": 5937, "4": 1820, "5": 4789, "6": 1450, "7": 3626, "8": 1071, "9": 2551}, "hits": {}, "unit": "circuit.py's coordinates (one data-qubit step = 2); the smallest distance from a qubit the placed pattern's Pauli products act on to an edge of the patch"}, "Z": {"candidates": {"0": 1085, "1": 5803, "10": 712, "11": 1402, "12": 323, "13": 352, "14": 25, "15": 1, "2": 2355, "3": 5689, "4": 2018, "5": 4607, "6": 1567, "7": 3511, "8": 1119, "9": 2431}, "hits": {}, "unit": "circuit.py's coordinates (one data-qubit step = 2); the smallest distance from a qubit the placed pattern's Pauli products act on to an edge of the patch"}}
+  smallest margin: {"of_a_candidate": {"X": 3.694251787589309e-06, "Z": 1.2569391976136046e-06}, "of_a_hit": {"X": null, "Z": null}, "r43_smallest_abs_centre_of_a_certified_set": null, "r43_smallest_margin_over_radius_of_a_certified_set": null}
+  the certificates disagree on 0 (hit, p)
+  not decided: 0 hits; steps not decided {}; by reason {}; failing steps {}
+  A2 (the matcher's guarantee, right class): certified sets {}; every decided (hit, p) {}
+  screen: re-evaluated 4660 (screen hits 0, inside the margin 3691, the 1 % sample 1003); screened, not re-evaluated {"allowance_ended": null, "by_cause": {}, "total": 0}; allowance {"allowance": 15000, "left": 10340, "used_at_this_distance": 4660, "used_in_this_run": 4660}
+      Delta_near (limit 1e-3): n 4660, largest 1.85e-05, 99.9% 1.52e-05, median 4.66e-06; Delta_all (limit 0.01): n 4660, largest 0.000106, 99.9% 9.93e-05, median 7.97e-05
+  port check: passed True; basis X: 300 inputs, Delta_near largest 1.3906538900210208e-05, Delta_all largest 9.347005894255744e-05, 0 violating a limit; basis Z: 300 inputs, Delta_near largest 1.4711620031082617e-05, Delta_all largest 9.876635908057096e-05, 0 violating a limit
+  checks after the search (two paths: 200 per basis and every hit of the list; D': 500 per basis and every D' hit of the list): {"X": {"family_d_injection": {"checked": 500, "hits_checked": 0, "passed": true, "sample": 500, "seconds": 45.583142042160034, "seed": 20262851}, "two_paths": {"checked": 200, "hits_checked": 0, "how": "200 drawn with numpy default_rng(20262861) + every hit of the list", "passed": true, "sample": 200, "seconds": 17.73278021812439, "seed": 20262861}}, "Z": {"family_d_injection": {"checked": 500, "hits_checked": 0, "passed": true, "sample": 500, "seconds": 44.826029539108276, "seed": 20262852}, "two_paths": {"checked": 200, "hits_checked": 0, "how": "200 drawn with numpy default_rng(20262862) + every hit of the list", "passed": true, "sample": 200, "seconds": 17.778984308242798, "seed": 20262862}}}
+  R4.2: NVIDIA's code ran: False; rows None per basis (None), reserved in the ledger before the dump: None; comparison: exit code None; None; confirmed as shipped None of None
+  the search's parts (s): {"f64": 1186.4, "family_a_paths": 105.2, "matching": 8.6, "postprocess": 137.7, "record": 26.1, "screen": 684.8}
+
+DISTANCE d' = 21 (T = 21)
+  search: exit code 0; ended True; cut: None; the allowance of the distance ended: None; cut by its time limit (not continued by a later run): None; numbers as planned True; start: fresh; 4831.32145690918 s
+  circuits (SHA-256 per p) and mechanisms: {"X": {"0.003": "eb9f10052adff3aa7cd12470b18466c84b48c5cf0cbe8f0cbcfb8314f0963701", "0.006": "da496b30871ffb849554a2a43b76b2f75e76d060135764015cb4436f7570bec6"}, "Z": {"0.003": "4baaa2ea75cf25a21283a3d8e4c6c5ef70f28d5bce9c8634db0a0bb1797bae13", "0.006": "44302019e530f6c769d4030b3fd4ab98f847652a1a5097dd829729fbb427a47b"}}; {"X": 185029, "Z": 185028}
+  seeds: {"A": {"X": 20263221, "Z": 20263222}, "B": {"X": 20263231, "Z": 20263232}, "D": {"X": 20263241, "Z": 20263242}, "D_CHECK": {"X": 20263251, "Z": 20263252}, "PORT_CHECK": {"X": 20263271, "Z": 20263272}, "TWO_PATH": {"X": 20263261, "Z": 20263262}}
+  family T' basis X: 283 evaluated of budget 283 (budget used); by weight {"2": 0, "3": 5, "4": 278}; hits by weight {"2": 0, "3": 0, "4": 0}
+      images possible 283 of 283; not possible by reason {}
+  family T' basis Z: 207 evaluated of budget 207 (budget used); by weight {"2": 0, "3": 3, "4": 204}; hits by weight {"2": 0, "3": 0, "4": 0}
+      images possible 207 of 207; not possible by reason {}
+  family A' basis X: 8000 evaluated of budget 8000 (budget used); by weight {"2": 210, "3": 1330, "4": 6460}; hits by weight {"2": 0, "3": 0, "4": 0}
+      W_min 79.52161916051682; paths kept 40 (at W_min 1, above 39); largest weight used 79.52182737550862; dropped 0 + 0; 2000 runs, 40 distinct paths
+  family A' basis Z: 8000 evaluated of budget 8000 (budget used); by weight {"2": 210, "3": 1330, "4": 6460}; hits by weight {"2": 0, "3": 0, "4": 0}
+      W_min 80.04724517557679; paths kept 200 (at W_min 1, above 199); largest weight used 80.04727592578618; dropped 0 + 0; 2000 runs, 369 distinct paths
+  family D' basis X: 33000 evaluated of budget 33000 (budget used); by weight {"2": 0, "3": 585, "4": 32415}; hits by weight {"2": 0, "3": 0, "4": 0}
+      placements in the domains 862852 (T's own removed 283); looked at 35102, given 33000, duplicates skipped 126, not possible by reason {"not in the explanation table": 16, "outside the patch": 1960}; depth {"given_max": 117, "given_max_not_exhausted": 117, "given_min": 116, "given_min_not_exhausted": 116, "patterns": 283, "patterns_exhausted": 0, "patterns_that_gave_nothing": 0}; generation 156 s
+  family D' basis Z: 33000 evaluated of budget 33000 (budget used); by weight {"2": 0, "3": 480, "4": 32520}; hits by weight {"2": 0, "3": 0, "4": 0}
+      placements in the domains 627441 (T's own removed 207); looked at 34886, given 33000, duplicates skipped 80, not possible by reason {"not in the explanation table": 32, "outside the patch": 1774}; depth {"given_max": 160, "given_max_not_exhausted": 160, "given_min": 151, "given_min_not_exhausted": 159, "patterns": 207, "patterns_exhausted": 1, "patterns_that_gave_nothing": 0}; generation 151 s
+  family B' basis X: 8755 evaluated of budget 8755 (budget used); by weight {"2": 198, "3": 2523, "4": 6034}; hits by weight {"2": 0, "3": 0, "4": 0}
+      steps made 24 of at most 400; chains 500; budget 8755 (the plan's 8755 + moved in {"A": 0, "D": 0, "T": 0}); kept moves 325
+  family B' basis Z: 8755 evaluated of budget 8755 (budget used); by weight {"2": 191, "3": 2375, "4": 6189}; hits by weight {"2": 0, "3": 0, "4": 0}
+      steps made 25 of at most 400; chains 500; budget 8755 (the plan's 8755 + moved in {"A": 0, "D": 0, "T": 0}); kept moves 214
+  hits 0 (on the list 0; beyond the list {"X": 0, "Z": 0}); PyMatching alone fails {"X": 0, "Z": 0} (both fail {"X": 0, "Z": 0}): every one is in <tag>_pm_fail.json with its members
+  CERTIFIED 0 (at both p 0): by weight {} (p: {}); by family and weight {}; smallest weight None
+  family A', fraction of candidates that are hits, by weight, over completed batches: {"X": {"2": {"candidates": 210, "fraction": 0.0, "hits": 0}, "3": {"candidates": 1330, "fraction": 0.0, "hits": 0}, "4": {"candidates": 6460, "fraction": 0.0, "hits": 0}}, "Z": {"2": {"candidates": 210, "fraction": 0.0, "hits": 0}, "3": {"candidates": 1330, "fraction": 0.0, "hits": 0}, "4": {"candidates": 6460, "fraction": 0.0, "hits": 0}}}
+  family D', fraction of candidates that are hits, by weight, over completed batches: {"X": {"2": {"candidates": 0, "fraction": null, "hits": 0}, "3": {"candidates": 585, "fraction": 0.0, "hits": 0}, "4": {"candidates": 32415, "fraction": 0.0, "hits": 0}}, "Z": {"2": {"candidates": 0, "fraction": null, "hits": 0}, "3": {"candidates": 480, "fraction": 0.0, "hits": 0}, "4": {"candidates": 32520, "fraction": 0.0, "hits": 0}}}
+  family D', candidates and hits by time shift: {"X": {"candidates": {"-1": 32, "0": 2084, "1": 1682, "10": 1655, "11": 1776, "12": 1690, "13": 1752, "14": 1684, "15": 1702, "16": 1657, "17": 1674, "18": 1453, "19": 552, "2": 1692, "3": 1700, "4": 1696, "5": 1650, "6": 1704, "7": 1781, "8": 1709, "9": 1675}, "hits": {}}, "Z": {"candidates": {"-1": 23, "0": 2141, "1": 1631, "10": 1695, "11": 1652, "12": 1624, "13": 1639, "14": 1724, "15": 1768, "16": 1717, "17": 1675, "18": 1566, "19": 582, "2": 1795, "3": 1676, "4": 1688, "5": 1706, "6": 1675, "7": 1626, "8": 1733, "9": 1664}, "hits": {}}}
+  family D', candidates and hits by distance from the nearest boundary: {"X": {"candidates": {"0": 795, "1": 4485, "10": 850, "11": 2178, "12": 593, "13": 1500, "14": 442, "15": 856, "16": 212, "17": 255, "18": 12, "19": 1, "2": 1814, "3": 4760, "4": 1472, "5": 4069, "6": 1318, "7": 3471, "8": 1067, "9": 2850}, "hits": {}, "unit": "circuit.py's coordinates (one data-qubit step = 2); the smallest distance from a qubit the placed pattern's Pauli products act on to an edge of the patch"}, "Z": {"candidates": {"0": 824, "1": 4347, "10": 902, "11": 2162, "12": 701, "13": 1473, "14": 434, "15": 811, "16": 183, "17": 191, "18": 11, "19": 3, "2": 1849, "3": 4731, "4": 1638, "5": 3999, "6": 1422, "7": 3327, "8": 1174, "9": 2818}, "hits": {}, "unit": "circuit.py's coordinates (one data-qubit step = 2); the smallest distance from a qubit the placed pattern's Pauli products act on to an edge of the patch"}}
+  smallest margin: {"of_a_candidate": {"X": 8.061451884255888e-06, "Z": 7.701165846807356e-06}, "of_a_hit": {"X": null, "Z": null}, "r43_smallest_abs_centre_of_a_certified_set": null, "r43_smallest_margin_over_radius_of_a_certified_set": null}
+  the certificates disagree on 0 (hit, p)
+  not decided: 0 hits; steps not decided {}; by reason {}; failing steps {}
+  A2 (the matcher's guarantee, right class): certified sets {}; every decided (hit, p) {}
+  screen: re-evaluated 4533 (screen hits 0, inside the margin 3550, the 1 % sample 1022); screened, not re-evaluated {"allowance_ended": null, "by_cause": {}, "total": 0}; allowance {"allowance": 15000, "left": 10467, "used_at_this_distance": 4533, "used_in_this_run": 4533}
+      Delta_near (limit 1e-3): n 4533, largest 3.11e-05, 99.9% 2.57e-05, median 5.89e-06; Delta_all (limit 0.01): n 4533, largest 6.48e-05, 99.9% 5.95e-05, median 4.59e-05
+  port check: passed True; basis X: 300 inputs, Delta_near largest 2.0401894523125463e-05, Delta_all largest 9.725049187281343e-05, 0 violating a limit; basis Z: 300 inputs, Delta_near largest 2.0528207092196382e-05, Delta_all largest 6.439471591690449e-05, 0 violating a limit
+  checks after the search (two paths: 200 per basis and every hit of the list; D': 500 per basis and every D' hit of the list): {"X": {"family_d_injection": {"checked": 500, "hits_checked": 0, "passed": true, "sample": 500, "seconds": 82.60781025886536, "seed": 20263251}, "two_paths": {"checked": 200, "hits_checked": 0, "how": "200 drawn with numpy default_rng(20263261) + every hit of the list", "passed": true, "sample": 200, "seconds": 33.16306447982788, "seed": 20263261}}, "Z": {"family_d_injection": {"checked": 500, "hits_checked": 0, "passed": true, "sample": 500, "seconds": 81.55984926223755, "seed": 20263252}, "two_paths": {"checked": 200, "hits_checked": 0, "how": "200 drawn with numpy default_rng(20263262) + every hit of the list", "passed": true, "sample": 200, "seconds": 32.95187783241272, "seed": 20263262}}}
+  R4.2: NVIDIA's code ran: False; rows None per basis (None), reserved in the ledger before the dump: None; comparison: exit code None; None; confirmed as shipped None of None
+  the search's parts (s): {"f64": 2089.1, "family_a_paths": 235.7, "matching": 9.9, "postprocess": 366.9, "record": 48.0, "screen": 1272.6}
+
+RULE 4 (plan section 4): R4.2, then R4.3 and R4.4 by distance 21, 17, 13 in rotation, 25 hits at a time
+  R4.3: 184 hits; certified 184, failed 0, not decided 0 (not reached 0); 498 s of certificates of the 90.0 min; per distance {"13": {"certified": 184}, "17": {}, "21": {}}; seconds per certificate {"13": {"max": 2.9324746131896973, "mean": 2.709207026854805, "n": 184}, "17": {"max": null, "mean": null, "n": 0}, "21": {"max": null, "mean": null, "n": 0}}
+        rigorous library: gmpy2 2.2.1; gmpy2 pinned 2.2.1 (installed version is the pin: True); the fallback: False; starts of the step (memory guard): 1
+        checks on every hit made in the R4.3 step: {"d_injection_checked_in_this_step": 0, "d_injection_unchecked": 0, "two_path_checked_in_this_step": 0}
+  R4.4: max events 24; 368 (hit, p): holds 356, does not hold 12, not decided 0 (more events 0, not reached 0)
+  A2 inside R4.4, after its certificates (s5a_radius.w_min_and_verdict (part A's module)): verdicts {"below": 368}; not reached inside R4.4's limit: 0; errors: 0
+        d13_X_p0.003: W_min 57.57496732652071 (13 edges); components joining X and Z detectors 0; restricted weights True
+        d13_X_p0.006: W_min 48.553358341762845 (13 edges); components joining X and Z detectors 0; restricted weights True
+        d13_Z_p0.003: W_min 58.10076499563581 (13 edges); components joining X and Z detectors 0; restricted weights True
+        d13_Z_p0.006: W_min 49.0789843568228 (13 edges); components joining X and Z detectors 0; restricted weights True
+
+RULE 3 LEDGER OF THE FAST MODEL (cap 500,000; every forward pass of my copy and NVIDIA's rows on the hits)
+  prior 132857 (session 3: 131291; reserved for part A: 1566; earlier runs of part B: 0) + started in this run 312935 = 445792 of 500000; left 54208
+  planned for part B 362000 (the plan's total 363566 minus part A's 1566); counted in this run 312935, in earlier runs 0; beyond a planned ROW 0 (the total is enforced: the 5143 passes not planned cannot be used)
+    port_check_screen      d' = 13   planned     600; this run     600; earlier runs       0
+    port_check_f64         d' = 13   planned     600; this run     600; earlier runs       0
+    search_screen          d' = 13   planned   90000; this run   90000; earlier runs       0
+    search_f64             d' = 13   planned   15000; this run    4470; earlier runs       0
+    rule4_reevaluation     d' = 13   planned     600; this run     184; earlier runs       0
+    r43_passes             d' = 13   planned    1200; this run     368; earlier runs       0
+    nvidia_rows            d' = 13   planned    6000; this run    5120; earlier runs       0
+    port_check_screen      d' = 17   planned     600; this run     600; earlier runs       0
+    port_check_f64         d' = 17   planned     600; this run     600; earlier runs       0
+    search_screen          d' = 17   planned  100000; this run  100000; earlier runs       0
+    search_f64             d' = 17   planned   15000; this run    4660; earlier runs       0
+    rule4_reevaluation     d' = 17   planned     600; this run       0; earlier runs       0
+    r43_passes             d' = 17   planned    1200; this run       0; earlier runs       0
+    nvidia_rows            d' = 17   planned    6000; this run       0; earlier runs       0
+    port_check_screen      d' = 21   planned     600; this run     600; earlier runs       0
+    port_check_f64         d' = 21   planned     600; this run     600; earlier runs       0
+    search_screen          d' = 21   planned  100000; this run  100000; earlier runs       0
+    search_f64             d' = 21   planned   15000; this run    4533; earlier runs       0
+    rule4_reevaluation     d' = 21   planned     600; this run       0; earlier runs       0
+    r43_passes             d' = 21   planned    1200; this run       0; earlier runs       0
+    nvidia_rows            d' = 21   planned    6000; this run       0; earlier runs       0
+  counted apart (stop rule 2, confirm_hits.py's own pass, what NVIDIA's records say ran): {"confirm_hits_my_copy_f64_d13": 184, "nvidia_compile_warmup_rows_d13": 8, "nvidia_hooked_rows_d13": 3072, "nvidia_unmodified_program_rows_d13": 2048, "rule2_zero_syndrome_f64_d13": 2, "rule2_zero_syndrome_f64_d17": 2, "rule2_zero_syndrome_f64_d21": 2, "rule2_zero_syndrome_port_d13": 2, "rule2_zero_syndrome_port_d17": 2, "rule2_zero_syndrome_port_d21": 2}
+
+FLAGS
+  NVIDIA's repository was cloned at the pinned commit because the searches found hits; NVIDIA's code runs on the hit rows of the list only (no zero-syndrome row, no calibration row), with the machine's own cuBLAS setting (CUBLAS_WORKSPACE_CONFIG not set)
+
+Exit code of this summary: 21 (AT LEAST ONE CERTIFIED FAILING SET (R4.2, R4.3 and R4.4 hold at the same p)).  0 no hit; 14 incomplete; 20 hits, none certified; 21 a certified failing set; 11 a real difference or stop rule 2; 13 a defect; 15 the 32-bit screen disagrees with my copy
+Nothing was shut down or deleted by the session.  Nothing was published.
+
+[session 2026-11-21T22:30:40Z] Nothing was shut down or deleted. The author decides what happens next (decision date 2026-11-29).

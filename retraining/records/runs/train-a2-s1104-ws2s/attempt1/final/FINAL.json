@@ -1,0 +1,165 @@
+{
+ "determinism": {
+  "configured": true,
+  "cublas_workspace_config": ":4096:8",
+  "cudnn_benchmark": false,
+  "cudnn_deterministic": true,
+  "tf32_cudnn": true,
+  "tf32_matmul": true,
+  "use_deterministic_algorithms": true,
+  "warn_only": true
+ },
+ "fingerprint": {
+  "env": {
+   "cuda": "12.8",
+   "cudnn": 91900,
+   "driver": "580.178.04",
+   "gpu": "NVIDIA L4",
+   "python": "3.12.3",
+   "torch": "2.11.0+cu128"
+  },
+  "strict": {
+   "accumulate_steps": 2,
+   "backend": "gloo",
+   "batch_schedule": [
+    2048,
+    2048
+   ],
+   "ckpt_every_updates": 100,
+   "deterministic": true,
+   "enable_fp16": true,
+   "epochs": 1,
+   "image": "projects/deeplearning-platform-release/global/images/pytorch-2-9-cu129-ubuntu-2404-nvidia-580-v20261125",
+   "lr": 3e-05,
+   "run": {
+    "arm": "A2",
+    "backend": "gloo",
+    "code_manifest_sha256": "0ac2c6dbd6ec56202c0b03085307a2e0e3f78d34f60e0e758a8e8a489a153a0d",
+    "data_manifest_sha256": "4ca842e16575388cc20fee025d36f2894e076532eb17105a8dad8cd2ae9dc202",
+    "epochs": "1",
+    "frac": "0.0000",
+    "n_samples": "20000000",
+    "noise": "mix",
+    "nvidia_commit": "2747f529d7056e20ec3d70870a107801fdc7fa3c",
+    "patch_diff_sha256": "efa4cb54b77319f69de64b4cd3706c4fab53146553e8d642233c1ab6ca592c83",
+    "pool_arrays_sha256": "none",
+    "python_stack": "wheels:b0f7ef0f38937423ca501e5933e72771c6f221ebd3573f23f4fccf4ead1a9bf5",
+    "seed": "1104",
+    "shared_gpu": "1",
+    "venue": "gcp-l4x1-shared"
+   },
+   "shared_gpu": true,
+   "train_num_samples": 20000000,
+   "variant": {
+    "name": null
+   },
+   "wiring": {
+    "base_seed": 1104,
+    "batch_hashes_first_steps": 20,
+    "mix_member_0.006_equals_A1_noise": {
+     "X": true,
+     "Z": true
+    },
+    "noise": "mix (0.001, 0.0015, 0.002, 0.003, 0.006) (noise_mix.py)",
+    "validation": "config noise model (p = 0.003, not upscaled), same for every arm",
+    "world_size": 2
+   },
+   "world_size": 2
+  }
+ },
+ "fixed_metric": {
+  "batch": 2048,
+  "batch_sha256": "51653f9f963f6f68544960c2ec1b5c4d28f4e123467393bae8586261f14b628e",
+  "bce": 0.003341604257002473,
+  "bce_hex": "0x1.b5fda20000000p-9",
+  "logits_sha256": "96f8e91b19eb5968935bb7a8323b98eb5463ba6ee67a66d97acbd78a4079f5cd",
+  "val_step": 999000
+ },
+ "format": "p6-final/1",
+ "g": 4882,
+ "global_step": 2428,
+ "hashes": {
+  "ema_fp16_rounded_tensors_sha256": "2f5ebd99ec580568c39486a0e220b0b81f901556cdd4f0a5366e376664c97d83",
+  "ema_tensors_sha256": "f8c22cb153c5db9ab278f1309c4c16140feed6f681e8900b2395c65c3bdd7c03",
+  "files_sha256": {
+   "ema_fp16.safetensors": "7f08a97898f006da4eb8876d7455d6ca640570cc68e4b22a2b84fb251c0d6de4",
+   "ema_fp32.pt": "9d375bd93c2c36f40e0366bda9b8c6afc8b09a58cfa219b7c1f116a4686137fe",
+   "train_fp32.pt": "5421078f9a9cc5f6ac62b3a77ceb48680262179d31bd889366af38b0c0a867b1"
+  },
+  "optimizer_sha256": "dedbec9bf4d44d0f5913e1842d93d3bd6ee4eb430f0a0845cb0757c9e5d4aec8",
+  "train_tensors_sha256": "fa1c1c057e89c12b4bab6385a17b9308e92b8b3935a5f50f0757cacaaa9eb29c"
+ },
+ "last_validation_bce_hex": "0x1.b6bfd60000000p-9",
+ "ranks": [
+  {
+   "counts": {
+    "p_count_recomputed": {
+     "0.001": 916,
+     "0.0015": 1002,
+     "0.002": 926,
+     "0.003": 1078,
+     "0.006": 960
+    }
+   },
+   "device": "cuda:0",
+   "live_counts": {
+    "p_count": {
+     "0.001": 917,
+     "0.0015": 1002,
+     "0.002": 926,
+     "0.003": 1078,
+     "0.006": 960
+    }
+   },
+   "nondeterminism": {},
+   "peak_cuda_memory_allocated_bytes": 5430423040,
+   "rank": 0
+  },
+  {
+   "counts": {
+    "p_count_recomputed": {
+     "0.001": 916,
+     "0.0015": 1002,
+     "0.002": 926,
+     "0.003": 1078,
+     "0.006": 960
+    }
+   },
+   "device": "cuda:0",
+   "live_counts": {
+    "p_count": {
+     "0.001": 917,
+     "0.0015": 1002,
+     "0.002": 926,
+     "0.003": 1078,
+     "0.006": 960
+    }
+   },
+   "nondeterminism": {},
+   "peak_cuda_memory_allocated_bytes": 5430411264,
+   "rank": 1
+  }
+ ],
+ "samples_seen_all_ranks": 19996672,
+ "scaler": {
+  "_growth_tracker": 411,
+  "backoff_factor": 0.5,
+  "growth_factor": 2.0,
+  "growth_interval": 2000,
+  "scale": 16.0
+ },
+ "scheduler_last_epoch": 2428,
+ "time_utc": "2026-12-10T15:34:18Z",
+ "wiring": {
+  "base_seed": 1104,
+  "batch_hashes_first_steps": 20,
+  "mix_member_0.006_equals_A1_noise": {
+   "X": true,
+   "Z": true
+  },
+  "noise": "mix (0.001, 0.0015, 0.002, 0.003, 0.006) (noise_mix.py)",
+  "rank": 0,
+  "validation": "config noise model (p = 0.003, not upscaled), same for every arm",
+  "world_size": 2
+ }
+}

@@ -1,0 +1,55 @@
+{
+  "cases": 490,
+  "cases_per_basis": {
+    "X": 283,
+    "Z": 207
+  },
+  "checked_utc": "2026-11-20T12:37:41Z",
+  "earlier_runs_declared": 0,
+  "margin_accurate": 0.014029439426623824,
+  "plan_sha256": "0ef808920f5d2e307fedbc7c8e38d9a4b3ce55e2554a10010ccd63655e786305",
+  "plan_sha256_pinned": "0ef808920f5d2e307fedbc7c8e38d9a4b3ce55e2554a10010ccd63655e786305",
+  "prior_info": {
+    "earlier_run_declared": false,
+    "earlier_runs_declared": 0,
+    "earlier_session4_checkpoint": null,
+    "earlier_session4_evaluations": 0,
+    "earlier_session4_ledger": null,
+    "earlier_session4_runs": 0,
+    "prior": 48,
+    "session3_ledger": {
+      "evaluations_started": 48,
+      "file": "/kaggle/working/ideaA_code/session3_inputs/s3_rule3_ledger_accurate.json",
+      "prior_evaluations": 0,
+      "sha256": "91e410f7ca53d96bbd42ab2f63fcd46314f7d64177690c3161f14312cc021656"
+    },
+    "session3_prior": 48
+  },
+  "prior_of_rule3": 48,
+  "rule1_accurate": "PASS",
+  "rules_sha256": "e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a",
+  "rules_sha256_is_the_known_one": true,
+  "rules_sha256_known": "e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a",
+  "session3_inputs": {
+    "s3_rule3_ledger_accurate.json": "91e410f7ca53d96bbd42ab2f63fcd46314f7d64177690c3161f14312cc021656",
+    "s3_rule3_ledger_fast.json": "8e51bbe50ba2acad89f8c07e705b1856a8297c6023e40d63074bb9aa44dcbde5",
+    "section1_results.json": "843b3f74f5682663cb951c5c3c0b5b91cb5b5186b22c093ea2ee9ebacb9eebb3",
+    "session3_summary.json": "3a084b1e512ba1672cb0667b11aa17e4324b8942377a458977d32c586fa32b07",
+    "transfer_results.json": "e32e5a511cfef57564027a13add4e06b54c59b9394253075f24680487483847d"
+  },
+  "session4_prior_files_sha256": {},
+  "sessions_1_2_inputs": {
+    "compare_accurate_d13_summary.json": "cb993891657342a98a568525c0992813fcb87a601eeede091967b1c908c06690",
+    "compare_fast_d9_summary.json": "cca2a5a4c20ae082ad5f8e79b165b16d475931e0a2128425267d0de9b52c0433",
+    "confirm_hits.csv": "f3cef411d21cc5ff931c4759ba04ff5ee6a502e1e378234e48832f0981f013b0",
+    "confirm_summary.json": "f8f554b1cbc849f5bbbf2b500b26b9e9d3a5d00c7ec3ebadcd63e2ade3ab25b7",
+    "fast_d9_T9_multi_X_paths.json": "7d35aa17eea3ff6c2af2c6f25b4ad213859e8911ad2fa0b181d60c112913e3a8",
+    "fast_d9_T9_multi_Z_paths.json": "d71b86e433531db78044ddc3e1b2daa660f59aacdf2ff52b1488aa7057b082f5",
+    "fast_d9_T9_multi_flagged.csv": "06d31384be5cb4ccc230967f3dd677b26f9458241d91072b0a67b6805351558a",
+    "fast_d9_T9_multi_hits_for_nvidia.json": "e4556317981bf42bda2961729ebdf5264ad793da14ff1f34b7978993afaab4c1",
+    "fast_d9_T9_multi_rule3_ledger.json": "19e9014da2b3c98b1b9621987c5eee42142ec922672d118412b512120bc737f6",
+    "fast_d9_T9_multi_summary.json": "7a2b5ed6822cf152bd92d77dfaf121d8b35561527d077b671e7bf2e2a2d66775"
+  },
+  "three_fault_cases": 8,
+  "transfer_reference_cases": 48
+}

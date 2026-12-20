@@ -1,0 +1,1210 @@
+ANALYSIS C (PLAN_ANALISIS_C.md): what the Fast pre-decoder did on the stored candidates that are subsets of path 1
+No network is evaluated: no weight file read, no forward pass, nothing counted in the ledger of rule 3.
+versions: python 3.13.18; numpy 2.1.3; stim 1.16.0; pymatching 2.4.0
+stored outputs session5b.tar: ['/kaggle/input/notebooks/KAGGLE_ACCOUNT/ideaa-session-5b/ideaA_large_outputs/session5b.tar']
+stored outputs session6.tar: ['/kaggle/input/notebooks/KAGGLE_ACCOUNT/ideaa-session-6/ideaA_large_outputs/session6.tar']
+
+==============================================================================================================
+DATA SET s6_d17 (tag s6_fast_d17, d = T = 17)
+  basis X: path 1 has 17 edges, detectors of round(s) [1]; observable on edge(s) [0]; weight 64.037489 (p=0.006), 75.835088 (p=0.003)
+           edge weights at p=0.006: 2.986 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 2.986
+  basis X: 19564 stored candidates, 19564 of them subsets of path 1
+  basis X, counts:
+      PyMatching alone wrong at some p                                                         0
+      candidates                                                                               19564
+      consistent (only corrections of path edges; residual = ends of F xor C)                  17418
+      consistent, size 5                                                                       5625
+      consistent, size 6                                                                       10978
+      consistent, size 7                                                                       556
+      consistent, size 8                                                                       259
+      pipeline wrong at p=0.006                                                                203
+      size 5                                                                                   6188
+      size 6                                                                                   12376
+      size 7                                                                                   700
+      size 8                                                                                   300
+      with an accepted proposal that is not the correction of a path edge                      2146
+  basis X, THE CRITERION on the consistent candidates (the pipeline is wrong exactly when R = F xor C is heavier than half the path):
+      p=0.003      R heavier than half    pipeline wrong   145
+      p=0.003      R lighter than half    pipeline right   17273
+      p=0.006      R heavier than half    pipeline wrong   145
+      p=0.006      R lighter than half    pipeline right   17273
+  basis X, gaps between two runs of faults (length: filled / partly / untouched):
+      gap of  1: filled   8014   partly      0   untouched  12479
+      gap of  2: filled   1214   partly   1229   untouched  11185
+      gap of  3: filled      0   partly    134   untouched   8667
+      gap of  4: filled      0   partly      0   untouched   5376
+      gap of  5: filled      0   partly      0   untouched   3210
+      gap of  6: filled      0   partly      0   untouched   1810
+      gap of  7: filled      0   partly      0   untouched    945
+      gap of  8: filled      0   partly      0   untouched    451
+      gap of  9: filled      0   partly      0   untouched    192
+      gap of 10: filled      0   partly      0   untouched     68
+      gap of 11: filled      0   partly      0   untouched     17
+      gap of 12: filled      0   partly      0   untouched      2
+  basis X, runs of faults (length, touching a boundary or not: corrected / partly / kept):
+      run of  1, boundary: corrected   6731   partly      0   kept   1972
+      run of  1, interior: corrected  40596   partly      0   kept   2439
+      run of  2, boundary: corrected      0   partly    219   kept   1159
+      run of  2, interior: corrected  10169   partly   1204   kept   2376
+      run of  3, boundary: corrected      0   partly      0   kept    767
+      run of  3, interior: corrected      0   partly   1392   kept   2261
+      run of  4, boundary: corrected      0   partly      0   kept    169
+      run of  4, interior: corrected      0   partly      0   kept    776
+      run of  5, boundary: corrected      0   partly      0   kept     33
+      run of  5, interior: corrected      0   partly      0   kept    130
+      run of  6, boundary: corrected      0   partly      0   kept      3
+      run of  6, interior: corrected      0   partly      0   kept     13
+      run of  7, boundary: corrected      0   partly      0   kept      1
+      run of  7, interior: corrected      0   partly      0   kept      1
+  basis X, first/last run at k edges from a boundary (extended to it / partly / not):
+      end   k =  1: extended   1013   partly      0   not   3297
+      end   k =  2: extended      0   partly    217   not   2580
+      end   k =  3: extended      0   partly      0   not   1897
+      end   k =  4: extended      0   partly      0   not   1188
+      end   k =  5: extended      0   partly      0   not    742
+      end   k =  6: extended      0   partly      0   not    422
+      end   k =  7: extended      0   partly      0   not    223
+      end   k =  8: extended      0   partly      0   not    111
+      end   k =  9: extended      0   partly      0   not     50
+      end   k = 10: extended      0   partly      0   not     20
+      end   k = 11: extended      0   partly      0   not      6
+      end   k = 12: extended      0   partly      0   not      1
+      start k =  1: extended    996   partly      0   not   3459
+      start k =  2: extended      0   partly      0   not   2535
+      start k =  3: extended      0   partly      0   not   2034
+      start k =  4: extended      0   partly      0   not   1292
+      start k =  5: extended      0   partly      0   not    789
+      start k =  6: extended      0   partly      0   not    456
+      start k =  7: extended      0   partly      0   not    249
+      start k =  8: extended      0   partly      0   not    124
+      start k =  9: extended      0   partly      0   not     54
+      start k = 10: extended      0   partly      0   not     20
+      start k = 11: extended      0   partly      0   not      6
+      start k = 12: extended      0   partly      0   not      1
+  basis X, accepted proposals that are not corrections of a path edge (kind @round: count): {'Z data correction @round 1': 3535}
+  basis X, model (a): R minimises corrections + c x interior ends   [variant, c: same string / TP FP FN TN]
+      unit    c = 0.55: same string   2039 of  19564; wrong predicted and wrong    95, predicted only   206, missed   108, right and right  19155
+      unit    c = 0.65: same string   2023 of  19564; wrong predicted and wrong    83, predicted only   190, missed   120, right and right  19171
+      unit    c = 0.75: same string   2023 of  19564; wrong predicted and wrong    86, predicted only   199, missed   117, right and right  19162
+      unit    c = 0.85: same string   2023 of  19564; wrong predicted and wrong    81, predicted only   209, missed   122, right and right  19152
+      unit    c = 0.95: same string   2023 of  19564; wrong predicted and wrong    86, predicted only   199, missed   117, right and right  19162
+      unit    c = 1.05: same string   9305 of  19564; wrong predicted and wrong   146, predicted only   211, missed    57, right and right  19150
+      unit    c = 1.15: same string   9275 of  19564; wrong predicted and wrong   145, predicted only   211, missed    58, right and right  19150
+      unit    c = 1.25: same string   9275 of  19564; wrong predicted and wrong   145, predicted only   211, missed    58, right and right  19150
+      unit    c = 1.35: same string   9275 of  19564; wrong predicted and wrong   148, predicted only   302, missed    55, right and right  19059
+      unit    c = 1.45: same string   9275 of  19564; wrong predicted and wrong   145, predicted only   211, missed    58, right and right  19150
+      unit    c = 1.55: same string   8997 of  19564; wrong predicted and wrong   139, predicted only   168, missed    64, right and right  19193
+      unit    c = 1.65: same string   8997 of  19564; wrong predicted and wrong   140, predicted only   169, missed    63, right and right  19192
+      unit    c = 1.75: same string   8997 of  19564; wrong predicted and wrong   140, predicted only   169, missed    63, right and right  19192
+      unit    c = 1.85: same string   8997 of  19564; wrong predicted and wrong   143, predicted only   177, missed    60, right and right  19184
+      unit    c = 1.95: same string   8997 of  19564; wrong predicted and wrong   140, predicted only   169, missed    63, right and right  19192
+      unit    c = 2.05: same string   7585 of  19564; wrong predicted and wrong   100, predicted only    82, missed   103, right and right  19279
+      unit    c = 2.15: same string   7585 of  19564; wrong predicted and wrong   100, predicted only    82, missed   103, right and right  19279
+      unit    c = 2.25: same string   7585 of  19564; wrong predicted and wrong   100, predicted only    82, missed   103, right and right  19279
+      unit    c = 2.35: same string   7585 of  19564; wrong predicted and wrong   100, predicted only    83, missed   103, right and right  19278
+      unit    c = 2.45: same string   7585 of  19564; wrong predicted and wrong   100, predicted only    82, missed   103, right and right  19279
+      unit    c = 2.55: same string   7506 of  19564; wrong predicted and wrong    98, predicted only    81, missed   105, right and right  19280
+      unit    c = 2.65: same string   7506 of  19564; wrong predicted and wrong    98, predicted only    81, missed   105, right and right  19280
+      unit    c = 2.75: same string   7506 of  19564; wrong predicted and wrong    98, predicted only    81, missed   105, right and right  19280
+      unit    c = 2.85: same string   7506 of  19564; wrong predicted and wrong    98, predicted only    81, missed   105, right and right  19280
+      unit    c = 2.95: same string   7506 of  19564; wrong predicted and wrong    98, predicted only    81, missed   105, right and right  19280
+      unit    c = 3.05: same string   6525 of  19564; wrong predicted and wrong    30, predicted only     6, missed   173, right and right  19355
+      unit    c = 3.15: same string   6525 of  19564; wrong predicted and wrong    30, predicted only     6, missed   173, right and right  19355
+      unit    c = 3.25: same string   6525 of  19564; wrong predicted and wrong    30, predicted only     6, missed   173, right and right  19355
+      unit    c = 3.35: same string   6525 of  19564; wrong predicted and wrong    30, predicted only     6, missed   173, right and right  19355
+      unit    c = 3.45: same string   6525 of  19564; wrong predicted and wrong    30, predicted only     6, missed   173, right and right  19355
+      weights c = 0.55: same string   2043 of  19564; wrong predicted and wrong    92, predicted only   219, missed   111, right and right  19142
+      weights c = 0.65: same string   2032 of  19564; wrong predicted and wrong    81, predicted only   191, missed   122, right and right  19170
+      weights c = 0.75: same string   2023 of  19564; wrong predicted and wrong    86, predicted only   199, missed   117, right and right  19162
+      weights c = 0.85: same string   4326 of  19564; wrong predicted and wrong   112, predicted only   322, missed    91, right and right  19039
+      weights c = 0.95: same string   4326 of  19564; wrong predicted and wrong   111, predicted only   289, missed    92, right and right  19072
+      weights c = 1.05: same string   8244 of  19564; wrong predicted and wrong   131, predicted only   314, missed    72, right and right  19047
+      weights c = 1.15: same string   8204 of  19564; wrong predicted and wrong   129, predicted only   327, missed    74, right and right  19034
+      weights c = 1.25: same string   8190 of  19564; wrong predicted and wrong   131, predicted only   329, missed    72, right and right  19032
+      weights c = 1.35: same string   9286 of  19564; wrong predicted and wrong   147, predicted only   304, missed    56, right and right  19057
+      weights c = 1.45: same string   9275 of  19564; wrong predicted and wrong   145, predicted only   211, missed    58, right and right  19150
+      weights c = 1.55: same string   9005 of  19564; wrong predicted and wrong   137, predicted only   171, missed    66, right and right  19190
+      weights c = 1.65: same string   9005 of  19564; wrong predicted and wrong   138, predicted only   169, missed    65, right and right  19192
+      weights c = 1.75: same string   8997 of  19564; wrong predicted and wrong   140, predicted only   169, missed    63, right and right  19192
+      weights c = 1.85: same string   8535 of  19564; wrong predicted and wrong   145, predicted only   166, missed    58, right and right  19195
+      weights c = 1.95: same string   8531 of  19564; wrong predicted and wrong   144, predicted only   161, missed    59, right and right  19200
+      weights c = 2.05: same string   8531 of  19564; wrong predicted and wrong   144, predicted only   161, missed    59, right and right  19200
+      weights c = 2.15: same string   8142 of  19564; wrong predicted and wrong   144, predicted only   163, missed    59, right and right  19198
+      weights c = 2.25: same string   8142 of  19564; wrong predicted and wrong   142, predicted only   159, missed    61, right and right  19202
+      weights c = 2.35: same string   7587 of  19564; wrong predicted and wrong   101, predicted only    83, missed   102, right and right  19278
+      weights c = 2.45: same string   7585 of  19564; wrong predicted and wrong   100, predicted only    82, missed   103, right and right  19279
+      weights c = 2.55: same string   7585 of  19564; wrong predicted and wrong   100, predicted only    82, missed   103, right and right  19279
+      weights c = 2.65: same string   7506 of  19564; wrong predicted and wrong    98, predicted only    83, missed   105, right and right  19278
+      weights c = 2.75: same string   7506 of  19564; wrong predicted and wrong    98, predicted only    81, missed   105, right and right  19280
+      weights c = 2.85: same string   6712 of  19564; wrong predicted and wrong    69, predicted only    40, missed   134, right and right  19321
+      weights c = 2.95: same string   6712 of  19564; wrong predicted and wrong    68, predicted only    40, missed   135, right and right  19321
+      weights c = 3.05: same string   6712 of  19564; wrong predicted and wrong    68, predicted only    40, missed   135, right and right  19321
+      weights c = 3.15: same string   6707 of  19564; wrong predicted and wrong    68, predicted only    42, missed   135, right and right  19319
+      weights c = 3.25: same string   6707 of  19564; wrong predicted and wrong    68, predicted only    40, missed   135, right and right  19321
+      weights c = 3.35: same string   6525 of  19564; wrong predicted and wrong    31, predicted only     6, missed   172, right and right  19355
+      weights c = 3.45: same string   6525 of  19564; wrong predicted and wrong    30, predicted only     6, missed   173, right and right  19355
+  basis X, model (b): fill gaps <= g, extend to a boundary runs at <= kb edges, then correct interior runs <= L   [the 12 with fewest outcome errors]
+      g = 0, L = 4, kb = 1: same string   1735 of  19564; wrong predicted and wrong     1, predicted only     0, missed   202, right and right  19361
+      g = 0, L = 1, kb = 1: same string    844 of  19564; wrong predicted and wrong    15, predicted only    14, missed   188, right and right  19347
+      g = 0, L = 2, kb = 0: same string   3971 of  19564; wrong predicted and wrong     0, predicted only     0, missed   203, right and right  19361
+      g = 0, L = 3, kb = 0: same string   3948 of  19564; wrong predicted and wrong     0, predicted only     0, missed   203, right and right  19361
+      g = 0, L = 4, kb = 0: same string   3754 of  19564; wrong predicted and wrong     0, predicted only     0, missed   203, right and right  19361
+      g = 0, L = 3, kb = 1: same string   1846 of  19564; wrong predicted and wrong     2, predicted only     2, missed   201, right and right  19359
+      g = 0, L = 1, kb = 0: same string   1378 of  19564; wrong predicted and wrong     0, predicted only     0, missed   203, right and right  19361
+      g = 0, L = 0, kb = 0: same string     18 of  19564; wrong predicted and wrong     0, predicted only     0, missed   203, right and right  19361
+      g = 0, L = 2, kb = 1: same string   1858 of  19564; wrong predicted and wrong     5, predicted only     6, missed   198, right and right  19355
+      g = 0, L = 4, kb = 2: same string    780 of  19564; wrong predicted and wrong     7, predicted only    60, missed   196, right and right  19301
+      g = 0, L = 3, kb = 2: same string    837 of  19564; wrong predicted and wrong    13, predicted only    89, missed   190, right and right  19272
+      g = 0, L = 0, kb = 1: same string     26 of  19564; wrong predicted and wrong    51, predicted only   129, missed   152, right and right  19232
+      example: {"C": [2, 3, 6], "F": [0, 1, 4, 5, 7, 8], "basis": "X", "frame": 0, "obs": 1, "other": [], "record": 7848, "residual_nodes": [9]}
+      example: {"C": [1, 3, 6], "F": [0, 2, 4, 5, 7, 8], "basis": "X", "frame": 0, "obs": 1, "other": [], "record": 8849, "residual_nodes": [9]}
+      example: {"C": [1, 3, 5], "F": [0, 2, 4, 6, 7, 8], "basis": "X", "frame": 0, "obs": 1, "other": [], "record": 8894, "residual_nodes": [9]}
+      example: {"C": [1, 2, 6], "F": [0, 3, 4, 5, 7, 8], "basis": "X", "frame": 0, "obs": 1, "other": [], "record": 9564, "residual_nodes": [9]}
+      example: {"C": [1, 2, 5], "F": [0, 3, 4, 6, 7, 8], "basis": "X", "frame": 0, "obs": 1, "other": [], "record": 9609, "residual_nodes": [9]}
+      example: {"C": [1, 2, 5, 8, 9], "F": [0, 3, 4, 6, 7, 9], "basis": "X", "frame": 0, "obs": 1, "other": [], "record": 9610, "residual_nodes": [9]}
+  basis Z: path 1 has 17 edges, detectors of round(s) [1]; observable on edge(s) [16]; weight 64.563115 (p=0.006), 76.360885 (p=0.003)
+           edge weights at p=0.006: 2.940 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 4.489 2.940
+  basis Z: 19564 stored candidates, 19564 of them subsets of path 1
+  basis Z, counts:
+      PyMatching alone wrong at some p                                                         0
+      candidates                                                                               19564
+      consistent (only corrections of path edges; residual = ends of F xor C)                  17933
+      consistent, size 5                                                                       5733
+      consistent, size 6                                                                       11298
+      consistent, size 7                                                                       637
+      consistent, size 8                                                                       265
+      pipeline wrong at p=0.006                                                                164
+      size 5                                                                                   6188
+      size 6                                                                                   12376
+      size 7                                                                                   700
+      size 8                                                                                   300
+      with an accepted proposal that is not the correction of a path edge                      1631
+  basis Z, THE CRITERION on the consistent candidates (the pipeline is wrong exactly when R = F xor C is heavier than half the path):
+      p=0.003      R heavier than half    pipeline wrong   151
+      p=0.003      R lighter than half    pipeline right   17782
+      p=0.006      R heavier than half    pipeline wrong   151
+      p=0.006      R lighter than half    pipeline right   17782
+  basis Z, gaps between two runs of faults (length: filled / partly / untouched):
+      gap of  1: filled   8185   partly      0   untouched  12949
+      gap of  2: filled   1119   partly   1553   untouched  11534
+      gap of  3: filled      0   partly    252   untouched   8735
+      gap of  4: filled      0   partly      0   untouched   5507
+      gap of  5: filled      0   partly      0   untouched   3316
+      gap of  6: filled      0   partly      0   untouched   1858
+      gap of  7: filled      0   partly      0   untouched    971
+      gap of  8: filled      0   partly      0   untouched    464
+      gap of  9: filled      0   partly      0   untouched    197
+      gap of 10: filled      0   partly      0   untouched     68
+      gap of 11: filled      0   partly      0   untouched     17
+      gap of 12: filled      0   partly      0   untouched      2
+  basis Z, runs of faults (length, touching a boundary or not: corrected / partly / kept):
+      run of  1, boundary: corrected   6830   partly      0   kept   2019
+      run of  1, interior: corrected  41523   partly      0   kept   2781
+      run of  2, boundary: corrected      0   partly      0   kept   1629
+      run of  2, interior: corrected  10182   partly   1624   kept   2478
+      run of  3, boundary: corrected      0   partly      0   kept    790
+      run of  3, interior: corrected      0   partly   1586   kept   2128
+      run of  4, boundary: corrected      0   partly      0   kept    173
+      run of  4, interior: corrected      0   partly      0   kept    755
+      run of  5, boundary: corrected      0   partly      0   kept     27
+      run of  5, interior: corrected      0   partly      0   kept    117
+      run of  6, boundary: corrected      0   partly      0   kept      3
+      run of  6, interior: corrected      0   partly      0   kept     14
+      run of  7, interior: corrected      0   partly      0   kept      1
+  basis Z, first/last run at k edges from a boundary (extended to it / partly / not):
+      end   k =  1: extended   1024   partly      0   not   3474
+      end   k =  2: extended      0   partly      0   not   2723
+      end   k =  3: extended      0   partly      0   not   2065
+      end   k =  4: extended      0   partly      0   not   1283
+      end   k =  5: extended      0   partly      0   not    805
+      end   k =  6: extended      0   partly      0   not    461
+      end   k =  7: extended      0   partly      0   not    250
+      end   k =  8: extended      0   partly      0   not    122
+      end   k =  9: extended      0   partly      0   not     54
+      end   k = 10: extended      0   partly      0   not     20
+      end   k = 11: extended      0   partly      0   not      6
+      end   k = 12: extended      0   partly      0   not      1
+      start k =  1: extended   1009   partly      0   not   3367
+      start k =  2: extended      0   partly      0   not   2880
+      start k =  3: extended      0   partly      0   not   1963
+      start k =  4: extended      0   partly      0   not   1251
+      start k =  5: extended      0   partly      0   not    753
+      start k =  6: extended      0   partly      0   not    452
+      start k =  7: extended      0   partly      0   not    235
+      start k =  8: extended      0   partly      0   not    118
+      start k =  9: extended      0   partly      0   not     52
+      start k = 10: extended      0   partly      0   not     20
+      start k = 11: extended      0   partly      0   not      6
+      start k = 12: extended      0   partly      0   not      1
+  basis Z, accepted proposals that are not corrections of a path edge (kind @round: count): {'X data correction @round 1': 2726}
+  basis Z, model (a): R minimises corrections + c x interior ends   [variant, c: same string / TP FP FN TN]
+      unit    c = 0.55: same string   2143 of  19564; wrong predicted and wrong    89, predicted only   186, missed    75, right and right  19214
+      unit    c = 0.65: same string   2122 of  19564; wrong predicted and wrong    84, predicted only   179, missed    80, right and right  19221
+      unit    c = 0.75: same string   2122 of  19564; wrong predicted and wrong    84, predicted only   187, missed    80, right and right  19213
+      unit    c = 0.85: same string   2122 of  19564; wrong predicted and wrong    84, predicted only   213, missed    80, right and right  19187
+      unit    c = 0.95: same string   2122 of  19564; wrong predicted and wrong    84, predicted only   187, missed    80, right and right  19213
+      unit    c = 1.05: same string   9624 of  19564; wrong predicted and wrong   124, predicted only   216, missed    40, right and right  19184
+      unit    c = 1.15: same string   9592 of  19564; wrong predicted and wrong   124, predicted only   215, missed    40, right and right  19185
+      unit    c = 1.25: same string   9592 of  19564; wrong predicted and wrong   124, predicted only   215, missed    40, right and right  19185
+      unit    c = 1.35: same string   9590 of  19564; wrong predicted and wrong   126, predicted only   299, missed    38, right and right  19101
+      unit    c = 1.45: same string   9592 of  19564; wrong predicted and wrong   124, predicted only   215, missed    40, right and right  19185
+      unit    c = 1.55: same string   9267 of  19564; wrong predicted and wrong   121, predicted only   170, missed    43, right and right  19230
+      unit    c = 1.65: same string   9267 of  19564; wrong predicted and wrong   121, predicted only   170, missed    43, right and right  19230
+      unit    c = 1.75: same string   9267 of  19564; wrong predicted and wrong   121, predicted only   170, missed    43, right and right  19230
+      unit    c = 1.85: same string   9268 of  19564; wrong predicted and wrong   123, predicted only   175, missed    41, right and right  19225
+      unit    c = 1.95: same string   9267 of  19564; wrong predicted and wrong   121, predicted only   170, missed    43, right and right  19230
+      unit    c = 2.05: same string   7570 of  19564; wrong predicted and wrong    87, predicted only    92, missed    77, right and right  19308
+      unit    c = 2.15: same string   7570 of  19564; wrong predicted and wrong    87, predicted only    92, missed    77, right and right  19308
+      unit    c = 2.25: same string   7570 of  19564; wrong predicted and wrong    87, predicted only    92, missed    77, right and right  19308
+      unit    c = 2.35: same string   7570 of  19564; wrong predicted and wrong    87, predicted only    95, missed    77, right and right  19305
+      unit    c = 2.45: same string   7570 of  19564; wrong predicted and wrong    87, predicted only    92, missed    77, right and right  19308
+      unit    c = 2.55: same string   7496 of  19564; wrong predicted and wrong    87, predicted only    90, missed    77, right and right  19310
+      unit    c = 2.65: same string   7496 of  19564; wrong predicted and wrong    87, predicted only    90, missed    77, right and right  19310
+      unit    c = 2.75: same string   7496 of  19564; wrong predicted and wrong    87, predicted only    90, missed    77, right and right  19310
+      unit    c = 2.85: same string   7496 of  19564; wrong predicted and wrong    87, predicted only    90, missed    77, right and right  19310
+      unit    c = 2.95: same string   7496 of  19564; wrong predicted and wrong    87, predicted only    90, missed    77, right and right  19310
+      unit    c = 3.05: same string   6509 of  19564; wrong predicted and wrong    22, predicted only     9, missed   142, right and right  19391
+      unit    c = 3.15: same string   6509 of  19564; wrong predicted and wrong    22, predicted only     9, missed   142, right and right  19391
+      unit    c = 3.25: same string   6509 of  19564; wrong predicted and wrong    22, predicted only     9, missed   142, right and right  19391
+      unit    c = 3.35: same string   6509 of  19564; wrong predicted and wrong    22, predicted only     9, missed   142, right and right  19391
+      unit    c = 3.45: same string   6509 of  19564; wrong predicted and wrong    22, predicted only     9, missed   142, right and right  19391
+      weights c = 0.55: same string   1482 of  19564; wrong predicted and wrong    86, predicted only   197, missed    78, right and right  19203
+      weights c = 0.65: same string   2149 of  19564; wrong predicted and wrong    89, predicted only   164, missed    75, right and right  19236
+      weights c = 0.75: same string   2122 of  19564; wrong predicted and wrong    90, predicted only   174, missed    74, right and right  19226
+      weights c = 0.85: same string   4563 of  19564; wrong predicted and wrong   107, predicted only   307, missed    57, right and right  19093
+      weights c = 0.95: same string   4580 of  19564; wrong predicted and wrong   108, predicted only   339, missed    56, right and right  19061
+      weights c = 1.05: same string   8587 of  19564; wrong predicted and wrong   113, predicted only   236, missed    51, right and right  19164
+      weights c = 1.15: same string   8525 of  19564; wrong predicted and wrong   117, predicted only   334, missed    47, right and right  19066
+      weights c = 1.25: same string   8525 of  19564; wrong predicted and wrong   117, predicted only   334, missed    47, right and right  19066
+      weights c = 1.35: same string   9035 of  19564; wrong predicted and wrong   120, predicted only   312, missed    44, right and right  19088
+      weights c = 1.45: same string   9607 of  19564; wrong predicted and wrong   124, predicted only   218, missed    40, right and right  19182
+      weights c = 1.55: same string   9322 of  19564; wrong predicted and wrong   120, predicted only   157, missed    44, right and right  19243
+      weights c = 1.65: same string   9212 of  19564; wrong predicted and wrong   113, predicted only   156, missed    51, right and right  19244
+      weights c = 1.75: same string   9212 of  19564; wrong predicted and wrong   113, predicted only   156, missed    51, right and right  19244
+      weights c = 1.85: same string   8669 of  19564; wrong predicted and wrong   108, predicted only   169, missed    56, right and right  19231
+      weights c = 1.95: same string   8679 of  19564; wrong predicted and wrong   108, predicted only   172, missed    56, right and right  19228
+      weights c = 2.05: same string   8115 of  19564; wrong predicted and wrong   112, predicted only   167, missed    52, right and right  19233
+      weights c = 2.15: same string   8115 of  19564; wrong predicted and wrong   107, predicted only   154, missed    57, right and right  19246
+      weights c = 2.25: same string   8115 of  19564; wrong predicted and wrong   107, predicted only   154, missed    57, right and right  19246
+      weights c = 2.35: same string   7841 of  19564; wrong predicted and wrong    96, predicted only   123, missed    68, right and right  19277
+      weights c = 2.45: same string   7570 of  19564; wrong predicted and wrong    87, predicted only    92, missed    77, right and right  19308
+      weights c = 2.55: same string   7496 of  19564; wrong predicted and wrong    87, predicted only    90, missed    77, right and right  19310
+      weights c = 2.65: same string   7423 of  19564; wrong predicted and wrong    82, predicted only    78, missed    82, right and right  19322
+      weights c = 2.75: same string   7410 of  19564; wrong predicted and wrong    77, predicted only    72, missed    87, right and right  19328
+      weights c = 2.85: same string   6999 of  19564; wrong predicted and wrong    63, predicted only    62, missed   101, right and right  19338
+      weights c = 2.95: same string   6999 of  19564; wrong predicted and wrong    63, predicted only    62, missed   101, right and right  19338
+      weights c = 3.05: same string   6699 of  19564; wrong predicted and wrong    54, predicted only    44, missed   110, right and right  19356
+      weights c = 3.15: same string   6695 of  19564; wrong predicted and wrong    48, predicted only    36, missed   116, right and right  19364
+      weights c = 3.25: same string   6695 of  19564; wrong predicted and wrong    48, predicted only    36, missed   116, right and right  19364
+      weights c = 3.35: same string   6607 of  19564; wrong predicted and wrong    38, predicted only    25, missed   126, right and right  19375
+      weights c = 3.45: same string   6607 of  19564; wrong predicted and wrong    38, predicted only    25, missed   126, right and right  19375
+  basis Z, model (b): fill gaps <= g, extend to a boundary runs at <= kb edges, then correct interior runs <= L   [the 12 with fewest outcome errors]
+      g = 0, L = 2, kb = 0: same string   4137 of  19564; wrong predicted and wrong     0, predicted only     0, missed   164, right and right  19400
+      g = 0, L = 3, kb = 0: same string   4114 of  19564; wrong predicted and wrong     0, predicted only     0, missed   164, right and right  19400
+      g = 0, L = 4, kb = 0: same string   3925 of  19564; wrong predicted and wrong     0, predicted only     0, missed   164, right and right  19400
+      g = 0, L = 1, kb = 0: same string   1445 of  19564; wrong predicted and wrong     0, predicted only     0, missed   164, right and right  19400
+      g = 0, L = 0, kb = 0: same string     18 of  19564; wrong predicted and wrong     0, predicted only     0, missed   164, right and right  19400
+      g = 0, L = 4, kb = 1: same string   1839 of  19564; wrong predicted and wrong     0, predicted only     3, missed   164, right and right  19397
+      g = 0, L = 3, kb = 1: same string   1945 of  19564; wrong predicted and wrong     0, predicted only     4, missed   164, right and right  19396
+      g = 0, L = 2, kb = 1: same string   1956 of  19564; wrong predicted and wrong     2, predicted only     9, missed   162, right and right  19391
+      g = 0, L = 1, kb = 1: same string    879 of  19564; wrong predicted and wrong     8, predicted only    20, missed   156, right and right  19380
+      g = 0, L = 4, kb = 2: same string    815 of  19564; wrong predicted and wrong     0, predicted only    53, missed   164, right and right  19347
+      g = 0, L = 3, kb = 2: same string    869 of  19564; wrong predicted and wrong     1, predicted only    77, missed   163, right and right  19323
+      g = 0, L = 0, kb = 1: same string     25 of  19564; wrong predicted and wrong    39, predicted only   135, missed   125, right and right  19265
+      example: {"C": [2, 3, 6], "F": [0, 1, 4, 5, 7, 8], "basis": "Z", "frame": 0, "obs": 0, "other": [], "record": 7848, "residual_nodes": [9]}
+      example: {"C": [2, 3, 5], "F": [0, 1, 4, 6, 7, 8], "basis": "Z", "frame": 0, "obs": 0, "other": [], "record": 7893, "residual_nodes": [9]}
+      example: {"C": [1, 3, 6], "F": [0, 2, 4, 5, 7, 8], "basis": "Z", "frame": 0, "obs": 0, "other": [], "record": 8849, "residual_nodes": [9]}
+      example: {"C": [1, 3, 5], "F": [0, 2, 4, 6, 7, 8], "basis": "Z", "frame": 0, "obs": 0, "other": [], "record": 8894, "residual_nodes": [9]}
+      example: {"C": [1, 3, 5, 7, 9], "F": [0, 2, 4, 6, 8, 9], "basis": "Z", "frame": 0, "obs": 0, "other": [], "record": 8903, "residual_nodes": [9]}
+      example: {"C": [1, 2, 6], "F": [0, 3, 4, 5, 7, 8], "basis": "Z", "frame": 0, "obs": 0, "other": [], "record": 9564, "residual_nodes": [9]}
+
+==============================================================================================================
+DATA SET s5b_d17 (tag s5b_fast_d17, d = T = 17)
+  basis X: path 1 has 17 edges, detectors of round(s) [1]; observable on edge(s) [0]; weight 64.037489 (p=0.006), 75.835088 (p=0.003)
+           edge weights at p=0.006: 2.986 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 2.986
+  basis X: 50038 stored candidates, 3196 of them subsets of path 1
+  basis X, counts:
+      PyMatching alone wrong at some p                                                         0
+      candidates                                                                               3196
+      consistent (only corrections of path edges; residual = ends of F xor C)                  3013
+      consistent, size 2                                                                       134
+      consistent, size 3                                                                       654
+      consistent, size 4                                                                       2225
+      pipeline wrong at p=0.006                                                                0
+      size 2                                                                                   136
+      size 3                                                                                   680
+      size 4                                                                                   2380
+      with an accepted proposal that is not the correction of a path edge                      183
+  basis X, THE CRITERION on the consistent candidates (the pipeline is wrong exactly when R = F xor C is heavier than half the path):
+      p=0.003      R lighter than half    pipeline right   3013
+      p=0.006      R lighter than half    pipeline right   3013
+  basis X, gaps between two runs of faults (length: filled / partly / untouched):
+      gap of  1: filled    184   partly      0   untouched   1372
+      gap of  2: filled      7   partly     36   untouched   1213
+      gap of  3: filled      0   partly      0   untouched    997
+      gap of  4: filled      0   partly      0   untouched    766
+      gap of  5: filled      0   partly      0   untouched    582
+      gap of  6: filled      0   partly      0   untouched    430
+      gap of  7: filled      0   partly      0   untouched    307
+      gap of  8: filled      0   partly      0   untouched    210
+      gap of  9: filled      0   partly      0   untouched    136
+      gap of 10: filled      0   partly      0   untouched     82
+      gap of 11: filled      0   partly      0   untouched     45
+      gap of 12: filled      0   partly      0   untouched     22
+      gap of 13: filled      0   partly      0   untouched      9
+      gap of 14: filled      0   partly      0   untouched      2
+      gap of 15: filled      0   partly      0   untouched      1
+  basis X, runs of faults (length, touching a boundary or not: corrected / partly / kept):
+      run of  1, boundary: corrected   1046   partly      0   kept     80
+      run of  1, interior: corrected   6738   partly      0   kept     43
+      run of  2, boundary: corrected      0   partly     12   kept     42
+      run of  2, interior: corrected   1178   partly     39   kept     39
+      run of  3, boundary: corrected      0   partly      0   kept     28
+      run of  3, interior: corrected      0   partly    108   kept     49
+      run of  4, boundary: corrected      0   partly      0   kept      2
+      run of  4, interior: corrected      0   partly      0   kept     10
+  basis X, first/last run at k edges from a boundary (extended to it / partly / not):
+      end   k =  1: extended     40   partly      0   not    521
+      end   k =  2: extended      0   partly     12   not    443
+      end   k =  3: extended      0   partly      0   not    365
+      end   k =  4: extended      0   partly      0   not    287
+      end   k =  5: extended      0   partly      0   not    221
+      end   k =  6: extended      0   partly      0   not    166
+      end   k =  7: extended      0   partly      0   not    121
+      end   k =  8: extended      0   partly      0   not     85
+      end   k =  9: extended      0   partly      0   not     57
+      end   k = 10: extended      0   partly      0   not     36
+      end   k = 11: extended      0   partly      0   not     22
+      end   k = 12: extended      0   partly      0   not     12
+      end   k = 13: extended      0   partly      0   not      7
+      end   k = 14: extended      0   partly      0   not      3
+      start k =  1: extended     40   partly      0   not    525
+      start k =  2: extended      0   partly      0   not    435
+      start k =  3: extended      0   partly      0   not    369
+      start k =  4: extended      0   partly      0   not    291
+      start k =  5: extended      0   partly      0   not    225
+      start k =  6: extended      0   partly      0   not    170
+      start k =  7: extended      0   partly      0   not    125
+      start k =  8: extended      0   partly      0   not     89
+      start k =  9: extended      0   partly      0   not     61
+      start k = 10: extended      0   partly      0   not     40
+      start k = 11: extended      0   partly      0   not     24
+      start k = 12: extended      0   partly      0   not     14
+      start k = 13: extended      0   partly      0   not      7
+      start k = 14: extended      0   partly      0   not      3
+  basis X, accepted proposals that are not corrections of a path edge (kind @round: count): {'Z data correction @round 1': 288}
+  basis X, model (a): R minimises corrections + c x interior ends   [variant, c: same string / TP FP FN TN]
+      unit    c = 0.55: same string    950 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      unit    c = 0.65: same string    950 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      unit    c = 0.75: same string    950 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      unit    c = 0.85: same string    950 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      unit    c = 0.95: same string    950 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      unit    c = 1.05: same string   2693 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      unit    c = 1.15: same string   2693 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      unit    c = 1.25: same string   2693 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      unit    c = 1.35: same string   2693 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      unit    c = 1.45: same string   2693 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      unit    c = 1.55: same string   2685 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      unit    c = 1.65: same string   2685 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      unit    c = 1.75: same string   2685 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      unit    c = 1.85: same string   2685 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      unit    c = 1.95: same string   2685 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      unit    c = 2.05: same string   2624 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      unit    c = 2.15: same string   2624 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      unit    c = 2.25: same string   2624 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      unit    c = 2.35: same string   2624 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      unit    c = 2.45: same string   2624 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      unit    c = 2.55: same string   2624 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      unit    c = 2.65: same string   2624 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      unit    c = 2.75: same string   2624 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      unit    c = 2.85: same string   2624 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      unit    c = 2.95: same string   2624 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      unit    c = 3.05: same string   2592 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      unit    c = 3.15: same string   2592 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      unit    c = 3.25: same string   2592 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      unit    c = 3.35: same string   2592 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      unit    c = 3.45: same string   2592 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      weights c = 0.55: same string    950 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      weights c = 0.65: same string    950 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      weights c = 0.75: same string    950 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      weights c = 0.85: same string   1654 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      weights c = 0.95: same string   1654 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      weights c = 1.05: same string   2539 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      weights c = 1.15: same string   2539 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      weights c = 1.25: same string   2539 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      weights c = 1.35: same string   2693 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      weights c = 1.45: same string   2693 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      weights c = 1.55: same string   2685 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      weights c = 1.65: same string   2685 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      weights c = 1.75: same string   2685 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      weights c = 1.85: same string   2660 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      weights c = 1.95: same string   2660 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      weights c = 2.05: same string   2660 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      weights c = 2.15: same string   2652 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      weights c = 2.25: same string   2652 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      weights c = 2.35: same string   2624 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      weights c = 2.45: same string   2624 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      weights c = 2.55: same string   2624 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      weights c = 2.65: same string   2624 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      weights c = 2.75: same string   2624 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      weights c = 2.85: same string   2594 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      weights c = 2.95: same string   2594 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      weights c = 3.05: same string   2594 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      weights c = 3.15: same string   2594 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      weights c = 3.25: same string   2594 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      weights c = 3.35: same string   2592 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      weights c = 3.45: same string   2592 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+  basis X, model (b): fill gaps <= g, extend to a boundary runs at <= kb edges, then correct interior runs <= L   [the 12 with fewest outcome errors]
+      g = 0, L = 2, kb = 0: same string   1722 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      g = 0, L = 3, kb = 0: same string   1722 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      g = 0, L = 4, kb = 0: same string   1714 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      g = 1, L = 4, kb = 0: same string   1636 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      g = 1, L = 3, kb = 0: same string   1489 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      g = 0, L = 2, kb = 1: same string    991 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      g = 0, L = 3, kb = 1: same string    991 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      g = 1, L = 2, kb = 0: same string    988 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      g = 0, L = 4, kb = 1: same string    983 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      g = 1, L = 4, kb = 1: same string    943 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      g = 0, L = 1, kb = 0: same string    926 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      g = 1, L = 3, kb = 1: same string    827 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+  basis Z: path 1 has 17 edges, detectors of round(s) [1]; observable on edge(s) [16]; weight 64.563115 (p=0.006), 76.360885 (p=0.003)
+           edge weights at p=0.006: 2.940 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 4.489 2.940
+  basis Z: 49962 stored candidates, 3196 of them subsets of path 1
+  basis Z, counts:
+      PyMatching alone wrong at some p                                                         0
+      candidates                                                                               3196
+      consistent (only corrections of path edges; residual = ends of F xor C)                  3037
+      consistent, size 2                                                                       134
+      consistent, size 3                                                                       656
+      consistent, size 4                                                                       2247
+      pipeline wrong at p=0.006                                                                0
+      size 2                                                                                   136
+      size 3                                                                                   680
+      size 4                                                                                   2380
+      with an accepted proposal that is not the correction of a path edge                      159
+  basis Z, THE CRITERION on the consistent candidates (the pipeline is wrong exactly when R = F xor C is heavier than half the path):
+      p=0.003      R lighter than half    pipeline right   3037
+      p=0.006      R lighter than half    pipeline right   3037
+  basis Z, gaps between two runs of faults (length: filled / partly / untouched):
+      gap of  1: filled    185   partly      0   untouched   1385
+      gap of  2: filled      8   partly     37   untouched   1225
+      gap of  3: filled      0   partly      1   untouched    998
+      gap of  4: filled      0   partly      0   untouched    768
+      gap of  5: filled      0   partly      0   untouched    584
+      gap of  6: filled      0   partly      0   untouched    432
+      gap of  7: filled      0   partly      0   untouched    309
+      gap of  8: filled      0   partly      0   untouched    212
+      gap of  9: filled      0   partly      0   untouched    138
+      gap of 10: filled      0   partly      0   untouched     84
+      gap of 11: filled      0   partly      0   untouched     46
+      gap of 12: filled      0   partly      0   untouched     22
+      gap of 13: filled      0   partly      0   untouched      9
+      gap of 14: filled      0   partly      0   untouched      2
+      gap of 15: filled      0   partly      0   untouched      1
+  basis Z, runs of faults (length, touching a boundary or not: corrected / partly / kept):
+      run of  1, boundary: corrected   1048   partly      0   kept     80
+      run of  1, interior: corrected   6771   partly      0   kept     52
+      run of  2, boundary: corrected      0   partly      0   kept     66
+      run of  2, interior: corrected   1188   partly     40   kept     41
+      run of  3, boundary: corrected      0   partly      0   kept     28
+      run of  3, interior: corrected      0   partly    110   kept     47
+      run of  4, boundary: corrected      0   partly      0   kept      2
+      run of  4, interior: corrected      0   partly      0   kept     10
+  basis Z, first/last run at k edges from a boundary (extended to it / partly / not):
+      end   k =  1: extended     40   partly      0   not    525
+      end   k =  2: extended      0   partly      0   not    447
+      end   k =  3: extended      0   partly      0   not    369
+      end   k =  4: extended      0   partly      0   not    291
+      end   k =  5: extended      0   partly      0   not    225
+      end   k =  6: extended      0   partly      0   not    170
+      end   k =  7: extended      0   partly      0   not    125
+      end   k =  8: extended      0   partly      0   not     89
+      end   k =  9: extended      0   partly      0   not     61
+      end   k = 10: extended      0   partly      0   not     40
+      end   k = 11: extended      0   partly      0   not     24
+      end   k = 12: extended      0   partly      0   not     14
+      end   k = 13: extended      0   partly      0   not      7
+      end   k = 14: extended      0   partly      0   not      3
+      start k =  1: extended     40   partly      0   not    523
+      start k =  2: extended      0   partly      0   not    457
+      start k =  3: extended      0   partly      0   not    367
+      start k =  4: extended      0   partly      0   not    289
+      start k =  5: extended      0   partly      0   not    223
+      start k =  6: extended      0   partly      0   not    168
+      start k =  7: extended      0   partly      0   not    123
+      start k =  8: extended      0   partly      0   not     87
+      start k =  9: extended      0   partly      0   not     59
+      start k = 10: extended      0   partly      0   not     38
+      start k = 11: extended      0   partly      0   not     23
+      start k = 12: extended      0   partly      0   not     13
+      start k = 13: extended      0   partly      0   not      7
+      start k = 14: extended      0   partly      0   not      3
+  basis Z, accepted proposals that are not corrections of a path edge (kind @round: count): {'X data correction @round 1': 252}
+  basis Z, model (a): R minimises corrections + c x interior ends   [variant, c: same string / TP FP FN TN]
+      unit    c = 0.55: same string    961 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      unit    c = 0.65: same string    961 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      unit    c = 0.75: same string    961 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      unit    c = 0.85: same string    961 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      unit    c = 0.95: same string    961 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      unit    c = 1.05: same string   2724 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      unit    c = 1.15: same string   2724 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      unit    c = 1.25: same string   2724 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      unit    c = 1.35: same string   2724 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      unit    c = 1.45: same string   2724 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      unit    c = 1.55: same string   2715 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      unit    c = 1.65: same string   2715 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      unit    c = 1.75: same string   2715 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      unit    c = 1.85: same string   2715 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      unit    c = 1.95: same string   2715 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      unit    c = 2.05: same string   2633 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      unit    c = 2.15: same string   2633 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      unit    c = 2.25: same string   2633 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      unit    c = 2.35: same string   2633 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      unit    c = 2.45: same string   2633 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      unit    c = 2.55: same string   2633 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      unit    c = 2.65: same string   2633 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      unit    c = 2.75: same string   2633 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      unit    c = 2.85: same string   2633 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      unit    c = 2.95: same string   2633 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      unit    c = 3.05: same string   2601 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      unit    c = 3.15: same string   2601 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      unit    c = 3.25: same string   2601 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      unit    c = 3.35: same string   2601 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      unit    c = 3.45: same string   2601 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      weights c = 0.55: same string    711 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      weights c = 0.65: same string    961 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      weights c = 0.75: same string    961 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      weights c = 0.85: same string   1677 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      weights c = 0.95: same string   1677 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      weights c = 1.05: same string   2571 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      weights c = 1.15: same string   2571 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      weights c = 1.25: same string   2571 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      weights c = 1.35: same string   2647 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      weights c = 1.45: same string   2724 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      weights c = 1.55: same string   2715 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      weights c = 1.65: same string   2714 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      weights c = 1.75: same string   2714 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      weights c = 1.85: same string   2680 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      weights c = 1.95: same string   2680 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      weights c = 2.05: same string   2661 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      weights c = 2.15: same string   2661 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      weights c = 2.25: same string   2661 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      weights c = 2.35: same string   2647 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      weights c = 2.45: same string   2633 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      weights c = 2.55: same string   2633 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      weights c = 2.65: same string   2632 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      weights c = 2.75: same string   2632 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      weights c = 2.85: same string   2617 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      weights c = 2.95: same string   2617 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      weights c = 3.05: same string   2603 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      weights c = 3.15: same string   2603 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      weights c = 3.25: same string   2603 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      weights c = 3.35: same string   2602 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      weights c = 3.45: same string   2602 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+  basis Z, model (b): fill gaps <= g, extend to a boundary runs at <= kb edges, then correct interior runs <= L   [the 12 with fewest outcome errors]
+      g = 0, L = 2, kb = 0: same string   1741 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      g = 0, L = 3, kb = 0: same string   1741 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      g = 0, L = 4, kb = 0: same string   1733 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      g = 1, L = 4, kb = 0: same string   1666 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      g = 1, L = 3, kb = 0: same string   1510 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      g = 0, L = 2, kb = 1: same string   1008 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      g = 0, L = 3, kb = 1: same string   1008 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      g = 1, L = 2, kb = 0: same string   1008 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      g = 0, L = 4, kb = 1: same string   1000 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      g = 1, L = 4, kb = 1: same string    970 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      g = 0, L = 1, kb = 0: same string    936 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+      g = 1, L = 3, kb = 1: same string    846 of   3196; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   3196
+
+==============================================================================================================
+DATA SET s5b_d13 (tag s5b_fast_d13, d = T = 13)
+  basis X: path 1 has 13 edges, detectors of round(s) [1]; observable on edge(s) [0]; weight 48.553358 (p=0.006), 57.574967 (p=0.003)
+           edge weights at p=0.006: 2.986 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 2.986
+  basis X: 45038 stored candidates, 1079 of them subsets of path 1
+  basis X, counts:
+      PyMatching alone wrong at some p                                                         0
+      candidates                                                                               1079
+      consistent (only corrections of path edges; residual = ends of F xor C)                  988
+      consistent, size 2                                                                       76
+      consistent, size 3                                                                       268
+      consistent, size 4                                                                       644
+      pipeline wrong at p=0.006                                                                1
+      size 2                                                                                   78
+      size 3                                                                                   286
+      size 4                                                                                   715
+      with an accepted proposal that is not the correction of a path edge                      91
+  basis X, THE CRITERION on the consistent candidates (the pipeline is wrong exactly when R = F xor C is heavier than half the path):
+      p=0.003      R lighter than half    pipeline right   988
+      p=0.006      R lighter than half    pipeline right   988
+  basis X, gaps between two runs of faults (length: filled / partly / untouched):
+      gap of  1: filled    124   partly      0   untouched    470
+      gap of  2: filled      7   partly     24   untouched    409
+      gap of  3: filled      0   partly      0   untouched    315
+      gap of  4: filled      0   partly      0   untouched    210
+      gap of  5: filled      0   partly      0   untouched    136
+      gap of  6: filled      0   partly      0   untouched     82
+      gap of  7: filled      0   partly      0   untouched     45
+      gap of  8: filled      0   partly      0   untouched     22
+      gap of  9: filled      0   partly      0   untouched      9
+      gap of 10: filled      0   partly      0   untouched      2
+      gap of 11: filled      0   partly      0   untouched      1
+  basis X, runs of faults (length, touching a boundary or not: corrected / partly / kept):
+      run of  1, boundary: corrected    390   partly      0   kept     56
+      run of  1, interior: corrected   1788   partly      0   kept     31
+      run of  2, boundary: corrected      0   partly      8   kept     30
+      run of  2, interior: corrected    386   partly     27   kept     27
+      run of  3, boundary: corrected      0   partly      0   kept     20
+      run of  3, interior: corrected      0   partly     40   kept     33
+      run of  4, boundary: corrected      0   partly      0   kept      2
+      run of  4, interior: corrected      0   partly      0   kept      6
+  basis X, first/last run at k edges from a boundary (extended to it / partly / not):
+      end   k =  1: extended     28   partly      0   not    193
+      end   k =  2: extended      0   partly      8   not    157
+      end   k =  3: extended      0   partly      0   not    121
+      end   k =  4: extended      0   partly      0   not     85
+      end   k =  5: extended      0   partly      0   not     57
+      end   k =  6: extended      0   partly      0   not     36
+      end   k =  7: extended      0   partly      0   not     22
+      end   k =  8: extended      0   partly      0   not     12
+      end   k =  9: extended      0   partly      0   not      7
+      end   k = 10: extended      0   partly      0   not      3
+      start k =  1: extended     28   partly      0   not    197
+      start k =  2: extended      0   partly      0   not    153
+      start k =  3: extended      0   partly      0   not    125
+      start k =  4: extended      0   partly      0   not     89
+      start k =  5: extended      0   partly      0   not     61
+      start k =  6: extended      0   partly      0   not     40
+      start k =  7: extended      0   partly      0   not     24
+      start k =  8: extended      0   partly      0   not     14
+      start k =  9: extended      0   partly      0   not      7
+      start k = 10: extended      0   partly      0   not      3
+  basis X, accepted proposals that are not corrections of a path edge (kind @round: count): {'Z data correction @round 1': 146}
+  basis X, model (a): R minimises corrections + c x interior ends   [variant, c: same string / TP FP FN TN]
+      unit    c = 0.55: same string    249 of   1079; wrong predicted and wrong     0, predicted only     1, missed     1, right and right   1077
+      unit    c = 0.65: same string    249 of   1079; wrong predicted and wrong     0, predicted only     1, missed     1, right and right   1077
+      unit    c = 0.75: same string    249 of   1079; wrong predicted and wrong     0, predicted only     1, missed     1, right and right   1077
+      unit    c = 0.85: same string    249 of   1079; wrong predicted and wrong     0, predicted only     1, missed     1, right and right   1077
+      unit    c = 0.95: same string    249 of   1079; wrong predicted and wrong     0, predicted only     1, missed     1, right and right   1077
+      unit    c = 1.05: same string    808 of   1079; wrong predicted and wrong     0, predicted only     0, missed     1, right and right   1078
+      unit    c = 1.15: same string    808 of   1079; wrong predicted and wrong     0, predicted only     0, missed     1, right and right   1078
+      unit    c = 1.25: same string    808 of   1079; wrong predicted and wrong     0, predicted only     0, missed     1, right and right   1078
+      unit    c = 1.35: same string    808 of   1079; wrong predicted and wrong     0, predicted only     0, missed     1, right and right   1078
+      unit    c = 1.45: same string    808 of   1079; wrong predicted and wrong     0, predicted only     0, missed     1, right and right   1078
+      unit    c = 1.55: same string    804 of   1079; wrong predicted and wrong     0, predicted only     0, missed     1, right and right   1078
+      unit    c = 1.65: same string    804 of   1079; wrong predicted and wrong     0, predicted only     0, missed     1, right and right   1078
+      unit    c = 1.75: same string    804 of   1079; wrong predicted and wrong     0, predicted only     0, missed     1, right and right   1078
+      unit    c = 1.85: same string    804 of   1079; wrong predicted and wrong     0, predicted only     0, missed     1, right and right   1078
+      unit    c = 1.95: same string    804 of   1079; wrong predicted and wrong     0, predicted only     0, missed     1, right and right   1078
+      unit    c = 2.05: same string    763 of   1079; wrong predicted and wrong     0, predicted only     0, missed     1, right and right   1078
+      unit    c = 2.15: same string    763 of   1079; wrong predicted and wrong     0, predicted only     0, missed     1, right and right   1078
+      unit    c = 2.25: same string    763 of   1079; wrong predicted and wrong     0, predicted only     0, missed     1, right and right   1078
+      unit    c = 2.35: same string    763 of   1079; wrong predicted and wrong     0, predicted only     0, missed     1, right and right   1078
+      unit    c = 2.45: same string    763 of   1079; wrong predicted and wrong     0, predicted only     0, missed     1, right and right   1078
+      unit    c = 2.55: same string    763 of   1079; wrong predicted and wrong     0, predicted only     0, missed     1, right and right   1078
+      unit    c = 2.65: same string    763 of   1079; wrong predicted and wrong     0, predicted only     0, missed     1, right and right   1078
+      unit    c = 2.75: same string    763 of   1079; wrong predicted and wrong     0, predicted only     0, missed     1, right and right   1078
+      unit    c = 2.85: same string    763 of   1079; wrong predicted and wrong     0, predicted only     0, missed     1, right and right   1078
+      unit    c = 2.95: same string    763 of   1079; wrong predicted and wrong     0, predicted only     0, missed     1, right and right   1078
+      unit    c = 3.05: same string    739 of   1079; wrong predicted and wrong     0, predicted only     0, missed     1, right and right   1078
+      unit    c = 3.15: same string    739 of   1079; wrong predicted and wrong     0, predicted only     0, missed     1, right and right   1078
+      unit    c = 3.25: same string    739 of   1079; wrong predicted and wrong     0, predicted only     0, missed     1, right and right   1078
+      unit    c = 3.35: same string    739 of   1079; wrong predicted and wrong     0, predicted only     0, missed     1, right and right   1078
+      unit    c = 3.45: same string    739 of   1079; wrong predicted and wrong     0, predicted only     0, missed     1, right and right   1078
+      weights c = 0.55: same string    249 of   1079; wrong predicted and wrong     0, predicted only     1, missed     1, right and right   1077
+      weights c = 0.65: same string    249 of   1079; wrong predicted and wrong     0, predicted only     1, missed     1, right and right   1077
+      weights c = 0.75: same string    249 of   1079; wrong predicted and wrong     0, predicted only     1, missed     1, right and right   1077
+      weights c = 0.85: same string    495 of   1079; wrong predicted and wrong     0, predicted only     4, missed     1, right and right   1074
+      weights c = 0.95: same string    495 of   1079; wrong predicted and wrong     0, predicted only     4, missed     1, right and right   1074
+      weights c = 1.05: same string    738 of   1079; wrong predicted and wrong     0, predicted only     8, missed     1, right and right   1070
+      weights c = 1.15: same string    738 of   1079; wrong predicted and wrong     0, predicted only     5, missed     1, right and right   1073
+      weights c = 1.25: same string    738 of   1079; wrong predicted and wrong     0, predicted only     5, missed     1, right and right   1073
+      weights c = 1.35: same string    808 of   1079; wrong predicted and wrong     0, predicted only     0, missed     1, right and right   1078
+      weights c = 1.45: same string    808 of   1079; wrong predicted and wrong     0, predicted only     0, missed     1, right and right   1078
+      weights c = 1.55: same string    808 of   1079; wrong predicted and wrong     0, predicted only     0, missed     1, right and right   1078
+      weights c = 1.65: same string    804 of   1079; wrong predicted and wrong     0, predicted only     0, missed     1, right and right   1078
+      weights c = 1.75: same string    804 of   1079; wrong predicted and wrong     0, predicted only     0, missed     1, right and right   1078
+      weights c = 1.85: same string    787 of   1079; wrong predicted and wrong     0, predicted only     0, missed     1, right and right   1078
+      weights c = 1.95: same string    787 of   1079; wrong predicted and wrong     0, predicted only     0, missed     1, right and right   1078
+      weights c = 2.05: same string    787 of   1079; wrong predicted and wrong     0, predicted only     0, missed     1, right and right   1078
+      weights c = 2.15: same string    783 of   1079; wrong predicted and wrong     0, predicted only     0, missed     1, right and right   1078
+      weights c = 2.25: same string    783 of   1079; wrong predicted and wrong     0, predicted only     0, missed     1, right and right   1078
+      weights c = 2.35: same string    763 of   1079; wrong predicted and wrong     0, predicted only     0, missed     1, right and right   1078
+      weights c = 2.45: same string    763 of   1079; wrong predicted and wrong     0, predicted only     0, missed     1, right and right   1078
+      weights c = 2.55: same string    763 of   1079; wrong predicted and wrong     0, predicted only     0, missed     1, right and right   1078
+      weights c = 2.65: same string    763 of   1079; wrong predicted and wrong     0, predicted only     0, missed     1, right and right   1078
+      weights c = 2.75: same string    763 of   1079; wrong predicted and wrong     0, predicted only     0, missed     1, right and right   1078
+      weights c = 2.85: same string    763 of   1079; wrong predicted and wrong     0, predicted only     0, missed     1, right and right   1078
+      weights c = 2.95: same string    741 of   1079; wrong predicted and wrong     0, predicted only     0, missed     1, right and right   1078
+      weights c = 3.05: same string    741 of   1079; wrong predicted and wrong     0, predicted only     0, missed     1, right and right   1078
+      weights c = 3.15: same string    741 of   1079; wrong predicted and wrong     0, predicted only     0, missed     1, right and right   1078
+      weights c = 3.25: same string    741 of   1079; wrong predicted and wrong     0, predicted only     0, missed     1, right and right   1078
+      weights c = 3.35: same string    739 of   1079; wrong predicted and wrong     0, predicted only     0, missed     1, right and right   1078
+      weights c = 3.45: same string    739 of   1079; wrong predicted and wrong     0, predicted only     0, missed     1, right and right   1078
+  basis X, model (b): fill gaps <= g, extend to a boundary runs at <= kb edges, then correct interior runs <= L   [the 12 with fewest outcome errors]
+      g = 0, L = 2, kb = 0: same string    451 of   1079; wrong predicted and wrong     0, predicted only     0, missed     1, right and right   1078
+      g = 0, L = 3, kb = 0: same string    451 of   1079; wrong predicted and wrong     0, predicted only     0, missed     1, right and right   1078
+      g = 0, L = 4, kb = 0: same string    447 of   1079; wrong predicted and wrong     0, predicted only     0, missed     1, right and right   1078
+      g = 0, L = 1, kb = 0: same string    233 of   1079; wrong predicted and wrong     0, predicted only     0, missed     1, right and right   1078
+      g = 0, L = 2, kb = 1: same string    222 of   1079; wrong predicted and wrong     0, predicted only     0, missed     1, right and right   1078
+      g = 0, L = 3, kb = 1: same string    222 of   1079; wrong predicted and wrong     0, predicted only     0, missed     1, right and right   1078
+      g = 0, L = 4, kb = 1: same string    218 of   1079; wrong predicted and wrong     0, predicted only     0, missed     1, right and right   1078
+      g = 0, L = 1, kb = 1: same string    122 of   1079; wrong predicted and wrong     0, predicted only     0, missed     1, right and right   1078
+      g = 0, L = 0, kb = 1: same string     12 of   1079; wrong predicted and wrong     0, predicted only     0, missed     1, right and right   1078
+      g = 0, L = 0, kb = 0: same string      8 of   1079; wrong predicted and wrong     0, predicted only     0, missed     1, right and right   1078
+      g = 1, L = 4, kb = 0: same string    425 of   1079; wrong predicted and wrong     0, predicted only     7, missed     1, right and right   1071
+      g = 1, L = 3, kb = 0: same string    382 of   1079; wrong predicted and wrong     0, predicted only     7, missed     1, right and right   1071
+  basis Z: path 1 has 13 edges, detectors of round(s) [1]; observable on edge(s) [12]; weight 49.078984 (p=0.006), 58.100765 (p=0.003)
+           edge weights at p=0.006: 2.940 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 4.489 2.940
+  basis Z: 44962 stored candidates, 1079 of them subsets of path 1
+  basis Z, counts:
+      PyMatching alone wrong at some p                                                         0
+      candidates                                                                               1079
+      consistent (only corrections of path edges; residual = ends of F xor C)                  1004
+      consistent, size 2                                                                       76
+      consistent, size 3                                                                       270
+      consistent, size 4                                                                       658
+      pipeline wrong at p=0.006                                                                0
+      size 2                                                                                   78
+      size 3                                                                                   286
+      size 4                                                                                   715
+      with an accepted proposal that is not the correction of a path edge                      75
+  basis Z, THE CRITERION on the consistent candidates (the pipeline is wrong exactly when R = F xor C is heavier than half the path):
+      p=0.003      R lighter than half    pipeline right   1004
+      p=0.006      R lighter than half    pipeline right   1004
+  basis Z, gaps between two runs of faults (length: filled / partly / untouched):
+      gap of  1: filled    125   partly      0   untouched    479
+      gap of  2: filled      8   partly     25   untouched    417
+      gap of  3: filled      0   partly      1   untouched    316
+      gap of  4: filled      0   partly      0   untouched    212
+      gap of  5: filled      0   partly      0   untouched    138
+      gap of  6: filled      0   partly      0   untouched     84
+      gap of  7: filled      0   partly      0   untouched     46
+      gap of  8: filled      0   partly      0   untouched     22
+      gap of  9: filled      0   partly      0   untouched      9
+      gap of 10: filled      0   partly      0   untouched      2
+      gap of 11: filled      0   partly      0   untouched      1
+  basis Z, runs of faults (length, touching a boundary or not: corrected / partly / kept):
+      run of  1, boundary: corrected    392   partly      0   kept     56
+      run of  1, interior: corrected   1809   partly      0   kept     36
+      run of  2, boundary: corrected      0   partly      0   kept     46
+      run of  2, interior: corrected    392   partly     28   kept     29
+      run of  3, boundary: corrected      0   partly      0   kept     20
+      run of  3, interior: corrected      0   partly     42   kept     31
+      run of  4, boundary: corrected      0   partly      0   kept      2
+      run of  4, interior: corrected      0   partly      0   kept      6
+  basis Z, first/last run at k edges from a boundary (extended to it / partly / not):
+      end   k =  1: extended     28   partly      0   not    197
+      end   k =  2: extended      0   partly      0   not    161
+      end   k =  3: extended      0   partly      0   not    125
+      end   k =  4: extended      0   partly      0   not     89
+      end   k =  5: extended      0   partly      0   not     61
+      end   k =  6: extended      0   partly      0   not     40
+      end   k =  7: extended      0   partly      0   not     24
+      end   k =  8: extended      0   partly      0   not     14
+      end   k =  9: extended      0   partly      0   not      7
+      end   k = 10: extended      0   partly      0   not      3
+      start k =  1: extended     28   partly      0   not    195
+      start k =  2: extended      0   partly      0   not    167
+      start k =  3: extended      0   partly      0   not    123
+      start k =  4: extended      0   partly      0   not     87
+      start k =  5: extended      0   partly      0   not     59
+      start k =  6: extended      0   partly      0   not     38
+      start k =  7: extended      0   partly      0   not     23
+      start k =  8: extended      0   partly      0   not     13
+      start k =  9: extended      0   partly      0   not      7
+      start k = 10: extended      0   partly      0   not      3
+  basis Z, accepted proposals that are not corrections of a path edge (kind @round: count): {'X data correction @round 1': 122}
+  basis Z, model (a): R minimises corrections + c x interior ends   [variant, c: same string / TP FP FN TN]
+      unit    c = 0.55: same string    256 of   1079; wrong predicted and wrong     0, predicted only     1, missed     0, right and right   1078
+      unit    c = 0.65: same string    256 of   1079; wrong predicted and wrong     0, predicted only     1, missed     0, right and right   1078
+      unit    c = 0.75: same string    256 of   1079; wrong predicted and wrong     0, predicted only     1, missed     0, right and right   1078
+      unit    c = 0.85: same string    256 of   1079; wrong predicted and wrong     0, predicted only     1, missed     0, right and right   1078
+      unit    c = 0.95: same string    256 of   1079; wrong predicted and wrong     0, predicted only     1, missed     0, right and right   1078
+      unit    c = 1.05: same string    827 of   1079; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   1079
+      unit    c = 1.15: same string    827 of   1079; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   1079
+      unit    c = 1.25: same string    827 of   1079; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   1079
+      unit    c = 1.35: same string    827 of   1079; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   1079
+      unit    c = 1.45: same string    827 of   1079; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   1079
+      unit    c = 1.55: same string    822 of   1079; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   1079
+      unit    c = 1.65: same string    822 of   1079; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   1079
+      unit    c = 1.75: same string    822 of   1079; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   1079
+      unit    c = 1.85: same string    822 of   1079; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   1079
+      unit    c = 1.95: same string    822 of   1079; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   1079
+      unit    c = 2.05: same string    768 of   1079; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   1079
+      unit    c = 2.15: same string    768 of   1079; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   1079
+      unit    c = 2.25: same string    768 of   1079; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   1079
+      unit    c = 2.35: same string    768 of   1079; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   1079
+      unit    c = 2.45: same string    768 of   1079; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   1079
+      unit    c = 2.55: same string    768 of   1079; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   1079
+      unit    c = 2.65: same string    768 of   1079; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   1079
+      unit    c = 2.75: same string    768 of   1079; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   1079
+      unit    c = 2.85: same string    768 of   1079; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   1079
+      unit    c = 2.95: same string    768 of   1079; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   1079
+      unit    c = 3.05: same string    744 of   1079; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   1079
+      unit    c = 3.15: same string    744 of   1079; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   1079
+      unit    c = 3.25: same string    744 of   1079; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   1079
+      unit    c = 3.35: same string    744 of   1079; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   1079
+      unit    c = 3.45: same string    744 of   1079; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   1079
+      weights c = 0.55: same string    178 of   1079; wrong predicted and wrong     0, predicted only     1, missed     0, right and right   1078
+      weights c = 0.65: same string    256 of   1079; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   1079
+      weights c = 0.75: same string    256 of   1079; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   1079
+      weights c = 0.85: same string    510 of   1079; wrong predicted and wrong     0, predicted only     4, missed     0, right and right   1075
+      weights c = 0.95: same string    510 of   1079; wrong predicted and wrong     0, predicted only     4, missed     0, right and right   1075
+      weights c = 1.05: same string    758 of   1079; wrong predicted and wrong     0, predicted only     4, missed     0, right and right   1075
+      weights c = 1.15: same string    758 of   1079; wrong predicted and wrong     0, predicted only     5, missed     0, right and right   1074
+      weights c = 1.25: same string    758 of   1079; wrong predicted and wrong     0, predicted only     5, missed     0, right and right   1074
+      weights c = 1.35: same string    792 of   1079; wrong predicted and wrong     0, predicted only     4, missed     0, right and right   1075
+      weights c = 1.45: same string    827 of   1079; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   1079
+      weights c = 1.55: same string    822 of   1079; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   1079
+      weights c = 1.65: same string    821 of   1079; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   1079
+      weights c = 1.75: same string    821 of   1079; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   1079
+      weights c = 1.85: same string    799 of   1079; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   1079
+      weights c = 1.95: same string    799 of   1079; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   1079
+      weights c = 2.05: same string    792 of   1079; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   1079
+      weights c = 2.15: same string    788 of   1079; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   1079
+      weights c = 2.25: same string    788 of   1079; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   1079
+      weights c = 2.35: same string    778 of   1079; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   1079
+      weights c = 2.45: same string    778 of   1079; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   1079
+      weights c = 2.55: same string    768 of   1079; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   1079
+      weights c = 2.65: same string    768 of   1079; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   1079
+      weights c = 2.75: same string    767 of   1079; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   1079
+      weights c = 2.85: same string    756 of   1079; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   1079
+      weights c = 2.95: same string    756 of   1079; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   1079
+      weights c = 3.05: same string    746 of   1079; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   1079
+      weights c = 3.15: same string    746 of   1079; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   1079
+      weights c = 3.25: same string    746 of   1079; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   1079
+      weights c = 3.35: same string    745 of   1079; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   1079
+      weights c = 3.45: same string    745 of   1079; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   1079
+  basis Z, model (b): fill gaps <= g, extend to a boundary runs at <= kb edges, then correct interior runs <= L   [the 12 with fewest outcome errors]
+      g = 0, L = 2, kb = 0: same string    462 of   1079; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   1079
+      g = 0, L = 3, kb = 0: same string    462 of   1079; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   1079
+      g = 0, L = 4, kb = 0: same string    458 of   1079; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   1079
+      g = 0, L = 1, kb = 0: same string    239 of   1079; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   1079
+      g = 0, L = 2, kb = 1: same string    231 of   1079; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   1079
+      g = 0, L = 3, kb = 1: same string    231 of   1079; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   1079
+      g = 0, L = 4, kb = 1: same string    227 of   1079; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   1079
+      g = 0, L = 1, kb = 1: same string    127 of   1079; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   1079
+      g = 0, L = 0, kb = 1: same string     12 of   1079; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   1079
+      g = 0, L = 0, kb = 0: same string      8 of   1079; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   1079
+      g = 1, L = 4, kb = 0: same string    443 of   1079; wrong predicted and wrong     0, predicted only     7, missed     0, right and right   1072
+      g = 1, L = 3, kb = 0: same string    395 of   1079; wrong predicted and wrong     0, predicted only     7, missed     0, right and right   1072
+
+==============================================================================================================
+DATA SET s5b_d21 (tag s5b_fast_d21, d = T = 21)
+  basis X: path 1 has 21 edges, detectors of round(s) [1]; observable on edge(s) [0]; weight 79.521619 (p=0.006), 94.095208 (p=0.003)
+           edge weights at p=0.006: 2.986 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 2.986
+  basis X: 50038 stored candidates, 7525 of them subsets of path 1
+  basis X, counts:
+      PyMatching alone wrong at some p                                                         0
+      candidates                                                                               7525
+      consistent (only corrections of path edges; residual = ends of F xor C)                  7218
+      consistent, size 2                                                                       208
+      consistent, size 3                                                                       1296
+      consistent, size 4                                                                       5714
+      pipeline wrong at p=0.006                                                                0
+      size 2                                                                                   210
+      size 3                                                                                   1330
+      size 4                                                                                   5985
+      with an accepted proposal that is not the correction of a path edge                      307
+  basis X, THE CRITERION on the consistent candidates (the pipeline is wrong exactly when R = F xor C is heavier than half the path):
+      p=0.003      R lighter than half    pipeline right   7218
+      p=0.006      R lighter than half    pipeline right   7218
+  basis X, gaps between two runs of faults (length: filled / partly / untouched):
+      gap of  1: filled    244   partly      0   untouched   2978
+      gap of  2: filled      7   partly     48   untouched   2673
+      gap of  3: filled      0   partly      0   untouched   2287
+      gap of  4: filled      0   partly      0   untouched   1882
+      gap of  5: filled      0   partly      0   untouched   1540
+      gap of  6: filled      0   partly      0   untouched   1242
+      gap of  7: filled      0   partly      0   untouched    985
+      gap of  8: filled      0   partly      0   untouched    766
+      gap of  9: filled      0   partly      0   untouched    582
+      gap of 10: filled      0   partly      0   untouched    430
+      gap of 11: filled      0   partly      0   untouched    307
+      gap of 12: filled      0   partly      0   untouched    210
+      gap of 13: filled      0   partly      0   untouched    136
+      gap of 14: filled      0   partly      0   untouched     82
+      gap of 15: filled      0   partly      0   untouched     45
+      gap of 16: filled      0   partly      0   untouched     22
+      gap of 17: filled      0   partly      0   untouched      9
+      gap of 18: filled      0   partly      0   untouched      2
+      gap of 19: filled      0   partly      0   untouched      1
+  basis X, runs of faults (length, touching a boundary or not: corrected / partly / kept):
+      run of  1, boundary: corrected   2182   partly      0   kept    104
+      run of  1, interior: corrected  18232   partly      0   kept     55
+      run of  2, boundary: corrected      0   partly     16   kept     54
+      run of  2, interior: corrected   2626   partly     51   kept     51
+      run of  3, boundary: corrected      0   partly      0   kept     36
+      run of  3, interior: corrected      0   partly    208   kept     65
+      run of  4, boundary: corrected      0   partly      0   kept      2
+      run of  4, interior: corrected      0   partly      0   kept     14
+  basis X, first/last run at k edges from a boundary (extended to it / partly / not):
+      end   k =  1: extended     52   partly      0   not   1089
+      end   k =  2: extended      0   partly     16   not    953
+      end   k =  3: extended      0   partly      0   not    817
+      end   k =  4: extended      0   partly      0   not    681
+      end   k =  5: extended      0   partly      0   not    561
+      end   k =  6: extended      0   partly      0   not    456
+      end   k =  7: extended      0   partly      0   not    365
+      end   k =  8: extended      0   partly      0   not    287
+      end   k =  9: extended      0   partly      0   not    221
+      end   k = 10: extended      0   partly      0   not    166
+      end   k = 11: extended      0   partly      0   not    121
+      end   k = 12: extended      0   partly      0   not     85
+      end   k = 13: extended      0   partly      0   not     57
+      end   k = 14: extended      0   partly      0   not     36
+      end   k = 15: extended      0   partly      0   not     22
+      end   k = 16: extended      0   partly      0   not     12
+      end   k = 17: extended      0   partly      0   not      7
+      end   k = 18: extended      0   partly      0   not      3
+      start k =  1: extended     52   partly      0   not   1093
+      start k =  2: extended      0   partly      0   not    941
+      start k =  3: extended      0   partly      0   not    821
+      start k =  4: extended      0   partly      0   not    685
+      start k =  5: extended      0   partly      0   not    565
+      start k =  6: extended      0   partly      0   not    460
+      start k =  7: extended      0   partly      0   not    369
+      start k =  8: extended      0   partly      0   not    291
+      start k =  9: extended      0   partly      0   not    225
+      start k = 10: extended      0   partly      0   not    170
+      start k = 11: extended      0   partly      0   not    125
+      start k = 12: extended      0   partly      0   not     89
+      start k = 13: extended      0   partly      0   not     61
+      start k = 14: extended      0   partly      0   not     40
+      start k = 15: extended      0   partly      0   not     24
+      start k = 16: extended      0   partly      0   not     14
+      start k = 17: extended      0   partly      0   not      7
+      start k = 18: extended      0   partly      0   not      3
+  basis X, accepted proposals that are not corrections of a path edge (kind @round: count): {'Z data correction @round 1': 478}
+  basis X, model (a): R minimises corrections + c x interior ends   [variant, c: same string / TP FP FN TN]
+      unit    c = 0.55: same string   2759 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      unit    c = 0.65: same string   2759 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      unit    c = 0.75: same string   2759 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      unit    c = 0.85: same string   2759 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      unit    c = 0.95: same string   2759 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      unit    c = 1.05: same string   6726 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      unit    c = 1.15: same string   6726 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      unit    c = 1.25: same string   6726 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      unit    c = 1.35: same string   6726 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      unit    c = 1.45: same string   6726 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      unit    c = 1.55: same string   6714 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      unit    c = 1.65: same string   6714 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      unit    c = 1.75: same string   6714 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      unit    c = 1.85: same string   6714 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      unit    c = 1.95: same string   6714 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      unit    c = 2.05: same string   6633 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      unit    c = 2.15: same string   6633 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      unit    c = 2.25: same string   6633 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      unit    c = 2.35: same string   6633 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      unit    c = 2.45: same string   6633 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      unit    c = 2.55: same string   6633 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      unit    c = 2.65: same string   6633 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      unit    c = 2.75: same string   6633 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      unit    c = 2.85: same string   6633 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      unit    c = 2.95: same string   6633 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      unit    c = 3.05: same string   6593 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      unit    c = 3.15: same string   6593 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      unit    c = 3.25: same string   6593 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      unit    c = 3.35: same string   6593 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      unit    c = 3.45: same string   6593 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      weights c = 0.55: same string   2759 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      weights c = 0.65: same string   2759 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      weights c = 0.75: same string   2759 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      weights c = 0.85: same string   4321 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      weights c = 0.95: same string   4321 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      weights c = 1.05: same string   6456 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      weights c = 1.15: same string   6456 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      weights c = 1.25: same string   6456 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      weights c = 1.35: same string   6726 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      weights c = 1.45: same string   6726 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      weights c = 1.55: same string   6714 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      weights c = 1.65: same string   6714 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      weights c = 1.75: same string   6714 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      weights c = 1.85: same string   6681 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      weights c = 1.95: same string   6681 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      weights c = 2.05: same string   6669 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      weights c = 2.15: same string   6669 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      weights c = 2.25: same string   6669 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      weights c = 2.35: same string   6633 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      weights c = 2.45: same string   6633 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      weights c = 2.55: same string   6633 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      weights c = 2.65: same string   6633 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      weights c = 2.75: same string   6633 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      weights c = 2.85: same string   6595 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      weights c = 2.95: same string   6595 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      weights c = 3.05: same string   6595 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      weights c = 3.15: same string   6595 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      weights c = 3.25: same string   6595 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      weights c = 3.35: same string   6593 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      weights c = 3.45: same string   6593 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+  basis X, model (b): fill gaps <= g, extend to a boundary runs at <= kb edges, then correct interior runs <= L   [the 12 with fewest outcome errors]
+      g = 0, L = 2, kb = 0: same string   4677 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      g = 0, L = 3, kb = 0: same string   4677 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      g = 0, L = 4, kb = 0: same string   4665 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      g = 1, L = 4, kb = 0: same string   4499 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      g = 1, L = 3, kb = 0: same string   4184 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      g = 2, L = 4, kb = 0: same string   3673 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      g = 0, L = 2, kb = 1: same string   3012 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      g = 0, L = 3, kb = 1: same string   3012 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      g = 0, L = 4, kb = 1: same string   3000 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      g = 1, L = 4, kb = 1: same string   2888 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      g = 1, L = 2, kb = 0: same string   2839 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      g = 0, L = 1, kb = 0: same string   2727 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+  basis Z: path 1 has 21 edges, detectors of round(s) [1]; observable on edge(s) [20]; weight 80.047245 (p=0.006), 94.621006 (p=0.003)
+           edge weights at p=0.006: 2.940 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 4.489 2.940
+  basis Z: 49962 stored candidates, 7525 of them subsets of path 1
+  basis Z, counts:
+      PyMatching alone wrong at some p                                                         0
+      candidates                                                                               7525
+      consistent (only corrections of path edges; residual = ends of F xor C)                  7250
+      consistent, size 2                                                                       208
+      consistent, size 3                                                                       1298
+      consistent, size 4                                                                       5744
+      pipeline wrong at p=0.006                                                                0
+      size 2                                                                                   210
+      size 3                                                                                   1330
+      size 4                                                                                   5985
+      with an accepted proposal that is not the correction of a path edge                      275
+  basis Z, THE CRITERION on the consistent candidates (the pipeline is wrong exactly when R = F xor C is heavier than half the path):
+      p=0.003      R lighter than half    pipeline right   7250
+      p=0.006      R lighter than half    pipeline right   7250
+  basis Z, gaps between two runs of faults (length: filled / partly / untouched):
+      gap of  1: filled    245   partly      0   untouched   2995
+      gap of  2: filled      8   partly     49   untouched   2689
+      gap of  3: filled      0   partly      1   untouched   2288
+      gap of  4: filled      0   partly      0   untouched   1884
+      gap of  5: filled      0   partly      0   untouched   1542
+      gap of  6: filled      0   partly      0   untouched   1244
+      gap of  7: filled      0   partly      0   untouched    987
+      gap of  8: filled      0   partly      0   untouched    768
+      gap of  9: filled      0   partly      0   untouched    584
+      gap of 10: filled      0   partly      0   untouched    432
+      gap of 11: filled      0   partly      0   untouched    309
+      gap of 12: filled      0   partly      0   untouched    212
+      gap of 13: filled      0   partly      0   untouched    138
+      gap of 14: filled      0   partly      0   untouched     84
+      gap of 15: filled      0   partly      0   untouched     46
+      gap of 16: filled      0   partly      0   untouched     22
+      gap of 17: filled      0   partly      0   untouched      9
+      gap of 18: filled      0   partly      0   untouched      2
+      gap of 19: filled      0   partly      0   untouched      1
+  basis Z, runs of faults (length, touching a boundary or not: corrected / partly / kept):
+      run of  1, boundary: corrected   2184   partly      0   kept    104
+      run of  1, interior: corrected  18277   partly      0   kept     68
+      run of  2, boundary: corrected      0   partly      0   kept     86
+      run of  2, interior: corrected   2640   partly     52   kept     53
+      run of  3, boundary: corrected      0   partly      0   kept     36
+      run of  3, interior: corrected      0   partly    210   kept     63
+      run of  4, boundary: corrected      0   partly      0   kept      2
+      run of  4, interior: corrected      0   partly      0   kept     14
+  basis Z, first/last run at k edges from a boundary (extended to it / partly / not):
+      end   k =  1: extended     52   partly      0   not   1093
+      end   k =  2: extended      0   partly      0   not    957
+      end   k =  3: extended      0   partly      0   not    821
+      end   k =  4: extended      0   partly      0   not    685
+      end   k =  5: extended      0   partly      0   not    565
+      end   k =  6: extended      0   partly      0   not    460
+      end   k =  7: extended      0   partly      0   not    369
+      end   k =  8: extended      0   partly      0   not    291
+      end   k =  9: extended      0   partly      0   not    225
+      end   k = 10: extended      0   partly      0   not    170
+      end   k = 11: extended      0   partly      0   not    125
+      end   k = 12: extended      0   partly      0   not     89
+      end   k = 13: extended      0   partly      0   not     61
+      end   k = 14: extended      0   partly      0   not     40
+      end   k = 15: extended      0   partly      0   not     24
+      end   k = 16: extended      0   partly      0   not     14
+      end   k = 17: extended      0   partly      0   not      7
+      end   k = 18: extended      0   partly      0   not      3
+      start k =  1: extended     52   partly      0   not   1091
+      start k =  2: extended      0   partly      0   not    971
+      start k =  3: extended      0   partly      0   not    819
+      start k =  4: extended      0   partly      0   not    683
+      start k =  5: extended      0   partly      0   not    563
+      start k =  6: extended      0   partly      0   not    458
+      start k =  7: extended      0   partly      0   not    367
+      start k =  8: extended      0   partly      0   not    289
+      start k =  9: extended      0   partly      0   not    223
+      start k = 10: extended      0   partly      0   not    168
+      start k = 11: extended      0   partly      0   not    123
+      start k = 12: extended      0   partly      0   not     87
+      start k = 13: extended      0   partly      0   not     59
+      start k = 14: extended      0   partly      0   not     38
+      start k = 15: extended      0   partly      0   not     23
+      start k = 16: extended      0   partly      0   not     13
+      start k = 17: extended      0   partly      0   not      7
+      start k = 18: extended      0   partly      0   not      3
+  basis Z, accepted proposals that are not corrections of a path edge (kind @round: count): {'X data correction @round 1': 430}
+  basis Z, model (a): R minimises corrections + c x interior ends   [variant, c: same string / TP FP FN TN]
+      unit    c = 0.55: same string   2774 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      unit    c = 0.65: same string   2774 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      unit    c = 0.75: same string   2774 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      unit    c = 0.85: same string   2774 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      unit    c = 0.95: same string   2774 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      unit    c = 1.05: same string   6769 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      unit    c = 1.15: same string   6769 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      unit    c = 1.25: same string   6769 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      unit    c = 1.35: same string   6769 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      unit    c = 1.45: same string   6769 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      unit    c = 1.55: same string   6756 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      unit    c = 1.65: same string   6756 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      unit    c = 1.75: same string   6756 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      unit    c = 1.85: same string   6756 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      unit    c = 1.95: same string   6756 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      unit    c = 2.05: same string   6646 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      unit    c = 2.15: same string   6646 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      unit    c = 2.25: same string   6646 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      unit    c = 2.35: same string   6646 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      unit    c = 2.45: same string   6646 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      unit    c = 2.55: same string   6646 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      unit    c = 2.65: same string   6646 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      unit    c = 2.75: same string   6646 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      unit    c = 2.85: same string   6646 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      unit    c = 2.95: same string   6646 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      unit    c = 3.05: same string   6606 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      unit    c = 3.15: same string   6606 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      unit    c = 3.25: same string   6606 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      unit    c = 3.35: same string   6606 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      unit    c = 3.45: same string   6606 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      weights c = 0.55: same string   2176 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      weights c = 0.65: same string   2774 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      weights c = 0.75: same string   2774 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      weights c = 0.85: same string   4352 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      weights c = 0.95: same string   4352 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      weights c = 1.05: same string   6500 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      weights c = 1.15: same string   6500 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      weights c = 1.25: same string   6500 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      weights c = 1.35: same string   6634 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      weights c = 1.45: same string   6769 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      weights c = 1.55: same string   6756 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      weights c = 1.65: same string   6755 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      weights c = 1.75: same string   6755 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      weights c = 1.85: same string   6709 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      weights c = 1.95: same string   6694 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      weights c = 2.05: same string   6682 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      weights c = 2.15: same string   6682 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      weights c = 2.25: same string   6682 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      weights c = 2.35: same string   6664 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      weights c = 2.45: same string   6646 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      weights c = 2.55: same string   6646 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      weights c = 2.65: same string   6645 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      weights c = 2.75: same string   6645 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      weights c = 2.85: same string   6626 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      weights c = 2.95: same string   6626 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      weights c = 3.05: same string   6608 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      weights c = 3.15: same string   6608 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      weights c = 3.25: same string   6608 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      weights c = 3.35: same string   6607 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      weights c = 3.45: same string   6607 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+  basis Z, model (b): fill gaps <= g, extend to a boundary runs at <= kb edges, then correct interior runs <= L   [the 12 with fewest outcome errors]
+      g = 0, L = 2, kb = 0: same string   4704 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      g = 0, L = 3, kb = 0: same string   4704 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      g = 0, L = 4, kb = 0: same string   4692 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      g = 1, L = 4, kb = 0: same string   4541 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      g = 1, L = 3, kb = 0: same string   4213 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      g = 2, L = 4, kb = 0: same string   3699 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      g = 0, L = 2, kb = 1: same string   3037 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      g = 0, L = 3, kb = 1: same string   3037 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      g = 0, L = 4, kb = 1: same string   3025 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      g = 1, L = 4, kb = 1: same string   2927 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      g = 1, L = 2, kb = 0: same string   2867 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525
+      g = 0, L = 1, kb = 0: same string   2741 of   7525; wrong predicted and wrong     0, predicted only     0, missed     0, right and right   7525

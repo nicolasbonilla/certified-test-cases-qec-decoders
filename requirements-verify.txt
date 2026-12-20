@@ -1,0 +1,16 @@
+# Packages of verify/verify.py, at the versions of the sessions (paper, Appendix A).
+#
+#   level 0   nothing: the Python standard library (Python 3.11 or later)
+#   level 1   numpy, stim, pymatching
+#   level 2   those three, gmpy2 and mpmath, and the two weight files (not in this repository)
+#
+#   pip install -r requirements-verify.txt
+#
+# The sessions ran with Python 3.13.16 on Linux.  The index of a mechanism in the data files is its position
+# in Stim's detector error model, and the bound of the exact-weight certificate was derived from the source of
+# PyMatching 2.4.0: with another version of either, level 1 says so and may fail.
+numpy==2.1.3
+stim==1.16.0
+pymatching==2.4.0
+gmpy2==2.2.1
+mpmath==1.3.0

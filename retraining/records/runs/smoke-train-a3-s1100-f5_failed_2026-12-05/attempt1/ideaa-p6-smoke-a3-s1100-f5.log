@@ -1,0 +1,22 @@
+[{"stream_name":"stdout","time":1.049561828,"data":"[   0.00 min] GPUs ['0, Tesla T4, 580.178.04', '1, Tesla T4, 580.178.04']; python 3.13.16\n"}
+,{"stream_name":"stdout","time":23.355709088,"data":"[   0.37 min] EXCEPTION:\n"}
+,{"stream_name":"stdout","time":23.355739284,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stdout","time":23.355745467,"data":"  File \"/kaggle/src/script.py\", line 219, in \u003cmodule\u003e\n"}
+,{"stream_name":"stdout","time":23.355750727,"data":"    main()\n"}
+,{"stream_name":"stdout","time":23.355754823,"data":"    ~~~~^^\n"}
+,{"stream_name":"stdout","time":23.355758849,"data":"  File \"/kaggle/src/script.py\", line 182, in main\n"}
+,{"stream_name":"stdout","time":23.355763068999998,"data":"    unpack_code()\n"}
+,{"stream_name":"stdout","time":23.35576712,"data":"    ~~~~~~~~~~~^^\n"}
+,{"stream_name":"stdout","time":23.355772904,"data":"  File \"/kaggle/src/script.py\", line 108, in unpack_code\n"}
+,{"stream_name":"stdout","time":23.3557805,"data":"    raise RuntimeError(\"code package %s is not the registered one %s\" % (STATUS[\"code_manifest_sha256\"],\n"}
+,{"stream_name":"stdout","time":23.355783673,"data":"                                                                        P6_EXPECTED_CODE_MANIFEST))\n"}
+,{"stream_name":"stdout","time":23.355786668,"data":"RuntimeError: code package 6649f8ad45457b5f6e7f84eacd4f04d45bb3000fe92f8601aa451443b40c8666 is not the registered one 18394d30aa56c0ac8755103b42f1fa7284ad65caaeaa1b1b57fc4e6270b72762\n"}
+,{"stream_name":"stdout","time":23.355789693,"data":"\n"}
+,{"stream_name":"stdout","time":23.356948646,"data":"[   0.37 min] END\n"}
+,{"stream_name":"stderr","time":25.668660507,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":25.668685808,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":25.969635857,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":25.969679847,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":27.80317847,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":28.861280485,"data":"[NbConvertApp] Writing 328322 bytes to __results__.html\n"}
+]

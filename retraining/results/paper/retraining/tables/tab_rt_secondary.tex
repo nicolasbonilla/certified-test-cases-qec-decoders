@@ -1,0 +1,49 @@
+% tables/tab_rt_secondary.tex -- written by paper/retraining/make_retraining_tables.py; do not edit by hand.
+% inputs file SHA-256 46f84399dd688d279eb2d20095312fb7579e5dbcfa1cb6e3a9ec7ffa110dc7dc; written 2026-12-20 03:48 UTC
+
+\begin{table*}[tbp]
+\caption{\textbf{Secondary comparisons (descriptive).} A4 vs A1: the certified rows without the noise change; A3 vs A5: failing motif sets vs matched non-failing sets; A3 vs A2: the contrast of H1 and H2c at every point; A3 vs A0+W: the fallback rule without training. E1: sets $\times$ seeds pooled, counts fixed only by the first / only by the second, difference of fixed fractions with Newcombe's paired $95\%$ interval. E2: shots of the six lists pooled, counts wrong only for the first / only for the second, difference of logical error rates with Newcombe's paired $95\%$ interval, and the ratio of logical error rates with its two-sided $95\%$ exact conditional interval. New families: failing sets that share at most one fault with any training case. No test, no $\alpha$.}
+\label{tab:rt_secondary}
+\scriptsize
+\begin{ruledtabular}
+\begin{tabular}{llllll}
+Comparison & Measure & Pairs & Discordant & Difference ($95\%$ interval) & Ratio (interval) \\
+\hline
+A4 vs A1 & E1 H1 set (new families) & $3\,600$ & 763 / 111 & 18.11\,\% (16.61\,\%--19.61\,\%) & -- \\
+A4 vs A1 & E1 $d=9$ training split & $1\,764$ & $1\,602$ / 0 & 90.82\,\% (89.35\,\%--92.07\,\%) & -- \\
+A4 vs A1 & E1 held-out $d=9$ & $1\,176$ & 901 / 18 & 75.09\,\% (72.24\,\%--77.58\,\%) & -- \\
+A4 vs A1 & E1 $d=13$, no $d=9$ image & 78 & 11 / 10 & 1.28\,\% ($-$10.26\,\%--12.76\,\%) & -- \\
+A4 vs A1 & E2 $p=0.001$ & $180\,092\,928$ & 577 / 422 & $8.6\times10^{-7}$ ($5.2\times10^{-7}$--$1.2\times10^{-6}$) & 1.082 (1.048--1.116) \\
+A4 vs A1 & E2 $p=0.0015$ & $102\,760\,448$ & $1\,254$ / $1\,120$ & $1.3\times10^{-6}$ ($3.7\times10^{-7}$--$2.2\times10^{-6}$) & 1.022 (1.006--1.039) \\
+A4 vs A1 & E2 $p=0.003$ & $12\,976\,128$ & $2\,198$ / $2\,301$ & $-7.9\times10^{-6}$ ($-1.8\times10^{-5}$--$2.2\times10^{-6}$) & 0.994 (0.985--1.002) \\
+A4 vs A1 & E2 $p=0.006$ & $786\,432$ & $2\,170$ / $2\,205$ & $-4.5\times10^{-5}$ ($-2.1\times10^{-4}$--$1.2\times10^{-4}$) & 0.998 (0.992--1.005) \\
+\hline
+A3 vs A5 & E1 H1 set (new families) & $3\,600$ & 679 / 254 & 11.81\,\% (10.18\,\%--13.42\,\%) & -- \\
+A3 vs A5 & E1 $d=9$ training split & $1\,764$ & 654 / 6 & 36.73\,\% (34.46\,\%--39.03\,\%) & -- \\
+A3 vs A5 & E1 held-out $d=9$ & $1\,176$ & 463 / 23 & 37.41\,\% (34.39\,\%--40.38\,\%) & -- \\
+A3 vs A5 & E1 $d=13$, no $d=9$ image & 78 & 2 / 0 & 2.56\,\% ($-$2.79\,\%--8.89\,\%) & -- \\
+A3 vs A5 & E2 $p=0.001$ & $180\,092\,928$ & 729 / 472 & $1.4\times10^{-6}$ ($1.1\times10^{-6}$--$1.8\times10^{-6}$) & 1.145 (1.104--1.186) \\
+A3 vs A5 & E2 $p=0.0015$ & $102\,760\,448$ & $1\,891$ / $1\,367$ & $5.1\times10^{-6}$ ($4.0\times10^{-6}$--$6.2\times10^{-6}$) & 1.092 (1.071--1.112) \\
+A3 vs A5 & E2 $p=0.003$ & $12\,976\,128$ & $3\,735$ / $3\,240$ & $3.8\times10^{-5}$ ($2.6\times10^{-5}$--$5.1\times10^{-5}$) & 1.032 (1.021--1.043) \\
+A3 vs A5 & E2 $p=0.006$ & $786\,432$ & $3\,911$ / $3\,648$ & $3.3\times10^{-4}$ ($1.2\times10^{-4}$--$5.5\times10^{-4}$) & 1.013 (1.005--1.022) \\
+\hline
+A3 vs A2 & E1 H1 set (new families) & $3\,600$ & 914 / 183 & 20.31\,\% (18.62\,\%--21.97\,\%) & -- \\
+A3 vs A2 & E1 $d=9$ training split & $1\,764$ & $1\,516$ / 0 & 85.94\,\% (84.21\,\%--87.48\,\%) & -- \\
+A3 vs A2 & E1 held-out $d=9$ & $1\,176$ & 890 / 0 & 75.68\,\% (73.07\,\%--77.99\,\%) & -- \\
+A3 vs A2 & E1 $d=13$, no $d=9$ image & 78 & 34 / 0 & 43.59\,\% (31.71\,\%--54.36\,\%) & -- \\
+A3 vs A2 & E2 $p=0.001$ & $180\,092\,928$ & 718 / 474 & $1.4\times10^{-6}$ ($9.8\times10^{-7}$--$1.7\times10^{-6}$) & 1.136 (1.097--1.177) \\
+A3 vs A2 & E2 $p=0.0015$ & $102\,760\,448$ & $1\,923$ / $1\,357$ & $5.5\times10^{-6}$ ($4.4\times10^{-6}$--$6.6\times10^{-6}$) & 1.100 (1.079--1.120) \\
+A3 vs A2 & E2 $p=0.003$ & $12\,976\,128$ & $3\,734$ / $3\,162$ & $4.4\times10^{-5}$ ($3.2\times10^{-5}$--$5.7\times10^{-5}$) & 1.037 (1.026--1.048) \\
+A3 vs A2 & E2 $p=0.006$ & $786\,432$ & $3\,933$ / $3\,547$ & $4.9\times10^{-4}$ ($2.8\times10^{-4}$--$7.1\times10^{-4}$) & 1.020 (1.011--1.028) \\
+\hline
+A3 vs A0+W & E2 $p=0.001$ & $180\,092\,928$ & $1\,348$ / 722 & $3.5\times10^{-6}$ ($3.0\times10^{-6}$--$4.0\times10^{-6}$) & 1.445 (1.371--1.521) \\
+A3 vs A0+W & E2 $p=0.0015$ & $102\,760\,448$ & $3\,628$ / $2\,496$ & $1.1\times10^{-5}$ ($9.5\times10^{-6}$--$1.3\times10^{-5}$) & 1.221 (1.189--1.255) \\
+A3 vs A0+W & E2 $p=0.003$ & $12\,976\,128$ & $6\,091$ / $6\,153$ & $-4.8\times10^{-6}$ ($-2.1\times10^{-5}$--$1.2\times10^{-5}$) & 0.996 (0.983--1.010) \\
+A3 vs A0+W & E2 $p=0.006$ & $786\,432$ & $4\,775$ / $4\,749$ & $3.3\times10^{-5}$ ($-2.1\times10^{-4}$--$2.8\times10^{-4}$) & 1.001 (0.992--1.011) \\
+A3 vs A0+W & E1 H1 set (new families) & $3\,600$ & 723 / $1\,010$ & $-$7.97\,\% ($-$10.22\,\%--$-$5.72\,\%) & -- \\
+A3 vs A0+W & E1 $d=9$ training split & $1\,764$ & 516 / 6 & 28.91\,\% (26.78\,\%--31.09\,\%) & -- \\
+A3 vs A0+W & E1 held-out $d=9$ & $1\,176$ & 467 / 39 & 36.39\,\% (33.23\,\%--39.48\,\%) & -- \\
+A3 vs A0+W & E1 $d=13$, no $d=9$ image & 78 & 38 / 0 & 48.72\,\% (36.51\,\%--59.31\,\%) & -- \\
+\end{tabular}
+\end{ruledtabular}
+\end{table*}

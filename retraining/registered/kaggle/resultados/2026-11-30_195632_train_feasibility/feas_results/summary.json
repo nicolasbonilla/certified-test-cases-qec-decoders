@@ -1,0 +1,614 @@
+{
+ "plan": "PLAN_VIABILIDAD_ENTRENAMIENTO.md",
+ "commit": "2747f529d7056e20ec3d70870a107801fdc7fa3c",
+ "lr": 3e-05,
+ "noise": "config_public default (p=0.003), PREDECODER_SKIP_NOISE_UPSCALING=1",
+ "claim": "none (feasibility/throughput only)",
+ "steps": {
+  "runs": {
+   "probe_fp32_1gpu": {
+    "name": "probe_fp32_1gpu",
+    "gpus": 1,
+    "fp16": false,
+    "samples_per_epoch": 40960,
+    "epochs": 2,
+    "rc": 139,
+    "timed_out": false,
+    "wall_s": 438.3,
+    "epochs_timing": [
+     {
+      "steps": 80,
+      "seconds": 105.1,
+      "ms_per_batch": 1314.2,
+      "avg_loss": "0.00339",
+      "per_gpu_batch_inferred": 512,
+      "samples": 40960,
+      "samples_per_s": 389.7
+     },
+     {
+      "steps": 32,
+      "seconds": 19.9,
+      "ms_per_batch": 621.1,
+      "avg_loss": null,
+      "per_gpu_batch_inferred": 1280,
+      "samples": 40960,
+      "samples_per_s": 2058.3
+     },
+     {
+      "steps": 20,
+      "seconds": 189.5,
+      "ms_per_batch": 9473.0,
+      "avg_loss": "0.00341",
+      "per_gpu_batch_inferred": 2048,
+      "samples": 40960,
+      "samples_per_s": 216.1
+     },
+     {
+      "steps": 8,
+      "seconds": 11.3,
+      "ms_per_batch": 1414.9,
+      "avg_loss": null,
+      "per_gpu_batch_inferred": 5120,
+      "samples": 40960,
+      "samples_per_s": 3624.8
+     }
+    ],
+    "train_seconds_total": 325.8,
+    "epoch_time_lines_min": [
+     2.1
+    ],
+    "step_losses_first_last": [
+     [
+      0,
+      1,
+      "0.00354"
+     ],
+     [
+      1,
+      1,
+      "0.00336"
+     ],
+     [
+      0,
+      1,
+      "0.00354"
+     ],
+     [
+      1,
+      1,
+      "0.00336"
+     ]
+    ],
+    "n_step_loss_lines": 2,
+    "gpu": {
+     "peak_mem_MiB": {
+      "0": 13109,
+      "1": 0
+     },
+     "mean_util_pct": {
+      "0": 73.5,
+      "1": 0.0
+     }
+    },
+    "error_lines": [],
+    "oom": false,
+    "custab_error": false,
+    "overhead_s": 112.5,
+    "checkpoints_written": [
+     "PreDecoderModelMemory_v1.0.0.pt",
+     "PreDecoderModelMemory_v1.0.1.pt"
+    ],
+    "final_state": {
+     "file": "PreDecoderModelMemory_v1.0.1.pt",
+     "sha256_state_fp32": "26d98468d1a0da072f34dd4853c4d74f37fabb915c6c2d50a37fc0065eb15645",
+     "keys_match_released": true,
+     "rel_l2_change_vs_released": 0.0009893238992885365,
+     "max_abs_change": 0.0004782676696777344
+    }
+   },
+   "main_fp32_1gpu": {
+    "name": "main_fp32_1gpu",
+    "gpus": 1,
+    "fp16": false,
+    "samples_per_epoch": 73728,
+    "epochs": 2,
+    "rc": 0,
+    "timed_out": false,
+    "wall_s": 562.6,
+    "epochs_timing": [
+     {
+      "steps": 144,
+      "seconds": 181.7,
+      "ms_per_batch": 1261.9,
+      "avg_loss": "0.00342",
+      "per_gpu_batch_inferred": 512,
+      "samples": 73728,
+      "samples_per_s": 405.8
+     },
+     {
+      "steps": 32,
+      "seconds": 20.7,
+      "ms_per_batch": 646.4,
+      "avg_loss": null,
+      "per_gpu_batch_inferred": 2304,
+      "samples": 73728,
+      "samples_per_s": 3561.7
+     },
+     {
+      "steps": 36,
+      "seconds": 253.7,
+      "ms_per_batch": 7046.3,
+      "avg_loss": "0.00339",
+      "per_gpu_batch_inferred": 2048,
+      "samples": 73728,
+      "samples_per_s": 290.6
+     },
+     {
+      "steps": 8,
+      "seconds": 11.5,
+      "ms_per_batch": 1442.4,
+      "avg_loss": null,
+      "per_gpu_batch_inferred": 9216,
+      "samples": 73728,
+      "samples_per_s": 6411.1
+     }
+    ],
+    "train_seconds_total": 467.6,
+    "epoch_time_lines_min": [
+     3.4,
+     5.7
+    ],
+    "step_losses_first_last": [
+     [
+      0,
+      1,
+      "0.00345"
+     ],
+     [
+      1,
+      1,
+      "0.00334"
+     ],
+     [
+      0,
+      1,
+      "0.00345"
+     ],
+     [
+      1,
+      1,
+      "0.00334"
+     ]
+    ],
+    "n_step_loss_lines": 2,
+    "gpu": {
+     "peak_mem_MiB": {
+      "0": 13109,
+      "1": 0
+     },
+     "mean_util_pct": {
+      "0": 78.1,
+      "1": 0.0
+     }
+    },
+    "error_lines": [],
+    "oom": false,
+    "custab_error": false,
+    "overhead_s": 95.0,
+    "checkpoints_written": [
+     "PreDecoderModelMemory_v1.0.0.pt",
+     "PreDecoderModelMemory_v1.0.1.pt",
+     "PreDecoderModelMemory_v1.0.2.pt"
+    ],
+    "final_state": {
+     "file": "PreDecoderModelMemory_v1.0.2.pt",
+     "sha256_state_fp32": "aa9a91b30dd1210e8c1f6c9b42f5672a9204a5759155ef27e5f4f7c7045cfd71",
+     "keys_match_released": true,
+     "rel_l2_change_vs_released": 0.002040752825721001,
+     "max_abs_change": 0.00133514404296875
+    }
+   },
+   "main_amp_1gpu": {
+    "name": "main_amp_1gpu",
+    "gpus": 1,
+    "fp16": true,
+    "samples_per_epoch": 73728,
+    "epochs": 2,
+    "rc": 0,
+    "timed_out": false,
+    "wall_s": 197.4,
+    "epochs_timing": [
+     {
+      "steps": 144,
+      "seconds": 80.8,
+      "ms_per_batch": 560.8,
+      "avg_loss": "0.00339",
+      "per_gpu_batch_inferred": 512,
+      "samples": 73728,
+      "samples_per_s": 912.5
+     },
+     {
+      "steps": 32,
+      "seconds": 15.0,
+      "ms_per_batch": 468.3,
+      "avg_loss": null,
+      "per_gpu_batch_inferred": 2304,
+      "samples": 73728,
+      "samples_per_s": 4915.2
+     },
+     {
+      "steps": 36,
+      "seconds": 44.9,
+      "ms_per_batch": 1246.5,
+      "avg_loss": "0.00338",
+      "per_gpu_batch_inferred": 2048,
+      "samples": 73728,
+      "samples_per_s": 1642.0
+     },
+     {
+      "steps": 8,
+      "seconds": 5.5,
+      "ms_per_batch": 692.1,
+      "avg_loss": null,
+      "per_gpu_batch_inferred": 9216,
+      "samples": 73728,
+      "samples_per_s": 13405.1
+     }
+    ],
+    "train_seconds_total": 146.2,
+    "epoch_time_lines_min": [
+     1.6,
+     1.4
+    ],
+    "step_losses_first_last": [
+     [
+      0,
+      1,
+      "0.00344"
+     ],
+     [
+      1,
+      1,
+      "0.00329"
+     ],
+     [
+      0,
+      1,
+      "0.00344"
+     ],
+     [
+      1,
+      1,
+      "0.00329"
+     ]
+    ],
+    "n_step_loss_lines": 2,
+    "gpu": {
+     "peak_mem_MiB": {
+      "0": 3907,
+      "1": 0
+     },
+     "mean_util_pct": {
+      "0": 35.6,
+      "1": 0.0
+     }
+    },
+    "error_lines": [],
+    "oom": false,
+    "custab_error": false,
+    "overhead_s": 51.2,
+    "checkpoints_written": [
+     "PreDecoderModelMemory_v1.0.0.pt",
+     "PreDecoderModelMemory_v1.0.1.pt",
+     "PreDecoderModelMemory_v1.0.2.pt"
+    ],
+    "final_state": {
+     "file": "PreDecoderModelMemory_v1.0.2.pt",
+     "sha256_state_fp32": "52f3b6a797bc18b6211121dabf1bb0cf65c3b2446c0c775b49680369f745f728",
+     "keys_match_released": true,
+     "rel_l2_change_vs_released": 0.0017590980619319008,
+     "max_abs_change": 0.0010924339294433594
+    }
+   },
+   "main_2gpu_amp": {
+    "name": "main_2gpu_amp",
+    "gpus": 2,
+    "fp16": true,
+    "samples_per_epoch": 73728,
+    "epochs": 2,
+    "rc": 0,
+    "timed_out": false,
+    "wall_s": 166.4,
+    "epochs_timing": [
+     {
+      "steps": 72,
+      "seconds": 46.1,
+      "ms_per_batch": 640.4,
+      "avg_loss": "0.00343",
+      "per_gpu_batch_inferred": 512,
+      "samples": 73728,
+      "samples_per_s": 1599.3
+     },
+     {
+      "steps": 16,
+      "seconds": 7.5,
+      "ms_per_batch": 471.5,
+      "avg_loss": null,
+      "per_gpu_batch_inferred": 2304,
+      "samples": 73728,
+      "samples_per_s": 9830.4
+     },
+     {
+      "steps": 18,
+      "seconds": 26.8,
+      "ms_per_batch": 1491.0,
+      "avg_loss": "0.00341",
+      "per_gpu_batch_inferred": 2048,
+      "samples": 73728,
+      "samples_per_s": 2751.0
+     },
+     {
+      "steps": 4,
+      "seconds": 3.0,
+      "ms_per_batch": 743.5,
+      "avg_loss": null,
+      "per_gpu_batch_inferred": 9216,
+      "samples": 73728,
+      "samples_per_s": 24576.0
+     }
+    ],
+    "train_seconds_total": 83.4,
+    "epoch_time_lines_min": [
+     0.9,
+     1.5
+    ],
+    "step_losses_first_last": [
+     [
+      0,
+      1,
+      "0.00333"
+     ],
+     [
+      1,
+      1,
+      "0.00330"
+     ],
+     [
+      0,
+      1,
+      "0.00333"
+     ],
+     [
+      1,
+      1,
+      "0.00330"
+     ]
+    ],
+    "n_step_loss_lines": 2,
+    "gpu": {
+     "peak_mem_MiB": {
+      "0": 5245,
+      "1": 3991
+     },
+     "mean_util_pct": {
+      "0": 32.7,
+      "1": 24.3
+     }
+    },
+    "error_lines": [
+     "Traceback (most recent call last):",
+     "Traceback (most recent call last):",
+     "Traceback (most recent call last):"
+    ],
+    "oom": false,
+    "custab_error": false,
+    "overhead_s": 83.0,
+    "checkpoints_written": [
+     "PreDecoderModelMemory_v1.0.0.pt",
+     "PreDecoderModelMemory_v1.0.1.pt",
+     "PreDecoderModelMemory_v1.0.2.pt"
+    ],
+    "final_state": {
+     "file": "PreDecoderModelMemory_v1.0.2.pt",
+     "sha256_state_fp32": "fb457875323dfe4f2bb6ade0716570bf0b17143cfadc0307dfbb23f9ac8a9741",
+     "keys_match_released": true,
+     "rel_l2_change_vs_released": 0.0009433602383231683,
+     "max_abs_change": 0.00042957812547683716
+    }
+   }
+  }
+ },
+ "status": "DONE",
+ "elapsed_min": 30.85,
+ "gpus": [
+  "0, Tesla T4, 7.5, 15360 MiB, 580.178.04",
+  "1, Tesla T4, 7.5, 15360 MiB, 580.178.04"
+ ],
+ "python": "3.13.16",
+ "torch_preinstalled": "2.11.0+cu130 13.0",
+ "repo_head": "2747f529d7056e20ec3d70870a107801fdc7fa3c",
+ "pip_install": {
+  "file": "code/requirements_public_train-cu12.txt",
+  "rc": 0,
+  "seconds": 254.3
+ },
+ "versions": {
+  "torch": "2.11.0+cu128",
+  "cuquantum": "26.11.0",
+  "cupy": "14.2.0",
+  "stim": "1.16.0",
+  "pymatching": "2.4.0",
+  "safetensors": "0.8.0",
+  "hydra": "1.3.8",
+  "omegaconf": "2.3.1",
+  "numpy": "2.1.3",
+  "scipy": "1.16.3",
+  "torch_cuda": "12.8",
+  "cudnn": 91900,
+  "cuda_available": true,
+  "device_count": 2,
+  "arch_list": [
+   "sm_75",
+   "sm_80",
+   "sm_86",
+   "sm_90",
+   "sm_100",
+   "sm_120"
+  ],
+  "capability": [
+   7,
+   5
+  ]
+ },
+ "weights": {
+  "path": "/kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-nvidia-ising-weights/ising_decoder_surface_code_1_fast_r9_v1.0.77_fp16.safetensors",
+  "sha256": "22db7ad25b584d7588493d6ef815381c8d1263cfb29f212391a591b285ad0a05",
+  "sha_ok": true,
+  "metadata": {
+   "model_id": "1",
+   "quant_format": "fp16",
+   "receptive_field": "9",
+   "model_version": "predecoder_memory_v1",
+   "kernel_size": "[3, 3, 3, 3]",
+   "num_filters": "[128, 128, 128, 4]"
+  },
+  "n_tensors": 8,
+  "n_params": 912772,
+  "keys_shapes": {
+   "net.0.bias": [
+    128
+   ],
+   "net.0.weight": [
+    128,
+    4,
+    3,
+    3,
+    3
+   ],
+   "net.3.bias": [
+    128
+   ],
+   "net.3.weight": [
+    128,
+    128,
+    3,
+    3,
+    3
+   ],
+   "net.6.bias": [
+    128
+   ],
+   "net.6.weight": [
+    128,
+    128,
+    3,
+    3,
+    3
+   ],
+   "net.9.bias": [
+    4
+   ],
+   "net.9.weight": [
+    4,
+    128,
+    3,
+    3,
+    3
+   ]
+  },
+  "dtypes": [
+   "torch.float16"
+  ],
+  "fp32_pt_roundtrip_bit_exact": true,
+  "fp32_back_to_fp16_bit_exact": true,
+  "nvidia_loader": {
+   "signature": "(safetensors_path: 'str', model_id: 'Optional[Union[int, str]]' = None, device: 'str' = 'cuda')",
+   "kwargs": "{}",
+   "class": "PreDecoderModelMemory_v1",
+   "keys_equal": true,
+   "tensors_equal_fp32": true,
+   "model_dtype": "torch.float16"
+  }
+ },
+ "sampler_custab": {
+  "cuquantum": "26.11.0",
+  "bitmatrixsampler_import": "ok",
+  "cupy": "14.2.0",
+  "_CUSTAB_AVAILABLE": true,
+  "call": {
+   "variant": "cuda_f32",
+   "shape": [
+    20000,
+    64
+   ],
+   "dtype": "torch.uint8",
+   "device": "cuda:0",
+   "seconds_first_call": 0.272,
+   "max_abs_z_vs_exact_parity_prob": 2.57,
+   "stat_ok": true
+  }
+ },
+ "use_torch_sampler": false,
+ "validator_patch_counts": {
+  "lr": 1,
+  "fp16": 1,
+  "batch": 1
+ },
+ "model_only_benchmark": {
+  "layers": [
+   [
+    128,
+    4,
+    3,
+    3,
+    3
+   ],
+   [
+    128,
+    128,
+    3,
+    3,
+    3
+   ],
+   [
+    128,
+    128,
+    3,
+    3,
+    3
+   ],
+   [
+    4,
+    128,
+    3,
+    3,
+    3
+   ]
+  ],
+  "fp32_bs512": {
+   "ms_per_step": 572.27,
+   "samples_per_s": 894.7,
+   "peak_mem_GB": 4.189
+  },
+  "fp32_bs2048": {
+   "ms_per_step": 2615.95,
+   "samples_per_s": 782.9,
+   "peak_mem_GB": 12.617
+  },
+  "amp_fp16_bs512": {
+   "ms_per_step": 112.62,
+   "samples_per_s": 4546.1,
+   "peak_mem_GB": 1.09
+  },
+  "amp_fp16_bs2048": {
+   "ms_per_step": 472.17,
+   "samples_per_s": 4337.4,
+   "peak_mem_GB": 4.319
+  }
+ },
+ "sizing": {
+  "probe_inv_s_per_sample_sum": 0.007955278860603515,
+  "n_main": 73728,
+  "est_run_s": 699.0
+ }
+}

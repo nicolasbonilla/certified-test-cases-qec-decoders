@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-eval-programs/eval_programs/e2_ler.py", line 162, in <module>
+    main()
+    ~~~~^^
+  File "/kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-eval-programs/eval_programs/e2_ler.py", line 77, in main
+    lists = json.load(open(a.lists, encoding="utf-8")) if a.lists else {"lists": {}, "chunk": CHUNK}
+                      ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/kaggle/working/eval_test_gpu/e2/lists.json'

@@ -1,0 +1,401 @@
+
+===== [setup 2026-11-18T04:44:28Z] 0. where things are (mode: hosted; part: base) =====
+audit code : /kaggle/working/ideaA_code
+work folder: /kaggle/temp/ideaA_work
+NVIDIA code: /tmp/ideaA_nvidia/Ising-Decoding
+vm/run_session1.sh: shell syntax OK
+vm/run_session2.sh: shell syntax OK
+checking the author's acceptance of stop rule 1 in /kaggle/working/ideaA_code/REGLAS_DE_PARADA.md
+RULES GATE: file /kaggle/working/ideaA_code/REGLAS_DE_PARADA.md
+RULES GATE: SHA-256 e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a (11544 bytes)
+RULES GATE: text of the 'Segundo cambio' block without its last line (lines 37-109): SHA-256 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d; pinned in rules_gate.py: 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d; identical: yes
+RULES GATE: ACCEPTED: line 111 of the rules file is the last line of the 'Segundo cambio' block and reads '> **Aceptación:** ACEPTADO por el autor el 16-11-2026'; the text of the block without that line is the pinned text (SHA-256 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d) (date 2026-11-16)
+
+===== [setup 2026-11-18T04:44:28Z] 1. machine =====
+Linux 3c1cf54541d0 6.18.55+ #1 SMP Thu Oct 22 16:37:21 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+PRETTY_NAME="Ubuntu 24.04.4 LTS"
+NAME="Ubuntu"
+VERSION_ID="24.04"
+VERSION="24.04.4 LTS (Noble Numbat)"
+VERSION_CODENAME=noble
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=noble
+LOGO=ubuntu-logo
+Architecture:                            x86_64
+CPU op-mode(s):                          32-bit, 64-bit
+Address sizes:                           46 bits physical, 48 bits virtual
+Byte Order:                              Little Endian
+CPU(s):                                  4
+On-line CPU(s) list:                     0-3
+Vendor ID:                               GenuineIntel
+Model name:                              Intel(R) Xeon(R) CPU @ 2.00GHz
+CPU family:                              6
+Model:                                   85
+Thread(s) per core:                      2
+Core(s) per socket:                      2
+Socket(s):                               1
+Stepping:                                3
+BogoMIPS:                                4000.36
+Flags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ss ht syscall nx pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology nonstop_tsc cpuid tsc_known_freq pni pclmulqdq ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm abm 3dnowprefetch pti ssbd ibrs ibpb stibp fsgsbase tsc_adjust bmi1 hle avx2 smep bmi2 erms invpcid rtm mpx avx512f avx512dq rdseed adx smap clflushopt clwb avx512cd avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves arat md_clear arch_capabilities
+Hypervisor vendor:                       KVM
+Virtualization type:                     full
+L1d cache:                               64 KiB (2 instances)
+L1i cache:                               64 KiB (2 instances)
+L2 cache:                                2 MiB (2 instances)
+L3 cache:                                38.5 MiB (1 instance)
+NUMA node(s):                            1
+NUMA node0 CPU(s):                       0-3
+Vulnerability Gather data sampling:      Not affected
+Vulnerability Ghostwrite:                Not affected
+Vulnerability Indirect target selection: Mitigation; Aligned branch/return thunks
+Vulnerability Itlb multihit:             Not affected
+Vulnerability L1tf:                      Mitigation; PTE Inversion
+Vulnerability Mds:                       Mitigation; Clear CPU buffers; SMT Host state unknown
+Vulnerability Meltdown:                  Mitigation; PTI
+Vulnerability Mmio stale data:           Vulnerable: Clear CPU buffers attempted, no microcode; SMT Host state unknown
+Vulnerability Old microcode:             Not affected
+Vulnerability Reg file data sampling:    Not affected
+Vulnerability Retbleed:                  Mitigation; IBRS
+Vulnerability Spec rstack overflow:      Not affected
+Vulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl
+Vulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization
+Vulnerability Spectre v2:                Mitigation; IBRS; IBPB conditional; STIBP conditional; RSB filling; PBRSB-eIBRS Not affected; BHI SW loop, KVM SW loop
+Vulnerability Srbds:                     Not affected
+Vulnerability Tsa:                       Not affected
+Vulnerability Tsx async abort:           Mitigation; Clear CPU buffers; SMT Host state unknown
+Vulnerability Vmscape:                   Not affected
+logical CPUs: 4
+               total        used        free      shared  buff/cache   available
+Mem:              31           1          25           0           5          30
+Swap:              0           0           0
+Filesystem      Size  Used Avail Use% Mounted on
+overlay         8.0T  7.1T  967G  89% /
+nvidia-smi is present on this machine:
+Wed Nov 18 04:44:28 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.178.04             Driver Version: 580.178.04     CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  Tesla T4                       Off |   00000000:00:04.0 Off |                    0 |
+| N/A   53C    P8             10W /   70W |       0MiB /  15360MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+|   1  Tesla T4                       Off |   00000000:00:05.0 Off |                    0 |
+| N/A   54C    P8             11W /   70W |       0MiB /  15360MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+
+===== [setup 2026-11-18T04:44:28Z] 2. system packages: none installed in hosted mode =====
+
+===== [setup 2026-11-18T04:44:28Z] 3. Python: the interpreter of the service =====
+interpreter: /usr/bin/python3 (Python 3.13)
+
+===== [setup 2026-11-18T04:44:31Z] 4. missing Python packages (PyTorch and numpy are frozen by a constraints file) =====
+constraints:
+numpy==2.1.3
+torch==2.11.0
+installing stim==1.16.0 pymatching==2.4.0
+Collecting stim==1.16.0
+  Downloading stim-1.16.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (4.4 kB)
+Collecting pymatching==2.4.0
+  Downloading pymatching-2.4.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (18 kB)
+Requirement already satisfied: numpy in /usr/local/lib/python3.13/dist-packages (from stim==1.16.0) (2.1.3)
+Requirement already satisfied: scipy in /usr/local/lib/python3.13/dist-packages (from pymatching==2.4.0) (1.16.3)
+Requirement already satisfied: networkx in /usr/local/lib/python3.13/dist-packages (from pymatching==2.4.0) (3.7)
+Requirement already satisfied: matplotlib in /usr/local/lib/python3.13/dist-packages (from pymatching==2.4.0) (3.10.0)
+Requirement already satisfied: contourpy>=1.0.1 in /usr/local/lib/python3.13/dist-packages (from matplotlib->pymatching==2.4.0) (1.4.0)
+Requirement already satisfied: cycler>=0.10 in /usr/local/lib/python3.13/dist-packages (from matplotlib->pymatching==2.4.0) (0.12.1)
+Requirement already satisfied: fonttools>=4.22.0 in /usr/local/lib/python3.13/dist-packages (from matplotlib->pymatching==2.4.0) (4.67.0)
+Requirement already satisfied: kiwisolver>=1.3.1 in /usr/local/lib/python3.13/dist-packages (from matplotlib->pymatching==2.4.0) (1.5.1)
+Requirement already satisfied: packaging>=20.0 in /usr/local/lib/python3.13/dist-packages (from matplotlib->pymatching==2.4.0) (26.3)
+Requirement already satisfied: pillow>=8 in /usr/local/lib/python3.13/dist-packages (from matplotlib->pymatching==2.4.0) (13.0.0)
+Requirement already satisfied: pyparsing>=2.3.1 in /usr/local/lib/python3.13/dist-packages (from matplotlib->pymatching==2.4.0) (3.3.3)
+Requirement already satisfied: python-dateutil>=2.7 in /usr/local/lib/python3.13/dist-packages (from matplotlib->pymatching==2.4.0) (2.9.0.post0)
+Requirement already satisfied: six>=1.5 in /usr/local/lib/python3.13/dist-packages (from python-dateutil>=2.7->matplotlib->pymatching==2.4.0) (1.17.0)
+Downloading stim-1.16.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (5.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.3/5.3 MB 19.8 MB/s  0:00:00
+Downloading pymatching-2.4.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (625 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 625.9/625.9 kB 9.7 MB/s  0:00:00
+Installing collected packages: stim, pymatching
+
+Successfully installed pymatching-2.4.0 stim-1.16.0
+
+===== [setup 2026-11-18T04:44:38Z] 5. NVIDIA's repository: NOT cloned (part 'base'; session 2 clones it only if its search finds a hit) =====
+
+===== [setup 2026-11-18T04:44:38Z] 6. versions, hashes, syntax and import checks =====
+pip freeze written to /kaggle/temp/ideaA_work/logs/pip_freeze.txt (938 packages)
+sha256 of our own code written to /kaggle/temp/ideaA_work/logs/audit_code_sha256.txt:
+ef4b951b24ea23730c0650612410b35677b0049efc1c4b8de9737598d9977ae7  src/_util.py
+323500578fd9c5cbc632aec328e2c898239b8f2a4431b38714e85ec8fb4581cc  src/circuit.py
+7976c3f9771d4afecd32ab64bf25f1ecd059ed298093497a26cff158edef1209  src/compare_reference.py
+da4b4985ff7d36213160c77bd961e8d86047f22192a41463bfd0a6ab9294998d  src/confirm_hits.py
+1431a21a663d809f48299caffade43b31f02124f687081dd2439766f53b0819a  src/encode.py
+50d8dd948f31eec21dfd6b724fc98f6acde4b05060b757f6888f4024dce28831  src/inspect_weights_header.py
+cea492bf3a6ebf7ff68e69a1bb3f77487af6547980968297fe91cf287a3e6543  src/model.py
+8f392081baf5cfd7f0b0bf4bcac74b33253772edd1058d13667b4120abd920cd  src/pipeline.py
+c94f288ff9aae97f06a3396984a765341631c582f38249561d012582a0f78d7f  src/reference_dump.py
+d2f4485515e3c58e86f5c6b977ad4b98eb50e1a2993a50445c19109bd6288649  src/rules_gate.py
+8185079c835142dd65096b5cb711cbae5a2454fc665415c9dac0bca11e9a2cf2  src/scan_weight1.py
+3390d3d713be293e1e642af9abc7c0c13769b5d55fa7a4103c67c13084e679ca  src/search_multi.py
+3b475e4a4766341ba339cc668114085a98a8d7015a88befa8777e4dc77d48682  src/st_reader.py
+ae8db16c09871354f330f48084ef0544ce4103f10f17ee406692a1cec8ff4a4c  src/tests/run_all.py
+1826884ccefe7386f72234bb0f27bdf4f0e8f346314eb20da5c9b4d9b4442213  src/tests/test_circuit.py
+ec9737e60312a4b7650511a707fe21f0ae0337fe56438eab8f9ee9a38ace011c  src/tests/test_encode.py
+7508acada95239e9272444520ef3e7fe27e5d01c1b32f613509a68ca8e04ad3f  src/tests/test_integration.py
+9eddd03545145d35391d5106f7343338119ae4dbbb9c09ad9a5dbf0c026c939c  src/tests/test_model.py
+5c81d959b3ab4e94dbe6b754e2f5d65ec3370ee51a1c0f6db7832c572160b2c7  src/tests/test_pipeline.py
+694a3d6231e708e2bd2ba8615e50e74c0708bdc581964b350ad2d6337271447f  src/tests/test_rules_gate.py
+827261bb546e501a7f750d3b8a901340dd19725c48d9cfbb0055c7411d1c7c63  src/tests/test_search_multi.py
+bdb1a577eba078c1a2df4379e54b679794135577daca66dbd7ff0bd5b483932d  src/tests/test_st_reader.py
+92aafdb29987a3c6a2bb59af6450064ee89342b0bf6a2801535e91f42419f9c6  vm/collect_small_results.py
+8d1ba5c9ec6bc6920044cb346ee7c5748fa3281d4f6930c3f6f84aca054789a8  vm/run_session1.sh
+c9a9a9b3f1f643388fca400febee350c4a83517af7ef452cfce6946a68067427  vm/run_session2.sh
+c218b5081dda624df1bff67e33ee5b1b6e7bb0b2b7a59b3f98efbb70866e7b4c  vm/setup.sh
+syntax of our own Python files (parsed, not executed, nothing written):
+23 files parse
+python       3.13.16
+numpy        2.1.3
+torch        2.11.0+cu130 | CUDA available: True | threads: 2
+graphics card Tesla T4 | cards: 1 | CUDA 13.0 | cuDNN 92700
+stim         1.16.0
+pymatching   2.4.0
+NVIDIA's modules: not imported (part 'base': NVIDIA's repository is not cloned)
+weight files (nothing is downloaded):
+  /kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-nvidia-ising-weights/ising_decoder_surface_code_1_fast_r9_v1.0.77_fp16.safetensors: present, sha256 matches the published value
+  /kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-nvidia-ising-weights/ising_decoder_surface_code_1_accurate_r13_v1.0.86_fp16.safetensors: present, sha256 matches the published value
+wrote /kaggle/temp/ideaA_work/setup_env.sh:
+# written by vm/setup.sh (mode hosted); read by vm/run_session1.sh.
+# Values already set in the environment win over these.
+: "${IDEA_A_PYTHON:=/usr/bin/python3}"
+: "${IDEA_A_NVIDIA_DIR:=/tmp/ideaA_nvidia/Ising-Decoding}"
+export IDEA_A_PYTHON IDEA_A_NVIDIA_DIR
+
+===== [setup 2026-11-18T04:44:45Z] done =====
+SETUP OK (part: base)
+
+===== [setup 2026-11-18T05:57:53Z] 0. where things are (mode: hosted; part: nvidia) =====
+audit code : /kaggle/working/ideaA_code
+work folder: /kaggle/temp/ideaA_work
+NVIDIA code: /tmp/ideaA_nvidia/Ising-Decoding
+vm/run_session1.sh: shell syntax OK
+vm/run_session2.sh: shell syntax OK
+checking the author's acceptance of stop rule 1 in /kaggle/working/ideaA_code/REGLAS_DE_PARADA.md
+RULES GATE: file /kaggle/working/ideaA_code/REGLAS_DE_PARADA.md
+RULES GATE: SHA-256 e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a (11544 bytes)
+RULES GATE: text of the 'Segundo cambio' block without its last line (lines 37-109): SHA-256 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d; pinned in rules_gate.py: 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d; identical: yes
+RULES GATE: ACCEPTED: line 111 of the rules file is the last line of the 'Segundo cambio' block and reads '> **Aceptación:** ACEPTADO por el autor el 16-11-2026'; the text of the block without that line is the pinned text (SHA-256 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d) (date 2026-11-16)
+
+===== [setup 2026-11-18T05:57:53Z] 1. machine =====
+Linux 3c1cf54541d0 6.18.55+ #1 SMP Thu Oct 22 16:37:21 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+PRETTY_NAME="Ubuntu 24.04.4 LTS"
+NAME="Ubuntu"
+VERSION_ID="24.04"
+VERSION="24.04.4 LTS (Noble Numbat)"
+VERSION_CODENAME=noble
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=noble
+LOGO=ubuntu-logo
+Architecture:                            x86_64
+CPU op-mode(s):                          32-bit, 64-bit
+Address sizes:                           46 bits physical, 48 bits virtual
+Byte Order:                              Little Endian
+CPU(s):                                  4
+On-line CPU(s) list:                     0-3
+Vendor ID:                               GenuineIntel
+Model name:                              Intel(R) Xeon(R) CPU @ 2.00GHz
+CPU family:                              6
+Model:                                   85
+Thread(s) per core:                      2
+Core(s) per socket:                      2
+Socket(s):                               1
+Stepping:                                3
+BogoMIPS:                                4000.36
+Flags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ss ht syscall nx pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology nonstop_tsc cpuid tsc_known_freq pni pclmulqdq ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm abm 3dnowprefetch pti ssbd ibrs ibpb stibp fsgsbase tsc_adjust bmi1 hle avx2 smep bmi2 erms invpcid rtm mpx avx512f avx512dq rdseed adx smap clflushopt clwb avx512cd avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves arat md_clear arch_capabilities
+Hypervisor vendor:                       KVM
+Virtualization type:                     full
+L1d cache:                               64 KiB (2 instances)
+L1i cache:                               64 KiB (2 instances)
+L2 cache:                                2 MiB (2 instances)
+L3 cache:                                38.5 MiB (1 instance)
+NUMA node(s):                            1
+NUMA node0 CPU(s):                       0-3
+Vulnerability Gather data sampling:      Not affected
+Vulnerability Ghostwrite:                Not affected
+Vulnerability Indirect target selection: Mitigation; Aligned branch/return thunks
+Vulnerability Itlb multihit:             Not affected
+Vulnerability L1tf:                      Mitigation; PTE Inversion
+Vulnerability Mds:                       Mitigation; Clear CPU buffers; SMT Host state unknown
+Vulnerability Meltdown:                  Mitigation; PTI
+Vulnerability Mmio stale data:           Vulnerable: Clear CPU buffers attempted, no microcode; SMT Host state unknown
+Vulnerability Old microcode:             Not affected
+Vulnerability Reg file data sampling:    Not affected
+Vulnerability Retbleed:                  Mitigation; IBRS
+Vulnerability Spec rstack overflow:      Not affected
+Vulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl
+Vulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization
+Vulnerability Spectre v2:                Mitigation; IBRS; IBPB conditional; STIBP conditional; RSB filling; PBRSB-eIBRS Not affected; BHI SW loop, KVM SW loop
+Vulnerability Srbds:                     Not affected
+Vulnerability Tsa:                       Not affected
+Vulnerability Tsx async abort:           Mitigation; Clear CPU buffers; SMT Host state unknown
+Vulnerability Vmscape:                   Not affected
+logical CPUs: 4
+               total        used        free      shared  buff/cache   available
+Mem:              31           1          25           0           5          30
+Swap:              0           0           0
+Filesystem      Size  Used Avail Use% Mounted on
+overlay         8.0T  7.1T  967G  89% /
+nvidia-smi is present on this machine:
+Wed Nov 18 05:57:53 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.178.04             Driver Version: 580.178.04     CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  Tesla T4                       Off |   00000000:00:04.0 Off |                    0 |
+| N/A   38C    P8              9W /   70W |       0MiB /  15360MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+|   1  Tesla T4                       Off |   00000000:00:05.0 Off |                    0 |
+| N/A   40C    P8              9W /   70W |       0MiB /  15360MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+
+===== [setup 2026-11-18T05:57:53Z] 2. system packages: none installed in hosted mode =====
+
+===== [setup 2026-11-18T05:57:53Z] 3. Python: the interpreter of the service =====
+interpreter: /usr/bin/python3 (Python 3.13)
+
+===== [setup 2026-11-18T05:57:56Z] 4. missing Python packages (PyTorch and numpy are frozen by a constraints file) =====
+constraints:
+numpy==2.1.3
+torch==2.11.0
+installing omegaconf==2.3.0 hydra-core==1.3.8
+Collecting omegaconf==2.3.0
+  Downloading omegaconf-2.3.0-py3-none-any.whl.metadata (3.9 kB)
+Collecting hydra-core==1.3.8
+  Downloading hydra_core-1.3.8-py3-none-any.whl.metadata (5.7 kB)
+Collecting antlr4-python3-runtime==4.9.* (from omegaconf==2.3.0)
+  Downloading antlr4-python3-runtime-4.9.3.tar.gz (117 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Requirement already satisfied: PyYAML>=5.1.0 in /usr/local/lib/python3.13/dist-packages (from omegaconf==2.3.0) (6.0.3)
+Requirement already satisfied: packaging in /usr/local/lib/python3.13/dist-packages (from hydra-core==1.3.8) (26.3)
+Downloading omegaconf-2.3.0-py3-none-any.whl (79 kB)
+Downloading hydra_core-1.3.8-py3-none-any.whl (168 kB)
+Building wheels for collected packages: antlr4-python3-runtime
+  Building wheel for antlr4-python3-runtime (pyproject.toml): started
+  Building wheel for antlr4-python3-runtime (pyproject.toml): finished with status 'done'
+  Created wheel for antlr4-python3-runtime: filename=antlr4_python3_runtime-4.9.3-py3-none-any.whl size=144590 sha256=fe5bfa8860eb76a17aa08de8d23473a90650926a95dd1c6c2210e3b103008950
+  Stored in directory: /root/.cache/pip/wheels/d5/b3/74/a35b66048c9de6631cd74cbc9475e6feb3e69a467983446bd8
+Successfully built antlr4-python3-runtime
+Installing collected packages: antlr4-python3-runtime, omegaconf, hydra-core
+  Attempting uninstall: omegaconf
+    Found existing installation: omegaconf 2.4.0
+    Uninstalling omegaconf-2.4.0:
+      Successfully uninstalled omegaconf-2.4.0
+
+Successfully installed antlr4-python3-runtime-4.9.3 hydra-core-1.3.8 omegaconf-2.3.0
+
+===== [setup 2026-11-18T05:58:05Z] 5. NVIDIA/Ising-Decoding at commit 12bbeb13c5cfc1a064171ac91b07aea61f2eaae8 =====
+Cloning into '/tmp/ideaA_nvidia/Ising-Decoding'...
+HEAD is now at 12bbeb1 Honour PREDECODER_MODEL_CHECKPOINT_FILE when loading a .pt checkpoint (#99)
+clone is at the pinned commit: 12bbeb13c5cfc1a064171ac91b07aea61f2eaae8
+local changes in the clone (must be empty):
+commit 12bbeb13c5cfc1a064171ac91b07aea61f2eaae8
+committed 2026-11-02T10:03:17-08:00
+subject Honour PREDECODER_MODEL_CHECKPOINT_FILE when loading a .pt checkpoint (#99)
+
+===== [setup 2026-11-18T05:58:07Z] 6. versions, hashes, syntax and import checks =====
+pip freeze written to /kaggle/temp/ideaA_work/logs/pip_freeze.txt (940 packages)
+sha256 of our own code written to /kaggle/temp/ideaA_work/logs/audit_code_sha256.txt:
+ef4b951b24ea23730c0650612410b35677b0049efc1c4b8de9737598d9977ae7  src/_util.py
+323500578fd9c5cbc632aec328e2c898239b8f2a4431b38714e85ec8fb4581cc  src/circuit.py
+7976c3f9771d4afecd32ab64bf25f1ecd059ed298093497a26cff158edef1209  src/compare_reference.py
+da4b4985ff7d36213160c77bd961e8d86047f22192a41463bfd0a6ab9294998d  src/confirm_hits.py
+1431a21a663d809f48299caffade43b31f02124f687081dd2439766f53b0819a  src/encode.py
+50d8dd948f31eec21dfd6b724fc98f6acde4b05060b757f6888f4024dce28831  src/inspect_weights_header.py
+cea492bf3a6ebf7ff68e69a1bb3f77487af6547980968297fe91cf287a3e6543  src/model.py
+8f392081baf5cfd7f0b0bf4bcac74b33253772edd1058d13667b4120abd920cd  src/pipeline.py
+c94f288ff9aae97f06a3396984a765341631c582f38249561d012582a0f78d7f  src/reference_dump.py
+d2f4485515e3c58e86f5c6b977ad4b98eb50e1a2993a50445c19109bd6288649  src/rules_gate.py
+8185079c835142dd65096b5cb711cbae5a2454fc665415c9dac0bca11e9a2cf2  src/scan_weight1.py
+3390d3d713be293e1e642af9abc7c0c13769b5d55fa7a4103c67c13084e679ca  src/search_multi.py
+3b475e4a4766341ba339cc668114085a98a8d7015a88befa8777e4dc77d48682  src/st_reader.py
+ae8db16c09871354f330f48084ef0544ce4103f10f17ee406692a1cec8ff4a4c  src/tests/run_all.py
+1826884ccefe7386f72234bb0f27bdf4f0e8f346314eb20da5c9b4d9b4442213  src/tests/test_circuit.py
+ec9737e60312a4b7650511a707fe21f0ae0337fe56438eab8f9ee9a38ace011c  src/tests/test_encode.py
+7508acada95239e9272444520ef3e7fe27e5d01c1b32f613509a68ca8e04ad3f  src/tests/test_integration.py
+9eddd03545145d35391d5106f7343338119ae4dbbb9c09ad9a5dbf0c026c939c  src/tests/test_model.py
+5c81d959b3ab4e94dbe6b754e2f5d65ec3370ee51a1c0f6db7832c572160b2c7  src/tests/test_pipeline.py
+694a3d6231e708e2bd2ba8615e50e74c0708bdc581964b350ad2d6337271447f  src/tests/test_rules_gate.py
+827261bb546e501a7f750d3b8a901340dd19725c48d9cfbb0055c7411d1c7c63  src/tests/test_search_multi.py
+bdb1a577eba078c1a2df4379e54b679794135577daca66dbd7ff0bd5b483932d  src/tests/test_st_reader.py
+92aafdb29987a3c6a2bb59af6450064ee89342b0bf6a2801535e91f42419f9c6  vm/collect_small_results.py
+8d1ba5c9ec6bc6920044cb346ee7c5748fa3281d4f6930c3f6f84aca054789a8  vm/run_session1.sh
+c9a9a9b3f1f643388fca400febee350c4a83517af7ef452cfce6946a68067427  vm/run_session2.sh
+c218b5081dda624df1bff67e33ee5b1b6e7bb0b2b7a59b3f98efbb70866e7b4c  vm/setup.sh
+NVIDIA tree: 220 files listed in /kaggle/temp/ideaA_work/logs/nvidia_tree_blobs.txt
+syntax of our own Python files (parsed, not executed, nothing written):
+23 files parse
+python       3.13.16
+numpy        2.1.3
+torch        2.11.0+cu130 | CUDA available: True | threads: 2
+graphics card Tesla T4 | cards: 1 | CUDA 13.0 | cuDNN 92700
+stim         1.16.0
+pymatching   2.4.0
+safetensors  0.8.0
+omegaconf    2.3.0
+hydra        1.3.8
+importing NVIDIA's inference modules (checks that nothing else is needed):
+NVIDIA modules needed by reference_dump.py import: OK
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1794981510.073543     382 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+INFO:numexpr.utils:NumExpr defaulting to 4 threads.
+NVIDIA workflows.run (its entry point, used for the unmodified program) imports: OK
+weight files (nothing is downloaded):
+  /kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-nvidia-ising-weights/ising_decoder_surface_code_1_fast_r9_v1.0.77_fp16.safetensors: present, sha256 matches the published value
+  /kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-nvidia-ising-weights/ising_decoder_surface_code_1_accurate_r13_v1.0.86_fp16.safetensors: present, sha256 matches the published value
+wrote /kaggle/temp/ideaA_work/setup_env.sh:
+# written by vm/setup.sh (mode hosted); read by vm/run_session1.sh.
+# Values already set in the environment win over these.
+: "${IDEA_A_PYTHON:=/usr/bin/python3}"
+: "${IDEA_A_NVIDIA_DIR:=/tmp/ideaA_nvidia/Ising-Decoding}"
+export IDEA_A_PYTHON IDEA_A_NVIDIA_DIR
+
+===== [setup 2026-11-18T05:58:37Z] done =====
+SETUP OK (part: nvidia)

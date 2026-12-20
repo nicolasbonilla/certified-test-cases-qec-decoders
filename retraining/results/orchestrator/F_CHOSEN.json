@@ -1,0 +1,32 @@
+{
+ "detail": {
+  "bce_A1": 0.0033920402638614178,
+  "chosen": 0.05,
+  "per_f": {
+   "0.01": {
+    "bce_A3": 0.0033581166062504053,
+    "fix_rate": 0.9897959183673469,
+    "fix_rate_ok": true,
+    "fixed": 291,
+    "n": 294,
+    "passes": true,
+    "rel_diff": -0.010000959591321176,
+    "within_2pct": true
+   },
+   "0.05": {
+    "bce_A3": 0.003386999247595668,
+    "fix_rate": 0.9965986394557823,
+    "fix_rate_ok": true,
+    "fixed": 293,
+    "n": 294,
+    "passes": true,
+    "rel_diff": -0.001486131022516625,
+    "within_2pct": true
+   }
+  },
+  "reading": "|BCE(A3) - BCE(A1)| <= 0.02 * BCE(A1)",
+  "rule": "preregistration Section 4.3: \"f = the largest of {1 %, 5 %} for which A3's NVIDIA random-noise validation BCE at p = 0.003 (identical validation stream) is within 2 % of A1's and A3's training-split fix rate (fp16 EMA, E1 definition) is \u2265 90 %; if neither passes, f = 1 %. A4 and A5 use the same f.\""
+ },
+ "f": 0.05,
+ "time_utc": "2026-12-06T21:00:16Z"
+}

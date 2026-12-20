@@ -1,0 +1,118 @@
+{
+ "apart": {
+  "port_check_f64": 800,
+  "port_check_screen": 800,
+  "rule2_f64": 2,
+  "rule2_screen": 2
+ },
+ "caps": {
+  "double_precision_passes": 400000,
+  "screened_shots": 60000000,
+  "screened_shots_per_p_and_basis": {
+   "1": 1000000,
+   "2": 3000000,
+   "3": 6000000,
+   "4": 20000000
+  }
+ },
+ "created_utc": "2026-11-25T21:43:54Z",
+ "f64": {
+  "1": {
+   "X": {
+    "discordant": 1720,
+    "rest": 0,
+    "sample": 2819
+   },
+   "Z": {
+    "discordant": 1609,
+    "rest": 0,
+    "sample": 2651
+   }
+  },
+  "2": {
+   "X": {
+    "discordant": 530,
+    "rest": 0,
+    "sample": 2223
+   },
+   "Z": {
+    "discordant": 543,
+    "rest": 0,
+    "sample": 2308
+   }
+  },
+  "3": {
+   "X": {
+    "discordant": 259,
+    "rest": 0,
+    "sample": 2346
+   },
+   "Z": {
+    "discordant": 274,
+    "rest": 0,
+    "sample": 2403
+   }
+  },
+  "4": {
+   "X": {
+    "discordant": 95,
+    "rest": 0,
+    "sample": 2375
+   },
+   "Z": {
+    "discordant": 126,
+    "rest": 0,
+    "sample": 2440
+   }
+  }
+ },
+ "p_of_order": {
+  "1": 0.003,
+  "2": 0.002,
+  "3": 0.0015,
+  "4": 0.001
+ },
+ "plan": "PLAN_MEDIDA_F.md",
+ "plan_sha256": "1ddfaa0d46b376f8a5d98c1fc4a55d21f8e9ee561fcb7e3cd1b4fd4890192a03",
+ "prior": {
+  "apart": {
+   "port_check_f64": 0,
+   "port_check_screen": 0,
+   "rule2_f64": 0,
+   "rule2_screen": 0
+  },
+  "carried_sha256": [],
+  "f64": 0,
+  "screened": 0,
+  "source": null
+ },
+ "screened": {
+  "1": {
+   "X": 1000000,
+   "Z": 900000
+  },
+  "2": {
+   "X": 1800000,
+   "Z": 1800000
+  },
+  "3": {
+   "X": 3300000,
+   "Z": 3300000
+  },
+  "4": {
+   "X": 7600000,
+   "Z": 7600000
+  }
+ },
+ "totals": {
+  "double_precision_passes": 25523,
+  "double_precision_passes_left": 374477,
+  "double_precision_passes_of_the_measurement": 24721,
+  "screen_passes_apart_not_in_the_cap": 802,
+  "screened_shots": 27300000,
+  "screened_shots_left": 32700000
+ },
+ "updated_utc": "2026-11-26T05:19:21Z",
+ "what": "the ledger of measurement F (PLAN_MEDIDA_F.md section 3); NOT the ledger of rule 3, which no program of this measurement reads or writes",
+ "writes": 566
+}

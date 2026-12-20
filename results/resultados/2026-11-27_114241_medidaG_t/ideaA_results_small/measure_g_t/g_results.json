@@ -1,0 +1,5509 @@
+{
+ "a_run": true,
+ "changed_shots": [],
+ "changed_shots_not_listed": 0,
+ "clocks": {
+  "backlog_wait_s": 150.0,
+  "deadline_epoch": 1795778190.0,
+  "launches_of_the_screen_that_fell_back_to_the_synchronous_path": 0,
+  "passes_of_one_block": 64,
+  "passes_timed": 128,
+  "seconds_of_those_passes": 7.687741041183472,
+  "seconds_per_double_precision_pass": 0.06006047688424587,
+  "seconds_to_screen_one_block": 0.11693596839904785,
+  "step_end_epoch": 1795778670.0,
+  "step_end_reserve_s": 120.0,
+  "what": "f_core.must_wait_for_backlog and f_core.may_start_block: the clock and the NUMBER of passes waiting, never which decoder erred"
+ },
+ "confidence_of_the_intervals": 0.95,
+ "config": {
+  "alpha": 0.0125,
+  "bases": [
+   "X",
+   "Z"
+  ],
+  "block_shots": 64,
+  "caps": {
+   "f64": 2000,
+   "nvidia": 12000,
+   "screen_apart": 808,
+   "screened": 512
+  },
+  "check_plan": true,
+  "check_versions": true,
+  "conf": 0.95,
+  "delta_all_limit": 0.01,
+  "delta_near_limit": 0.001,
+  "e_is_every_shot": true,
+  "margins": {
+   "accurate": 0.014029439426623824,
+   "fast": 0.014380839148401492
+  },
+  "near_threshold": 1.0,
+  "nvidia_min_rows": 256,
+  "orders": [
+   {
+    "T": 9,
+    "d": 9,
+    "limit_min": 5.0,
+    "model": "fast",
+    "order": 1,
+    "p": 0.0015,
+    "role": "G1",
+    "run": "T",
+    "shots_per_basis": 64
+   },
+   {
+    "T": 9,
+    "d": 9,
+    "limit_min": 5.0,
+    "model": "fast",
+    "order": 2,
+    "p": 0.001,
+    "role": "G1",
+    "run": "T",
+    "shots_per_basis": 64
+   },
+   {
+    "T": 11,
+    "d": 11,
+    "limit_min": 5.0,
+    "model": "fast",
+    "order": 3,
+    "p": 0.0015,
+    "role": "G2",
+    "run": "T",
+    "shots_per_basis": 64
+   },
+   {
+    "T": 9,
+    "d": 9,
+    "limit_min": 5.0,
+    "model": "accurate",
+    "order": 4,
+    "p": 0.0015,
+    "role": "G3",
+    "run": "T",
+    "shots_per_basis": 64
+   }
+  ],
+  "port_check_seed_base": 40266900,
+  "port_check_shots": 100,
+  "pymatching_version": "2.4.0",
+  "run": "T",
+  "sample_denominator": 10,
+  "seed_base": 40277000,
+  "stim_version": "1.16.0",
+  "technical": true,
+  "weights_sha256": {
+   "accurate": "a78bc059543aca37a56ca6c7c4ebb791df7830f274a3bfc773e6605ce07e925b",
+   "fast": "22db7ad25b584d7588493d6ef815381c8d1263cfb29f212391a591b285ad0a05"
+  }
+ },
+ "context": "Measurement G was decided and planned AFTER the results of measurement F were seen, and because of them, by the same author with the same programs; everything was fixed before any of its shots.  F is exploratory; G1 (orders 1 and 2) is a confirmation of its two sentences F.01, G2 (order 3) a prediction at a second distance, G3 (order 4) a pre-specified comparison for the Accurate model without a predicted direction.  Neither F nor G is a stage of the audit or part of the rules written in advance.  G adds no candidate to the searches: its passes, NVIDIA's module included, are counted in ledgers of its own, one per run, given side by side with the others and never added.  Gate: reports/48.",
+ "differences_from_plan": [],
+ "exit_code": 0,
+ "exit_code_of_the_measurement": 0,
+ "exit_meaning": "every order of the run ran to its number of shots",
+ "flags": [],
+ "hashes": {
+  "code": {
+   "files_sha256": {
+    "_util.py": "ef4b951b24ea23730c0650612410b35677b0049efc1c4b8de9737598d9977ae7",
+    "circuit.py": "323500578fd9c5cbc632aec328e2c898239b8f2a4431b38714e85ec8fb4581cc",
+    "encode.py": "1431a21a663d809f48299caffade43b31f02124f687081dd2439766f53b0819a",
+    "f_core.py": "dbd84c9ed74b0b3779e2f6f38a3dae7c3ea2bff71f3c754e1d996aae4ebf968d",
+    "f_ledger.py": "5e6bdb521b999b764a940fee6704f60012cfe2ec26f4ff81356f54336f57798d",
+    "f_measure.py": "385766ef59ca30abf82f54c6d7696ead0a06619fe7c844738ed096aa7e4f2433",
+    "f_reeval.py": "b5735d9b196c877c7a01b11d97c8a3dc0530e606269c8552e32651d0bac00b1e",
+    "f_stats.py": "3ac06391c0b26ebe2894e5af2845e917e27f5409ce989724b263dcb3fd012efd",
+    "g_core.py": "7dcc767a12b3ffed37171caba07fd5ff73d1ca1b28cdef3ae27530bd1bee5ec5",
+    "g_dump.py": "4573f6527b988a8f8bf413f8b05891cc06744f100a5552cc4b89faac28154891",
+    "g_ledger.py": "b640efbb9a2de4207532f149e7fdff127cccd04087c34bca6952302fbfd9fd90",
+    "g_measure.py": "e53e5e2798e342a093e02281b5ad9156529e86e3fab9550e36b144592477751f",
+    "g_stats.py": "1eb181894a4d2bec3cab0182b7ae635b25e8b60c19c7605f25aa83c88b50f4f8",
+    "g_summary.py": "700ecce7c358ba2bf3cc89d2e4b871023d97265c16f7c022e12ab2b9e354f853",
+    "g_vendor.py": "e56be32ce08dd2b8df3f29351d3603f9f0e90ece8c8fdbb3b9220ae931a6ac77",
+    "model.py": "cea492bf3a6ebf7ff68e69a1bb3f77487af6547980968297fe91cf287a3e6543",
+    "pipeline.py": "8f392081baf5cfd7f0b0bf4bcac74b33253772edd1058d13667b4120abd920cd",
+    "reference_dump.py": "3348ee8cc01fe8df32c58c8bea684e13d334e6d8d1855fb382a706751ad782b0",
+    "screen_torch.py": "7346476cc0da77a226d268b0270477af53f1999b6a6f256fe20cc7bf1119dffa",
+    "st_reader.py": "3b475e4a4766341ba339cc668114085a98a8d7015a88befa8777e4dc77d48682"
+   },
+   "hash_of_src_and_vm": "805f4f90b01425bcbcc544be6eb88aee76f2a6eaf954c071dc75bad8214ed488"
+  }
+ },
+ "ledger": {
+  "apart": {
+   "port_check_f64": 800,
+   "port_check_screen": 800,
+   "rule2_f64": 8,
+   "rule2_screen": 8
+  },
+  "caps": {
+   "double_precision_passes": 2000,
+   "passes_of_nvidias_module": 12000,
+   "screen_passes_apart_foreseen": 808,
+   "screened_shots": 512,
+   "screened_shots_per_order_and_basis": {
+    "1": 64,
+    "2": 64,
+    "3": 64,
+    "4": 64
+   }
+  },
+  "created_utc": "2026-11-27T10:34:31Z",
+  "f64": {
+   "1": {
+    "X": {
+     "both_wrong": 0,
+     "discordant": 0,
+     "sample": 0,
+     "technical": 64
+    },
+    "Z": {
+     "both_wrong": 0,
+     "discordant": 0,
+     "sample": 0,
+     "technical": 64
+    }
+   },
+   "2": {
+    "X": {
+     "both_wrong": 0,
+     "discordant": 0,
+     "sample": 0,
+     "technical": 64
+    },
+    "Z": {
+     "both_wrong": 0,
+     "discordant": 0,
+     "sample": 0,
+     "technical": 64
+    }
+   },
+   "3": {
+    "X": {
+     "both_wrong": 0,
+     "discordant": 0,
+     "sample": 0,
+     "technical": 64
+    },
+    "Z": {
+     "both_wrong": 0,
+     "discordant": 0,
+     "sample": 0,
+     "technical": 64
+    }
+   },
+   "4": {
+    "X": {
+     "both_wrong": 0,
+     "discordant": 0,
+     "sample": 0,
+     "technical": 64
+    },
+    "Z": {
+     "both_wrong": 0,
+     "discordant": 0,
+     "sample": 0,
+     "technical": 64
+    }
+   }
+  },
+  "nvidia": {
+   "1": {
+    "X": {
+     "passes": 1280,
+     "rows": 256,
+     "warmup_rows": 2
+    },
+    "Z": {
+     "passes": 1280,
+     "rows": 256,
+     "warmup_rows": 2
+    }
+   },
+   "2": {
+    "X": {
+     "passes": 1280,
+     "rows": 256,
+     "warmup_rows": 2
+    },
+    "Z": {
+     "passes": 1280,
+     "rows": 256,
+     "warmup_rows": 2
+    }
+   },
+   "3": {
+    "X": {
+     "passes": 1280,
+     "rows": 256,
+     "warmup_rows": 2
+    },
+    "Z": {
+     "passes": 1280,
+     "rows": 256,
+     "warmup_rows": 2
+    }
+   },
+   "4": {
+    "X": {
+     "passes": 1280,
+     "rows": 256,
+     "warmup_rows": 2
+    },
+    "Z": {
+     "passes": 1280,
+     "rows": 256,
+     "warmup_rows": 2
+    }
+   }
+  },
+  "nvidia_counted_after": [],
+  "orders": {
+   "1": {
+    "d": 9,
+    "model": "fast",
+    "p": 0.0015
+   },
+   "2": {
+    "d": 9,
+    "model": "fast",
+    "p": 0.001
+   },
+   "3": {
+    "d": 11,
+    "model": "fast",
+    "p": 0.0015
+   },
+   "4": {
+    "d": 9,
+    "model": "accurate",
+    "p": 0.0015
+   }
+  },
+  "plan": "PLAN_MEDIDA_G.md",
+  "plan_sha256": "2f2e7074dc8843084355978d5f2a7900e11001a5f7dcbd7c762207154a208d02",
+  "prior": {
+   "apart": {
+    "port_check_f64": 0,
+    "port_check_screen": 0,
+    "rule2_f64": 0,
+    "rule2_screen": 0
+   },
+   "carried_sha256": [],
+   "f64": 0,
+   "ledgers_of_other_runs_ignored": [],
+   "source": []
+  },
+  "run": "T",
+  "screened": {
+   "1": {
+    "X": 64,
+    "Z": 64
+   },
+   "2": {
+    "X": 64,
+    "Z": 64
+   },
+   "3": {
+    "X": 64,
+    "Z": 64
+   },
+   "4": {
+    "X": 64,
+    "Z": 64
+   }
+  },
+  "spent": false,
+  "spent_why": [],
+  "starts": [
+   {
+    "code_hash": "805f4f90b01425bcbcc544be6eb88aee76f2a6eaf954c071dc75bad8214ed488",
+    "pid": 473,
+    "run": "T",
+    "this_start": true,
+    "utc": "2026-11-27T10:34:31Z"
+   }
+  ],
+  "technical_test": true,
+  "totals": {
+   "double_precision_passes": 1320,
+   "double_precision_passes_left": 680,
+   "double_precision_passes_of_the_measurement": 512,
+   "passes_of_nvidias_module": 10256,
+   "passes_of_nvidias_module_counted_after_they_were_made": 0,
+   "passes_of_nvidias_module_left": 1744,
+   "passes_of_nvidias_module_reserved_before_the_dumps": 10256,
+   "screen_passes_apart_not_in_the_cap": 808,
+   "screened_shots": 512,
+   "screened_shots_left": 0
+  },
+  "updated_utc": "2026-11-27T10:39:44Z",
+  "what": "the ledger of run G-T of measurement G (PLAN_MEDIDA_G.md section 3); NOT the ledger of rule 3 and NOT the ledger of measurement F, which no program of G reads or writes; the ledgers are given side by side and never added",
+  "writes": 53
+ },
+ "level_of_the_test": 0.0125,
+ "networks": {
+  "accurate": {
+   "kind": "file",
+   "path": "/kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-nvidia-ising-weights/ising_decoder_surface_code_1_accurate_r13_v1.0.86_fp16.safetensors",
+   "sha256": "a78bc059543aca37a56ca6c7c4ebb791df7830f274a3bfc773e6605ce07e925b"
+  },
+  "fast": {
+   "kind": "file",
+   "path": "/kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-nvidia-ising-weights/ising_decoder_surface_code_1_fast_r9_v1.0.77_fp16.safetensors",
+   "sha256": "22db7ad25b584d7588493d6ef815381c8d1263cfb29f212391a591b285ad0a05"
+  }
+ },
+ "not_said": [
+  "anything about the Accurate model beyond order 4, other noise models, other distances than those measured for each model, or values of p other than those measured",
+  "that the certified failing sets cause the excess",
+  "any extrapolation or fitted law in p or d, or that the excess grows or persists with the distance",
+  "that a number published by the vendor is contradicted (its tables stop at p = 0.003)",
+  "that G meets, decides or redefines criterion (b) of rule 5; that G or F is a stage of the audit; that every forward pass of the Fast network was counted against the cap",
+  "'the vendor's deployed arithmetic' beyond what was run (its code as shipped, its released 16-bit runner, one type of graphics card, the rows passed); 'the shots that decide' without saying who chose them; 'the vendor's pipeline made ... errors in N shots' as an equality",
+  "NO SHOT BECOMES A CASE: the detection events kept for the shots re-evaluated exist only as the input of NVIDIA's code and for the deposit; no certificate is computed on any of them, none is turned into a fault set, no statistic of their syndromes is reported"
+ ],
+ "numbers_as_planned": true,
+ "order_list": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "orders": {
+  "1": {
+   "X": {
+    "agreement_with_the_screen": {
+     "decisions_differing_inside_the_margin": 0,
+     "decisions_differing_outside_the_margin": 0,
+     "delta_all_max": 3.683385316932686e-05,
+     "delta_near_max": 6.487304153646178e-06,
+     "shots": 64
+    },
+    "blocks": 1,
+    "changed": {},
+    "counts": {
+     "both_right": 0,
+     "both_wrong": 0,
+     "matcher_wrong_only": 0,
+     "pipeline_wrong_only": 0
+    },
+    "counts_by_the_screen": {
+     "both_right": 0,
+     "both_wrong": 0,
+     "matcher_wrong_only": 0,
+     "pipeline_wrong_only": 0
+    },
+    "first_and_last_seed": [
+     40377000,
+     40377000
+    ],
+    "groups": {
+     "c": 0,
+     "d01": 0,
+     "d10": 0,
+     "n01": 0,
+     "n10": 0,
+     "n11": 0,
+     "s": 0,
+     "shots": 0,
+     "t": 0,
+     "w": 0,
+     "y": 0
+    },
+    "in_margin_both_right": null,
+    "reevaluated": {
+     "both_wrong": 0,
+     "discordant": 0,
+     "sample": 0,
+     "technical": 64
+    },
+    "screen_in_margin_shots": 0,
+    "seconds_screened": 0.0767061710357666,
+    "shots": 64,
+    "zero_syndrome_shots": 0
+   },
+   "Z": {
+    "agreement_with_the_screen": {
+     "decisions_differing_inside_the_margin": 0,
+     "decisions_differing_outside_the_margin": 0,
+     "delta_all_max": 4.5467931812481766e-05,
+     "delta_near_max": 3.778346368221719e-06,
+     "shots": 64
+    },
+    "blocks": 1,
+    "changed": {},
+    "counts": {
+     "both_right": 0,
+     "both_wrong": 0,
+     "matcher_wrong_only": 0,
+     "pipeline_wrong_only": 0
+    },
+    "counts_by_the_screen": {
+     "both_right": 0,
+     "both_wrong": 0,
+     "matcher_wrong_only": 0,
+     "pipeline_wrong_only": 0
+    },
+    "first_and_last_seed": [
+     40427000,
+     40427000
+    ],
+    "groups": {
+     "c": 0,
+     "d01": 0,
+     "d10": 0,
+     "n01": 0,
+     "n10": 0,
+     "n11": 0,
+     "s": 0,
+     "shots": 0,
+     "t": 0,
+     "w": 0,
+     "y": 0
+    },
+    "in_margin_both_right": null,
+    "reevaluated": {
+     "both_wrong": 0,
+     "discordant": 0,
+     "sample": 0,
+     "technical": 64
+    },
+    "screen_in_margin_shots": 0,
+    "seconds_screened": 0.08617758750915527,
+    "shots": 64,
+    "zero_syndrome_shots": 0
+   },
+   "added_configuration": {
+    "checks": {
+     "(i) the rule reproduces both shipped configurations to within 1e-12": true,
+     "(ii) at the order's p the rule agrees with circuit.noise_from_single_p to 10 decimals": true,
+     "(iii) NVIDIA's loader reads back exactly the 25 numbers": true,
+     "(iii) the driver's configuration choice takes the added file (the launcher is used)": true,
+     "(iv) NVIDIA's circuit built from the file is my circuit at that p, both bases": true
+    },
+    "circuit_sha256": {
+     "X": "f71430363d468a95bb3fe46550c82f2c457aa394e7b0bbdec8bc0416c061287f",
+     "Z": "3089316be1b72b26174967e2a7512ee5459d28d13709aac6faa1043121917134"
+    },
+    "config_name": "config_ideaA_gt_order1",
+    "d": 9,
+    "file": "conf/config_ideaA_gt_order1.yaml",
+    "keys_that_differ_from_config_public": [
+     "data.noise_model.p_cnot_IX",
+     "data.noise_model.p_cnot_IY",
+     "data.noise_model.p_cnot_IZ",
+     "data.noise_model.p_cnot_XI",
+     "data.noise_model.p_cnot_XX",
+     "data.noise_model.p_cnot_XY",
+     "data.noise_model.p_cnot_XZ",
+     "data.noise_model.p_cnot_YI",
+     "data.noise_model.p_cnot_YX",
+     "data.noise_model.p_cnot_YY",
+     "data.noise_model.p_cnot_YZ",
+     "data.noise_model.p_cnot_ZI",
+     "data.noise_model.p_cnot_ZX",
+     "data.noise_model.p_cnot_ZY",
+     "data.noise_model.p_cnot_ZZ",
+     "data.noise_model.p_idle_cnot_X",
+     "data.noise_model.p_idle_cnot_Y",
+     "data.noise_model.p_idle_cnot_Z",
+     "data.noise_model.p_idle_spam_X",
+     "data.noise_model.p_idle_spam_Y",
+     "data.noise_model.p_idle_spam_Z",
+     "data.noise_model.p_meas_X",
+     "data.noise_model.p_meas_Z",
+     "data.noise_model.p_prep_X",
+     "data.noise_model.p_prep_Z"
+    ],
+    "lines_changed": {
+     "model_id": 23,
+     "p_cnot_IX": 74,
+     "p_cnot_IY": 75,
+     "p_cnot_IZ": 76,
+     "p_cnot_XI": 77,
+     "p_cnot_XX": 78,
+     "p_cnot_XY": 79,
+     "p_cnot_XZ": 80,
+     "p_cnot_YI": 81,
+     "p_cnot_YX": 82,
+     "p_cnot_YY": 83,
+     "p_cnot_YZ": 84,
+     "p_cnot_ZI": 85,
+     "p_cnot_ZX": 86,
+     "p_cnot_ZY": 87,
+     "p_cnot_ZZ": 88,
+     "p_idle_cnot_X": 65,
+     "p_idle_cnot_Y": 66,
+     "p_idle_cnot_Z": 67,
+     "p_idle_spam_X": 70,
+     "p_idle_spam_Y": 71,
+     "p_idle_spam_Z": 72,
+     "p_meas_X": 62,
+     "p_meas_Z": 63,
+     "p_prep_X": 59,
+     "p_prep_Z": 60
+    },
+    "lines_that_differ_from_the_shipped_text": 25,
+    "model": "fast",
+    "model_id": 1,
+    "noise_model_sha256_as_nvidia_computes_it": "61418ca9851da7a9e24fb317c77df6c2fa80222e500b3d348d45c01b039ebb8b",
+    "nvidia_commit": "12bbeb13c5cfc1a064171ac91b07aea61f2eaae8",
+    "order": 1,
+    "p": 0.0015,
+    "sha256": "d65248fa70483f2ccef9aeff2e8b6f2b9c812b9ca03f5e6415ef559d68e1d381",
+    "shipped": {
+     "config_public": {
+      "largest_difference_from_the_rule": 0.0,
+      "p": 0.003,
+      "sha256": "d9325b1708b6fdf34a7ecc0a13548f13701990531db28fce53db1cbfc0a63be6"
+     },
+     "config_qec_decoder_r9_fp8": {
+      "largest_difference_from_the_rule": 0.0,
+      "p": 0.006,
+      "sha256": "99cde663cbd61ca413269afa77d3832513c3f4e14c47f28dbecca509e417294f"
+     }
+    },
+    "values": {
+     "p_cnot_IX": 0.0001,
+     "p_cnot_IY": 0.0001,
+     "p_cnot_IZ": 0.0001,
+     "p_cnot_XI": 0.0001,
+     "p_cnot_XX": 0.0001,
+     "p_cnot_XY": 0.0001,
+     "p_cnot_XZ": 0.0001,
+     "p_cnot_YI": 0.0001,
+     "p_cnot_YX": 0.0001,
+     "p_cnot_YY": 0.0001,
+     "p_cnot_YZ": 0.0001,
+     "p_cnot_ZI": 0.0001,
+     "p_cnot_ZX": 0.0001,
+     "p_cnot_ZY": 0.0001,
+     "p_cnot_ZZ": 0.0001,
+     "p_idle_cnot_X": 0.0005,
+     "p_idle_cnot_Y": 0.0005,
+     "p_idle_cnot_Z": 0.0005,
+     "p_idle_spam_X": 0.000999,
+     "p_idle_spam_Y": 0.000999,
+     "p_idle_spam_Z": 0.000999,
+     "p_meas_X": 0.001,
+     "p_meas_Z": 0.001,
+     "p_prep_X": 0.001,
+     "p_prep_Z": 0.001
+    },
+    "values_as_written": {
+     "p_cnot_IX": "0.0001",
+     "p_cnot_IY": "0.0001",
+     "p_cnot_IZ": "0.0001",
+     "p_cnot_XI": "0.0001",
+     "p_cnot_XX": "0.0001",
+     "p_cnot_XY": "0.0001",
+     "p_cnot_XZ": "0.0001",
+     "p_cnot_YI": "0.0001",
+     "p_cnot_YX": "0.0001",
+     "p_cnot_YY": "0.0001",
+     "p_cnot_YZ": "0.0001",
+     "p_cnot_ZI": "0.0001",
+     "p_cnot_ZX": "0.0001",
+     "p_cnot_ZY": "0.0001",
+     "p_cnot_ZZ": "0.0001",
+     "p_idle_cnot_X": "0.0005",
+     "p_idle_cnot_Y": "0.0005",
+     "p_idle_cnot_Z": "0.0005",
+     "p_idle_spam_X": "0.000999",
+     "p_idle_spam_Y": "0.000999",
+     "p_idle_spam_Z": "0.000999",
+     "p_meas_X": "0.001",
+     "p_meas_Z": "0.001",
+     "p_prep_X": "0.001",
+     "p_prep_Z": "0.001"
+    },
+    "what": "the ONE configuration file added to the clone of NVIDIA's repository for this order (PLAN_MEDIDA_G.md section 2): the text of conf/config_public.yaml with only the 25 lines of the noise parameters and the line of model_id changed; no file of NVIDIA's code is changed",
+    "written_utc": "2026-11-27T10:34:30Z"
+   },
+   "blocks": [
+    {
+     "agreement_with_the_screen": {
+      "decisions_differing_inside_the_margin": 0,
+      "decisions_differing_outside_the_margin": 0,
+      "delta_all_max": 3.683385316932686e-05,
+      "delta_near_max": 6.487304153646178e-06,
+      "shots": 64,
+      "shots_with_a_differing_decision": 0
+     },
+     "basis": "X",
+     "basis_index": 0,
+     "block": 0,
+     "changed": null,
+     "closed_utc": "2026-11-27T10:34:54Z",
+     "counts": null,
+     "counts_by_the_screen": null,
+     "e_part": {
+      "file": "E_k1_X_b00000.npz",
+      "rows": 64,
+      "sha256": "0f77f2e0fab80a5593f52ae771b9085e9ebfc1f6484ab5b5b893e725ea6e89bd"
+     },
+     "groups": null,
+     "in_margin_both_right": null,
+     "order": 1,
+     "p": 0.0015,
+     "reevaluated": {
+      "technical": 64
+     },
+     "screen_in_margin_shots": 0,
+     "seconds": {
+      "screened": 0.0767061710357666,
+      "until_closed": 2.390817165374756
+     },
+     "seed": 40377000,
+     "shots": 64,
+     "shots_per_second": 834.3526881319372,
+     "shots_sha256": "ba7a50fe6d41fbe5812a7b926ad66c25752c909487f583e49398c2f3cf40ec16",
+     "started_utc": "2026-11-27T10:34:51Z",
+     "status": "complete",
+     "zero_syndrome_shots": 0
+    },
+    {
+     "agreement_with_the_screen": {
+      "decisions_differing_inside_the_margin": 0,
+      "decisions_differing_outside_the_margin": 0,
+      "delta_all_max": 4.5467931812481766e-05,
+      "delta_near_max": 3.778346368221719e-06,
+      "shots": 64,
+      "shots_with_a_differing_decision": 0
+     },
+     "basis": "Z",
+     "basis_index": 1,
+     "block": 0,
+     "changed": null,
+     "closed_utc": "2026-11-27T10:34:56Z",
+     "counts": null,
+     "counts_by_the_screen": null,
+     "e_part": {
+      "file": "E_k1_Z_b00000.npz",
+      "rows": 64,
+      "sha256": "75e73580047bd82e006c329d58f9cd77e8e4e8a3af24962e579ef8a0cc8fd17e"
+     },
+     "groups": null,
+     "in_margin_both_right": null,
+     "order": 1,
+     "p": 0.0015,
+     "reevaluated": {
+      "technical": 64
+     },
+     "screen_in_margin_shots": 0,
+     "seconds": {
+      "screened": 0.08617758750915527,
+      "until_closed": 4.460689544677734
+     },
+     "seed": 40427000,
+     "shots": 64,
+     "shots_per_second": 742.6524906281556,
+     "shots_sha256": "20e64229ac29719ef847b1ad09b58a8d8136e65a6cd5bfa7af6f3d7c991ddbac",
+     "started_utc": "2026-11-27T10:34:52Z",
+     "status": "complete",
+     "zero_syndrome_shots": 0
+    }
+   ],
+   "blocks_not_counted": [],
+   "both": {
+    "agreement_with_the_screen": {
+     "decisions_differing_inside_the_margin": 0,
+     "decisions_differing_outside_the_margin": 0,
+     "delta_all_max": 4.5467931812481766e-05,
+     "delta_near_max": 6.487304153646178e-06,
+     "shots": 128
+    },
+    "blocks": 2,
+    "changed": {},
+    "counts": {
+     "both_right": 0,
+     "both_wrong": 0,
+     "matcher_wrong_only": 0,
+     "pipeline_wrong_only": 0
+    },
+    "counts_by_the_screen": {
+     "both_right": 0,
+     "both_wrong": 0,
+     "matcher_wrong_only": 0,
+     "pipeline_wrong_only": 0
+    },
+    "first_and_last_seed": [
+     40377000,
+     40427000
+    ],
+    "groups": {
+     "c": 0,
+     "d01": 0,
+     "d10": 0,
+     "n01": 0,
+     "n10": 0,
+     "n11": 0,
+     "s": 0,
+     "shots": 0,
+     "t": 0,
+     "w": 0,
+     "y": 0
+    },
+    "in_margin_both_right": null,
+    "reevaluated": {
+     "both_wrong": 0,
+     "discordant": 0,
+     "sample": 0,
+     "technical": 128
+    },
+    "screen_in_margin_shots": 0,
+    "seconds_screened": 0.16288375854492188,
+    "shots": 128,
+    "zero_syndrome_shots": 0
+   },
+   "circuit_sha256": {
+    "X": "5400f9855d81b9a6cf9cf983f020006c8ed96673b51c07f808a3987bf6087e26",
+    "Z": "8d5b49c1bc53fe7c3cb678cbcd73588e4f55665f518d1deb4038d1adea5df3bf"
+   },
+   "cut_by": null,
+   "cut_detail": null,
+   "d": 9,
+   "ended_utc": "2026-11-27T10:34:56Z",
+   "goes_to_nvidias_code": true,
+   "limit_min": 5.0,
+   "margin": 0.014380839148401492,
+   "matcher": {
+    "X": {
+     "decomposed_model_sha256": "f33453737bb41e9a1da20fbeba74e269cf6033c8161af2298bfd603409a24abb",
+     "detectors": 720,
+     "edges": 3296
+    },
+    "Z": {
+     "decomposed_model_sha256": "b4bddef8ab4d33b894e9f682043b25f5c38462a2c519755c8b1581dacfdea3ea",
+     "detectors": 720,
+     "edges": 3296
+    }
+   },
+   "model": "fast",
+   "order": 1,
+   "p": 0.0015,
+   "role": "G1",
+   "role_kind": "confirmation",
+   "sample_rule": "of the shots on which both are right and the screen has a decision inside the margin (N_in), those fixed by the SHA-256 of the shot's identity, 1 in 10; every shot of D and of W; in the technical test every shot",
+   "seconds": 4.543654918670654,
+   "shots_made": 128,
+   "shots_per_second": 785.8364832900068,
+   "shots_planned": 128,
+   "started_utc": "2026-11-27T10:34:51Z",
+   "status": "complete",
+   "stopping_checks": [
+    [
+     "basis X, rule 1a: NVIDIA's circuit is mine",
+     "passed"
+    ],
+    [
+     "basis X, rule 1a: its network input is mine on every row",
+     "passed"
+    ],
+    [
+     "basis X, rule 1a: PyMatching alone (driver) is mine on every row",
+     "passed"
+    ],
+    [
+     "basis X, rule 1a: fp64, its network input is, on every row, the one compared with mine",
+     "passed"
+    ],
+    [
+     "basis X, rule 1a: asshipped, its network input is, on every row, the one compared with mine",
+     "passed"
+    ],
+    [
+     "basis X, rule 1a: asshipped_nocompile, its network input is, on every row, the one compared with mine",
+     "passed"
+    ],
+    [
+     "basis X, rule 1a: double precision, every decision",
+     "passed"
+    ],
+    [
+     "basis X, rule 1a: double precision, the residual",
+     "passed"
+    ],
+    [
+     "basis X, rule 1a: double precision, the prediction",
+     "passed"
+    ],
+    [
+     "basis X, rule 1a: double precision, the logits to one millionth",
+     "passed"
+    ],
+    [
+     "basis X, rule 1b: asshipped, no decision differs outside the margin",
+     "passed"
+    ],
+    [
+     "basis X, rule 1b: asshipped_nocompile, no decision differs outside the margin",
+     "passed"
+    ],
+    [
+     "basis X, rule 2: fp64, no correction on the zero-syndrome row",
+     "passed"
+    ],
+    [
+     "basis X, rule 2: asshipped, no correction on the zero-syndrome row",
+     "passed"
+    ],
+    [
+     "basis X, rule 2: asshipped_nocompile, no correction on the zero-syndrome row",
+     "passed"
+    ],
+    [
+     "basis X, rule 1a: PyMatching alone of the unmodified program (compile1) is mine",
+     "passed"
+    ],
+    [
+     "basis X, rule 2: the unmodified program (compile1) leaves the zero-syndrome row alone",
+     "passed"
+    ],
+    [
+     "basis X, rule 1a: PyMatching alone of the unmodified program (compile0) is mine",
+     "passed"
+    ],
+    [
+     "basis X, rule 2: the unmodified program (compile0) leaves the zero-syndrome row alone",
+     "passed"
+    ],
+    [
+     "basis X, rule 1b: the vendor's outcome is mine on every shot with no decision inside the margin",
+     "passed"
+    ],
+    [
+     "basis Z, rule 1a: NVIDIA's circuit is mine",
+     "passed"
+    ],
+    [
+     "basis Z, rule 1a: its network input is mine on every row",
+     "passed"
+    ],
+    [
+     "basis Z, rule 1a: PyMatching alone (driver) is mine on every row",
+     "passed"
+    ],
+    [
+     "basis Z, rule 1a: fp64, its network input is, on every row, the one compared with mine",
+     "passed"
+    ],
+    [
+     "basis Z, rule 1a: asshipped, its network input is, on every row, the one compared with mine",
+     "passed"
+    ],
+    [
+     "basis Z, rule 1a: asshipped_nocompile, its network input is, on every row, the one compared with mine",
+     "passed"
+    ],
+    [
+     "basis Z, rule 1a: double precision, every decision",
+     "passed"
+    ],
+    [
+     "basis Z, rule 1a: double precision, the residual",
+     "passed"
+    ],
+    [
+     "basis Z, rule 1a: double precision, the prediction",
+     "passed"
+    ],
+    [
+     "basis Z, rule 1a: double precision, the logits to one millionth",
+     "passed"
+    ],
+    [
+     "basis Z, rule 1b: asshipped, no decision differs outside the margin",
+     "passed"
+    ],
+    [
+     "basis Z, rule 1b: asshipped_nocompile, no decision differs outside the margin",
+     "passed"
+    ],
+    [
+     "basis Z, rule 2: fp64, no correction on the zero-syndrome row",
+     "passed"
+    ],
+    [
+     "basis Z, rule 2: asshipped, no correction on the zero-syndrome row",
+     "passed"
+    ],
+    [
+     "basis Z, rule 2: asshipped_nocompile, no correction on the zero-syndrome row",
+     "passed"
+    ],
+    [
+     "basis Z, rule 1a: PyMatching alone of the unmodified program (compile1) is mine",
+     "passed"
+    ],
+    [
+     "basis Z, rule 2: the unmodified program (compile1) leaves the zero-syndrome row alone",
+     "passed"
+    ],
+    [
+     "basis Z, rule 1a: PyMatching alone of the unmodified program (compile0) is mine",
+     "passed"
+    ],
+    [
+     "basis Z, rule 2: the unmodified program (compile0) leaves the zero-syndrome row alone",
+     "passed"
+    ],
+    [
+     "basis Z, rule 1b: the vendor's outcome is mine on every shot with no decision inside the margin",
+     "passed"
+    ]
+   ],
+   "vendor": {
+    "added_configuration": {
+     "checks": {
+      "(i) the rule reproduces both shipped configurations to within 1e-12": true,
+      "(ii) at the order's p the rule agrees with circuit.noise_from_single_p to 10 decimals": true,
+      "(iii) NVIDIA's loader reads back exactly the 25 numbers": true,
+      "(iii) the driver's configuration choice takes the added file (the launcher is used)": true,
+      "(iv) NVIDIA's circuit built from the file is my circuit at that p, both bases": true
+     },
+     "circuit_sha256": {
+      "X": "f71430363d468a95bb3fe46550c82f2c457aa394e7b0bbdec8bc0416c061287f",
+      "Z": "3089316be1b72b26174967e2a7512ee5459d28d13709aac6faa1043121917134"
+     },
+     "config_name": "config_ideaA_gt_order1",
+     "d": 9,
+     "file": "conf/config_ideaA_gt_order1.yaml",
+     "keys_that_differ_from_config_public": [
+      "data.noise_model.p_cnot_IX",
+      "data.noise_model.p_cnot_IY",
+      "data.noise_model.p_cnot_IZ",
+      "data.noise_model.p_cnot_XI",
+      "data.noise_model.p_cnot_XX",
+      "data.noise_model.p_cnot_XY",
+      "data.noise_model.p_cnot_XZ",
+      "data.noise_model.p_cnot_YI",
+      "data.noise_model.p_cnot_YX",
+      "data.noise_model.p_cnot_YY",
+      "data.noise_model.p_cnot_YZ",
+      "data.noise_model.p_cnot_ZI",
+      "data.noise_model.p_cnot_ZX",
+      "data.noise_model.p_cnot_ZY",
+      "data.noise_model.p_cnot_ZZ",
+      "data.noise_model.p_idle_cnot_X",
+      "data.noise_model.p_idle_cnot_Y",
+      "data.noise_model.p_idle_cnot_Z",
+      "data.noise_model.p_idle_spam_X",
+      "data.noise_model.p_idle_spam_Y",
+      "data.noise_model.p_idle_spam_Z",
+      "data.noise_model.p_meas_X",
+      "data.noise_model.p_meas_Z",
+      "data.noise_model.p_prep_X",
+      "data.noise_model.p_prep_Z"
+     ],
+     "lines_changed": {
+      "model_id": 23,
+      "p_cnot_IX": 74,
+      "p_cnot_IY": 75,
+      "p_cnot_IZ": 76,
+      "p_cnot_XI": 77,
+      "p_cnot_XX": 78,
+      "p_cnot_XY": 79,
+      "p_cnot_XZ": 80,
+      "p_cnot_YI": 81,
+      "p_cnot_YX": 82,
+      "p_cnot_YY": 83,
+      "p_cnot_YZ": 84,
+      "p_cnot_ZI": 85,
+      "p_cnot_ZX": 86,
+      "p_cnot_ZY": 87,
+      "p_cnot_ZZ": 88,
+      "p_idle_cnot_X": 65,
+      "p_idle_cnot_Y": 66,
+      "p_idle_cnot_Z": 67,
+      "p_idle_spam_X": 70,
+      "p_idle_spam_Y": 71,
+      "p_idle_spam_Z": 72,
+      "p_meas_X": 62,
+      "p_meas_Z": 63,
+      "p_prep_X": 59,
+      "p_prep_Z": 60
+     },
+     "lines_that_differ_from_the_shipped_text": 25,
+     "model": "fast",
+     "model_id": 1,
+     "noise_model_sha256_as_nvidia_computes_it": "61418ca9851da7a9e24fb317c77df6c2fa80222e500b3d348d45c01b039ebb8b",
+     "nvidia_commit": "12bbeb13c5cfc1a064171ac91b07aea61f2eaae8",
+     "order": 1,
+     "p": 0.0015,
+     "sha256": "d65248fa70483f2ccef9aeff2e8b6f2b9c812b9ca03f5e6415ef559d68e1d381",
+     "shipped": {
+      "config_public": {
+       "largest_difference_from_the_rule": 0.0,
+       "p": 0.003,
+       "sha256": "d9325b1708b6fdf34a7ecc0a13548f13701990531db28fce53db1cbfc0a63be6"
+      },
+      "config_qec_decoder_r9_fp8": {
+       "largest_difference_from_the_rule": 0.0,
+       "p": 0.006,
+       "sha256": "99cde663cbd61ca413269afa77d3832513c3f4e14c47f28dbecca509e417294f"
+      }
+     },
+     "values": {
+      "p_cnot_IX": 0.0001,
+      "p_cnot_IY": 0.0001,
+      "p_cnot_IZ": 0.0001,
+      "p_cnot_XI": 0.0001,
+      "p_cnot_XX": 0.0001,
+      "p_cnot_XY": 0.0001,
+      "p_cnot_XZ": 0.0001,
+      "p_cnot_YI": 0.0001,
+      "p_cnot_YX": 0.0001,
+      "p_cnot_YY": 0.0001,
+      "p_cnot_YZ": 0.0001,
+      "p_cnot_ZI": 0.0001,
+      "p_cnot_ZX": 0.0001,
+      "p_cnot_ZY": 0.0001,
+      "p_cnot_ZZ": 0.0001,
+      "p_idle_cnot_X": 0.0005,
+      "p_idle_cnot_Y": 0.0005,
+      "p_idle_cnot_Z": 0.0005,
+      "p_idle_spam_X": 0.000999,
+      "p_idle_spam_Y": 0.000999,
+      "p_idle_spam_Z": 0.000999,
+      "p_meas_X": 0.001,
+      "p_meas_Z": 0.001,
+      "p_prep_X": 0.001,
+      "p_prep_Z": 0.001
+     },
+     "values_as_written": {
+      "p_cnot_IX": "0.0001",
+      "p_cnot_IY": "0.0001",
+      "p_cnot_IZ": "0.0001",
+      "p_cnot_XI": "0.0001",
+      "p_cnot_XX": "0.0001",
+      "p_cnot_XY": "0.0001",
+      "p_cnot_XZ": "0.0001",
+      "p_cnot_YI": "0.0001",
+      "p_cnot_YX": "0.0001",
+      "p_cnot_YY": "0.0001",
+      "p_cnot_YZ": "0.0001",
+      "p_cnot_ZI": "0.0001",
+      "p_cnot_ZX": "0.0001",
+      "p_cnot_ZY": "0.0001",
+      "p_cnot_ZZ": "0.0001",
+      "p_idle_cnot_X": "0.0005",
+      "p_idle_cnot_Y": "0.0005",
+      "p_idle_cnot_Z": "0.0005",
+      "p_idle_spam_X": "0.000999",
+      "p_idle_spam_Y": "0.000999",
+      "p_idle_spam_Z": "0.000999",
+      "p_meas_X": "0.001",
+      "p_meas_Z": "0.001",
+      "p_prep_X": "0.001",
+      "p_prep_Z": "0.001"
+     },
+     "what": "the ONE configuration file added to the clone of NVIDIA's repository for this order (PLAN_MEDIDA_G.md section 2): the text of conf/config_public.yaml with only the 25 lines of the noise parameters and the line of model_id changed; no file of NVIDIA's code is changed",
+     "written_utc": "2026-11-27T10:34:30Z"
+    },
+    "bases": {
+     "X": {
+      "circuit_is_mine": true,
+      "copies": 191,
+      "decisions_per_shot": 2097,
+      "n_shots": 64,
+      "rows": 256,
+      "rows_whose_network_input_differs": 0,
+      "rows_whose_pymatching_alone_differs": 0,
+      "shots_on_which_the_four_as_shipped_runs_do_not_agree": 0,
+      "shots_with_a_decision_inside_the_margin": 0,
+      "zero_rows": 1
+     },
+     "Z": {
+      "circuit_is_mine": true,
+      "copies": 191,
+      "decisions_per_shot": 2097,
+      "n_shots": 64,
+      "rows": 256,
+      "rows_whose_network_input_differs": 0,
+      "rows_whose_pymatching_alone_differs": 0,
+      "shots_on_which_the_four_as_shipped_runs_do_not_agree": 0,
+      "shots_with_a_decision_inside_the_margin": 0,
+      "zero_rows": 1
+     }
+    },
+    "case": "fast_d9_T9_p0.0015",
+    "check_failed": false,
+    "config_name": "config_ideaA_gt_order1",
+    "counts": null,
+    "d": 9,
+    "decisions_differing_inside_the_margin_by_run": {
+     "asshipped": 0,
+     "asshipped_nocompile": 0
+    },
+    "defect": [],
+    "driver": {
+     "device": "cuda",
+     "noise_model": {
+      "p_cnot_IX": 0.0001,
+      "p_cnot_IY": 0.0001,
+      "p_cnot_IZ": 0.0001,
+      "p_cnot_XI": 0.0001,
+      "p_cnot_XX": 0.0001,
+      "p_cnot_XY": 0.0001,
+      "p_cnot_XZ": 0.0001,
+      "p_cnot_YI": 0.0001,
+      "p_cnot_YX": 0.0001,
+      "p_cnot_YY": 0.0001,
+      "p_cnot_YZ": 0.0001,
+      "p_cnot_ZI": 0.0001,
+      "p_cnot_ZX": 0.0001,
+      "p_cnot_ZY": 0.0001,
+      "p_cnot_ZZ": 0.0001,
+      "p_idle_cnot_X": 0.0005,
+      "p_idle_cnot_Y": 0.0005,
+      "p_idle_cnot_Z": 0.0005,
+      "p_idle_spam_X": 0.000999,
+      "p_idle_spam_Y": 0.000999,
+      "p_idle_spam_Z": 0.000999,
+      "p_meas_X": 0.001,
+      "p_meas_Z": 0.001,
+      "p_prep_X": 0.001,
+      "p_prep_Z": 0.001
+     },
+     "noise_model_sha256": "61418ca9851da7a9e24fb317c77df6c2fa80222e500b3d348d45c01b039ebb8b",
+     "runner_batch_size": 2048
+    },
+    "dump": "/kaggle/working/ideaA_work/measure_g_t/nvidia_k1",
+    "dump_exit_code": "0",
+    "dump_ran_out_of_its_minutes": false,
+    "errors": [],
+    "file_sha256": "0adc11f1526b696b68d089433587e8fa7a2829e21177d2c1200c2e550feb3438",
+    "finished_utc": "2026-11-27T10:41:01Z",
+    "flags": [],
+    "hard": [],
+    "has_vendor_outcomes": true,
+    "incomplete": [],
+    "listed": {
+     "note": "technical test: no shot is listed (plan section 5)"
+    },
+    "manifest": {
+     "deployed_tier": "complete",
+     "device": "cuda",
+     "driver_sha256": "3348ee8cc01fe8df32c58c8bea684e13d334e6d8d1855fb382a706751ad782b0",
+     "exact_tier_complete": true,
+     "finished_utc": "2026-11-27T10:37:08Z",
+     "no_zero_row": true,
+     "nvidia_commit": "12bbeb13c5cfc1a064171ac91b07aea61f2eaae8",
+     "problems": [],
+     "shots": 256,
+     "shots_file_sha256": "0adc11f1526b696b68d089433587e8fa7a2829e21177d2c1200c2e550feb3438",
+     "variants": [
+      "fp64",
+      "asshipped",
+      "asshipped_nocompile"
+     ]
+    },
+    "margin_of_rule_1b": 0.014380839148401492,
+    "model": "fast",
+    "n_rows": 256,
+    "note": "technical test: no count by decoder and no outcome shot by shot are reported",
+    "order": 1,
+    "p": 0.0015,
+    "rows_per_second": {
+     "asshipped/X": 189.35468911911616,
+     "asshipped/Z": 8266.292700201702,
+     "asshipped_nocompile/X": 5782.442910226722,
+     "asshipped_nocompile/Z": 6925.802715515852,
+     "fp64/X": 52.76696202302726,
+     "fp64/Z": 120.53195706773347,
+     "runner_compile0 (both bases; its start-up and compilation included)": 23.50123569836322,
+     "runner_compile1 (both bases; its start-up and compilation included)": 15.646877615384579
+    },
+    "runs": {
+     "X": {
+      "asshipped": {
+       "attempts_made_again_by_the_driver": [],
+       "copies_that_disagree_with_the_first_row": 0,
+       "decisions_differing_from_my_double_precision": 0,
+       "decisions_equal_to_1_on_the_zero_syndrome_rows": 0,
+       "deployed_arithmetic": true,
+       "device": "cuda",
+       "logits_dtype": "torch.float16",
+       "network_input_identical_to_the_saved_one": true,
+       "network_input_saved_from_run": "fp64",
+       "of_which_inside_the_margin": 0,
+       "of_which_outside_the_margin": 0,
+       "rows_with_a_decision_differing_inside_the_margin": 0,
+       "status": "ok",
+       "torch_compile_called": true,
+       "torch_compile_confirmed (not required)": true
+      },
+      "asshipped_nocompile": {
+       "attempts_made_again_by_the_driver": [],
+       "copies_that_disagree_with_the_first_row": 0,
+       "decisions_differing_from_my_double_precision": 0,
+       "decisions_equal_to_1_on_the_zero_syndrome_rows": 0,
+       "deployed_arithmetic": true,
+       "device": "cuda",
+       "logits_dtype": "torch.float16",
+       "network_input_identical_to_the_saved_one": true,
+       "network_input_saved_from_run": "fp64",
+       "of_which_inside_the_margin": 0,
+       "of_which_outside_the_margin": 0,
+       "rows_with_a_decision_differing_inside_the_margin": 0,
+       "status": "ok",
+       "torch_compile_called": false,
+       "torch_compile_confirmed (not required)": null
+      },
+      "fp64": {
+       "attempts_made_again_by_the_driver": [],
+       "copies_that_disagree_with_the_first_row": 0,
+       "decisions_differing_from_my_double_precision": 0,
+       "decisions_equal_to_1_on_the_zero_syndrome_rows": 0,
+       "deployed_arithmetic": false,
+       "device": "cuda",
+       "largest_difference_of_a_logit_on_a_decision": 2.3447910280083306e-13,
+       "logits_dtype": "torch.float64",
+       "network_input_identical_to_the_saved_one": true,
+       "network_input_saved_from_run": "fp64",
+       "of_which_inside_the_margin": 0,
+       "of_which_outside_the_margin": 0,
+       "rows_whose_logits_differ_by_more_than_one_millionth": 0,
+       "rows_whose_prediction_differs": 0,
+       "rows_whose_residual_differs": 0,
+       "rows_with_a_decision_differing_inside_the_margin": 0,
+       "status": "ok",
+       "torch_compile_called": false,
+       "torch_compile_confirmed (not required)": null
+      },
+      "runner_compile0": {
+       "attempts": [
+        {
+         "error": null,
+         "method": "launcher",
+         "returncode": 0,
+         "status": "ok"
+        }
+       ],
+       "compile_reported_on (not required)": false,
+       "copies_that_disagree_with_the_first_row": 0,
+       "method": "launcher",
+       "rows_whose_pymatching_alone_differs": 0,
+       "seconds": 21.786088466644287,
+       "status": "ok",
+       "zero_syndrome_rows_with_a_correction": 0
+      },
+      "runner_compile1": {
+       "attempts": [
+        {
+         "error": null,
+         "method": "launcher",
+         "returncode": 0,
+         "status": "ok"
+        }
+       ],
+       "compile_reported_on (not required)": true,
+       "copies_that_disagree_with_the_first_row": 0,
+       "method": "launcher",
+       "rows_whose_pymatching_alone_differs": 0,
+       "seconds": 32.72218346595764,
+       "shots_without_a_decision_inside_the_margin_whose_outcome_differs": 0,
+       "status": "ok",
+       "zero_syndrome_rows_with_a_correction": 0
+      }
+     },
+     "Z": {
+      "asshipped": {
+       "attempts_made_again_by_the_driver": [],
+       "copies_that_disagree_with_the_first_row": 0,
+       "decisions_differing_from_my_double_precision": 0,
+       "decisions_equal_to_1_on_the_zero_syndrome_rows": 0,
+       "deployed_arithmetic": true,
+       "device": "cuda",
+       "logits_dtype": "torch.float16",
+       "network_input_identical_to_the_saved_one": true,
+       "network_input_saved_from_run": "fp64",
+       "of_which_inside_the_margin": 0,
+       "of_which_outside_the_margin": 0,
+       "rows_with_a_decision_differing_inside_the_margin": 0,
+       "status": "ok",
+       "torch_compile_called": true,
+       "torch_compile_confirmed (not required)": true
+      },
+      "asshipped_nocompile": {
+       "attempts_made_again_by_the_driver": [],
+       "copies_that_disagree_with_the_first_row": 0,
+       "decisions_differing_from_my_double_precision": 0,
+       "decisions_equal_to_1_on_the_zero_syndrome_rows": 0,
+       "deployed_arithmetic": true,
+       "device": "cuda",
+       "logits_dtype": "torch.float16",
+       "network_input_identical_to_the_saved_one": true,
+       "network_input_saved_from_run": "fp64",
+       "of_which_inside_the_margin": 0,
+       "of_which_outside_the_margin": 0,
+       "rows_with_a_decision_differing_inside_the_margin": 0,
+       "status": "ok",
+       "torch_compile_called": false,
+       "torch_compile_confirmed (not required)": null
+      },
+      "fp64": {
+       "attempts_made_again_by_the_driver": [],
+       "copies_that_disagree_with_the_first_row": 0,
+       "decisions_differing_from_my_double_precision": 0,
+       "decisions_equal_to_1_on_the_zero_syndrome_rows": 0,
+       "deployed_arithmetic": false,
+       "device": "cuda",
+       "largest_difference_of_a_logit_on_a_decision": 2.3447910280083306e-13,
+       "logits_dtype": "torch.float64",
+       "network_input_identical_to_the_saved_one": true,
+       "network_input_saved_from_run": "fp64",
+       "of_which_inside_the_margin": 0,
+       "of_which_outside_the_margin": 0,
+       "rows_whose_logits_differ_by_more_than_one_millionth": 0,
+       "rows_whose_prediction_differs": 0,
+       "rows_whose_residual_differs": 0,
+       "rows_with_a_decision_differing_inside_the_margin": 0,
+       "status": "ok",
+       "torch_compile_called": false,
+       "torch_compile_confirmed (not required)": null
+      },
+      "runner_compile0": {
+       "attempts": [
+        {
+         "error": null,
+         "method": "launcher",
+         "returncode": 0,
+         "status": "ok"
+        }
+       ],
+       "compile_reported_on (not required)": false,
+       "copies_that_disagree_with_the_first_row": 0,
+       "method": "launcher",
+       "rows_whose_pymatching_alone_differs": 0,
+       "seconds": 21.786088466644287,
+       "status": "ok",
+       "zero_syndrome_rows_with_a_correction": 0
+      },
+      "runner_compile1": {
+       "attempts": [
+        {
+         "error": null,
+         "method": "launcher",
+         "returncode": 0,
+         "status": "ok"
+        }
+       ],
+       "compile_reported_on (not required)": true,
+       "copies_that_disagree_with_the_first_row": 0,
+       "method": "launcher",
+       "rows_whose_pymatching_alone_differs": 0,
+       "seconds": 32.72218346595764,
+       "shots_without_a_decision_inside_the_margin_whose_outcome_differs": 0,
+       "status": "ok",
+       "zero_syndrome_rows_with_a_correction": 0
+      }
+     }
+    },
+    "started_utc": "2026-11-27T10:41:01Z",
+    "status": "ok",
+    "technical_test": true,
+    "vendor_outcome_against_mine": null,
+    "versions": {
+     "cudnn_version": 92700,
+     "driver_sha256": "3348ee8cc01fe8df32c58c8bea684e13d334e6d8d1855fb382a706751ad782b0",
+     "gpu_compute_capability": [
+      7,
+      5
+     ],
+     "gpu_name": "Tesla T4",
+     "numpy": "2.1.3",
+     "nvidia_commit": "12bbeb13c5cfc1a064171ac91b07aea61f2eaae8",
+     "nvidia_files_sha256": {
+      "code/data/__init__.py": "0bc55a7370698350800ca782c94f804324d6217e74cf4e3762e9c01341548d87",
+      "code/data/factory.py": "258376b432f9f731a913652978107cb19e7bcdaa40621a6027a1d958d4f11d13",
+      "code/data/predecoder_transform.py": "4049f464dfa6baa88653da4eb9a387f7dcaefcd21ed3b1b9e6bf3d14db866e5b",
+      "code/evaluation/__init__.py": "651aca50b12823081d2da552b4cbeb3add559a073e60971f4c23b89c9ca6f6ed",
+      "code/evaluation/logical_error_rate.py": "9eeecc88bcc97466477bcc8662af579ff18e317020103d3cb56e7a09cab06cc8",
+      "code/export/__init__.py": "d345aa5b01c25808d517376eab6191fade3c730f98b84dac596e3dcc3a500a50",
+      "code/export/safetensors_utils.py": "8ddd2d3938c402ef14eb13a57d314c8df91b6f4626edbcf1f1c3a30ed8c7b852",
+      "code/model/__init__.py": "dc1394bb9a3021b13f33d054e0a764a75b02bb319b5b94bec3aced300d93837c",
+      "code/model/factory.py": "cd4ad86c5a07e2e6c438bf9341921812e4f642864da77ce24c89aca819054aec",
+      "code/model/predecoder.py": "f44f2a0720a346a026d1203c9b17497df93703dd0faf37d2a4cbc87ce85557d0",
+      "code/model/registry.py": "94bb003b34b40e5e508b099d2fa90d64c38b96b379a2758c806d4b8bd2b96132",
+      "code/qec/__init__.py": "85b58877afe5243815e9194ef5815539cadcebe7f289effcd7ebfe1b34f7b91a",
+      "code/qec/noise_model.py": "ff8f75c914969c09b89413c709a4122357e62662932af1ae94897e3a22270e5d",
+      "code/qec/surface_code/__init__.py": "48595c278bda0e39d30ac2d28be55f673d8e1baff4ee4d3c3d3131b22724e570",
+      "code/qec/surface_code/data_mapping.py": "4d04a0da22f181342934c5da7f5904cc1e28f9389d441553d7694ff51d90d2e6",
+      "code/qec/surface_code/memory_circuit.py": "873f424bbef6225360c761686e5e14086b6539564b75cc3c3122ecec1c111a4d",
+      "code/qec/surface_code/stim_sample_io.py": "2d5ee73af71c986c805e59fbcb8ceb07ce8ff6d9345220db0177539b6debf4de",
+      "code/scripts/local_run.sh": "e49a58c1b49a9c9cf3df32b37e66df6b569fb183e5dc0246cd765e1fad003b7b",
+      "code/training/__init__.py": "82dc1055cab1a71f714497561fd34e67d1ac3384a4fca42a74bed883e511365b",
+      "code/training/capture.py": "3899c28933a0dc826298f8be3d516e07438a23f081c757238b33008dc4ae1988",
+      "code/training/distributed.py": "3500a1ebdbbc8df2c3b68d1bd1eef63e09400f7ab7a1508fe9b20ec3a564f4f4",
+      "code/training/logging.py": "90929597f73e004d5e7e7456a697e5c3710cc915e90fd85dccd7e2713b37da5b",
+      "code/training/utils.py": "69e913a497bceb89d5f33f4006b6a5b63a01229232a59478e03c963e70b51da1",
+      "code/workflows/__init__.py": "7c880d0736b1fdfb4daaf17a3d5aae02669dc36d622e53759d8fd55cf8a6d4ea",
+      "code/workflows/config_validator.py": "8ba346cd650517cec3757c96bc9026103e7076b90c9c2192d9b0c069e8b6315f",
+      "conf/config_ideaA_gt_order1.yaml": "d65248fa70483f2ccef9aeff2e8b6f2b9c812b9ca03f5e6415ef559d68e1d381"
+     },
+     "pymatching": "2.4.0",
+     "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+     "stim": "1.16.0",
+     "torch": "2.11.0+cu130",
+     "torch_cuda_version": "13.0"
+    },
+    "what": "G's own comparison of NVIDIA's rows with what the run stored for every shot of E (PLAN_MEDIDA_G.md section 2); no forward pass of my copy is made here"
+   },
+   "vendor_status": "ok"
+  },
+  "2": {
+   "X": {
+    "agreement_with_the_screen": {
+     "decisions_differing_inside_the_margin": 0,
+     "decisions_differing_outside_the_margin": 0,
+     "delta_all_max": 3.682706931229518e-05,
+     "delta_near_max": 3.809073208405067e-06,
+     "shots": 64
+    },
+    "blocks": 1,
+    "changed": {},
+    "counts": {
+     "both_right": 0,
+     "both_wrong": 0,
+     "matcher_wrong_only": 0,
+     "pipeline_wrong_only": 0
+    },
+    "counts_by_the_screen": {
+     "both_right": 0,
+     "both_wrong": 0,
+     "matcher_wrong_only": 0,
+     "pipeline_wrong_only": 0
+    },
+    "first_and_last_seed": [
+     40477000,
+     40477000
+    ],
+    "groups": {
+     "c": 0,
+     "d01": 0,
+     "d10": 0,
+     "n01": 0,
+     "n10": 0,
+     "n11": 0,
+     "s": 0,
+     "shots": 0,
+     "t": 0,
+     "w": 0,
+     "y": 0
+    },
+    "in_margin_both_right": null,
+    "reevaluated": {
+     "both_wrong": 0,
+     "discordant": 0,
+     "sample": 0,
+     "technical": 64
+    },
+    "screen_in_margin_shots": 0,
+    "seconds_screened": 0.0708158016204834,
+    "shots": 64,
+    "zero_syndrome_shots": 1
+   },
+   "Z": {
+    "agreement_with_the_screen": {
+     "decisions_differing_inside_the_margin": 0,
+     "decisions_differing_outside_the_margin": 0,
+     "delta_all_max": 4.563170671900707e-05,
+     "delta_near_max": 3.5095244759197897e-06,
+     "shots": 64
+    },
+    "blocks": 1,
+    "changed": {},
+    "counts": {
+     "both_right": 0,
+     "both_wrong": 0,
+     "matcher_wrong_only": 0,
+     "pipeline_wrong_only": 0
+    },
+    "counts_by_the_screen": {
+     "both_right": 0,
+     "both_wrong": 0,
+     "matcher_wrong_only": 0,
+     "pipeline_wrong_only": 0
+    },
+    "first_and_last_seed": [
+     40527000,
+     40527000
+    ],
+    "groups": {
+     "c": 0,
+     "d01": 0,
+     "d10": 0,
+     "n01": 0,
+     "n10": 0,
+     "n11": 0,
+     "s": 0,
+     "shots": 0,
+     "t": 0,
+     "w": 0,
+     "y": 0
+    },
+    "in_margin_both_right": null,
+    "reevaluated": {
+     "both_wrong": 0,
+     "discordant": 0,
+     "sample": 0,
+     "technical": 64
+    },
+    "screen_in_margin_shots": 0,
+    "seconds_screened": 0.07987356185913086,
+    "shots": 64,
+    "zero_syndrome_shots": 2
+   },
+   "added_configuration": {
+    "checks": {
+     "(i) the rule reproduces both shipped configurations to within 1e-12": true,
+     "(ii) at the order's p the rule agrees with circuit.noise_from_single_p to 10 decimals": true,
+     "(iii) NVIDIA's loader reads back exactly the 25 numbers": true,
+     "(iii) the driver's configuration choice takes the added file (the launcher is used)": true,
+     "(iv) NVIDIA's circuit built from the file is my circuit at that p, both bases": true
+    },
+    "circuit_sha256": {
+     "X": "1d6597c32b2de9c15b41a09950605e21729eb4e1d14809135a42904906350417",
+     "Z": "c11e2c4206e926d4db2ca88da63847202cf6da16d0f2dd1a05fba3e2070988a5"
+    },
+    "config_name": "config_ideaA_gt_order2",
+    "d": 9,
+    "file": "conf/config_ideaA_gt_order2.yaml",
+    "keys_that_differ_from_config_public": [
+     "data.noise_model.p_cnot_IX",
+     "data.noise_model.p_cnot_IY",
+     "data.noise_model.p_cnot_IZ",
+     "data.noise_model.p_cnot_XI",
+     "data.noise_model.p_cnot_XX",
+     "data.noise_model.p_cnot_XY",
+     "data.noise_model.p_cnot_XZ",
+     "data.noise_model.p_cnot_YI",
+     "data.noise_model.p_cnot_YX",
+     "data.noise_model.p_cnot_YY",
+     "data.noise_model.p_cnot_YZ",
+     "data.noise_model.p_cnot_ZI",
+     "data.noise_model.p_cnot_ZX",
+     "data.noise_model.p_cnot_ZY",
+     "data.noise_model.p_cnot_ZZ",
+     "data.noise_model.p_idle_cnot_X",
+     "data.noise_model.p_idle_cnot_Y",
+     "data.noise_model.p_idle_cnot_Z",
+     "data.noise_model.p_idle_spam_X",
+     "data.noise_model.p_idle_spam_Y",
+     "data.noise_model.p_idle_spam_Z",
+     "data.noise_model.p_meas_X",
+     "data.noise_model.p_meas_Z",
+     "data.noise_model.p_prep_X",
+     "data.noise_model.p_prep_Z"
+    ],
+    "lines_changed": {
+     "model_id": 23,
+     "p_cnot_IX": 74,
+     "p_cnot_IY": 75,
+     "p_cnot_IZ": 76,
+     "p_cnot_XI": 77,
+     "p_cnot_XX": 78,
+     "p_cnot_XY": 79,
+     "p_cnot_XZ": 80,
+     "p_cnot_YI": 81,
+     "p_cnot_YX": 82,
+     "p_cnot_YY": 83,
+     "p_cnot_YZ": 84,
+     "p_cnot_ZI": 85,
+     "p_cnot_ZX": 86,
+     "p_cnot_ZY": 87,
+     "p_cnot_ZZ": 88,
+     "p_idle_cnot_X": 65,
+     "p_idle_cnot_Y": 66,
+     "p_idle_cnot_Z": 67,
+     "p_idle_spam_X": 70,
+     "p_idle_spam_Y": 71,
+     "p_idle_spam_Z": 72,
+     "p_meas_X": 62,
+     "p_meas_Z": 63,
+     "p_prep_X": 59,
+     "p_prep_Z": 60
+    },
+    "lines_that_differ_from_the_shipped_text": 25,
+    "model": "fast",
+    "model_id": 1,
+    "noise_model_sha256_as_nvidia_computes_it": "08a8bf4b5a93c6ac6008c0ba11a3ba0515763d324aab5c954245c3ab4b8d45e1",
+    "nvidia_commit": "12bbeb13c5cfc1a064171ac91b07aea61f2eaae8",
+    "order": 2,
+    "p": 0.001,
+    "sha256": "8e00bbfdf18e9a31b4fef73748379ff5949242055c94f7cd2f4b831e89e74f8b",
+    "shipped": {
+     "config_public": {
+      "largest_difference_from_the_rule": 0.0,
+      "p": 0.003,
+      "sha256": "d9325b1708b6fdf34a7ecc0a13548f13701990531db28fce53db1cbfc0a63be6"
+     },
+     "config_qec_decoder_r9_fp8": {
+      "largest_difference_from_the_rule": 0.0,
+      "p": 0.006,
+      "sha256": "99cde663cbd61ca413269afa77d3832513c3f4e14c47f28dbecca509e417294f"
+     }
+    },
+    "values": {
+     "p_cnot_IX": 6.666666666666667e-05,
+     "p_cnot_IY": 6.666666666666667e-05,
+     "p_cnot_IZ": 6.666666666666667e-05,
+     "p_cnot_XI": 6.666666666666667e-05,
+     "p_cnot_XX": 6.666666666666667e-05,
+     "p_cnot_XY": 6.666666666666667e-05,
+     "p_cnot_XZ": 6.666666666666667e-05,
+     "p_cnot_YI": 6.666666666666667e-05,
+     "p_cnot_YX": 6.666666666666667e-05,
+     "p_cnot_YY": 6.666666666666667e-05,
+     "p_cnot_YZ": 6.666666666666667e-05,
+     "p_cnot_ZI": 6.666666666666667e-05,
+     "p_cnot_ZX": 6.666666666666667e-05,
+     "p_cnot_ZY": 6.666666666666667e-05,
+     "p_cnot_ZZ": 6.666666666666667e-05,
+     "p_idle_cnot_X": 0.0003333333333333333,
+     "p_idle_cnot_Y": 0.0003333333333333333,
+     "p_idle_cnot_Z": 0.0003333333333333333,
+     "p_idle_spam_X": 0.0006662222222222222,
+     "p_idle_spam_Y": 0.0006662222222222222,
+     "p_idle_spam_Z": 0.0006662222222222222,
+     "p_meas_X": 0.0006666666666666666,
+     "p_meas_Z": 0.0006666666666666666,
+     "p_prep_X": 0.0006666666666666666,
+     "p_prep_Z": 0.0006666666666666666
+    },
+    "values_as_written": {
+     "p_cnot_IX": "0.00006666666666666667",
+     "p_cnot_IY": "0.00006666666666666667",
+     "p_cnot_IZ": "0.00006666666666666667",
+     "p_cnot_XI": "0.00006666666666666667",
+     "p_cnot_XX": "0.00006666666666666667",
+     "p_cnot_XY": "0.00006666666666666667",
+     "p_cnot_XZ": "0.00006666666666666667",
+     "p_cnot_YI": "0.00006666666666666667",
+     "p_cnot_YX": "0.00006666666666666667",
+     "p_cnot_YY": "0.00006666666666666667",
+     "p_cnot_YZ": "0.00006666666666666667",
+     "p_cnot_ZI": "0.00006666666666666667",
+     "p_cnot_ZX": "0.00006666666666666667",
+     "p_cnot_ZY": "0.00006666666666666667",
+     "p_cnot_ZZ": "0.00006666666666666667",
+     "p_idle_cnot_X": "0.0003333333333333333",
+     "p_idle_cnot_Y": "0.0003333333333333333",
+     "p_idle_cnot_Z": "0.0003333333333333333",
+     "p_idle_spam_X": "0.0006662222222222222",
+     "p_idle_spam_Y": "0.0006662222222222222",
+     "p_idle_spam_Z": "0.0006662222222222222",
+     "p_meas_X": "0.0006666666666666666",
+     "p_meas_Z": "0.0006666666666666666",
+     "p_prep_X": "0.0006666666666666666",
+     "p_prep_Z": "0.0006666666666666666"
+    },
+    "what": "the ONE configuration file added to the clone of NVIDIA's repository for this order (PLAN_MEDIDA_G.md section 2): the text of conf/config_public.yaml with only the 25 lines of the noise parameters and the line of model_id changed; no file of NVIDIA's code is changed",
+    "written_utc": "2026-11-27T10:34:30Z"
+   },
+   "blocks": [
+    {
+     "agreement_with_the_screen": {
+      "decisions_differing_inside_the_margin": 0,
+      "decisions_differing_outside_the_margin": 0,
+      "delta_all_max": 3.682706931229518e-05,
+      "delta_near_max": 3.809073208405067e-06,
+      "shots": 64,
+      "shots_with_a_differing_decision": 0
+     },
+     "basis": "X",
+     "basis_index": 0,
+     "block": 0,
+     "changed": null,
+     "closed_utc": "2026-11-27T10:34:58Z",
+     "counts": null,
+     "counts_by_the_screen": null,
+     "e_part": {
+      "file": "E_k2_X_b00000.npz",
+      "rows": 64,
+      "sha256": "a0d40b19f92afbca3d7aed82fdca8fdf09671c08a6f22d229d8ee47a0f92708f"
+     },
+     "groups": null,
+     "in_margin_both_right": null,
+     "order": 2,
+     "p": 0.001,
+     "reevaluated": {
+      "technical": 64
+     },
+     "screen_in_margin_shots": 0,
+     "seconds": {
+      "screened": 0.0708158016204834,
+      "until_closed": 2.3458352088928223
+     },
+     "seed": 40477000,
+     "shots": 64,
+     "shots_per_second": 903.7530965615457,
+     "shots_sha256": "58431a84864320842dc3bf3565bb35a995e263b04f7cae41c1d436b421c00896",
+     "started_utc": "2026-11-27T10:34:56Z",
+     "status": "complete",
+     "zero_syndrome_shots": 1
+    },
+    {
+     "agreement_with_the_screen": {
+      "decisions_differing_inside_the_margin": 0,
+      "decisions_differing_outside_the_margin": 0,
+      "delta_all_max": 4.563170671900707e-05,
+      "delta_near_max": 3.5095244759197897e-06,
+      "shots": 64,
+      "shots_with_a_differing_decision": 0
+     },
+     "basis": "Z",
+     "basis_index": 1,
+     "block": 0,
+     "changed": null,
+     "closed_utc": "2026-11-27T10:35:01Z",
+     "counts": null,
+     "counts_by_the_screen": null,
+     "e_part": {
+      "file": "E_k2_Z_b00000.npz",
+      "rows": 64,
+      "sha256": "e9c9cdd792d725b3dad39e49f85905380796f48f4ed89ba344cb5bbd6a134f37"
+     },
+     "groups": null,
+     "in_margin_both_right": null,
+     "order": 2,
+     "p": 0.001,
+     "reevaluated": {
+      "technical": 64
+     },
+     "screen_in_margin_shots": 0,
+     "seconds": {
+      "screened": 0.07987356185913086,
+      "until_closed": 4.470175504684448
+     },
+     "seed": 40527000,
+     "shots": 64,
+     "shots_per_second": 801.2663828974312,
+     "shots_sha256": "294787319ab71d89eb44ff24dff7d3f273d62ac17bac3598ad8a116a5a3ff08a",
+     "started_utc": "2026-11-27T10:34:56Z",
+     "status": "complete",
+     "zero_syndrome_shots": 2
+    }
+   ],
+   "blocks_not_counted": [],
+   "both": {
+    "agreement_with_the_screen": {
+     "decisions_differing_inside_the_margin": 0,
+     "decisions_differing_outside_the_margin": 0,
+     "delta_all_max": 4.563170671900707e-05,
+     "delta_near_max": 3.809073208405067e-06,
+     "shots": 128
+    },
+    "blocks": 2,
+    "changed": {},
+    "counts": {
+     "both_right": 0,
+     "both_wrong": 0,
+     "matcher_wrong_only": 0,
+     "pipeline_wrong_only": 0
+    },
+    "counts_by_the_screen": {
+     "both_right": 0,
+     "both_wrong": 0,
+     "matcher_wrong_only": 0,
+     "pipeline_wrong_only": 0
+    },
+    "first_and_last_seed": [
+     40477000,
+     40527000
+    ],
+    "groups": {
+     "c": 0,
+     "d01": 0,
+     "d10": 0,
+     "n01": 0,
+     "n10": 0,
+     "n11": 0,
+     "s": 0,
+     "shots": 0,
+     "t": 0,
+     "w": 0,
+     "y": 0
+    },
+    "in_margin_both_right": null,
+    "reevaluated": {
+     "both_wrong": 0,
+     "discordant": 0,
+     "sample": 0,
+     "technical": 128
+    },
+    "screen_in_margin_shots": 0,
+    "seconds_screened": 0.15068936347961426,
+    "shots": 128,
+    "zero_syndrome_shots": 3
+   },
+   "circuit_sha256": {
+    "X": "78ea78c6051a4d5942ba76da28a16d6c3bd2163db53f9866bab12bbc9a1dab77",
+    "Z": "5e06f5edd522a0e954fb266c5e20c7a49ded42510f2c99f6d0f8b01b65e0b926"
+   },
+   "cut_by": null,
+   "cut_detail": null,
+   "d": 9,
+   "ended_utc": "2026-11-27T10:35:01Z",
+   "goes_to_nvidias_code": true,
+   "limit_min": 5.0,
+   "margin": 0.014380839148401492,
+   "matcher": {
+    "X": {
+     "decomposed_model_sha256": "15fe5cc6ddbfcd976dd4feb30c8dda8c945fb7d799a71136e7771644049a6ca9",
+     "detectors": 720,
+     "edges": 3296
+    },
+    "Z": {
+     "decomposed_model_sha256": "b761cf24abb94f6d915a3d4cbd9225191a395f6e19cb2afc6cf215d86994f70d",
+     "detectors": 720,
+     "edges": 3296
+    }
+   },
+   "model": "fast",
+   "order": 2,
+   "p": 0.001,
+   "role": "G1",
+   "role_kind": "confirmation",
+   "sample_rule": "of the shots on which both are right and the screen has a decision inside the margin (N_in), those fixed by the SHA-256 of the shot's identity, 1 in 10; every shot of D and of W; in the technical test every shot",
+   "seconds": 4.544165134429932,
+   "shots_made": 128,
+   "shots_per_second": 849.4295618769154,
+   "shots_planned": 128,
+   "started_utc": "2026-11-27T10:34:56Z",
+   "status": "complete",
+   "stopping_checks": [
+    [
+     "basis X, rule 1a: NVIDIA's circuit is mine",
+     "passed"
+    ],
+    [
+     "basis X, rule 1a: its network input is mine on every row",
+     "passed"
+    ],
+    [
+     "basis X, rule 1a: PyMatching alone (driver) is mine on every row",
+     "passed"
+    ],
+    [
+     "basis X, rule 1a: fp64, its network input is, on every row, the one compared with mine",
+     "passed"
+    ],
+    [
+     "basis X, rule 1a: asshipped, its network input is, on every row, the one compared with mine",
+     "passed"
+    ],
+    [
+     "basis X, rule 1a: asshipped_nocompile, its network input is, on every row, the one compared with mine",
+     "passed"
+    ],
+    [
+     "basis X, rule 1a: double precision, every decision",
+     "passed"
+    ],
+    [
+     "basis X, rule 1a: double precision, the residual",
+     "passed"
+    ],
+    [
+     "basis X, rule 1a: double precision, the prediction",
+     "passed"
+    ],
+    [
+     "basis X, rule 1a: double precision, the logits to one millionth",
+     "passed"
+    ],
+    [
+     "basis X, rule 1b: asshipped, no decision differs outside the margin",
+     "passed"
+    ],
+    [
+     "basis X, rule 1b: asshipped_nocompile, no decision differs outside the margin",
+     "passed"
+    ],
+    [
+     "basis X, rule 2: fp64, no correction on the zero-syndrome row",
+     "passed"
+    ],
+    [
+     "basis X, rule 2: asshipped, no correction on the zero-syndrome row",
+     "passed"
+    ],
+    [
+     "basis X, rule 2: asshipped_nocompile, no correction on the zero-syndrome row",
+     "passed"
+    ],
+    [
+     "basis X, rule 1a: PyMatching alone of the unmodified program (compile1) is mine",
+     "passed"
+    ],
+    [
+     "basis X, rule 2: the unmodified program (compile1) leaves the zero-syndrome row alone",
+     "passed"
+    ],
+    [
+     "basis X, rule 1a: PyMatching alone of the unmodified program (compile0) is mine",
+     "passed"
+    ],
+    [
+     "basis X, rule 2: the unmodified program (compile0) leaves the zero-syndrome row alone",
+     "passed"
+    ],
+    [
+     "basis X, rule 1b: the vendor's outcome is mine on every shot with no decision inside the margin",
+     "passed"
+    ],
+    [
+     "basis Z, rule 1a: NVIDIA's circuit is mine",
+     "passed"
+    ],
+    [
+     "basis Z, rule 1a: its network input is mine on every row",
+     "passed"
+    ],
+    [
+     "basis Z, rule 1a: PyMatching alone (driver) is mine on every row",
+     "passed"
+    ],
+    [
+     "basis Z, rule 1a: fp64, its network input is, on every row, the one compared with mine",
+     "passed"
+    ],
+    [
+     "basis Z, rule 1a: asshipped, its network input is, on every row, the one compared with mine",
+     "passed"
+    ],
+    [
+     "basis Z, rule 1a: asshipped_nocompile, its network input is, on every row, the one compared with mine",
+     "passed"
+    ],
+    [
+     "basis Z, rule 1a: double precision, every decision",
+     "passed"
+    ],
+    [
+     "basis Z, rule 1a: double precision, the residual",
+     "passed"
+    ],
+    [
+     "basis Z, rule 1a: double precision, the prediction",
+     "passed"
+    ],
+    [
+     "basis Z, rule 1a: double precision, the logits to one millionth",
+     "passed"
+    ],
+    [
+     "basis Z, rule 1b: asshipped, no decision differs outside the margin",
+     "passed"
+    ],
+    [
+     "basis Z, rule 1b: asshipped_nocompile, no decision differs outside the margin",
+     "passed"
+    ],
+    [
+     "basis Z, rule 2: fp64, no correction on the zero-syndrome row",
+     "passed"
+    ],
+    [
+     "basis Z, rule 2: asshipped, no correction on the zero-syndrome row",
+     "passed"
+    ],
+    [
+     "basis Z, rule 2: asshipped_nocompile, no correction on the zero-syndrome row",
+     "passed"
+    ],
+    [
+     "basis Z, rule 1a: PyMatching alone of the unmodified program (compile1) is mine",
+     "passed"
+    ],
+    [
+     "basis Z, rule 2: the unmodified program (compile1) leaves the zero-syndrome row alone",
+     "passed"
+    ],
+    [
+     "basis Z, rule 1a: PyMatching alone of the unmodified program (compile0) is mine",
+     "passed"
+    ],
+    [
+     "basis Z, rule 2: the unmodified program (compile0) leaves the zero-syndrome row alone",
+     "passed"
+    ],
+    [
+     "basis Z, rule 1b: the vendor's outcome is mine on every shot with no decision inside the margin",
+     "passed"
+    ]
+   ],
+   "vendor": {
+    "added_configuration": {
+     "checks": {
+      "(i) the rule reproduces both shipped configurations to within 1e-12": true,
+      "(ii) at the order's p the rule agrees with circuit.noise_from_single_p to 10 decimals": true,
+      "(iii) NVIDIA's loader reads back exactly the 25 numbers": true,
+      "(iii) the driver's configuration choice takes the added file (the launcher is used)": true,
+      "(iv) NVIDIA's circuit built from the file is my circuit at that p, both bases": true
+     },
+     "circuit_sha256": {
+      "X": "1d6597c32b2de9c15b41a09950605e21729eb4e1d14809135a42904906350417",
+      "Z": "c11e2c4206e926d4db2ca88da63847202cf6da16d0f2dd1a05fba3e2070988a5"
+     },
+     "config_name": "config_ideaA_gt_order2",
+     "d": 9,
+     "file": "conf/config_ideaA_gt_order2.yaml",
+     "keys_that_differ_from_config_public": [
+      "data.noise_model.p_cnot_IX",
+      "data.noise_model.p_cnot_IY",
+      "data.noise_model.p_cnot_IZ",
+      "data.noise_model.p_cnot_XI",
+      "data.noise_model.p_cnot_XX",
+      "data.noise_model.p_cnot_XY",
+      "data.noise_model.p_cnot_XZ",
+      "data.noise_model.p_cnot_YI",
+      "data.noise_model.p_cnot_YX",
+      "data.noise_model.p_cnot_YY",
+      "data.noise_model.p_cnot_YZ",
+      "data.noise_model.p_cnot_ZI",
+      "data.noise_model.p_cnot_ZX",
+      "data.noise_model.p_cnot_ZY",
+      "data.noise_model.p_cnot_ZZ",
+      "data.noise_model.p_idle_cnot_X",
+      "data.noise_model.p_idle_cnot_Y",
+      "data.noise_model.p_idle_cnot_Z",
+      "data.noise_model.p_idle_spam_X",
+      "data.noise_model.p_idle_spam_Y",
+      "data.noise_model.p_idle_spam_Z",
+      "data.noise_model.p_meas_X",
+      "data.noise_model.p_meas_Z",
+      "data.noise_model.p_prep_X",
+      "data.noise_model.p_prep_Z"
+     ],
+     "lines_changed": {
+      "model_id": 23,
+      "p_cnot_IX": 74,
+      "p_cnot_IY": 75,
+      "p_cnot_IZ": 76,
+      "p_cnot_XI": 77,
+      "p_cnot_XX": 78,
+      "p_cnot_XY": 79,
+      "p_cnot_XZ": 80,
+      "p_cnot_YI": 81,
+      "p_cnot_YX": 82,
+      "p_cnot_YY": 83,
+      "p_cnot_YZ": 84,
+      "p_cnot_ZI": 85,
+      "p_cnot_ZX": 86,
+      "p_cnot_ZY": 87,
+      "p_cnot_ZZ": 88,
+      "p_idle_cnot_X": 65,
+      "p_idle_cnot_Y": 66,
+      "p_idle_cnot_Z": 67,
+      "p_idle_spam_X": 70,
+      "p_idle_spam_Y": 71,
+      "p_idle_spam_Z": 72,
+      "p_meas_X": 62,
+      "p_meas_Z": 63,
+      "p_prep_X": 59,
+      "p_prep_Z": 60
+     },
+     "lines_that_differ_from_the_shipped_text": 25,
+     "model": "fast",
+     "model_id": 1,
+     "noise_model_sha256_as_nvidia_computes_it": "08a8bf4b5a93c6ac6008c0ba11a3ba0515763d324aab5c954245c3ab4b8d45e1",
+     "nvidia_commit": "12bbeb13c5cfc1a064171ac91b07aea61f2eaae8",
+     "order": 2,
+     "p": 0.001,
+     "sha256": "8e00bbfdf18e9a31b4fef73748379ff5949242055c94f7cd2f4b831e89e74f8b",
+     "shipped": {
+      "config_public": {
+       "largest_difference_from_the_rule": 0.0,
+       "p": 0.003,
+       "sha256": "d9325b1708b6fdf34a7ecc0a13548f13701990531db28fce53db1cbfc0a63be6"
+      },
+      "config_qec_decoder_r9_fp8": {
+       "largest_difference_from_the_rule": 0.0,
+       "p": 0.006,
+       "sha256": "99cde663cbd61ca413269afa77d3832513c3f4e14c47f28dbecca509e417294f"
+      }
+     },
+     "values": {
+      "p_cnot_IX": 6.666666666666667e-05,
+      "p_cnot_IY": 6.666666666666667e-05,
+      "p_cnot_IZ": 6.666666666666667e-05,
+      "p_cnot_XI": 6.666666666666667e-05,
+      "p_cnot_XX": 6.666666666666667e-05,
+      "p_cnot_XY": 6.666666666666667e-05,
+      "p_cnot_XZ": 6.666666666666667e-05,
+      "p_cnot_YI": 6.666666666666667e-05,
+      "p_cnot_YX": 6.666666666666667e-05,
+      "p_cnot_YY": 6.666666666666667e-05,
+      "p_cnot_YZ": 6.666666666666667e-05,
+      "p_cnot_ZI": 6.666666666666667e-05,
+      "p_cnot_ZX": 6.666666666666667e-05,
+      "p_cnot_ZY": 6.666666666666667e-05,
+      "p_cnot_ZZ": 6.666666666666667e-05,
+      "p_idle_cnot_X": 0.0003333333333333333,
+      "p_idle_cnot_Y": 0.0003333333333333333,
+      "p_idle_cnot_Z": 0.0003333333333333333,
+      "p_idle_spam_X": 0.0006662222222222222,
+      "p_idle_spam_Y": 0.0006662222222222222,
+      "p_idle_spam_Z": 0.0006662222222222222,
+      "p_meas_X": 0.0006666666666666666,
+      "p_meas_Z": 0.0006666666666666666,
+      "p_prep_X": 0.0006666666666666666,
+      "p_prep_Z": 0.0006666666666666666
+     },
+     "values_as_written": {
+      "p_cnot_IX": "0.00006666666666666667",
+      "p_cnot_IY": "0.00006666666666666667",
+      "p_cnot_IZ": "0.00006666666666666667",
+      "p_cnot_XI": "0.00006666666666666667",
+      "p_cnot_XX": "0.00006666666666666667",
+      "p_cnot_XY": "0.00006666666666666667",
+      "p_cnot_XZ": "0.00006666666666666667",
+      "p_cnot_YI": "0.00006666666666666667",
+      "p_cnot_YX": "0.00006666666666666667",
+      "p_cnot_YY": "0.00006666666666666667",
+      "p_cnot_YZ": "0.00006666666666666667",
+      "p_cnot_ZI": "0.00006666666666666667",
+      "p_cnot_ZX": "0.00006666666666666667",
+      "p_cnot_ZY": "0.00006666666666666667",
+      "p_cnot_ZZ": "0.00006666666666666667",
+      "p_idle_cnot_X": "0.0003333333333333333",
+      "p_idle_cnot_Y": "0.0003333333333333333",
+      "p_idle_cnot_Z": "0.0003333333333333333",
+      "p_idle_spam_X": "0.0006662222222222222",
+      "p_idle_spam_Y": "0.0006662222222222222",
+      "p_idle_spam_Z": "0.0006662222222222222",
+      "p_meas_X": "0.0006666666666666666",
+      "p_meas_Z": "0.0006666666666666666",
+      "p_prep_X": "0.0006666666666666666",
+      "p_prep_Z": "0.0006666666666666666"
+     },
+     "what": "the ONE configuration file added to the clone of NVIDIA's repository for this order (PLAN_MEDIDA_G.md section 2): the text of conf/config_public.yaml with only the 25 lines of the noise parameters and the line of model_id changed; no file of NVIDIA's code is changed",
+     "written_utc": "2026-11-27T10:34:30Z"
+    },
+    "bases": {
+     "X": {
+      "circuit_is_mine": true,
+      "copies": 191,
+      "decisions_per_shot": 2097,
+      "n_shots": 64,
+      "rows": 256,
+      "rows_whose_network_input_differs": 0,
+      "rows_whose_pymatching_alone_differs": 0,
+      "shots_on_which_the_four_as_shipped_runs_do_not_agree": 0,
+      "shots_with_a_decision_inside_the_margin": 0,
+      "zero_rows": 1
+     },
+     "Z": {
+      "circuit_is_mine": true,
+      "copies": 191,
+      "decisions_per_shot": 2097,
+      "n_shots": 64,
+      "rows": 256,
+      "rows_whose_network_input_differs": 0,
+      "rows_whose_pymatching_alone_differs": 0,
+      "shots_on_which_the_four_as_shipped_runs_do_not_agree": 0,
+      "shots_with_a_decision_inside_the_margin": 0,
+      "zero_rows": 1
+     }
+    },
+    "case": "fast_d9_T9_p0.0010",
+    "check_failed": false,
+    "config_name": "config_ideaA_gt_order2",
+    "counts": null,
+    "d": 9,
+    "decisions_differing_inside_the_margin_by_run": {
+     "asshipped": 0,
+     "asshipped_nocompile": 0
+    },
+    "defect": [],
+    "driver": {
+     "device": "cuda",
+     "noise_model": {
+      "p_cnot_IX": 6.666666666666667e-05,
+      "p_cnot_IY": 6.666666666666667e-05,
+      "p_cnot_IZ": 6.666666666666667e-05,
+      "p_cnot_XI": 6.666666666666667e-05,
+      "p_cnot_XX": 6.666666666666667e-05,
+      "p_cnot_XY": 6.666666666666667e-05,
+      "p_cnot_XZ": 6.666666666666667e-05,
+      "p_cnot_YI": 6.666666666666667e-05,
+      "p_cnot_YX": 6.666666666666667e-05,
+      "p_cnot_YY": 6.666666666666667e-05,
+      "p_cnot_YZ": 6.666666666666667e-05,
+      "p_cnot_ZI": 6.666666666666667e-05,
+      "p_cnot_ZX": 6.666666666666667e-05,
+      "p_cnot_ZY": 6.666666666666667e-05,
+      "p_cnot_ZZ": 6.666666666666667e-05,
+      "p_idle_cnot_X": 0.0003333333333333333,
+      "p_idle_cnot_Y": 0.0003333333333333333,
+      "p_idle_cnot_Z": 0.0003333333333333333,
+      "p_idle_spam_X": 0.0006662222222222222,
+      "p_idle_spam_Y": 0.0006662222222222222,
+      "p_idle_spam_Z": 0.0006662222222222222,
+      "p_meas_X": 0.0006666666666666666,
+      "p_meas_Z": 0.0006666666666666666,
+      "p_prep_X": 0.0006666666666666666,
+      "p_prep_Z": 0.0006666666666666666
+     },
+     "noise_model_sha256": "08a8bf4b5a93c6ac6008c0ba11a3ba0515763d324aab5c954245c3ab4b8d45e1",
+     "runner_batch_size": 2048
+    },
+    "dump": "/kaggle/working/ideaA_work/measure_g_t/nvidia_k2",
+    "dump_exit_code": "0",
+    "dump_ran_out_of_its_minutes": false,
+    "errors": [],
+    "file_sha256": "38a1da6d72466776dfe3bae8228239519916e9c05ac509863e79d59d66078118",
+    "finished_utc": "2026-11-27T10:41:02Z",
+    "flags": [],
+    "hard": [],
+    "has_vendor_outcomes": true,
+    "incomplete": [],
+    "listed": {
+     "note": "technical test: no shot is listed (plan section 5)"
+    },
+    "manifest": {
+     "deployed_tier": "complete",
+     "device": "cuda",
+     "driver_sha256": "3348ee8cc01fe8df32c58c8bea684e13d334e6d8d1855fb382a706751ad782b0",
+     "exact_tier_complete": true,
+     "finished_utc": "2026-11-27T10:38:21Z",
+     "no_zero_row": true,
+     "nvidia_commit": "12bbeb13c5cfc1a064171ac91b07aea61f2eaae8",
+     "problems": [],
+     "shots": 256,
+     "shots_file_sha256": "38a1da6d72466776dfe3bae8228239519916e9c05ac509863e79d59d66078118",
+     "variants": [
+      "fp64",
+      "asshipped",
+      "asshipped_nocompile"
+     ]
+    },
+    "margin_of_rule_1b": 0.014380839148401492,
+    "model": "fast",
+    "n_rows": 256,
+    "note": "technical test: no count by decoder and no outcome shot by shot are reported",
+    "order": 2,
+    "p": 0.001,
+    "rows_per_second": {
+     "asshipped/X": 617.0171162856982,
+     "asshipped/Z": 7604.565422778104,
+     "asshipped_nocompile/X": 5255.8142303324585,
+     "asshipped_nocompile/Z": 7343.280541098748,
+     "fp64/X": 98.62927675415858,
+     "fp64/Z": 116.3390358224027,
+     "runner_compile0 (both bases; its start-up and compilation included)": 23.612737512411762,
+     "runner_compile1 (both bases; its start-up and compilation included)": 16.432431492690593
+    },
+    "runs": {
+     "X": {
+      "asshipped": {
+       "attempts_made_again_by_the_driver": [],
+       "copies_that_disagree_with_the_first_row": 0,
+       "decisions_differing_from_my_double_precision": 0,
+       "decisions_equal_to_1_on_the_zero_syndrome_rows": 0,
+       "deployed_arithmetic": true,
+       "device": "cuda",
+       "logits_dtype": "torch.float16",
+       "network_input_identical_to_the_saved_one": true,
+       "network_input_saved_from_run": "fp64",
+       "of_which_inside_the_margin": 0,
+       "of_which_outside_the_margin": 0,
+       "rows_with_a_decision_differing_inside_the_margin": 0,
+       "status": "ok",
+       "torch_compile_called": true,
+       "torch_compile_confirmed (not required)": true
+      },
+      "asshipped_nocompile": {
+       "attempts_made_again_by_the_driver": [],
+       "copies_that_disagree_with_the_first_row": 0,
+       "decisions_differing_from_my_double_precision": 0,
+       "decisions_equal_to_1_on_the_zero_syndrome_rows": 0,
+       "deployed_arithmetic": true,
+       "device": "cuda",
+       "logits_dtype": "torch.float16",
+       "network_input_identical_to_the_saved_one": true,
+       "network_input_saved_from_run": "fp64",
+       "of_which_inside_the_margin": 0,
+       "of_which_outside_the_margin": 0,
+       "rows_with_a_decision_differing_inside_the_margin": 0,
+       "status": "ok",
+       "torch_compile_called": false,
+       "torch_compile_confirmed (not required)": null
+      },
+      "fp64": {
+       "attempts_made_again_by_the_driver": [],
+       "copies_that_disagree_with_the_first_row": 0,
+       "decisions_differing_from_my_double_precision": 0,
+       "decisions_equal_to_1_on_the_zero_syndrome_rows": 0,
+       "deployed_arithmetic": false,
+       "device": "cuda",
+       "largest_difference_of_a_logit_on_a_decision": 2.5934809855243657e-13,
+       "logits_dtype": "torch.float64",
+       "network_input_identical_to_the_saved_one": true,
+       "network_input_saved_from_run": "fp64",
+       "of_which_inside_the_margin": 0,
+       "of_which_outside_the_margin": 0,
+       "rows_whose_logits_differ_by_more_than_one_millionth": 0,
+       "rows_whose_prediction_differs": 0,
+       "rows_whose_residual_differs": 0,
+       "rows_with_a_decision_differing_inside_the_margin": 0,
+       "status": "ok",
+       "torch_compile_called": false,
+       "torch_compile_confirmed (not required)": null
+      },
+      "runner_compile0": {
+       "attempts": [
+        {
+         "error": null,
+         "method": "launcher",
+         "returncode": 0,
+         "status": "ok"
+        }
+       ],
+       "compile_reported_on (not required)": false,
+       "copies_that_disagree_with_the_first_row": 0,
+       "method": "launcher",
+       "rows_whose_pymatching_alone_differs": 0,
+       "seconds": 21.683212280273438,
+       "status": "ok",
+       "zero_syndrome_rows_with_a_correction": 0
+      },
+      "runner_compile1": {
+       "attempts": [
+        {
+         "error": null,
+         "method": "launcher",
+         "returncode": 0,
+         "status": "ok"
+        }
+       ],
+       "compile_reported_on (not required)": true,
+       "copies_that_disagree_with_the_first_row": 0,
+       "method": "launcher",
+       "rows_whose_pymatching_alone_differs": 0,
+       "seconds": 31.157896518707275,
+       "shots_without_a_decision_inside_the_margin_whose_outcome_differs": 0,
+       "status": "ok",
+       "zero_syndrome_rows_with_a_correction": 0
+      }
+     },
+     "Z": {
+      "asshipped": {
+       "attempts_made_again_by_the_driver": [],
+       "copies_that_disagree_with_the_first_row": 0,
+       "decisions_differing_from_my_double_precision": 0,
+       "decisions_equal_to_1_on_the_zero_syndrome_rows": 0,
+       "deployed_arithmetic": true,
+       "device": "cuda",
+       "logits_dtype": "torch.float16",
+       "network_input_identical_to_the_saved_one": true,
+       "network_input_saved_from_run": "fp64",
+       "of_which_inside_the_margin": 0,
+       "of_which_outside_the_margin": 0,
+       "rows_with_a_decision_differing_inside_the_margin": 0,
+       "status": "ok",
+       "torch_compile_called": true,
+       "torch_compile_confirmed (not required)": true
+      },
+      "asshipped_nocompile": {
+       "attempts_made_again_by_the_driver": [],
+       "copies_that_disagree_with_the_first_row": 0,
+       "decisions_differing_from_my_double_precision": 0,
+       "decisions_equal_to_1_on_the_zero_syndrome_rows": 0,
+       "deployed_arithmetic": true,
+       "device": "cuda",
+       "logits_dtype": "torch.float16",
+       "network_input_identical_to_the_saved_one": true,
+       "network_input_saved_from_run": "fp64",
+       "of_which_inside_the_margin": 0,
+       "of_which_outside_the_margin": 0,
+       "rows_with_a_decision_differing_inside_the_margin": 0,
+       "status": "ok",
+       "torch_compile_called": false,
+       "torch_compile_confirmed (not required)": null
+      },
+      "fp64": {
+       "attempts_made_again_by_the_driver": [],
+       "copies_that_disagree_with_the_first_row": 0,
+       "decisions_differing_from_my_double_precision": 0,
+       "decisions_equal_to_1_on_the_zero_syndrome_rows": 0,
+       "deployed_arithmetic": false,
+       "device": "cuda",
+       "largest_difference_of_a_logit_on_a_decision": 2.4868995751603507e-13,
+       "logits_dtype": "torch.float64",
+       "network_input_identical_to_the_saved_one": true,
+       "network_input_saved_from_run": "fp64",
+       "of_which_inside_the_margin": 0,
+       "of_which_outside_the_margin": 0,
+       "rows_whose_logits_differ_by_more_than_one_millionth": 0,
+       "rows_whose_prediction_differs": 0,
+       "rows_whose_residual_differs": 0,
+       "rows_with_a_decision_differing_inside_the_margin": 0,
+       "status": "ok",
+       "torch_compile_called": false,
+       "torch_compile_confirmed (not required)": null
+      },
+      "runner_compile0": {
+       "attempts": [
+        {
+         "error": null,
+         "method": "launcher",
+         "returncode": 0,
+         "status": "ok"
+        }
+       ],
+       "compile_reported_on (not required)": false,
+       "copies_that_disagree_with_the_first_row": 0,
+       "method": "launcher",
+       "rows_whose_pymatching_alone_differs": 0,
+       "seconds": 21.683212280273438,
+       "status": "ok",
+       "zero_syndrome_rows_with_a_correction": 0
+      },
+      "runner_compile1": {
+       "attempts": [
+        {
+         "error": null,
+         "method": "launcher",
+         "returncode": 0,
+         "status": "ok"
+        }
+       ],
+       "compile_reported_on (not required)": true,
+       "copies_that_disagree_with_the_first_row": 0,
+       "method": "launcher",
+       "rows_whose_pymatching_alone_differs": 0,
+       "seconds": 31.157896518707275,
+       "shots_without_a_decision_inside_the_margin_whose_outcome_differs": 0,
+       "status": "ok",
+       "zero_syndrome_rows_with_a_correction": 0
+      }
+     }
+    },
+    "started_utc": "2026-11-27T10:41:02Z",
+    "status": "ok",
+    "technical_test": true,
+    "vendor_outcome_against_mine": null,
+    "versions": {
+     "cudnn_version": 92700,
+     "driver_sha256": "3348ee8cc01fe8df32c58c8bea684e13d334e6d8d1855fb382a706751ad782b0",
+     "gpu_compute_capability": [
+      7,
+      5
+     ],
+     "gpu_name": "Tesla T4",
+     "numpy": "2.1.3",
+     "nvidia_commit": "12bbeb13c5cfc1a064171ac91b07aea61f2eaae8",
+     "nvidia_files_sha256": {
+      "code/data/__init__.py": "0bc55a7370698350800ca782c94f804324d6217e74cf4e3762e9c01341548d87",
+      "code/data/factory.py": "258376b432f9f731a913652978107cb19e7bcdaa40621a6027a1d958d4f11d13",
+      "code/data/predecoder_transform.py": "4049f464dfa6baa88653da4eb9a387f7dcaefcd21ed3b1b9e6bf3d14db866e5b",
+      "code/evaluation/__init__.py": "651aca50b12823081d2da552b4cbeb3add559a073e60971f4c23b89c9ca6f6ed",
+      "code/evaluation/logical_error_rate.py": "9eeecc88bcc97466477bcc8662af579ff18e317020103d3cb56e7a09cab06cc8",
+      "code/export/__init__.py": "d345aa5b01c25808d517376eab6191fade3c730f98b84dac596e3dcc3a500a50",
+      "code/export/safetensors_utils.py": "8ddd2d3938c402ef14eb13a57d314c8df91b6f4626edbcf1f1c3a30ed8c7b852",
+      "code/model/__init__.py": "dc1394bb9a3021b13f33d054e0a764a75b02bb319b5b94bec3aced300d93837c",
+      "code/model/factory.py": "cd4ad86c5a07e2e6c438bf9341921812e4f642864da77ce24c89aca819054aec",
+      "code/model/predecoder.py": "f44f2a0720a346a026d1203c9b17497df93703dd0faf37d2a4cbc87ce85557d0",
+      "code/model/registry.py": "94bb003b34b40e5e508b099d2fa90d64c38b96b379a2758c806d4b8bd2b96132",
+      "code/qec/__init__.py": "85b58877afe5243815e9194ef5815539cadcebe7f289effcd7ebfe1b34f7b91a",
+      "code/qec/noise_model.py": "ff8f75c914969c09b89413c709a4122357e62662932af1ae94897e3a22270e5d",
+      "code/qec/surface_code/__init__.py": "48595c278bda0e39d30ac2d28be55f673d8e1baff4ee4d3c3d3131b22724e570",
+      "code/qec/surface_code/data_mapping.py": "4d04a0da22f181342934c5da7f5904cc1e28f9389d441553d7694ff51d90d2e6",
+      "code/qec/surface_code/memory_circuit.py": "873f424bbef6225360c761686e5e14086b6539564b75cc3c3122ecec1c111a4d",
+      "code/qec/surface_code/stim_sample_io.py": "2d5ee73af71c986c805e59fbcb8ceb07ce8ff6d9345220db0177539b6debf4de",
+      "code/scripts/local_run.sh": "e49a58c1b49a9c9cf3df32b37e66df6b569fb183e5dc0246cd765e1fad003b7b",
+      "code/training/__init__.py": "82dc1055cab1a71f714497561fd34e67d1ac3384a4fca42a74bed883e511365b",
+      "code/training/capture.py": "3899c28933a0dc826298f8be3d516e07438a23f081c757238b33008dc4ae1988",
+      "code/training/distributed.py": "3500a1ebdbbc8df2c3b68d1bd1eef63e09400f7ab7a1508fe9b20ec3a564f4f4",
+      "code/training/logging.py": "90929597f73e004d5e7e7456a697e5c3710cc915e90fd85dccd7e2713b37da5b",
+      "code/training/utils.py": "69e913a497bceb89d5f33f4006b6a5b63a01229232a59478e03c963e70b51da1",
+      "code/workflows/__init__.py": "7c880d0736b1fdfb4daaf17a3d5aae02669dc36d622e53759d8fd55cf8a6d4ea",
+      "code/workflows/config_validator.py": "8ba346cd650517cec3757c96bc9026103e7076b90c9c2192d9b0c069e8b6315f",
+      "conf/config_ideaA_gt_order2.yaml": "8e00bbfdf18e9a31b4fef73748379ff5949242055c94f7cd2f4b831e89e74f8b"
+     },
+     "pymatching": "2.4.0",
+     "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+     "stim": "1.16.0",
+     "torch": "2.11.0+cu130",
+     "torch_cuda_version": "13.0"
+    },
+    "what": "G's own comparison of NVIDIA's rows with what the run stored for every shot of E (PLAN_MEDIDA_G.md section 2); no forward pass of my copy is made here"
+   },
+   "vendor_status": "ok"
+  },
+  "3": {
+   "X": {
+    "agreement_with_the_screen": {
+     "decisions_differing_inside_the_margin": 0,
+     "decisions_differing_outside_the_margin": 0,
+     "delta_all_max": 8.062530241303989e-05,
+     "delta_near_max": 6.534565498927947e-06,
+     "shots": 64
+    },
+    "blocks": 1,
+    "changed": {},
+    "counts": {
+     "both_right": 0,
+     "both_wrong": 0,
+     "matcher_wrong_only": 0,
+     "pipeline_wrong_only": 0
+    },
+    "counts_by_the_screen": {
+     "both_right": 0,
+     "both_wrong": 0,
+     "matcher_wrong_only": 0,
+     "pipeline_wrong_only": 0
+    },
+    "first_and_last_seed": [
+     40577000,
+     40577000
+    ],
+    "groups": {
+     "c": 0,
+     "d01": 0,
+     "d10": 0,
+     "n01": 0,
+     "n10": 0,
+     "n11": 0,
+     "s": 0,
+     "shots": 0,
+     "t": 0,
+     "w": 0,
+     "y": 0
+    },
+    "in_margin_both_right": null,
+    "reevaluated": {
+     "both_wrong": 0,
+     "discordant": 0,
+     "sample": 0,
+     "technical": 64
+    },
+    "screen_in_margin_shots": 0,
+    "seconds_screened": 0.1363224983215332,
+    "shots": 64,
+    "zero_syndrome_shots": 0
+   },
+   "Z": {
+    "agreement_with_the_screen": {
+     "decisions_differing_inside_the_margin": 0,
+     "decisions_differing_outside_the_margin": 0,
+     "delta_all_max": 9.860184561816254e-05,
+     "delta_near_max": 5.888789358809987e-06,
+     "shots": 64
+    },
+    "blocks": 1,
+    "changed": {},
+    "counts": {
+     "both_right": 0,
+     "both_wrong": 0,
+     "matcher_wrong_only": 0,
+     "pipeline_wrong_only": 0
+    },
+    "counts_by_the_screen": {
+     "both_right": 0,
+     "both_wrong": 0,
+     "matcher_wrong_only": 0,
+     "pipeline_wrong_only": 0
+    },
+    "first_and_last_seed": [
+     40627000,
+     40627000
+    ],
+    "groups": {
+     "c": 0,
+     "d01": 0,
+     "d10": 0,
+     "n01": 0,
+     "n10": 0,
+     "n11": 0,
+     "s": 0,
+     "shots": 0,
+     "t": 0,
+     "w": 0,
+     "y": 0
+    },
+    "in_margin_both_right": null,
+    "reevaluated": {
+     "both_wrong": 0,
+     "discordant": 0,
+     "sample": 0,
+     "technical": 64
+    },
+    "screen_in_margin_shots": 1,
+    "seconds_screened": 0.14539861679077148,
+    "shots": 64,
+    "zero_syndrome_shots": 0
+   },
+   "added_configuration": {
+    "checks": {
+     "(i) the rule reproduces both shipped configurations to within 1e-12": true,
+     "(ii) at the order's p the rule agrees with circuit.noise_from_single_p to 10 decimals": true,
+     "(iii) NVIDIA's loader reads back exactly the 25 numbers": true,
+     "(iii) the driver's configuration choice takes the added file (the launcher is used)": true,
+     "(iv) NVIDIA's circuit built from the file is my circuit at that p, both bases": true
+    },
+    "circuit_sha256": {
+     "X": "d91a0298ad80f3dd5ce4cad6c38a19dba184a17bd3e7fc0283dde6c6650286a3",
+     "Z": "7d9c1c32c43bafb15ba3fa4fc07b887a84a9ebf77a5397c839b74360b90bddbf"
+    },
+    "config_name": "config_ideaA_gt_order3",
+    "d": 11,
+    "file": "conf/config_ideaA_gt_order3.yaml",
+    "keys_that_differ_from_config_public": [
+     "data.noise_model.p_cnot_IX",
+     "data.noise_model.p_cnot_IY",
+     "data.noise_model.p_cnot_IZ",
+     "data.noise_model.p_cnot_XI",
+     "data.noise_model.p_cnot_XX",
+     "data.noise_model.p_cnot_XY",
+     "data.noise_model.p_cnot_XZ",
+     "data.noise_model.p_cnot_YI",
+     "data.noise_model.p_cnot_YX",
+     "data.noise_model.p_cnot_YY",
+     "data.noise_model.p_cnot_YZ",
+     "data.noise_model.p_cnot_ZI",
+     "data.noise_model.p_cnot_ZX",
+     "data.noise_model.p_cnot_ZY",
+     "data.noise_model.p_cnot_ZZ",
+     "data.noise_model.p_idle_cnot_X",
+     "data.noise_model.p_idle_cnot_Y",
+     "data.noise_model.p_idle_cnot_Z",
+     "data.noise_model.p_idle_spam_X",
+     "data.noise_model.p_idle_spam_Y",
+     "data.noise_model.p_idle_spam_Z",
+     "data.noise_model.p_meas_X",
+     "data.noise_model.p_meas_Z",
+     "data.noise_model.p_prep_X",
+     "data.noise_model.p_prep_Z"
+    ],
+    "lines_changed": {
+     "model_id": 23,
+     "p_cnot_IX": 74,
+     "p_cnot_IY": 75,
+     "p_cnot_IZ": 76,
+     "p_cnot_XI": 77,
+     "p_cnot_XX": 78,
+     "p_cnot_XY": 79,
+     "p_cnot_XZ": 80,
+     "p_cnot_YI": 81,
+     "p_cnot_YX": 82,
+     "p_cnot_YY": 83,
+     "p_cnot_YZ": 84,
+     "p_cnot_ZI": 85,
+     "p_cnot_ZX": 86,
+     "p_cnot_ZY": 87,
+     "p_cnot_ZZ": 88,
+     "p_idle_cnot_X": 65,
+     "p_idle_cnot_Y": 66,
+     "p_idle_cnot_Z": 67,
+     "p_idle_spam_X": 70,
+     "p_idle_spam_Y": 71,
+     "p_idle_spam_Z": 72,
+     "p_meas_X": 62,
+     "p_meas_Z": 63,
+     "p_prep_X": 59,
+     "p_prep_Z": 60
+    },
+    "lines_that_differ_from_the_shipped_text": 25,
+    "model": "fast",
+    "model_id": 1,
+    "noise_model_sha256_as_nvidia_computes_it": "61418ca9851da7a9e24fb317c77df6c2fa80222e500b3d348d45c01b039ebb8b",
+    "nvidia_commit": "12bbeb13c5cfc1a064171ac91b07aea61f2eaae8",
+    "order": 3,
+    "p": 0.0015,
+    "sha256": "d65248fa70483f2ccef9aeff2e8b6f2b9c812b9ca03f5e6415ef559d68e1d381",
+    "shipped": {
+     "config_public": {
+      "largest_difference_from_the_rule": 0.0,
+      "p": 0.003,
+      "sha256": "d9325b1708b6fdf34a7ecc0a13548f13701990531db28fce53db1cbfc0a63be6"
+     },
+     "config_qec_decoder_r9_fp8": {
+      "largest_difference_from_the_rule": 0.0,
+      "p": 0.006,
+      "sha256": "99cde663cbd61ca413269afa77d3832513c3f4e14c47f28dbecca509e417294f"
+     }
+    },
+    "values": {
+     "p_cnot_IX": 0.0001,
+     "p_cnot_IY": 0.0001,
+     "p_cnot_IZ": 0.0001,
+     "p_cnot_XI": 0.0001,
+     "p_cnot_XX": 0.0001,
+     "p_cnot_XY": 0.0001,
+     "p_cnot_XZ": 0.0001,
+     "p_cnot_YI": 0.0001,
+     "p_cnot_YX": 0.0001,
+     "p_cnot_YY": 0.0001,
+     "p_cnot_YZ": 0.0001,
+     "p_cnot_ZI": 0.0001,
+     "p_cnot_ZX": 0.0001,
+     "p_cnot_ZY": 0.0001,
+     "p_cnot_ZZ": 0.0001,
+     "p_idle_cnot_X": 0.0005,
+     "p_idle_cnot_Y": 0.0005,
+     "p_idle_cnot_Z": 0.0005,
+     "p_idle_spam_X": 0.000999,
+     "p_idle_spam_Y": 0.000999,
+     "p_idle_spam_Z": 0.000999,
+     "p_meas_X": 0.001,
+     "p_meas_Z": 0.001,
+     "p_prep_X": 0.001,
+     "p_prep_Z": 0.001
+    },
+    "values_as_written": {
+     "p_cnot_IX": "0.0001",
+     "p_cnot_IY": "0.0001",
+     "p_cnot_IZ": "0.0001",
+     "p_cnot_XI": "0.0001",
+     "p_cnot_XX": "0.0001",
+     "p_cnot_XY": "0.0001",
+     "p_cnot_XZ": "0.0001",
+     "p_cnot_YI": "0.0001",
+     "p_cnot_YX": "0.0001",
+     "p_cnot_YY": "0.0001",
+     "p_cnot_YZ": "0.0001",
+     "p_cnot_ZI": "0.0001",
+     "p_cnot_ZX": "0.0001",
+     "p_cnot_ZY": "0.0001",
+     "p_cnot_ZZ": "0.0001",
+     "p_idle_cnot_X": "0.0005",
+     "p_idle_cnot_Y": "0.0005",
+     "p_idle_cnot_Z": "0.0005",
+     "p_idle_spam_X": "0.000999",
+     "p_idle_spam_Y": "0.000999",
+     "p_idle_spam_Z": "0.000999",
+     "p_meas_X": "0.001",
+     "p_meas_Z": "0.001",
+     "p_prep_X": "0.001",
+     "p_prep_Z": "0.001"
+    },
+    "what": "the ONE configuration file added to the clone of NVIDIA's repository for this order (PLAN_MEDIDA_G.md section 2): the text of conf/config_public.yaml with only the 25 lines of the noise parameters and the line of model_id changed; no file of NVIDIA's code is changed",
+    "written_utc": "2026-11-27T10:34:30Z"
+   },
+   "blocks": [
+    {
+     "agreement_with_the_screen": {
+      "decisions_differing_inside_the_margin": 0,
+      "decisions_differing_outside_the_margin": 0,
+      "delta_all_max": 8.062530241303989e-05,
+      "delta_near_max": 6.534565498927947e-06,
+      "shots": 64,
+      "shots_with_a_differing_decision": 0
+     },
+     "basis": "X",
+     "basis_index": 0,
+     "block": 0,
+     "changed": null,
+     "closed_utc": "2026-11-27T10:35:20Z",
+     "counts": null,
+     "counts_by_the_screen": null,
+     "e_part": {
+      "file": "E_k3_X_b00000.npz",
+      "rows": 64,
+      "sha256": "d1eed5774671fe669b72ea861120c54d510a53a1135420524dbed721f2887544"
+     },
+     "groups": null,
+     "in_margin_both_right": null,
+     "order": 3,
+     "p": 0.0015,
+     "reevaluated": {
+      "technical": 64
+     },
+     "screen_in_margin_shots": 0,
+     "seconds": {
+      "screened": 0.1363224983215332,
+      "until_closed": 4.520078182220459
+     },
+     "seed": 40577000,
+     "shots": 64,
+     "shots_per_second": 469.47496405947766,
+     "shots_sha256": "b1129ed6739e08e22bb39c90b3e6670ef41e5400ac3dde4370c015969dab49c0",
+     "started_utc": "2026-11-27T10:35:15Z",
+     "status": "complete",
+     "zero_syndrome_shots": 0
+    },
+    {
+     "agreement_with_the_screen": {
+      "decisions_differing_inside_the_margin": 0,
+      "decisions_differing_outside_the_margin": 0,
+      "delta_all_max": 9.860184561816254e-05,
+      "delta_near_max": 5.888789358809987e-06,
+      "shots": 64,
+      "shots_with_a_differing_decision": 0
+     },
+     "basis": "Z",
+     "basis_index": 1,
+     "block": 0,
+     "changed": null,
+     "closed_utc": "2026-11-27T10:35:24Z",
+     "counts": null,
+     "counts_by_the_screen": null,
+     "e_part": {
+      "file": "E_k3_Z_b00000.npz",
+      "rows": 64,
+      "sha256": "49fd8afca305549773b87e09e0e60d7550a5037884108ed7c20b72483c45a27b"
+     },
+     "groups": null,
+     "in_margin_both_right": null,
+     "order": 3,
+     "p": 0.0015,
+     "reevaluated": {
+      "technical": 64
+     },
+     "screen_in_margin_shots": 1,
+     "seconds": {
+      "screened": 0.14539861679077148,
+      "until_closed": 8.534237623214722
+     },
+     "seed": 40627000,
+     "shots": 64,
+     "shots_per_second": 440.1692492858853,
+     "shots_sha256": "3e3a38cb276049f316030fa23cf34b65cd59f59f1e9206e8d12d5e4d811feb37",
+     "started_utc": "2026-11-27T10:35:15Z",
+     "status": "complete",
+     "zero_syndrome_shots": 0
+    }
+   ],
+   "blocks_not_counted": [],
+   "both": {
+    "agreement_with_the_screen": {
+     "decisions_differing_inside_the_margin": 0,
+     "decisions_differing_outside_the_margin": 0,
+     "delta_all_max": 9.860184561816254e-05,
+     "delta_near_max": 6.534565498927947e-06,
+     "shots": 128
+    },
+    "blocks": 2,
+    "changed": {},
+    "counts": {
+     "both_right": 0,
+     "both_wrong": 0,
+     "matcher_wrong_only": 0,
+     "pipeline_wrong_only": 0
+    },
+    "counts_by_the_screen": {
+     "both_right": 0,
+     "both_wrong": 0,
+     "matcher_wrong_only": 0,
+     "pipeline_wrong_only": 0
+    },
+    "first_and_last_seed": [
+     40577000,
+     40627000
+    ],
+    "groups": {
+     "c": 0,
+     "d01": 0,
+     "d10": 0,
+     "n01": 0,
+     "n10": 0,
+     "n11": 0,
+     "s": 0,
+     "shots": 0,
+     "t": 0,
+     "w": 0,
+     "y": 0
+    },
+    "in_margin_both_right": null,
+    "reevaluated": {
+     "both_wrong": 0,
+     "discordant": 0,
+     "sample": 0,
+     "technical": 128
+    },
+    "screen_in_margin_shots": 1,
+    "seconds_screened": 0.2817211151123047,
+    "shots": 128,
+    "zero_syndrome_shots": 0
+   },
+   "circuit_sha256": {
+    "X": "ffab7479b570305f96d802a25ab06f8f50b3f77951b1ed0e25a41efbd00afa66",
+    "Z": "f4b0e2739be4408a35a6696bd859705889997e46bcf60cd7204bca2c1afc0ba9"
+   },
+   "cut_by": null,
+   "cut_detail": null,
+   "d": 11,
+   "ended_utc": "2026-11-27T10:35:24Z",
+   "goes_to_nvidias_code": true,
+   "limit_min": 5.0,
+   "margin": 0.014380839148401492,
+   "matcher": {
+    "X": {
+     "decomposed_model_sha256": "badbcff121f8955153817cd4c406f5d0007688731b6d86d00e262d0bdd944a5f",
+     "detectors": 1320,
+     "edges": 6350
+    },
+    "Z": {
+     "decomposed_model_sha256": "9620190f1c11a2cadec983d9abc2f32c1589270a443bf7f7681f97c3c216bbbd",
+     "detectors": 1320,
+     "edges": 6350
+    }
+   },
+   "model": "fast",
+   "order": 3,
+   "p": 0.0015,
+   "role": "G2",
+   "role_kind": "comparison",
+   "sample_rule": "of the shots on which both are right and the screen has a decision inside the margin (N_in), those fixed by the SHA-256 of the shot's identity, 1 in 10; every shot of D and of W; in the technical test every shot",
+   "seconds": 8.673930644989014,
+   "shots_made": 128,
+   "shots_per_second": 454.350040283542,
+   "shots_planned": 128,
+   "started_utc": "2026-11-27T10:35:15Z",
+   "status": "complete",
+   "stopping_checks": [
+    [
+     "basis X, rule 1a: NVIDIA's circuit is mine",
+     "passed"
+    ],
+    [
+     "basis X, rule 1a: its network input is mine on every row",
+     "passed"
+    ],
+    [
+     "basis X, rule 1a: PyMatching alone (driver) is mine on every row",
+     "passed"
+    ],
+    [
+     "basis X, rule 1a: fp64, its network input is, on every row, the one compared with mine",
+     "passed"
+    ],
+    [
+     "basis X, rule 1a: asshipped, its network input is, on every row, the one compared with mine",
+     "passed"
+    ],
+    [
+     "basis X, rule 1a: asshipped_nocompile, its network input is, on every row, the one compared with mine",
+     "passed"
+    ],
+    [
+     "basis X, rule 1a: double precision, every decision",
+     "passed"
+    ],
+    [
+     "basis X, rule 1a: double precision, the residual",
+     "passed"
+    ],
+    [
+     "basis X, rule 1a: double precision, the prediction",
+     "passed"
+    ],
+    [
+     "basis X, rule 1a: double precision, the logits to one millionth",
+     "passed"
+    ],
+    [
+     "basis X, rule 1b: asshipped, no decision differs outside the margin",
+     "passed"
+    ],
+    [
+     "basis X, rule 1b: asshipped_nocompile, no decision differs outside the margin",
+     "passed"
+    ],
+    [
+     "basis X, rule 2: fp64, no correction on the zero-syndrome row",
+     "passed"
+    ],
+    [
+     "basis X, rule 2: asshipped, no correction on the zero-syndrome row",
+     "passed"
+    ],
+    [
+     "basis X, rule 2: asshipped_nocompile, no correction on the zero-syndrome row",
+     "passed"
+    ],
+    [
+     "basis X, rule 1a: PyMatching alone of the unmodified program (compile1) is mine",
+     "passed"
+    ],
+    [
+     "basis X, rule 2: the unmodified program (compile1) leaves the zero-syndrome row alone",
+     "passed"
+    ],
+    [
+     "basis X, rule 1a: PyMatching alone of the unmodified program (compile0) is mine",
+     "passed"
+    ],
+    [
+     "basis X, rule 2: the unmodified program (compile0) leaves the zero-syndrome row alone",
+     "passed"
+    ],
+    [
+     "basis X, rule 1b: the vendor's outcome is mine on every shot with no decision inside the margin",
+     "passed"
+    ],
+    [
+     "basis Z, rule 1a: NVIDIA's circuit is mine",
+     "passed"
+    ],
+    [
+     "basis Z, rule 1a: its network input is mine on every row",
+     "passed"
+    ],
+    [
+     "basis Z, rule 1a: PyMatching alone (driver) is mine on every row",
+     "passed"
+    ],
+    [
+     "basis Z, rule 1a: fp64, its network input is, on every row, the one compared with mine",
+     "passed"
+    ],
+    [
+     "basis Z, rule 1a: asshipped, its network input is, on every row, the one compared with mine",
+     "passed"
+    ],
+    [
+     "basis Z, rule 1a: asshipped_nocompile, its network input is, on every row, the one compared with mine",
+     "passed"
+    ],
+    [
+     "basis Z, rule 1a: double precision, every decision",
+     "passed"
+    ],
+    [
+     "basis Z, rule 1a: double precision, the residual",
+     "passed"
+    ],
+    [
+     "basis Z, rule 1a: double precision, the prediction",
+     "passed"
+    ],
+    [
+     "basis Z, rule 1a: double precision, the logits to one millionth",
+     "passed"
+    ],
+    [
+     "basis Z, rule 1b: asshipped, no decision differs outside the margin",
+     "passed"
+    ],
+    [
+     "basis Z, rule 1b: asshipped_nocompile, no decision differs outside the margin",
+     "passed"
+    ],
+    [
+     "basis Z, rule 2: fp64, no correction on the zero-syndrome row",
+     "passed"
+    ],
+    [
+     "basis Z, rule 2: asshipped, no correction on the zero-syndrome row",
+     "passed"
+    ],
+    [
+     "basis Z, rule 2: asshipped_nocompile, no correction on the zero-syndrome row",
+     "passed"
+    ],
+    [
+     "basis Z, rule 1a: PyMatching alone of the unmodified program (compile1) is mine",
+     "passed"
+    ],
+    [
+     "basis Z, rule 2: the unmodified program (compile1) leaves the zero-syndrome row alone",
+     "passed"
+    ],
+    [
+     "basis Z, rule 1a: PyMatching alone of the unmodified program (compile0) is mine",
+     "passed"
+    ],
+    [
+     "basis Z, rule 2: the unmodified program (compile0) leaves the zero-syndrome row alone",
+     "passed"
+    ],
+    [
+     "basis Z, rule 1b: the vendor's outcome is mine on every shot with no decision inside the margin",
+     "passed"
+    ]
+   ],
+   "vendor": {
+    "added_configuration": {
+     "checks": {
+      "(i) the rule reproduces both shipped configurations to within 1e-12": true,
+      "(ii) at the order's p the rule agrees with circuit.noise_from_single_p to 10 decimals": true,
+      "(iii) NVIDIA's loader reads back exactly the 25 numbers": true,
+      "(iii) the driver's configuration choice takes the added file (the launcher is used)": true,
+      "(iv) NVIDIA's circuit built from the file is my circuit at that p, both bases": true
+     },
+     "circuit_sha256": {
+      "X": "d91a0298ad80f3dd5ce4cad6c38a19dba184a17bd3e7fc0283dde6c6650286a3",
+      "Z": "7d9c1c32c43bafb15ba3fa4fc07b887a84a9ebf77a5397c839b74360b90bddbf"
+     },
+     "config_name": "config_ideaA_gt_order3",
+     "d": 11,
+     "file": "conf/config_ideaA_gt_order3.yaml",
+     "keys_that_differ_from_config_public": [
+      "data.noise_model.p_cnot_IX",
+      "data.noise_model.p_cnot_IY",
+      "data.noise_model.p_cnot_IZ",
+      "data.noise_model.p_cnot_XI",
+      "data.noise_model.p_cnot_XX",
+      "data.noise_model.p_cnot_XY",
+      "data.noise_model.p_cnot_XZ",
+      "data.noise_model.p_cnot_YI",
+      "data.noise_model.p_cnot_YX",
+      "data.noise_model.p_cnot_YY",
+      "data.noise_model.p_cnot_YZ",
+      "data.noise_model.p_cnot_ZI",
+      "data.noise_model.p_cnot_ZX",
+      "data.noise_model.p_cnot_ZY",
+      "data.noise_model.p_cnot_ZZ",
+      "data.noise_model.p_idle_cnot_X",
+      "data.noise_model.p_idle_cnot_Y",
+      "data.noise_model.p_idle_cnot_Z",
+      "data.noise_model.p_idle_spam_X",
+      "data.noise_model.p_idle_spam_Y",
+      "data.noise_model.p_idle_spam_Z",
+      "data.noise_model.p_meas_X",
+      "data.noise_model.p_meas_Z",
+      "data.noise_model.p_prep_X",
+      "data.noise_model.p_prep_Z"
+     ],
+     "lines_changed": {
+      "model_id": 23,
+      "p_cnot_IX": 74,
+      "p_cnot_IY": 75,
+      "p_cnot_IZ": 76,
+      "p_cnot_XI": 77,
+      "p_cnot_XX": 78,
+      "p_cnot_XY": 79,
+      "p_cnot_XZ": 80,
+      "p_cnot_YI": 81,
+      "p_cnot_YX": 82,
+      "p_cnot_YY": 83,
+      "p_cnot_YZ": 84,
+      "p_cnot_ZI": 85,
+      "p_cnot_ZX": 86,
+      "p_cnot_ZY": 87,
+      "p_cnot_ZZ": 88,
+      "p_idle_cnot_X": 65,
+      "p_idle_cnot_Y": 66,
+      "p_idle_cnot_Z": 67,
+      "p_idle_spam_X": 70,
+      "p_idle_spam_Y": 71,
+      "p_idle_spam_Z": 72,
+      "p_meas_X": 62,
+      "p_meas_Z": 63,
+      "p_prep_X": 59,
+      "p_prep_Z": 60
+     },
+     "lines_that_differ_from_the_shipped_text": 25,
+     "model": "fast",
+     "model_id": 1,
+     "noise_model_sha256_as_nvidia_computes_it": "61418ca9851da7a9e24fb317c77df6c2fa80222e500b3d348d45c01b039ebb8b",
+     "nvidia_commit": "12bbeb13c5cfc1a064171ac91b07aea61f2eaae8",
+     "order": 3,
+     "p": 0.0015,
+     "sha256": "d65248fa70483f2ccef9aeff2e8b6f2b9c812b9ca03f5e6415ef559d68e1d381",
+     "shipped": {
+      "config_public": {
+       "largest_difference_from_the_rule": 0.0,
+       "p": 0.003,
+       "sha256": "d9325b1708b6fdf34a7ecc0a13548f13701990531db28fce53db1cbfc0a63be6"
+      },
+      "config_qec_decoder_r9_fp8": {
+       "largest_difference_from_the_rule": 0.0,
+       "p": 0.006,
+       "sha256": "99cde663cbd61ca413269afa77d3832513c3f4e14c47f28dbecca509e417294f"
+      }
+     },
+     "values": {
+      "p_cnot_IX": 0.0001,
+      "p_cnot_IY": 0.0001,
+      "p_cnot_IZ": 0.0001,
+      "p_cnot_XI": 0.0001,
+      "p_cnot_XX": 0.0001,
+      "p_cnot_XY": 0.0001,
+      "p_cnot_XZ": 0.0001,
+      "p_cnot_YI": 0.0001,
+      "p_cnot_YX": 0.0001,
+      "p_cnot_YY": 0.0001,
+      "p_cnot_YZ": 0.0001,
+      "p_cnot_ZI": 0.0001,
+      "p_cnot_ZX": 0.0001,
+      "p_cnot_ZY": 0.0001,
+      "p_cnot_ZZ": 0.0001,
+      "p_idle_cnot_X": 0.0005,
+      "p_idle_cnot_Y": 0.0005,
+      "p_idle_cnot_Z": 0.0005,
+      "p_idle_spam_X": 0.000999,
+      "p_idle_spam_Y": 0.000999,
+      "p_idle_spam_Z": 0.000999,
+      "p_meas_X": 0.001,
+      "p_meas_Z": 0.001,
+      "p_prep_X": 0.001,
+      "p_prep_Z": 0.001
+     },
+     "values_as_written": {
+      "p_cnot_IX": "0.0001",
+      "p_cnot_IY": "0.0001",
+      "p_cnot_IZ": "0.0001",
+      "p_cnot_XI": "0.0001",
+      "p_cnot_XX": "0.0001",
+      "p_cnot_XY": "0.0001",
+      "p_cnot_XZ": "0.0001",
+      "p_cnot_YI": "0.0001",
+      "p_cnot_YX": "0.0001",
+      "p_cnot_YY": "0.0001",
+      "p_cnot_YZ": "0.0001",
+      "p_cnot_ZI": "0.0001",
+      "p_cnot_ZX": "0.0001",
+      "p_cnot_ZY": "0.0001",
+      "p_cnot_ZZ": "0.0001",
+      "p_idle_cnot_X": "0.0005",
+      "p_idle_cnot_Y": "0.0005",
+      "p_idle_cnot_Z": "0.0005",
+      "p_idle_spam_X": "0.000999",
+      "p_idle_spam_Y": "0.000999",
+      "p_idle_spam_Z": "0.000999",
+      "p_meas_X": "0.001",
+      "p_meas_Z": "0.001",
+      "p_prep_X": "0.001",
+      "p_prep_Z": "0.001"
+     },
+     "what": "the ONE configuration file added to the clone of NVIDIA's repository for this order (PLAN_MEDIDA_G.md section 2): the text of conf/config_public.yaml with only the 25 lines of the noise parameters and the line of model_id changed; no file of NVIDIA's code is changed",
+     "written_utc": "2026-11-27T10:34:30Z"
+    },
+    "bases": {
+     "X": {
+      "circuit_is_mine": true,
+      "copies": 191,
+      "decisions_per_shot": 3861,
+      "n_shots": 64,
+      "rows": 256,
+      "rows_whose_network_input_differs": 0,
+      "rows_whose_pymatching_alone_differs": 0,
+      "shots_on_which_the_four_as_shipped_runs_do_not_agree": 0,
+      "shots_with_a_decision_inside_the_margin": 0,
+      "zero_rows": 1
+     },
+     "Z": {
+      "circuit_is_mine": true,
+      "copies": 191,
+      "decisions_per_shot": 3861,
+      "n_shots": 64,
+      "rows": 256,
+      "rows_whose_network_input_differs": 0,
+      "rows_whose_pymatching_alone_differs": 0,
+      "shots_on_which_the_four_as_shipped_runs_do_not_agree": 0,
+      "shots_with_a_decision_inside_the_margin": 1,
+      "zero_rows": 1
+     }
+    },
+    "case": "fast_d11_T11_p0.0015",
+    "check_failed": false,
+    "config_name": "config_ideaA_gt_order3",
+    "counts": null,
+    "d": 11,
+    "decisions_differing_inside_the_margin_by_run": {
+     "asshipped": 0,
+     "asshipped_nocompile": 0
+    },
+    "defect": [],
+    "driver": {
+     "device": "cuda",
+     "noise_model": {
+      "p_cnot_IX": 0.0001,
+      "p_cnot_IY": 0.0001,
+      "p_cnot_IZ": 0.0001,
+      "p_cnot_XI": 0.0001,
+      "p_cnot_XX": 0.0001,
+      "p_cnot_XY": 0.0001,
+      "p_cnot_XZ": 0.0001,
+      "p_cnot_YI": 0.0001,
+      "p_cnot_YX": 0.0001,
+      "p_cnot_YY": 0.0001,
+      "p_cnot_YZ": 0.0001,
+      "p_cnot_ZI": 0.0001,
+      "p_cnot_ZX": 0.0001,
+      "p_cnot_ZY": 0.0001,
+      "p_cnot_ZZ": 0.0001,
+      "p_idle_cnot_X": 0.0005,
+      "p_idle_cnot_Y": 0.0005,
+      "p_idle_cnot_Z": 0.0005,
+      "p_idle_spam_X": 0.000999,
+      "p_idle_spam_Y": 0.000999,
+      "p_idle_spam_Z": 0.000999,
+      "p_meas_X": 0.001,
+      "p_meas_Z": 0.001,
+      "p_prep_X": 0.001,
+      "p_prep_Z": 0.001
+     },
+     "noise_model_sha256": "61418ca9851da7a9e24fb317c77df6c2fa80222e500b3d348d45c01b039ebb8b",
+     "runner_batch_size": 2048
+    },
+    "dump": "/kaggle/working/ideaA_work/measure_g_t/nvidia_k3",
+    "dump_exit_code": "0",
+    "dump_ran_out_of_its_minutes": false,
+    "errors": [],
+    "file_sha256": "2ce38b54f1de0d1e75e2818b349a6ea799c3d77c1d35fea4c5c426db5ef22016",
+    "finished_utc": "2026-11-27T10:41:03Z",
+    "flags": [],
+    "hard": [],
+    "has_vendor_outcomes": true,
+    "incomplete": [],
+    "listed": {
+     "note": "technical test: no shot is listed (plan section 5)"
+    },
+    "manifest": {
+     "deployed_tier": "complete",
+     "device": "cuda",
+     "driver_sha256": "3348ee8cc01fe8df32c58c8bea684e13d334e6d8d1855fb382a706751ad782b0",
+     "exact_tier_complete": true,
+     "finished_utc": "2026-11-27T10:39:41Z",
+     "no_zero_row": true,
+     "nvidia_commit": "12bbeb13c5cfc1a064171ac91b07aea61f2eaae8",
+     "problems": [],
+     "shots": 256,
+     "shots_file_sha256": "2ce38b54f1de0d1e75e2818b349a6ea799c3d77c1d35fea4c5c426db5ef22016",
+     "variants": [
+      "fp64",
+      "asshipped",
+      "asshipped_nocompile"
+     ]
+    },
+    "margin_of_rule_1b": 0.014380839148401492,
+    "model": "fast",
+    "n_rows": 256,
+    "note": "technical test: no count by decoder and no outcome shot by shot are reported",
+    "order": 3,
+    "p": 0.0015,
+    "rows_per_second": {
+     "asshipped/X": 257.1927876724732,
+     "asshipped/Z": 4686.986878519359,
+     "asshipped_nocompile/X": 3320.0227077368327,
+     "asshipped_nocompile/Z": 4034.6212556175133,
+     "fp64/X": 59.616818428136135,
+     "fp64/Z": 68.1652204208621,
+     "runner_compile0 (both bases; its start-up and compilation included)": 23.451070118971487,
+     "runner_compile1 (both bases; its start-up and compilation included)": 16.456631182016977
+    },
+    "runs": {
+     "X": {
+      "asshipped": {
+       "attempts_made_again_by_the_driver": [],
+       "copies_that_disagree_with_the_first_row": 0,
+       "decisions_differing_from_my_double_precision": 0,
+       "decisions_equal_to_1_on_the_zero_syndrome_rows": 0,
+       "deployed_arithmetic": true,
+       "device": "cuda",
+       "logits_dtype": "torch.float16",
+       "network_input_identical_to_the_saved_one": true,
+       "network_input_saved_from_run": "fp64",
+       "of_which_inside_the_margin": 0,
+       "of_which_outside_the_margin": 0,
+       "rows_with_a_decision_differing_inside_the_margin": 0,
+       "status": "ok",
+       "torch_compile_called": true,
+       "torch_compile_confirmed (not required)": true
+      },
+      "asshipped_nocompile": {
+       "attempts_made_again_by_the_driver": [],
+       "copies_that_disagree_with_the_first_row": 0,
+       "decisions_differing_from_my_double_precision": 0,
+       "decisions_equal_to_1_on_the_zero_syndrome_rows": 0,
+       "deployed_arithmetic": true,
+       "device": "cuda",
+       "logits_dtype": "torch.float16",
+       "network_input_identical_to_the_saved_one": true,
+       "network_input_saved_from_run": "fp64",
+       "of_which_inside_the_margin": 0,
+       "of_which_outside_the_margin": 0,
+       "rows_with_a_decision_differing_inside_the_margin": 0,
+       "status": "ok",
+       "torch_compile_called": false,
+       "torch_compile_confirmed (not required)": null
+      },
+      "fp64": {
+       "attempts_made_again_by_the_driver": [],
+       "copies_that_disagree_with_the_first_row": 0,
+       "decisions_differing_from_my_double_precision": 0,
+       "decisions_equal_to_1_on_the_zero_syndrome_rows": 0,
+       "deployed_arithmetic": false,
+       "device": "cuda",
+       "largest_difference_of_a_logit_on_a_decision": 2.7000623958883807e-13,
+       "logits_dtype": "torch.float64",
+       "network_input_identical_to_the_saved_one": true,
+       "network_input_saved_from_run": "fp64",
+       "of_which_inside_the_margin": 0,
+       "of_which_outside_the_margin": 0,
+       "rows_whose_logits_differ_by_more_than_one_millionth": 0,
+       "rows_whose_prediction_differs": 0,
+       "rows_whose_residual_differs": 0,
+       "rows_with_a_decision_differing_inside_the_margin": 0,
+       "status": "ok",
+       "torch_compile_called": false,
+       "torch_compile_confirmed (not required)": null
+      },
+      "runner_compile0": {
+       "attempts": [
+        {
+         "error": null,
+         "method": "launcher",
+         "returncode": 0,
+         "status": "ok"
+        }
+       ],
+       "compile_reported_on (not required)": false,
+       "copies_that_disagree_with_the_first_row": 0,
+       "method": "launcher",
+       "rows_whose_pymatching_alone_differs": 0,
+       "seconds": 21.83269238471985,
+       "status": "ok",
+       "zero_syndrome_rows_with_a_correction": 0
+      },
+      "runner_compile1": {
+       "attempts": [
+        {
+         "error": null,
+         "method": "launcher",
+         "returncode": 0,
+         "status": "ok"
+        }
+       ],
+       "compile_reported_on (not required)": true,
+       "copies_that_disagree_with_the_first_row": 0,
+       "method": "launcher",
+       "rows_whose_pymatching_alone_differs": 0,
+       "seconds": 31.112078428268433,
+       "shots_without_a_decision_inside_the_margin_whose_outcome_differs": 0,
+       "status": "ok",
+       "zero_syndrome_rows_with_a_correction": 0
+      }
+     },
+     "Z": {
+      "asshipped": {
+       "attempts_made_again_by_the_driver": [],
+       "copies_that_disagree_with_the_first_row": 0,
+       "decisions_differing_from_my_double_precision": 0,
+       "decisions_equal_to_1_on_the_zero_syndrome_rows": 0,
+       "deployed_arithmetic": true,
+       "device": "cuda",
+       "logits_dtype": "torch.float16",
+       "network_input_identical_to_the_saved_one": true,
+       "network_input_saved_from_run": "fp64",
+       "of_which_inside_the_margin": 0,
+       "of_which_outside_the_margin": 0,
+       "rows_with_a_decision_differing_inside_the_margin": 0,
+       "status": "ok",
+       "torch_compile_called": true,
+       "torch_compile_confirmed (not required)": true
+      },
+      "asshipped_nocompile": {
+       "attempts_made_again_by_the_driver": [],
+       "copies_that_disagree_with_the_first_row": 0,
+       "decisions_differing_from_my_double_precision": 0,
+       "decisions_equal_to_1_on_the_zero_syndrome_rows": 0,
+       "deployed_arithmetic": true,
+       "device": "cuda",
+       "logits_dtype": "torch.float16",
+       "network_input_identical_to_the_saved_one": true,
+       "network_input_saved_from_run": "fp64",
+       "of_which_inside_the_margin": 0,
+       "of_which_outside_the_margin": 0,
+       "rows_with_a_decision_differing_inside_the_margin": 0,
+       "status": "ok",
+       "torch_compile_called": false,
+       "torch_compile_confirmed (not required)": null
+      },
+      "fp64": {
+       "attempts_made_again_by_the_driver": [],
+       "copies_that_disagree_with_the_first_row": 0,
+       "decisions_differing_from_my_double_precision": 0,
+       "decisions_equal_to_1_on_the_zero_syndrome_rows": 0,
+       "deployed_arithmetic": false,
+       "device": "cuda",
+       "largest_difference_of_a_logit_on_a_decision": 2.4868995751603507e-13,
+       "logits_dtype": "torch.float64",
+       "network_input_identical_to_the_saved_one": true,
+       "network_input_saved_from_run": "fp64",
+       "of_which_inside_the_margin": 0,
+       "of_which_outside_the_margin": 0,
+       "rows_whose_logits_differ_by_more_than_one_millionth": 0,
+       "rows_whose_prediction_differs": 0,
+       "rows_whose_residual_differs": 0,
+       "rows_with_a_decision_differing_inside_the_margin": 0,
+       "status": "ok",
+       "torch_compile_called": false,
+       "torch_compile_confirmed (not required)": null
+      },
+      "runner_compile0": {
+       "attempts": [
+        {
+         "error": null,
+         "method": "launcher",
+         "returncode": 0,
+         "status": "ok"
+        }
+       ],
+       "compile_reported_on (not required)": false,
+       "copies_that_disagree_with_the_first_row": 0,
+       "method": "launcher",
+       "rows_whose_pymatching_alone_differs": 0,
+       "seconds": 21.83269238471985,
+       "status": "ok",
+       "zero_syndrome_rows_with_a_correction": 0
+      },
+      "runner_compile1": {
+       "attempts": [
+        {
+         "error": null,
+         "method": "launcher",
+         "returncode": 0,
+         "status": "ok"
+        }
+       ],
+       "compile_reported_on (not required)": true,
+       "copies_that_disagree_with_the_first_row": 0,
+       "method": "launcher",
+       "rows_whose_pymatching_alone_differs": 0,
+       "seconds": 31.112078428268433,
+       "shots_without_a_decision_inside_the_margin_whose_outcome_differs": 0,
+       "status": "ok",
+       "zero_syndrome_rows_with_a_correction": 0
+      }
+     }
+    },
+    "started_utc": "2026-11-27T10:41:03Z",
+    "status": "ok",
+    "technical_test": true,
+    "vendor_outcome_against_mine": null,
+    "versions": {
+     "cudnn_version": 92700,
+     "driver_sha256": "3348ee8cc01fe8df32c58c8bea684e13d334e6d8d1855fb382a706751ad782b0",
+     "gpu_compute_capability": [
+      7,
+      5
+     ],
+     "gpu_name": "Tesla T4",
+     "numpy": "2.1.3",
+     "nvidia_commit": "12bbeb13c5cfc1a064171ac91b07aea61f2eaae8",
+     "nvidia_files_sha256": {
+      "code/data/__init__.py": "0bc55a7370698350800ca782c94f804324d6217e74cf4e3762e9c01341548d87",
+      "code/data/factory.py": "258376b432f9f731a913652978107cb19e7bcdaa40621a6027a1d958d4f11d13",
+      "code/data/predecoder_transform.py": "4049f464dfa6baa88653da4eb9a387f7dcaefcd21ed3b1b9e6bf3d14db866e5b",
+      "code/evaluation/__init__.py": "651aca50b12823081d2da552b4cbeb3add559a073e60971f4c23b89c9ca6f6ed",
+      "code/evaluation/logical_error_rate.py": "9eeecc88bcc97466477bcc8662af579ff18e317020103d3cb56e7a09cab06cc8",
+      "code/export/__init__.py": "d345aa5b01c25808d517376eab6191fade3c730f98b84dac596e3dcc3a500a50",
+      "code/export/safetensors_utils.py": "8ddd2d3938c402ef14eb13a57d314c8df91b6f4626edbcf1f1c3a30ed8c7b852",
+      "code/model/__init__.py": "dc1394bb9a3021b13f33d054e0a764a75b02bb319b5b94bec3aced300d93837c",
+      "code/model/factory.py": "cd4ad86c5a07e2e6c438bf9341921812e4f642864da77ce24c89aca819054aec",
+      "code/model/predecoder.py": "f44f2a0720a346a026d1203c9b17497df93703dd0faf37d2a4cbc87ce85557d0",
+      "code/model/registry.py": "94bb003b34b40e5e508b099d2fa90d64c38b96b379a2758c806d4b8bd2b96132",
+      "code/qec/__init__.py": "85b58877afe5243815e9194ef5815539cadcebe7f289effcd7ebfe1b34f7b91a",
+      "code/qec/noise_model.py": "ff8f75c914969c09b89413c709a4122357e62662932af1ae94897e3a22270e5d",
+      "code/qec/surface_code/__init__.py": "48595c278bda0e39d30ac2d28be55f673d8e1baff4ee4d3c3d3131b22724e570",
+      "code/qec/surface_code/data_mapping.py": "4d04a0da22f181342934c5da7f5904cc1e28f9389d441553d7694ff51d90d2e6",
+      "code/qec/surface_code/memory_circuit.py": "873f424bbef6225360c761686e5e14086b6539564b75cc3c3122ecec1c111a4d",
+      "code/qec/surface_code/stim_sample_io.py": "2d5ee73af71c986c805e59fbcb8ceb07ce8ff6d9345220db0177539b6debf4de",
+      "code/scripts/local_run.sh": "e49a58c1b49a9c9cf3df32b37e66df6b569fb183e5dc0246cd765e1fad003b7b",
+      "code/training/__init__.py": "82dc1055cab1a71f714497561fd34e67d1ac3384a4fca42a74bed883e511365b",
+      "code/training/capture.py": "3899c28933a0dc826298f8be3d516e07438a23f081c757238b33008dc4ae1988",
+      "code/training/distributed.py": "3500a1ebdbbc8df2c3b68d1bd1eef63e09400f7ab7a1508fe9b20ec3a564f4f4",
+      "code/training/logging.py": "90929597f73e004d5e7e7456a697e5c3710cc915e90fd85dccd7e2713b37da5b",
+      "code/training/utils.py": "69e913a497bceb89d5f33f4006b6a5b63a01229232a59478e03c963e70b51da1",
+      "code/workflows/__init__.py": "7c880d0736b1fdfb4daaf17a3d5aae02669dc36d622e53759d8fd55cf8a6d4ea",
+      "code/workflows/config_validator.py": "8ba346cd650517cec3757c96bc9026103e7076b90c9c2192d9b0c069e8b6315f",
+      "conf/config_ideaA_gt_order3.yaml": "d65248fa70483f2ccef9aeff2e8b6f2b9c812b9ca03f5e6415ef559d68e1d381"
+     },
+     "pymatching": "2.4.0",
+     "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+     "stim": "1.16.0",
+     "torch": "2.11.0+cu130",
+     "torch_cuda_version": "13.0"
+    },
+    "what": "G's own comparison of NVIDIA's rows with what the run stored for every shot of E (PLAN_MEDIDA_G.md section 2); no forward pass of my copy is made here"
+   },
+   "vendor_status": "ok"
+  },
+  "4": {
+   "X": {
+    "agreement_with_the_screen": {
+     "decisions_differing_inside_the_margin": 0,
+     "decisions_differing_outside_the_margin": 0,
+     "delta_all_max": 3.146845952528565e-05,
+     "delta_near_max": 3.8035085414556136e-06,
+     "shots": 64
+    },
+    "blocks": 1,
+    "changed": {},
+    "counts": {
+     "both_right": 0,
+     "both_wrong": 0,
+     "matcher_wrong_only": 0,
+     "pipeline_wrong_only": 0
+    },
+    "counts_by_the_screen": {
+     "both_right": 0,
+     "both_wrong": 0,
+     "matcher_wrong_only": 0,
+     "pipeline_wrong_only": 0
+    },
+    "first_and_last_seed": [
+     40677000,
+     40677000
+    ],
+    "groups": {
+     "c": 0,
+     "d01": 0,
+     "d10": 0,
+     "n01": 0,
+     "n10": 0,
+     "n11": 0,
+     "s": 0,
+     "shots": 0,
+     "t": 0,
+     "w": 0,
+     "y": 0
+    },
+    "in_margin_both_right": null,
+    "reevaluated": {
+     "both_wrong": 0,
+     "discordant": 0,
+     "sample": 0,
+     "technical": 64
+    },
+    "screen_in_margin_shots": 0,
+    "seconds_screened": 0.11693596839904785,
+    "shots": 64,
+    "zero_syndrome_shots": 0
+   },
+   "Z": {
+    "agreement_with_the_screen": {
+     "decisions_differing_inside_the_margin": 0,
+     "decisions_differing_outside_the_margin": 0,
+     "delta_all_max": 3.3465297217816214e-05,
+     "delta_near_max": 4.4231589985122e-06,
+     "shots": 64
+    },
+    "blocks": 1,
+    "changed": {},
+    "counts": {
+     "both_right": 0,
+     "both_wrong": 0,
+     "matcher_wrong_only": 0,
+     "pipeline_wrong_only": 0
+    },
+    "counts_by_the_screen": {
+     "both_right": 0,
+     "both_wrong": 0,
+     "matcher_wrong_only": 0,
+     "pipeline_wrong_only": 0
+    },
+    "first_and_last_seed": [
+     40727000,
+     40727000
+    ],
+    "groups": {
+     "c": 0,
+     "d01": 0,
+     "d10": 0,
+     "n01": 0,
+     "n10": 0,
+     "n11": 0,
+     "s": 0,
+     "shots": 0,
+     "t": 0,
+     "w": 0,
+     "y": 0
+    },
+    "in_margin_both_right": null,
+    "reevaluated": {
+     "both_wrong": 0,
+     "discordant": 0,
+     "sample": 0,
+     "technical": 64
+    },
+    "screen_in_margin_shots": 0,
+    "seconds_screened": 0.11434149742126465,
+    "shots": 64,
+    "zero_syndrome_shots": 0
+   },
+   "added_configuration": {
+    "checks": {
+     "(i) the rule reproduces both shipped configurations to within 1e-12": true,
+     "(ii) at the order's p the rule agrees with circuit.noise_from_single_p to 10 decimals": true,
+     "(iii) NVIDIA's loader reads back exactly the 25 numbers": true,
+     "(iii) the driver's configuration choice takes the added file (the launcher is used)": true,
+     "(iv) NVIDIA's circuit built from the file is my circuit at that p, both bases": true
+    },
+    "circuit_sha256": {
+     "X": "f71430363d468a95bb3fe46550c82f2c457aa394e7b0bbdec8bc0416c061287f",
+     "Z": "3089316be1b72b26174967e2a7512ee5459d28d13709aac6faa1043121917134"
+    },
+    "config_name": "config_ideaA_gt_order4",
+    "d": 9,
+    "file": "conf/config_ideaA_gt_order4.yaml",
+    "keys_that_differ_from_config_public": [
+     "data.noise_model.p_cnot_IX",
+     "data.noise_model.p_cnot_IY",
+     "data.noise_model.p_cnot_IZ",
+     "data.noise_model.p_cnot_XI",
+     "data.noise_model.p_cnot_XX",
+     "data.noise_model.p_cnot_XY",
+     "data.noise_model.p_cnot_XZ",
+     "data.noise_model.p_cnot_YI",
+     "data.noise_model.p_cnot_YX",
+     "data.noise_model.p_cnot_YY",
+     "data.noise_model.p_cnot_YZ",
+     "data.noise_model.p_cnot_ZI",
+     "data.noise_model.p_cnot_ZX",
+     "data.noise_model.p_cnot_ZY",
+     "data.noise_model.p_cnot_ZZ",
+     "data.noise_model.p_idle_cnot_X",
+     "data.noise_model.p_idle_cnot_Y",
+     "data.noise_model.p_idle_cnot_Z",
+     "data.noise_model.p_idle_spam_X",
+     "data.noise_model.p_idle_spam_Y",
+     "data.noise_model.p_idle_spam_Z",
+     "data.noise_model.p_meas_X",
+     "data.noise_model.p_meas_Z",
+     "data.noise_model.p_prep_X",
+     "data.noise_model.p_prep_Z",
+     "model_id"
+    ],
+    "lines_changed": {
+     "model_id": 23,
+     "p_cnot_IX": 74,
+     "p_cnot_IY": 75,
+     "p_cnot_IZ": 76,
+     "p_cnot_XI": 77,
+     "p_cnot_XX": 78,
+     "p_cnot_XY": 79,
+     "p_cnot_XZ": 80,
+     "p_cnot_YI": 81,
+     "p_cnot_YX": 82,
+     "p_cnot_YY": 83,
+     "p_cnot_YZ": 84,
+     "p_cnot_ZI": 85,
+     "p_cnot_ZX": 86,
+     "p_cnot_ZY": 87,
+     "p_cnot_ZZ": 88,
+     "p_idle_cnot_X": 65,
+     "p_idle_cnot_Y": 66,
+     "p_idle_cnot_Z": 67,
+     "p_idle_spam_X": 70,
+     "p_idle_spam_Y": 71,
+     "p_idle_spam_Z": 72,
+     "p_meas_X": 62,
+     "p_meas_Z": 63,
+     "p_prep_X": 59,
+     "p_prep_Z": 60
+    },
+    "lines_that_differ_from_the_shipped_text": 26,
+    "model": "accurate",
+    "model_id": 4,
+    "noise_model_sha256_as_nvidia_computes_it": "61418ca9851da7a9e24fb317c77df6c2fa80222e500b3d348d45c01b039ebb8b",
+    "nvidia_commit": "12bbeb13c5cfc1a064171ac91b07aea61f2eaae8",
+    "order": 4,
+    "p": 0.0015,
+    "sha256": "b0e869dc99dd29a2247a156e7f2119e44a16ed8bbcc8789c5e042b38ae96a9b4",
+    "shipped": {
+     "config_public": {
+      "largest_difference_from_the_rule": 0.0,
+      "p": 0.003,
+      "sha256": "d9325b1708b6fdf34a7ecc0a13548f13701990531db28fce53db1cbfc0a63be6"
+     },
+     "config_qec_decoder_r9_fp8": {
+      "largest_difference_from_the_rule": 0.0,
+      "p": 0.006,
+      "sha256": "99cde663cbd61ca413269afa77d3832513c3f4e14c47f28dbecca509e417294f"
+     }
+    },
+    "values": {
+     "p_cnot_IX": 0.0001,
+     "p_cnot_IY": 0.0001,
+     "p_cnot_IZ": 0.0001,
+     "p_cnot_XI": 0.0001,
+     "p_cnot_XX": 0.0001,
+     "p_cnot_XY": 0.0001,
+     "p_cnot_XZ": 0.0001,
+     "p_cnot_YI": 0.0001,
+     "p_cnot_YX": 0.0001,
+     "p_cnot_YY": 0.0001,
+     "p_cnot_YZ": 0.0001,
+     "p_cnot_ZI": 0.0001,
+     "p_cnot_ZX": 0.0001,
+     "p_cnot_ZY": 0.0001,
+     "p_cnot_ZZ": 0.0001,
+     "p_idle_cnot_X": 0.0005,
+     "p_idle_cnot_Y": 0.0005,
+     "p_idle_cnot_Z": 0.0005,
+     "p_idle_spam_X": 0.000999,
+     "p_idle_spam_Y": 0.000999,
+     "p_idle_spam_Z": 0.000999,
+     "p_meas_X": 0.001,
+     "p_meas_Z": 0.001,
+     "p_prep_X": 0.001,
+     "p_prep_Z": 0.001
+    },
+    "values_as_written": {
+     "p_cnot_IX": "0.0001",
+     "p_cnot_IY": "0.0001",
+     "p_cnot_IZ": "0.0001",
+     "p_cnot_XI": "0.0001",
+     "p_cnot_XX": "0.0001",
+     "p_cnot_XY": "0.0001",
+     "p_cnot_XZ": "0.0001",
+     "p_cnot_YI": "0.0001",
+     "p_cnot_YX": "0.0001",
+     "p_cnot_YY": "0.0001",
+     "p_cnot_YZ": "0.0001",
+     "p_cnot_ZI": "0.0001",
+     "p_cnot_ZX": "0.0001",
+     "p_cnot_ZY": "0.0001",
+     "p_cnot_ZZ": "0.0001",
+     "p_idle_cnot_X": "0.0005",
+     "p_idle_cnot_Y": "0.0005",
+     "p_idle_cnot_Z": "0.0005",
+     "p_idle_spam_X": "0.000999",
+     "p_idle_spam_Y": "0.000999",
+     "p_idle_spam_Z": "0.000999",
+     "p_meas_X": "0.001",
+     "p_meas_Z": "0.001",
+     "p_prep_X": "0.001",
+     "p_prep_Z": "0.001"
+    },
+    "what": "the ONE configuration file added to the clone of NVIDIA's repository for this order (PLAN_MEDIDA_G.md section 2): the text of conf/config_public.yaml with only the 25 lines of the noise parameters and the line of model_id changed; no file of NVIDIA's code is changed",
+    "written_utc": "2026-11-27T10:34:30Z"
+   },
+   "blocks": [
+    {
+     "agreement_with_the_screen": {
+      "decisions_differing_inside_the_margin": 0,
+      "decisions_differing_outside_the_margin": 0,
+      "delta_all_max": 3.146845952528565e-05,
+      "delta_near_max": 3.8035085414556136e-06,
+      "shots": 64,
+      "shots_with_a_differing_decision": 0
+     },
+     "basis": "X",
+     "basis_index": 0,
+     "block": 0,
+     "changed": null,
+     "closed_utc": "2026-11-27T10:35:41Z",
+     "counts": null,
+     "counts_by_the_screen": null,
+     "e_part": {
+      "file": "E_k4_X_b00000.npz",
+      "rows": 64,
+      "sha256": "6b626132742bd336aedfdc44a715384c5a3594e4ee442f7ee3e023bd2bf3da52"
+     },
+     "groups": null,
+     "in_margin_both_right": null,
+     "order": 4,
+     "p": 0.0015,
+     "reevaluated": {
+      "technical": 64
+     },
+     "screen_in_margin_shots": 0,
+     "seconds": {
+      "screened": 0.11693596839904785,
+      "until_closed": 4.059222459793091
+     },
+     "seed": 40677000,
+     "shots": 64,
+     "shots_per_second": 547.308077028942,
+     "shots_sha256": "30ed634e03d4265aff4ca4b48972cf2ce7c56e595c17e208635f373e75e5a6d7",
+     "started_utc": "2026-11-27T10:35:37Z",
+     "status": "complete",
+     "zero_syndrome_shots": 0
+    },
+    {
+     "agreement_with_the_screen": {
+      "decisions_differing_inside_the_margin": 0,
+      "decisions_differing_outside_the_margin": 0,
+      "delta_all_max": 3.3465297217816214e-05,
+      "delta_near_max": 4.4231589985122e-06,
+      "shots": 64,
+      "shots_with_a_differing_decision": 0
+     },
+     "basis": "Z",
+     "basis_index": 1,
+     "block": 0,
+     "changed": null,
+     "closed_utc": "2026-11-27T10:35:45Z",
+     "counts": null,
+     "counts_by_the_screen": null,
+     "e_part": {
+      "file": "E_k4_Z_b00000.npz",
+      "rows": 64,
+      "sha256": "900114eed8c9f09749c8c956daad00b65b8b5130834ca3f299a08c69ad84e5f4"
+     },
+     "groups": null,
+     "in_margin_both_right": null,
+     "order": 4,
+     "p": 0.0015,
+     "reevaluated": {
+      "technical": 64
+     },
+     "screen_in_margin_shots": 0,
+     "seconds": {
+      "screened": 0.11434149742126465,
+      "until_closed": 7.706855773925781
+     },
+     "seed": 40727000,
+     "shots": 64,
+     "shots_per_second": 559.7267959873474,
+     "shots_sha256": "72cb5e422fa144c03d794f308077fc8bfc2d12aafdf2d9e804d784131ab16b76",
+     "started_utc": "2026-11-27T10:35:37Z",
+     "status": "complete",
+     "zero_syndrome_shots": 0
+    }
+   ],
+   "blocks_not_counted": [],
+   "both": {
+    "agreement_with_the_screen": {
+     "decisions_differing_inside_the_margin": 0,
+     "decisions_differing_outside_the_margin": 0,
+     "delta_all_max": 3.3465297217816214e-05,
+     "delta_near_max": 4.4231589985122e-06,
+     "shots": 128
+    },
+    "blocks": 2,
+    "changed": {},
+    "counts": {
+     "both_right": 0,
+     "both_wrong": 0,
+     "matcher_wrong_only": 0,
+     "pipeline_wrong_only": 0
+    },
+    "counts_by_the_screen": {
+     "both_right": 0,
+     "both_wrong": 0,
+     "matcher_wrong_only": 0,
+     "pipeline_wrong_only": 0
+    },
+    "first_and_last_seed": [
+     40677000,
+     40727000
+    ],
+    "groups": {
+     "c": 0,
+     "d01": 0,
+     "d10": 0,
+     "n01": 0,
+     "n10": 0,
+     "n11": 0,
+     "s": 0,
+     "shots": 0,
+     "t": 0,
+     "w": 0,
+     "y": 0
+    },
+    "in_margin_both_right": null,
+    "reevaluated": {
+     "both_wrong": 0,
+     "discordant": 0,
+     "sample": 0,
+     "technical": 128
+    },
+    "screen_in_margin_shots": 0,
+    "seconds_screened": 0.2312774658203125,
+    "shots": 128,
+    "zero_syndrome_shots": 0
+   },
+   "circuit_sha256": {
+    "X": "5400f9855d81b9a6cf9cf983f020006c8ed96673b51c07f808a3987bf6087e26",
+    "Z": "8d5b49c1bc53fe7c3cb678cbcd73588e4f55665f518d1deb4038d1adea5df3bf"
+   },
+   "cut_by": null,
+   "cut_detail": null,
+   "d": 9,
+   "ended_utc": "2026-11-27T10:35:45Z",
+   "goes_to_nvidias_code": true,
+   "limit_min": 5.0,
+   "margin": 0.014029439426623824,
+   "matcher": {
+    "X": {
+     "decomposed_model_sha256": "f33453737bb41e9a1da20fbeba74e269cf6033c8161af2298bfd603409a24abb",
+     "detectors": 720,
+     "edges": 3296
+    },
+    "Z": {
+     "decomposed_model_sha256": "b4bddef8ab4d33b894e9f682043b25f5c38462a2c519755c8b1581dacfdea3ea",
+     "detectors": 720,
+     "edges": 3296
+    }
+   },
+   "model": "accurate",
+   "order": 4,
+   "p": 0.0015,
+   "role": "G3",
+   "role_kind": "comparison",
+   "sample_rule": "of the shots on which both are right and the screen has a decision inside the margin (N_in), those fixed by the SHA-256 of the shot's identity, 1 in 10; every shot of D and of W; in the technical test every shot",
+   "seconds": 7.8279948234558105,
+   "shots_made": 128,
+   "shots_per_second": 553.4477799036748,
+   "shots_planned": 128,
+   "started_utc": "2026-11-27T10:35:37Z",
+   "status": "complete",
+   "stopping_checks": [
+    [
+     "basis X, rule 1a: NVIDIA's circuit is mine",
+     "passed"
+    ],
+    [
+     "basis X, rule 1a: its network input is mine on every row",
+     "passed"
+    ],
+    [
+     "basis X, rule 1a: PyMatching alone (driver) is mine on every row",
+     "passed"
+    ],
+    [
+     "basis X, rule 1a: fp64, its network input is, on every row, the one compared with mine",
+     "passed"
+    ],
+    [
+     "basis X, rule 1a: asshipped, its network input is, on every row, the one compared with mine",
+     "passed"
+    ],
+    [
+     "basis X, rule 1a: asshipped_nocompile, its network input is, on every row, the one compared with mine",
+     "passed"
+    ],
+    [
+     "basis X, rule 1a: double precision, every decision",
+     "passed"
+    ],
+    [
+     "basis X, rule 1a: double precision, the residual",
+     "passed"
+    ],
+    [
+     "basis X, rule 1a: double precision, the prediction",
+     "passed"
+    ],
+    [
+     "basis X, rule 1a: double precision, the logits to one millionth",
+     "passed"
+    ],
+    [
+     "basis X, rule 1b: asshipped, no decision differs outside the margin",
+     "passed"
+    ],
+    [
+     "basis X, rule 1b: asshipped_nocompile, no decision differs outside the margin",
+     "passed"
+    ],
+    [
+     "basis X, rule 2: fp64, no correction on the zero-syndrome row",
+     "passed"
+    ],
+    [
+     "basis X, rule 2: asshipped, no correction on the zero-syndrome row",
+     "passed"
+    ],
+    [
+     "basis X, rule 2: asshipped_nocompile, no correction on the zero-syndrome row",
+     "passed"
+    ],
+    [
+     "basis X, rule 1a: PyMatching alone of the unmodified program (compile1) is mine",
+     "passed"
+    ],
+    [
+     "basis X, rule 2: the unmodified program (compile1) leaves the zero-syndrome row alone",
+     "passed"
+    ],
+    [
+     "basis X, rule 1a: PyMatching alone of the unmodified program (compile0) is mine",
+     "passed"
+    ],
+    [
+     "basis X, rule 2: the unmodified program (compile0) leaves the zero-syndrome row alone",
+     "passed"
+    ],
+    [
+     "basis X, rule 1b: the vendor's outcome is mine on every shot with no decision inside the margin",
+     "passed"
+    ],
+    [
+     "basis Z, rule 1a: NVIDIA's circuit is mine",
+     "passed"
+    ],
+    [
+     "basis Z, rule 1a: its network input is mine on every row",
+     "passed"
+    ],
+    [
+     "basis Z, rule 1a: PyMatching alone (driver) is mine on every row",
+     "passed"
+    ],
+    [
+     "basis Z, rule 1a: fp64, its network input is, on every row, the one compared with mine",
+     "passed"
+    ],
+    [
+     "basis Z, rule 1a: asshipped, its network input is, on every row, the one compared with mine",
+     "passed"
+    ],
+    [
+     "basis Z, rule 1a: asshipped_nocompile, its network input is, on every row, the one compared with mine",
+     "passed"
+    ],
+    [
+     "basis Z, rule 1a: double precision, every decision",
+     "passed"
+    ],
+    [
+     "basis Z, rule 1a: double precision, the residual",
+     "passed"
+    ],
+    [
+     "basis Z, rule 1a: double precision, the prediction",
+     "passed"
+    ],
+    [
+     "basis Z, rule 1a: double precision, the logits to one millionth",
+     "passed"
+    ],
+    [
+     "basis Z, rule 1b: asshipped, no decision differs outside the margin",
+     "passed"
+    ],
+    [
+     "basis Z, rule 1b: asshipped_nocompile, no decision differs outside the margin",
+     "passed"
+    ],
+    [
+     "basis Z, rule 2: fp64, no correction on the zero-syndrome row",
+     "passed"
+    ],
+    [
+     "basis Z, rule 2: asshipped, no correction on the zero-syndrome row",
+     "passed"
+    ],
+    [
+     "basis Z, rule 2: asshipped_nocompile, no correction on the zero-syndrome row",
+     "passed"
+    ],
+    [
+     "basis Z, rule 1a: PyMatching alone of the unmodified program (compile1) is mine",
+     "passed"
+    ],
+    [
+     "basis Z, rule 2: the unmodified program (compile1) leaves the zero-syndrome row alone",
+     "passed"
+    ],
+    [
+     "basis Z, rule 1a: PyMatching alone of the unmodified program (compile0) is mine",
+     "passed"
+    ],
+    [
+     "basis Z, rule 2: the unmodified program (compile0) leaves the zero-syndrome row alone",
+     "passed"
+    ],
+    [
+     "basis Z, rule 1b: the vendor's outcome is mine on every shot with no decision inside the margin",
+     "passed"
+    ]
+   ],
+   "vendor": {
+    "added_configuration": {
+     "checks": {
+      "(i) the rule reproduces both shipped configurations to within 1e-12": true,
+      "(ii) at the order's p the rule agrees with circuit.noise_from_single_p to 10 decimals": true,
+      "(iii) NVIDIA's loader reads back exactly the 25 numbers": true,
+      "(iii) the driver's configuration choice takes the added file (the launcher is used)": true,
+      "(iv) NVIDIA's circuit built from the file is my circuit at that p, both bases": true
+     },
+     "circuit_sha256": {
+      "X": "f71430363d468a95bb3fe46550c82f2c457aa394e7b0bbdec8bc0416c061287f",
+      "Z": "3089316be1b72b26174967e2a7512ee5459d28d13709aac6faa1043121917134"
+     },
+     "config_name": "config_ideaA_gt_order4",
+     "d": 9,
+     "file": "conf/config_ideaA_gt_order4.yaml",
+     "keys_that_differ_from_config_public": [
+      "data.noise_model.p_cnot_IX",
+      "data.noise_model.p_cnot_IY",
+      "data.noise_model.p_cnot_IZ",
+      "data.noise_model.p_cnot_XI",
+      "data.noise_model.p_cnot_XX",
+      "data.noise_model.p_cnot_XY",
+      "data.noise_model.p_cnot_XZ",
+      "data.noise_model.p_cnot_YI",
+      "data.noise_model.p_cnot_YX",
+      "data.noise_model.p_cnot_YY",
+      "data.noise_model.p_cnot_YZ",
+      "data.noise_model.p_cnot_ZI",
+      "data.noise_model.p_cnot_ZX",
+      "data.noise_model.p_cnot_ZY",
+      "data.noise_model.p_cnot_ZZ",
+      "data.noise_model.p_idle_cnot_X",
+      "data.noise_model.p_idle_cnot_Y",
+      "data.noise_model.p_idle_cnot_Z",
+      "data.noise_model.p_idle_spam_X",
+      "data.noise_model.p_idle_spam_Y",
+      "data.noise_model.p_idle_spam_Z",
+      "data.noise_model.p_meas_X",
+      "data.noise_model.p_meas_Z",
+      "data.noise_model.p_prep_X",
+      "data.noise_model.p_prep_Z",
+      "model_id"
+     ],
+     "lines_changed": {
+      "model_id": 23,
+      "p_cnot_IX": 74,
+      "p_cnot_IY": 75,
+      "p_cnot_IZ": 76,
+      "p_cnot_XI": 77,
+      "p_cnot_XX": 78,
+      "p_cnot_XY": 79,
+      "p_cnot_XZ": 80,
+      "p_cnot_YI": 81,
+      "p_cnot_YX": 82,
+      "p_cnot_YY": 83,
+      "p_cnot_YZ": 84,
+      "p_cnot_ZI": 85,
+      "p_cnot_ZX": 86,
+      "p_cnot_ZY": 87,
+      "p_cnot_ZZ": 88,
+      "p_idle_cnot_X": 65,
+      "p_idle_cnot_Y": 66,
+      "p_idle_cnot_Z": 67,
+      "p_idle_spam_X": 70,
+      "p_idle_spam_Y": 71,
+      "p_idle_spam_Z": 72,
+      "p_meas_X": 62,
+      "p_meas_Z": 63,
+      "p_prep_X": 59,
+      "p_prep_Z": 60
+     },
+     "lines_that_differ_from_the_shipped_text": 26,
+     "model": "accurate",
+     "model_id": 4,
+     "noise_model_sha256_as_nvidia_computes_it": "61418ca9851da7a9e24fb317c77df6c2fa80222e500b3d348d45c01b039ebb8b",
+     "nvidia_commit": "12bbeb13c5cfc1a064171ac91b07aea61f2eaae8",
+     "order": 4,
+     "p": 0.0015,
+     "sha256": "b0e869dc99dd29a2247a156e7f2119e44a16ed8bbcc8789c5e042b38ae96a9b4",
+     "shipped": {
+      "config_public": {
+       "largest_difference_from_the_rule": 0.0,
+       "p": 0.003,
+       "sha256": "d9325b1708b6fdf34a7ecc0a13548f13701990531db28fce53db1cbfc0a63be6"
+      },
+      "config_qec_decoder_r9_fp8": {
+       "largest_difference_from_the_rule": 0.0,
+       "p": 0.006,
+       "sha256": "99cde663cbd61ca413269afa77d3832513c3f4e14c47f28dbecca509e417294f"
+      }
+     },
+     "values": {
+      "p_cnot_IX": 0.0001,
+      "p_cnot_IY": 0.0001,
+      "p_cnot_IZ": 0.0001,
+      "p_cnot_XI": 0.0001,
+      "p_cnot_XX": 0.0001,
+      "p_cnot_XY": 0.0001,
+      "p_cnot_XZ": 0.0001,
+      "p_cnot_YI": 0.0001,
+      "p_cnot_YX": 0.0001,
+      "p_cnot_YY": 0.0001,
+      "p_cnot_YZ": 0.0001,
+      "p_cnot_ZI": 0.0001,
+      "p_cnot_ZX": 0.0001,
+      "p_cnot_ZY": 0.0001,
+      "p_cnot_ZZ": 0.0001,
+      "p_idle_cnot_X": 0.0005,
+      "p_idle_cnot_Y": 0.0005,
+      "p_idle_cnot_Z": 0.0005,
+      "p_idle_spam_X": 0.000999,
+      "p_idle_spam_Y": 0.000999,
+      "p_idle_spam_Z": 0.000999,
+      "p_meas_X": 0.001,
+      "p_meas_Z": 0.001,
+      "p_prep_X": 0.001,
+      "p_prep_Z": 0.001
+     },
+     "values_as_written": {
+      "p_cnot_IX": "0.0001",
+      "p_cnot_IY": "0.0001",
+      "p_cnot_IZ": "0.0001",
+      "p_cnot_XI": "0.0001",
+      "p_cnot_XX": "0.0001",
+      "p_cnot_XY": "0.0001",
+      "p_cnot_XZ": "0.0001",
+      "p_cnot_YI": "0.0001",
+      "p_cnot_YX": "0.0001",
+      "p_cnot_YY": "0.0001",
+      "p_cnot_YZ": "0.0001",
+      "p_cnot_ZI": "0.0001",
+      "p_cnot_ZX": "0.0001",
+      "p_cnot_ZY": "0.0001",
+      "p_cnot_ZZ": "0.0001",
+      "p_idle_cnot_X": "0.0005",
+      "p_idle_cnot_Y": "0.0005",
+      "p_idle_cnot_Z": "0.0005",
+      "p_idle_spam_X": "0.000999",
+      "p_idle_spam_Y": "0.000999",
+      "p_idle_spam_Z": "0.000999",
+      "p_meas_X": "0.001",
+      "p_meas_Z": "0.001",
+      "p_prep_X": "0.001",
+      "p_prep_Z": "0.001"
+     },
+     "what": "the ONE configuration file added to the clone of NVIDIA's repository for this order (PLAN_MEDIDA_G.md section 2): the text of conf/config_public.yaml with only the 25 lines of the noise parameters and the line of model_id changed; no file of NVIDIA's code is changed",
+     "written_utc": "2026-11-27T10:34:30Z"
+    },
+    "bases": {
+     "X": {
+      "circuit_is_mine": true,
+      "copies": 191,
+      "decisions_per_shot": 2097,
+      "n_shots": 64,
+      "rows": 256,
+      "rows_whose_network_input_differs": 0,
+      "rows_whose_pymatching_alone_differs": 0,
+      "shots_on_which_the_four_as_shipped_runs_do_not_agree": 0,
+      "shots_with_a_decision_inside_the_margin": 0,
+      "zero_rows": 1
+     },
+     "Z": {
+      "circuit_is_mine": true,
+      "copies": 191,
+      "decisions_per_shot": 2097,
+      "n_shots": 64,
+      "rows": 256,
+      "rows_whose_network_input_differs": 0,
+      "rows_whose_pymatching_alone_differs": 0,
+      "shots_on_which_the_four_as_shipped_runs_do_not_agree": 0,
+      "shots_with_a_decision_inside_the_margin": 0,
+      "zero_rows": 1
+     }
+    },
+    "case": "accurate_d9_T9_p0.0015",
+    "check_failed": false,
+    "config_name": "config_ideaA_gt_order4",
+    "counts": null,
+    "d": 9,
+    "decisions_differing_inside_the_margin_by_run": {
+     "asshipped": 0,
+     "asshipped_nocompile": 0
+    },
+    "defect": [],
+    "driver": {
+     "device": "cuda",
+     "noise_model": {
+      "p_cnot_IX": 0.0001,
+      "p_cnot_IY": 0.0001,
+      "p_cnot_IZ": 0.0001,
+      "p_cnot_XI": 0.0001,
+      "p_cnot_XX": 0.0001,
+      "p_cnot_XY": 0.0001,
+      "p_cnot_XZ": 0.0001,
+      "p_cnot_YI": 0.0001,
+      "p_cnot_YX": 0.0001,
+      "p_cnot_YY": 0.0001,
+      "p_cnot_YZ": 0.0001,
+      "p_cnot_ZI": 0.0001,
+      "p_cnot_ZX": 0.0001,
+      "p_cnot_ZY": 0.0001,
+      "p_cnot_ZZ": 0.0001,
+      "p_idle_cnot_X": 0.0005,
+      "p_idle_cnot_Y": 0.0005,
+      "p_idle_cnot_Z": 0.0005,
+      "p_idle_spam_X": 0.000999,
+      "p_idle_spam_Y": 0.000999,
+      "p_idle_spam_Z": 0.000999,
+      "p_meas_X": 0.001,
+      "p_meas_Z": 0.001,
+      "p_prep_X": 0.001,
+      "p_prep_Z": 0.001
+     },
+     "noise_model_sha256": "61418ca9851da7a9e24fb317c77df6c2fa80222e500b3d348d45c01b039ebb8b",
+     "runner_batch_size": 2048
+    },
+    "dump": "/kaggle/working/ideaA_work/measure_g_t/nvidia_k4",
+    "dump_exit_code": "0",
+    "dump_ran_out_of_its_minutes": false,
+    "errors": [],
+    "file_sha256": "73c0842ee5e427a6234b7a185259bd7180b67f93ad866106b613c3fe8c87bc42",
+    "finished_utc": "2026-11-27T10:41:04Z",
+    "flags": [],
+    "hard": [],
+    "has_vendor_outcomes": true,
+    "incomplete": [],
+    "listed": {
+     "note": "technical test: no shot is listed (plan section 5)"
+    },
+    "manifest": {
+     "deployed_tier": "complete",
+     "device": "cuda",
+     "driver_sha256": "3348ee8cc01fe8df32c58c8bea684e13d334e6d8d1855fb382a706751ad782b0",
+     "exact_tier_complete": true,
+     "finished_utc": "2026-11-27T10:40:59Z",
+     "no_zero_row": true,
+     "nvidia_commit": "12bbeb13c5cfc1a064171ac91b07aea61f2eaae8",
+     "problems": [],
+     "shots": 256,
+     "shots_file_sha256": "73c0842ee5e427a6234b7a185259bd7180b67f93ad866106b613c3fe8c87bc42",
+     "variants": [
+      "fp64",
+      "asshipped",
+      "asshipped_nocompile"
+     ]
+    },
+    "margin_of_rule_1b": 0.014029439426623824,
+    "model": "accurate",
+    "n_rows": 256,
+    "note": "technical test: no count by decoder and no outcome shot by shot are reported",
+    "order": 4,
+    "p": 0.0015,
+    "rows_per_second": {
+     "asshipped/X": 247.6578879205459,
+     "asshipped/Z": 6666.926354350998,
+     "asshipped_nocompile/X": 3688.909050306968,
+     "asshipped_nocompile/Z": 5589.668724686872,
+     "fp64/X": 65.22093400490198,
+     "fp64/Z": 72.54898108698694,
+     "runner_compile0 (both bases; its start-up and compilation included)": 23.721532472374147,
+     "runner_compile1 (both bases; its start-up and compilation included)": 16.378847370967907
+    },
+    "runs": {
+     "X": {
+      "asshipped": {
+       "attempts_made_again_by_the_driver": [],
+       "copies_that_disagree_with_the_first_row": 0,
+       "decisions_differing_from_my_double_precision": 0,
+       "decisions_equal_to_1_on_the_zero_syndrome_rows": 0,
+       "deployed_arithmetic": true,
+       "device": "cuda",
+       "logits_dtype": "torch.float16",
+       "network_input_identical_to_the_saved_one": true,
+       "network_input_saved_from_run": "fp64",
+       "of_which_inside_the_margin": 0,
+       "of_which_outside_the_margin": 0,
+       "rows_with_a_decision_differing_inside_the_margin": 0,
+       "status": "ok",
+       "torch_compile_called": true,
+       "torch_compile_confirmed (not required)": true
+      },
+      "asshipped_nocompile": {
+       "attempts_made_again_by_the_driver": [],
+       "copies_that_disagree_with_the_first_row": 0,
+       "decisions_differing_from_my_double_precision": 0,
+       "decisions_equal_to_1_on_the_zero_syndrome_rows": 0,
+       "deployed_arithmetic": true,
+       "device": "cuda",
+       "logits_dtype": "torch.float16",
+       "network_input_identical_to_the_saved_one": true,
+       "network_input_saved_from_run": "fp64",
+       "of_which_inside_the_margin": 0,
+       "of_which_outside_the_margin": 0,
+       "rows_with_a_decision_differing_inside_the_margin": 0,
+       "status": "ok",
+       "torch_compile_called": false,
+       "torch_compile_confirmed (not required)": null
+      },
+      "fp64": {
+       "attempts_made_again_by_the_driver": [],
+       "copies_that_disagree_with_the_first_row": 0,
+       "decisions_differing_from_my_double_precision": 0,
+       "decisions_equal_to_1_on_the_zero_syndrome_rows": 0,
+       "deployed_arithmetic": false,
+       "device": "cuda",
+       "largest_difference_of_a_logit_on_a_decision": 1.6697754290362354e-13,
+       "logits_dtype": "torch.float64",
+       "network_input_identical_to_the_saved_one": true,
+       "network_input_saved_from_run": "fp64",
+       "of_which_inside_the_margin": 0,
+       "of_which_outside_the_margin": 0,
+       "rows_whose_logits_differ_by_more_than_one_millionth": 0,
+       "rows_whose_prediction_differs": 0,
+       "rows_whose_residual_differs": 0,
+       "rows_with_a_decision_differing_inside_the_margin": 0,
+       "status": "ok",
+       "torch_compile_called": false,
+       "torch_compile_confirmed (not required)": null
+      },
+      "runner_compile0": {
+       "attempts": [
+        {
+         "error": null,
+         "method": "launcher",
+         "returncode": 0,
+         "status": "ok"
+        }
+       ],
+       "compile_reported_on (not required)": false,
+       "copies_that_disagree_with_the_first_row": 0,
+       "method": "launcher",
+       "rows_whose_pymatching_alone_differs": 0,
+       "seconds": 21.583765745162964,
+       "status": "ok",
+       "zero_syndrome_rows_with_a_correction": 0
+      },
+      "runner_compile1": {
+       "attempts": [
+        {
+         "error": null,
+         "method": "launcher",
+         "returncode": 0,
+         "status": "ok"
+        }
+       ],
+       "compile_reported_on (not required)": true,
+       "copies_that_disagree_with_the_first_row": 0,
+       "method": "launcher",
+       "rows_whose_pymatching_alone_differs": 0,
+       "seconds": 31.259830951690674,
+       "shots_without_a_decision_inside_the_margin_whose_outcome_differs": 0,
+       "status": "ok",
+       "zero_syndrome_rows_with_a_correction": 0
+      }
+     },
+     "Z": {
+      "asshipped": {
+       "attempts_made_again_by_the_driver": [],
+       "copies_that_disagree_with_the_first_row": 0,
+       "decisions_differing_from_my_double_precision": 0,
+       "decisions_equal_to_1_on_the_zero_syndrome_rows": 0,
+       "deployed_arithmetic": true,
+       "device": "cuda",
+       "logits_dtype": "torch.float16",
+       "network_input_identical_to_the_saved_one": true,
+       "network_input_saved_from_run": "fp64",
+       "of_which_inside_the_margin": 0,
+       "of_which_outside_the_margin": 0,
+       "rows_with_a_decision_differing_inside_the_margin": 0,
+       "status": "ok",
+       "torch_compile_called": true,
+       "torch_compile_confirmed (not required)": true
+      },
+      "asshipped_nocompile": {
+       "attempts_made_again_by_the_driver": [],
+       "copies_that_disagree_with_the_first_row": 0,
+       "decisions_differing_from_my_double_precision": 0,
+       "decisions_equal_to_1_on_the_zero_syndrome_rows": 0,
+       "deployed_arithmetic": true,
+       "device": "cuda",
+       "logits_dtype": "torch.float16",
+       "network_input_identical_to_the_saved_one": true,
+       "network_input_saved_from_run": "fp64",
+       "of_which_inside_the_margin": 0,
+       "of_which_outside_the_margin": 0,
+       "rows_with_a_decision_differing_inside_the_margin": 0,
+       "status": "ok",
+       "torch_compile_called": false,
+       "torch_compile_confirmed (not required)": null
+      },
+      "fp64": {
+       "attempts_made_again_by_the_driver": [],
+       "copies_that_disagree_with_the_first_row": 0,
+       "decisions_differing_from_my_double_precision": 0,
+       "decisions_equal_to_1_on_the_zero_syndrome_rows": 0,
+       "deployed_arithmetic": false,
+       "device": "cuda",
+       "largest_difference_of_a_logit_on_a_decision": 1.9539925233402755e-13,
+       "logits_dtype": "torch.float64",
+       "network_input_identical_to_the_saved_one": true,
+       "network_input_saved_from_run": "fp64",
+       "of_which_inside_the_margin": 0,
+       "of_which_outside_the_margin": 0,
+       "rows_whose_logits_differ_by_more_than_one_millionth": 0,
+       "rows_whose_prediction_differs": 0,
+       "rows_whose_residual_differs": 0,
+       "rows_with_a_decision_differing_inside_the_margin": 0,
+       "status": "ok",
+       "torch_compile_called": false,
+       "torch_compile_confirmed (not required)": null
+      },
+      "runner_compile0": {
+       "attempts": [
+        {
+         "error": null,
+         "method": "launcher",
+         "returncode": 0,
+         "status": "ok"
+        }
+       ],
+       "compile_reported_on (not required)": false,
+       "copies_that_disagree_with_the_first_row": 0,
+       "method": "launcher",
+       "rows_whose_pymatching_alone_differs": 0,
+       "seconds": 21.583765745162964,
+       "status": "ok",
+       "zero_syndrome_rows_with_a_correction": 0
+      },
+      "runner_compile1": {
+       "attempts": [
+        {
+         "error": null,
+         "method": "launcher",
+         "returncode": 0,
+         "status": "ok"
+        }
+       ],
+       "compile_reported_on (not required)": true,
+       "copies_that_disagree_with_the_first_row": 0,
+       "method": "launcher",
+       "rows_whose_pymatching_alone_differs": 0,
+       "seconds": 31.259830951690674,
+       "shots_without_a_decision_inside_the_margin_whose_outcome_differs": 0,
+       "status": "ok",
+       "zero_syndrome_rows_with_a_correction": 0
+      }
+     }
+    },
+    "started_utc": "2026-11-27T10:41:03Z",
+    "status": "ok",
+    "technical_test": true,
+    "vendor_outcome_against_mine": null,
+    "versions": {
+     "cudnn_version": 92700,
+     "driver_sha256": "3348ee8cc01fe8df32c58c8bea684e13d334e6d8d1855fb382a706751ad782b0",
+     "gpu_compute_capability": [
+      7,
+      5
+     ],
+     "gpu_name": "Tesla T4",
+     "numpy": "2.1.3",
+     "nvidia_commit": "12bbeb13c5cfc1a064171ac91b07aea61f2eaae8",
+     "nvidia_files_sha256": {
+      "code/data/__init__.py": "0bc55a7370698350800ca782c94f804324d6217e74cf4e3762e9c01341548d87",
+      "code/data/factory.py": "258376b432f9f731a913652978107cb19e7bcdaa40621a6027a1d958d4f11d13",
+      "code/data/predecoder_transform.py": "4049f464dfa6baa88653da4eb9a387f7dcaefcd21ed3b1b9e6bf3d14db866e5b",
+      "code/evaluation/__init__.py": "651aca50b12823081d2da552b4cbeb3add559a073e60971f4c23b89c9ca6f6ed",
+      "code/evaluation/logical_error_rate.py": "9eeecc88bcc97466477bcc8662af579ff18e317020103d3cb56e7a09cab06cc8",
+      "code/export/__init__.py": "d345aa5b01c25808d517376eab6191fade3c730f98b84dac596e3dcc3a500a50",
+      "code/export/safetensors_utils.py": "8ddd2d3938c402ef14eb13a57d314c8df91b6f4626edbcf1f1c3a30ed8c7b852",
+      "code/model/__init__.py": "dc1394bb9a3021b13f33d054e0a764a75b02bb319b5b94bec3aced300d93837c",
+      "code/model/factory.py": "cd4ad86c5a07e2e6c438bf9341921812e4f642864da77ce24c89aca819054aec",
+      "code/model/predecoder.py": "f44f2a0720a346a026d1203c9b17497df93703dd0faf37d2a4cbc87ce85557d0",
+      "code/model/registry.py": "94bb003b34b40e5e508b099d2fa90d64c38b96b379a2758c806d4b8bd2b96132",
+      "code/qec/__init__.py": "85b58877afe5243815e9194ef5815539cadcebe7f289effcd7ebfe1b34f7b91a",
+      "code/qec/noise_model.py": "ff8f75c914969c09b89413c709a4122357e62662932af1ae94897e3a22270e5d",
+      "code/qec/surface_code/__init__.py": "48595c278bda0e39d30ac2d28be55f673d8e1baff4ee4d3c3d3131b22724e570",
+      "code/qec/surface_code/data_mapping.py": "4d04a0da22f181342934c5da7f5904cc1e28f9389d441553d7694ff51d90d2e6",
+      "code/qec/surface_code/memory_circuit.py": "873f424bbef6225360c761686e5e14086b6539564b75cc3c3122ecec1c111a4d",
+      "code/qec/surface_code/stim_sample_io.py": "2d5ee73af71c986c805e59fbcb8ceb07ce8ff6d9345220db0177539b6debf4de",
+      "code/scripts/local_run.sh": "e49a58c1b49a9c9cf3df32b37e66df6b569fb183e5dc0246cd765e1fad003b7b",
+      "code/training/__init__.py": "82dc1055cab1a71f714497561fd34e67d1ac3384a4fca42a74bed883e511365b",
+      "code/training/capture.py": "3899c28933a0dc826298f8be3d516e07438a23f081c757238b33008dc4ae1988",
+      "code/training/distributed.py": "3500a1ebdbbc8df2c3b68d1bd1eef63e09400f7ab7a1508fe9b20ec3a564f4f4",
+      "code/training/logging.py": "90929597f73e004d5e7e7456a697e5c3710cc915e90fd85dccd7e2713b37da5b",
+      "code/training/utils.py": "69e913a497bceb89d5f33f4006b6a5b63a01229232a59478e03c963e70b51da1",
+      "code/workflows/__init__.py": "7c880d0736b1fdfb4daaf17a3d5aae02669dc36d622e53759d8fd55cf8a6d4ea",
+      "code/workflows/config_validator.py": "8ba346cd650517cec3757c96bc9026103e7076b90c9c2192d9b0c069e8b6315f",
+      "conf/config_ideaA_gt_order4.yaml": "b0e869dc99dd29a2247a156e7f2119e44a16ed8bbcc8789c5e042b38ae96a9b4"
+     },
+     "pymatching": "2.4.0",
+     "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+     "stim": "1.16.0",
+     "torch": "2.11.0+cu130",
+     "torch_cuda_version": "13.0"
+    },
+    "what": "G's own comparison of NVIDIA's rows with what the run stored for every shot of E (PLAN_MEDIDA_G.md section 2); no forward pass of my copy is made here"
+   },
+   "vendor_status": "ok"
+  }
+ },
+ "parts": [
+  {
+   "T": 9,
+   "d": 9,
+   "double_precision": {
+    "fallback": null,
+    "mode": "worker",
+    "passes": 256,
+    "process": {
+     "pid": 479,
+     "threads": {
+      "MKL_NUM_THREADS": "2",
+      "OMP_NUM_THREADS": "2",
+      "OPENBLAS_NUM_THREADS": "2"
+     },
+     "weights_sha256": "22db7ad25b584d7588493d6ef815381c8d1263cfb29f212391a591b285ad0a05"
+    },
+    "seconds_computing": 8.90064549446106,
+    "threads_of_the_process": 2,
+    "what": "pipeline.run_network(net, dets, d, T, basis, mode='f64') -- my copy in double precision",
+    "workers_asked": 1
+   },
+   "margin": 0.014380839148401492,
+   "model": "fast",
+   "orders": [
+    1,
+    2
+   ],
+   "port_check": {
+    "decisions_differing_inside_the_margin": 0,
+    "decisions_differing_outside_the_margin": 0,
+    "file": "g_port_check_fast_d9.json",
+    "inputs": 400,
+    "inputs_violating_a_limit": 0,
+    "largest_difference_near_the_threshold": 7.5800048995322555e-06,
+    "largest_difference_over_all_decisions": 4.588005987216093e-05,
+    "limits": {
+     "delta_all": 0.01,
+     "delta_near": 0.001,
+     "margin": 0.014380839148401492,
+     "near": 1.0
+    },
+    "non_finite_screen_logits": 0,
+    "passed": true,
+    "seconds_per_double_precision_pass": 0.03331169724464417
+   },
+   "rule2": {
+    "cases": [
+     {
+      "basis": "X",
+      "my_copy_f64": {
+       "largest_decision_logit": -4.6952834305319815,
+       "n_decisions_on": 0,
+       "pre_L": 0,
+       "residual_weight": 0,
+       "smallest_abs_decision_logit": 4.6952834305319815
+      },
+      "order": 1,
+      "p": 0.0015,
+      "port": {
+       "largest_decision_logit": -4.695282936096191,
+       "n_decisions_on": 0,
+       "non_finite": 0,
+       "non_finite_decisions": 0,
+       "smallest_abs_decision_logit": 4.695282936096191
+      }
+     },
+     {
+      "basis": "Z",
+      "my_copy_f64": {
+       "largest_decision_logit": -4.7544271347371305,
+       "n_decisions_on": 0,
+       "pre_L": 0,
+       "residual_weight": 0,
+       "smallest_abs_decision_logit": 4.7544271347371305
+      },
+      "order": 1,
+      "p": 0.0015,
+      "port": {
+       "largest_decision_logit": -4.754426956176758,
+       "n_decisions_on": 0,
+       "non_finite": 0,
+       "non_finite_decisions": 0,
+       "smallest_abs_decision_logit": 4.754426956176758
+      }
+     },
+     {
+      "basis": "X",
+      "my_copy_f64": {
+       "largest_decision_logit": -4.6952834305319815,
+       "n_decisions_on": 0,
+       "pre_L": 0,
+       "residual_weight": 0,
+       "smallest_abs_decision_logit": 4.6952834305319815
+      },
+      "order": 2,
+      "p": 0.001,
+      "port": {
+       "largest_decision_logit": -4.695282936096191,
+       "n_decisions_on": 0,
+       "non_finite": 0,
+       "non_finite_decisions": 0,
+       "smallest_abs_decision_logit": 4.695282936096191
+      }
+     },
+     {
+      "basis": "Z",
+      "my_copy_f64": {
+       "largest_decision_logit": -4.7544271347371305,
+       "n_decisions_on": 0,
+       "pre_L": 0,
+       "residual_weight": 0,
+       "smallest_abs_decision_logit": 4.7544271347371305
+      },
+      "order": 2,
+      "p": 0.001,
+      "port": {
+       "largest_decision_logit": -4.754426956176758,
+       "n_decisions_on": 0,
+       "non_finite": 0,
+       "non_finite_decisions": 0,
+       "smallest_abs_decision_logit": 4.754426956176758
+      }
+     }
+    ],
+    "fires": false,
+    "port_non_finite": 0,
+    "what": "the zero syndrome through my copy in double precision and through the screen, per order and basis, before the shots (plan section 2); on NVIDIA's module it is checked when its code runs, through the zero-syndrome row of the file handed to it"
+   },
+   "screen": {
+    "block_shots_fixed": null,
+    "calls": 12,
+    "cols_bytes": 2000000000.0,
+    "cpu_fallback": false,
+    "device": "cuda",
+    "dtype": "float32",
+    "gpu_capability": [
+     7,
+     5
+    ],
+    "gpu_name": "Tesla T4",
+    "layers": 4,
+    "max_block_shots": 64,
+    "on_gpu": true,
+    "seconds_launching_and_waiting": 0.7207400798797607,
+    "settings": {
+     "allow_tf32_cudnn": false,
+     "allow_tf32_matmul": false,
+     "cublas_workspace_config": ":4096:8",
+     "cuda_available": true,
+     "cuda_runtime": "13.0",
+     "cudnn_benchmark": false,
+     "cudnn_deterministic": true,
+     "cudnn_version": 92700,
+     "deterministic_algorithms": true,
+     "errors_while_setting": {},
+     "float32_matmul_precision": "highest",
+     "torch": "2.11.0+cu130"
+    },
+    "shots": 660,
+    "tf32_probe_exact": true,
+    "weights_sha256": "22db7ad25b584d7588493d6ef815381c8d1263cfb29f212391a591b285ad0a05",
+    "what": "PyTorch port of src/model.py (im2col + torch.matmul per block, bias added after, GELU tanh), written from model.py, not from NVIDIA's code; its decisions decide nothing by themselves"
+   },
+   "weights_sha256": "22db7ad25b584d7588493d6ef815381c8d1263cfb29f212391a591b285ad0a05"
+  },
+  {
+   "T": 11,
+   "d": 11,
+   "double_precision": {
+    "fallback": null,
+    "mode": "worker",
+    "passes": 128,
+    "process": {
+     "pid": 486,
+     "threads": {
+      "MKL_NUM_THREADS": "2",
+      "OMP_NUM_THREADS": "2",
+      "OPENBLAS_NUM_THREADS": "2"
+     },
+     "weights_sha256": "22db7ad25b584d7588493d6ef815381c8d1263cfb29f212391a591b285ad0a05"
+    },
+    "seconds_computing": 8.507938146591187,
+    "threads_of_the_process": 2,
+    "what": "pipeline.run_network(net, dets, d, T, basis, mode='f64') -- my copy in double precision",
+    "workers_asked": 1
+   },
+   "margin": 0.014380839148401492,
+   "model": "fast",
+   "orders": [
+    3
+   ],
+   "port_check": {
+    "decisions_differing_inside_the_margin": 0,
+    "decisions_differing_outside_the_margin": 0,
+    "file": "g_port_check_fast_d11.json",
+    "inputs": 200,
+    "inputs_violating_a_limit": 0,
+    "largest_difference_near_the_threshold": 9.113254582526764e-06,
+    "largest_difference_over_all_decisions": 8.815651050397832e-05,
+    "limits": {
+     "delta_all": 0.01,
+     "delta_near": 0.001,
+     "margin": 0.014380839148401492,
+     "near": 1.0
+    },
+    "non_finite_screen_logits": 0,
+    "passed": true,
+    "seconds_per_double_precision_pass": 0.06680238366127014
+   },
+   "rule2": {
+    "cases": [
+     {
+      "basis": "X",
+      "my_copy_f64": {
+       "largest_decision_logit": -4.6952834305319815,
+       "n_decisions_on": 0,
+       "pre_L": 0,
+       "residual_weight": 0,
+       "smallest_abs_decision_logit": 4.6952834305319815
+      },
+      "order": 3,
+      "p": 0.0015,
+      "port": {
+       "largest_decision_logit": -4.695283889770508,
+       "n_decisions_on": 0,
+       "non_finite": 0,
+       "non_finite_decisions": 0,
+       "smallest_abs_decision_logit": 4.695283889770508
+      }
+     },
+     {
+      "basis": "Z",
+      "my_copy_f64": {
+       "largest_decision_logit": -4.7544271347371305,
+       "n_decisions_on": 0,
+       "pre_L": 0,
+       "residual_weight": 0,
+       "smallest_abs_decision_logit": 4.7544271347371305
+      },
+      "order": 3,
+      "p": 0.0015,
+      "port": {
+       "largest_decision_logit": -4.754427433013916,
+       "n_decisions_on": 0,
+       "non_finite": 0,
+       "non_finite_decisions": 0,
+       "smallest_abs_decision_logit": 4.754427433013916
+      }
+     }
+    ],
+    "fires": false,
+    "port_non_finite": 0,
+    "what": "the zero syndrome through my copy in double precision and through the screen, per order and basis, before the shots (plan section 2); on NVIDIA's module it is checked when its code runs, through the zero-syndrome row of the file handed to it"
+   },
+   "screen": {
+    "block_shots_fixed": null,
+    "calls": 6,
+    "cols_bytes": 2000000000.0,
+    "cpu_fallback": false,
+    "device": "cuda",
+    "dtype": "float32",
+    "gpu_capability": [
+     7,
+     5
+    ],
+    "gpu_name": "Tesla T4",
+    "layers": 4,
+    "max_block_shots": 64,
+    "on_gpu": true,
+    "seconds_launching_and_waiting": 0.611126184463501,
+    "settings": {
+     "allow_tf32_cudnn": false,
+     "allow_tf32_matmul": false,
+     "cublas_workspace_config": ":4096:8",
+     "cuda_available": true,
+     "cuda_runtime": "13.0",
+     "cudnn_benchmark": false,
+     "cudnn_deterministic": true,
+     "cudnn_version": 92700,
+     "deterministic_algorithms": true,
+     "errors_while_setting": {},
+     "float32_matmul_precision": "highest",
+     "torch": "2.11.0+cu130"
+    },
+    "shots": 330,
+    "tf32_probe_exact": true,
+    "weights_sha256": "22db7ad25b584d7588493d6ef815381c8d1263cfb29f212391a591b285ad0a05",
+    "what": "PyTorch port of src/model.py (im2col + torch.matmul per block, bias added after, GELU tanh), written from model.py, not from NVIDIA's code; its decisions decide nothing by themselves"
+   },
+   "weights_sha256": "22db7ad25b584d7588493d6ef815381c8d1263cfb29f212391a591b285ad0a05"
+  },
+  {
+   "T": 9,
+   "d": 9,
+   "double_precision": {
+    "fallback": null,
+    "mode": "worker",
+    "passes": 128,
+    "process": {
+     "pid": 490,
+     "threads": {
+      "MKL_NUM_THREADS": "2",
+      "OMP_NUM_THREADS": "2",
+      "OPENBLAS_NUM_THREADS": "2"
+     },
+     "weights_sha256": "a78bc059543aca37a56ca6c7c4ebb791df7830f274a3bfc773e6605ce07e925b"
+    },
+    "seconds_computing": 7.687741041183472,
+    "threads_of_the_process": 2,
+    "what": "pipeline.run_network(net, dets, d, T, basis, mode='f64') -- my copy in double precision",
+    "workers_asked": 1
+   },
+   "margin": 0.014029439426623824,
+   "model": "accurate",
+   "orders": [
+    4
+   ],
+   "port_check": {
+    "decisions_differing_inside_the_margin": 0,
+    "decisions_differing_outside_the_margin": 0,
+    "file": "g_port_check_accurate_d9.json",
+    "inputs": 200,
+    "inputs_violating_a_limit": 0,
+    "largest_difference_near_the_threshold": 6.773382649760684e-06,
+    "largest_difference_over_all_decisions": 3.786717766729453e-05,
+    "limits": {
+     "delta_all": 0.01,
+     "delta_near": 0.001,
+     "margin": 0.014029439426623824,
+     "near": 1.0
+    },
+    "non_finite_screen_logits": 0,
+    "passed": true,
+    "seconds_per_double_precision_pass": 0.0600612485408783
+   },
+   "rule2": {
+    "cases": [
+     {
+      "basis": "X",
+      "my_copy_f64": {
+       "largest_decision_logit": -4.779088786130734,
+       "n_decisions_on": 0,
+       "pre_L": 0,
+       "residual_weight": 0,
+       "smallest_abs_decision_logit": 4.779088786130734
+      },
+      "order": 4,
+      "p": 0.0015,
+      "port": {
+       "largest_decision_logit": -4.77908992767334,
+       "n_decisions_on": 0,
+       "non_finite": 0,
+       "non_finite_decisions": 0,
+       "smallest_abs_decision_logit": 4.77908992767334
+      }
+     },
+     {
+      "basis": "Z",
+      "my_copy_f64": {
+       "largest_decision_logit": -4.948582453197249,
+       "n_decisions_on": 0,
+       "pre_L": 0,
+       "residual_weight": 0,
+       "smallest_abs_decision_logit": 4.948582453197249
+      },
+      "order": 4,
+      "p": 0.0015,
+      "port": {
+       "largest_decision_logit": -4.948582649230957,
+       "n_decisions_on": 0,
+       "non_finite": 0,
+       "non_finite_decisions": 0,
+       "smallest_abs_decision_logit": 4.948582649230957
+      }
+     }
+    ],
+    "fires": false,
+    "port_non_finite": 0,
+    "what": "the zero syndrome through my copy in double precision and through the screen, per order and basis, before the shots (plan section 2); on NVIDIA's module it is checked when its code runs, through the zero-syndrome row of the file handed to it"
+   },
+   "screen": {
+    "block_shots_fixed": null,
+    "calls": 6,
+    "cols_bytes": 2000000000.0,
+    "cpu_fallback": false,
+    "device": "cuda",
+    "dtype": "float32",
+    "gpu_capability": [
+     7,
+     5
+    ],
+    "gpu_name": "Tesla T4",
+    "layers": 6,
+    "max_block_shots": 64,
+    "on_gpu": true,
+    "seconds_launching_and_waiting": 0.5616252422332764,
+    "settings": {
+     "allow_tf32_cudnn": false,
+     "allow_tf32_matmul": false,
+     "cublas_workspace_config": ":4096:8",
+     "cuda_available": true,
+     "cuda_runtime": "13.0",
+     "cudnn_benchmark": false,
+     "cudnn_deterministic": true,
+     "cudnn_version": 92700,
+     "deterministic_algorithms": true,
+     "errors_while_setting": {},
+     "float32_matmul_precision": "highest",
+     "torch": "2.11.0+cu130"
+    },
+    "shots": 330,
+    "tf32_probe_exact": true,
+    "weights_sha256": "a78bc059543aca37a56ca6c7c4ebb791df7830f274a3bfc773e6605ce07e925b",
+    "what": "PyTorch port of src/model.py (im2col + torch.matmul per block, bias added after, GELU tanh), written from model.py, not from NVIDIA's code; its decisions decide nothing by themselves"
+   },
+   "weights_sha256": "a78bc059543aca37a56ca6c7c4ebb791df7830f274a3bfc773e6605ce07e925b"
+  }
+ ],
+ "plan": {
+  "file": "PLAN_MEDIDA_G.md",
+  "sha256_found": "2f2e7074dc8843084355978d5f2a7900e11001a5f7dcbd7c762207154a208d02",
+  "sha256_of_the_first_text": "140d4ba1d68c3e4a94abf162bc622a6a49ba503033a7faacfa81c4121aad6a73",
+  "sha256_pinned": "2f2e7074dc8843084355978d5f2a7900e11001a5f7dcbd7c762207154a208d02"
+ },
+ "reason_of_the_exit_code": null,
+ "refused_start": null,
+ "run": "T",
+ "run_options": {
+  "backlog_wait_s": 150.0,
+  "changed_list_max": 2000,
+  "code_hash": "805f4f90b01425bcbcc544be6eb88aee76f2a6eaf954c071dc75bad8214ed488",
+  "deadline_epoch": 1795778190.0,
+  "device": "auto",
+  "drain_after_stop_s": 90.0,
+  "f64_threads": 2,
+  "f64_workers": 1,
+  "out": "/kaggle/working/ideaA_work/measure_g_t",
+  "plan_path": "/kaggle/working/ideaA_code/PLAN_MEDIDA_G.md",
+  "post_threads": 2,
+  "prior_ledgers": [],
+  "require_gpu": true,
+  "screen_block_shots": null,
+  "start_info": {
+   "pid": 473,
+   "run": "T"
+  },
+  "step_end_epoch": 1795778670.0,
+  "step_end_reserve_s": 120.0,
+  "sub_batch": 2048,
+  "trace": false
+ },
+ "said_with_the_result": [
+  "n01 is exact for each arithmetic over all N shots (every shot on which the matcher is wrong is re-evaluated); n10 is a lower bound (a shot on which only that arithmetic errs and the screen does not is seen only through the 1-in-10 sample): a rejection with n10 > n01 in (a) or (c) cannot be produced by the shots that were not re-evaluated; a rejection with n10 < n01 can, and rests on the sample through (b) and (d)",
+  "NVIDIA's unmodified program was run only on the shots given to it; its count of errors on the N shots is a lower bound; whether it really compiled cannot be checked from outside",
+  "the configuration with which NVIDIA's program ran is its shipped configuration of p = 0.003 with the 25 noise parameters set by the vendor's own single-strength rule at the measured p (it ships none below p = 0.003)",
+  "the interval of the ratio is conditional on the number of discordant shots and on the number of shots on which both are wrong, per order, not adjusted for the four tests; the tests per basis are descriptive",
+  "the margin of rule 1b used at d = 11 is that of d = 9, and for the Accurate model at d = 9 that measured at d = 13; a cut depends on the clock and on the number of passes waiting, never on which decoder erred",
+  "one run of each of G-A, G-B and G-C: nothing is resumed, repeated or extended; no further sampled measurement is added to the paper after G"
+ ],
+ "session": {
+  "code_hash": "805f4f90b01425bcbcc544be6eb88aee76f2a6eaf954c071dc75bad8214ed488",
+  "exit_code_of_the_measurements_process": 0,
+  "flags": [],
+  "gpu": "Tesla T4 (CUDA compute capability 7.5)",
+  "minutes": "9 of 540",
+  "plan_sha": "2f2e7074dc8843084355978d5f2a7900e11001a5f7dcbd7c762207154a208d02",
+  "reason": "the outcome of every order is decided mechanically in the summary (PLAN_MEDIDA_G.md sections 4 and 5)",
+  "rules_sha": "e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a",
+  "status": "THE STEPS OF RUN G-T ENDED",
+  "steps": [
+   [
+    "00_weights_fast",
+    "0",
+    "1"
+   ],
+   [
+    "00_model_fast",
+    "0",
+    "0"
+   ],
+   [
+    "00_weights_accurate",
+    "0",
+    "0"
+   ],
+   [
+    "00_model_accurate",
+    "0",
+    "0"
+   ],
+   [
+    "01_selfcheck_base",
+    "0",
+    "25"
+   ],
+   [
+    "01_selfcheck_g",
+    "0",
+    "61"
+   ],
+   [
+    "02a_setup_nvidia",
+    "0",
+    "41"
+   ],
+   [
+    "02b_add_configs",
+    "0",
+    "3"
+   ],
+   [
+    "03_measure",
+    "0",
+    "76"
+   ],
+   [
+    "04a_file_k1",
+    "0",
+    "1"
+   ],
+   [
+    "04b_reserve_k1",
+    "0",
+    "0"
+   ],
+   [
+    "04c_dump_k1",
+    "0",
+    "83"
+   ],
+   [
+    "04a_file_k2",
+    "0",
+    "0"
+   ],
+   [
+    "04b_reserve_k2",
+    "0",
+    "0"
+   ],
+   [
+    "04c_dump_k2",
+    "0",
+    "72"
+   ],
+   [
+    "04a_file_k3",
+    "0",
+    "1"
+   ],
+   [
+    "04b_reserve_k3",
+    "0",
+    "0"
+   ],
+   [
+    "04c_dump_k3",
+    "0",
+    "78"
+   ],
+   [
+    "04a_file_k4",
+    "0",
+    "0"
+   ],
+   [
+    "04b_reserve_k4",
+    "0",
+    "0"
+   ],
+   [
+    "04c_dump_k4",
+    "0",
+    "77"
+   ],
+   [
+    "04d_compare_k1",
+    "0",
+    "0"
+   ],
+   [
+    "04d_compare_k2",
+    "0",
+    "0"
+   ],
+   [
+    "04d_compare_k3",
+    "0",
+    "1"
+   ],
+   [
+    "04d_compare_k4",
+    "0",
+    "1"
+   ]
+  ],
+  "written_utc": "2026-11-27T10:41:04Z"
+ },
+ "started_utc": "2026-11-27T10:34:30Z",
+ "starts": [
+  {
+   "code_hash": "805f4f90b01425bcbcc544be6eb88aee76f2a6eaf954c071dc75bad8214ed488",
+   "pid": 473,
+   "run": "T",
+   "this_start": true,
+   "utc": "2026-11-27T10:34:31Z"
+  }
+ ],
+ "state_of_the_checkpoint": "finished",
+ "stop_kind": null,
+ "stop_of_the_measurement": null,
+ "technical_test": true,
+ "technical_test_result": {
+  "a_check_of_rule_1_or_2_failed": false,
+  "orders_with_a_failed_check": [],
+  "the_chain_ran": true,
+  "what_it_means": "the chain ran and every stopping check passed"
+ },
+ "throughput": {
+  "seconds_screening_blocks": 0.2312774658203125,
+  "shots_per_second": 553.4477799036748,
+  "shots_screened_by_the_last_part": 128
+ },
+ "timing_seconds": {
+  "bookkeeping": 0.0003535747528076172,
+  "compare_and_match_f64": 0.00993490219116211,
+  "encode": 0.0006411075592041016,
+  "matching": 0.001651763916015625,
+  "postprocess": 0.009374856948852539,
+  "sampling": 0.00939321517944336,
+  "screen_launch": 0.014106035232543945,
+  "screen_wait": 0.19569897651672363
+ },
+ "updated_utc": "2026-11-27T10:35:45Z",
+ "vendor_state": {
+  "orders": {
+   "1": {
+    "compare_rc": "0",
+    "compare_timed_out": "0",
+    "counted_after": {
+     "found": [],
+     "passes": 0
+    },
+    "dump_rc": "0",
+    "dump_timed_out": "0",
+    "file": {
+     "n_rows": 256,
+     "sha256": "0adc11f1526b696b68d089433587e8fa7a2829e21177d2c1200c2e550feb3438",
+     "shots": {
+      "X": 64,
+      "Z": 64
+     }
+    },
+    "reserved": {
+     "passes": 2564,
+     "utc": "2026-11-27T10:35:47Z"
+    },
+    "result": "g_vendor_k1.json",
+    "status": "ok"
+   },
+   "2": {
+    "compare_rc": "0",
+    "compare_timed_out": "0",
+    "counted_after": {
+     "found": [],
+     "passes": 0
+    },
+    "dump_rc": "0",
+    "dump_timed_out": "0",
+    "file": {
+     "n_rows": 256,
+     "sha256": "38a1da6d72466776dfe3bae8228239519916e9c05ac509863e79d59d66078118",
+     "shots": {
+      "X": 64,
+      "Z": 64
+     }
+    },
+    "reserved": {
+     "passes": 2564,
+     "utc": "2026-11-27T10:37:11Z"
+    },
+    "result": "g_vendor_k2.json",
+    "status": "ok"
+   },
+   "3": {
+    "compare_rc": "0",
+    "compare_timed_out": "0",
+    "counted_after": {
+     "found": [],
+     "passes": 0
+    },
+    "dump_rc": "0",
+    "dump_timed_out": "0",
+    "file": {
+     "n_rows": 256,
+     "sha256": "2ce38b54f1de0d1e75e2818b349a6ea799c3d77c1d35fea4c5c426db5ef22016",
+     "shots": {
+      "X": 64,
+      "Z": 64
+     }
+    },
+    "reserved": {
+     "passes": 2564,
+     "utc": "2026-11-27T10:38:24Z"
+    },
+    "result": "g_vendor_k3.json",
+    "status": "ok"
+   },
+   "4": {
+    "compare_rc": "0",
+    "compare_timed_out": "0",
+    "counted_after": {
+     "found": [],
+     "passes": 0
+    },
+    "dump_rc": "0",
+    "dump_timed_out": "0",
+    "file": {
+     "n_rows": 256,
+     "sha256": "73c0842ee5e427a6234b7a185259bd7180b67f93ad866106b613c3fe8c87bc42",
+     "shots": {
+      "X": 64,
+      "Z": 64
+     }
+    },
+    "reserved": {
+     "passes": 2564,
+     "utc": "2026-11-27T10:39:44Z"
+    },
+    "result": "g_vendor_k4.json",
+    "status": "ok"
+   }
+  },
+  "phase_ended": true,
+  "phase_ended_utc": "2026-11-27T10:41:04Z",
+  "phase_started_utc": "2026-11-27T10:35:46Z",
+  "updated_utc": "2026-11-27T10:41:04Z"
+ },
+ "verdict": {
+  "check_failed": {
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false
+  },
+  "exit_code": 0,
+  "has_vendor": {
+   "1": true,
+   "2": true,
+   "3": true,
+   "4": true
+  },
+  "measurement_ended_by_itself": true,
+  "reason": null,
+  "stop_kind": null,
+  "vendor_status": {
+   "1": "ok",
+   "2": "ok",
+   "3": "ok",
+   "4": "ok"
+  }
+ },
+ "versions": {
+  "compared_with_session_1": {
+   "card_differs": false,
+   "note": "a difference is said in the paper (plan section 4)",
+   "session_1": {
+    "card": "T4",
+    "torch": "2.11.0+cu130"
+   },
+   "this_run": {
+    "cards": [
+     "Tesla T4",
+     "Tesla T4",
+     "Tesla T4"
+    ],
+    "cuda": [
+     "13.0",
+     "13.0",
+     "13.0"
+    ],
+    "torch": "2.11.0+cu130"
+   },
+   "torch_differs": false
+  },
+  "logical_cpus": 4,
+  "machine": "x86_64",
+  "numpy": "2.1.3",
+  "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+  "pymatching": "2.4.0",
+  "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+  "stim": "1.16.0",
+  "torch": "2.11.0+cu130"
+ },
+ "what": "results of run G-T of measurement G (PLAN_MEDIDA_G.md): THE TECHNICAL TEST of plan section 5; no count by decoder is reported"
+}

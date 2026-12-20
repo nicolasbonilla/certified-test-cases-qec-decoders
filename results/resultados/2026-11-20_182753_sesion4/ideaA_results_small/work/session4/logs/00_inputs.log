@@ -1,0 +1,7 @@
+PLAN_SESION_4.md SHA-256 0ef808920f5d2e307fedbc7c8e38d9a4b3ce55e2554a10010ccd63655e786305 (the pinned value)
+REGLAS_DE_PARADA.md SHA-256 e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a (the accepted file)
+session-3 inputs: s3_rule3_ledger_accurate.json 91e410f7ca53, s3_rule3_ledger_fast.json 8e51bbe50ba2, section1_results.json 843b3f74f568, session3_summary.json 3a084b1e512b, transfer_results.json e32e5a511cfe
+cases: 490 ({'X': 283, 'Z': 207}); three-fault cases 8; session 3's images at d = 13: 48
+sessions 1-2 inputs: 10 files with their pinned SHA-256; rule 1 of the Accurate model: PASS, margin 0.014029439426623824
+rule 3, Accurate model: prior 48 (session 3: 48; earlier runs of session 4: 0 evaluations, 0 run(s) that tested candidates; declared earlier runs: 0)
+RESULT: INPUTS OK

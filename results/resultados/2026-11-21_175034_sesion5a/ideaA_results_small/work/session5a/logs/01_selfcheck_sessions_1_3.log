@@ -1,0 +1,1414 @@
+pass  test_rules_gate.test_file_hash_and_exit_codes             0.00s
+pass  test_rules_gate.test_malformed_acceptance_is_refused      0.00s
+pass  test_rules_gate.test_misplaced_acceptance_is_refused      0.00s
+pass  test_rules_gate.test_pending_proposal_is_refused          0.00s
+pass  test_rules_gate.test_the_one_accepted_form_is_spelled_the_same_everywhere   0.00s
+pass  test_rules_gate.test_the_yes_is_tied_to_the_text_of_the_block   0.00s
+pass  test_rules_gate.test_the_yes_replaces_the_pending_line_and_is_accepted   0.00s
+pass  test_rules_gate.test_words_after_the_date_and_text_after_the_block_are_refused   0.00s
+pass  test_st_reader.test_exact_rationals                       0.00s
+pass  test_st_reader.test_known_file_table_is_consistent        0.00s
+file        : /tmp/tmpbiufg9w_/renamed_copy.safetensors
+size        : 455 bytes
+sha256      : 5b3dc5103aaa19f62c1c223aaf335e0b92d1116d1e28a858405d9b446acc783e
+header      : 384 bytes of JSON
+published   : NOT VERIFIED: the sha256 is not one of the two published values
+metadata    :
+    k                  = v
+tensors     : 6, 18 elements in total
+    key                    dtype shape                    elements          min          max       max|v|
+    b.f16                  F16   (2, 3)                          6         -1.5        65504        65504
+    a.f32                  F32   (3,)                            3         -2.5         3.25         3.25
+    c.f64                  F64   (1, 2)                          2       1e-300            2            2
+    d.i64                  I64   (2,)                            2           -5            7            7
+    e.u8                   U8    (3,)                            3            0          255          255
+    f.bf16                 BF16  (2,)                            2     0.100098            1            1
+RESULT: OK
+file        : /tmp/tmpbiufg9w_/renamed_copy.safetensors
+size        : 455 bytes
+sha256      : 5b3dc5103aaa19f62c1c223aaf335e0b92d1116d1e28a858405d9b446acc783e
+header      : 384 bytes of JSON
+published   : NOT VERIFIED: the sha256 is not one of the two published values
+metadata    :
+    k                  = v
+tensors     : 6, 18 elements in total
+    key                    dtype shape                    elements          min          max       max|v|
+    b.f16                  F16   (2, 3)                          6         -1.5        65504        65504
+    a.f32                  F32   (3,)                            3         -2.5         3.25         3.25
+    c.f64                  F64   (1, 2)                          2       1e-300            2            2
+    d.i64                  I64   (2,)                            2           -5            7            7
+    e.u8                   U8    (3,)                            3            0          255          255
+    f.bf16                 BF16  (2,)                            2     0.100098            1            1
+ERROR: the sha256 5b3dc5103aaa19f62c1c223aaf335e0b92d1116d1e28a858405d9b446acc783e is not one of the two published values
+RESULT: FAILED
+file        : /tmp/tmpbiufg9w_/renamed_copy.safetensors
+size        : 455 bytes
+sha256      : 5b3dc5103aaa19f62c1c223aaf335e0b92d1116d1e28a858405d9b446acc783e
+header      : 384 bytes of JSON
+published   : NOT VERIFIED: the sha256 is not one of the two published values
+metadata    :
+    k                  = v
+tensors     : 6, 18 elements in total
+    key                    dtype shape                    elements          min          max       max|v|
+    b.f16                  F16   (2, 3)                          6         -1.5        65504        65504
+    a.f32                  F32   (3,)                            3         -2.5         3.25         3.25
+    c.f64                  F64   (1, 2)                          2       1e-300            2            2
+    d.i64                  I64   (2,)                            2           -5            7            7
+    e.u8                   U8    (3,)                            3            0          255          255
+    f.bf16                 BF16  (2,)                            2     0.100098            1            1
+ERROR: sha256 is 5b3dc5103aaa19f62c1c223aaf335e0b92d1116d1e28a858405d9b446acc783e, expected 0000000000000000000000000000000000000000000000000000000000000000
+RESULT: FAILED
+file        : /tmp/tmpbiufg9w_/renamed_copy.safetensors
+size        : 455 bytes
+sha256      : 5b3dc5103aaa19f62c1c223aaf335e0b92d1116d1e28a858405d9b446acc783e
+header      : 384 bytes of JSON
+published   : NOT VERIFIED: the sha256 is not one of the two published values
+metadata    :
+    k                  = v
+tensors     : 6, 18 elements in total
+    key                    dtype shape                    elements          min          max       max|v|
+    b.f16                  F16   (2, 3)                          6         -1.5        65504        65504
+    a.f32                  F32   (3,)                            3         -2.5         3.25         3.25
+    c.f64                  F64   (1, 2)                          2       1e-300            2            2
+    d.i64                  I64   (2,)                            2           -5            7            7
+    e.u8                   U8    (3,)                            3            0          255          255
+    f.bf16                 BF16  (2,)                            2     0.100098            1            1
+RESULT: OK
+file        : /tmp/tmpbiufg9w_/ising_decoder_surface_code_1_fast_r9_v1.0.77_fp16.safetensors
+size        : 455 bytes
+sha256      : 5b3dc5103aaa19f62c1c223aaf335e0b92d1116d1e28a858405d9b446acc783e
+header      : 384 bytes of JSON
+published   : NO: the name is a published file name but the sha256 DOES NOT MATCH the published 22db7ad25b584d7588493d6ef815381c8d1263cfb29f212391a591b285ad0a05
+metadata    :
+    k                  = v
+tensors     : 6, 18 elements in total
+    key                    dtype shape                    elements          min          max       max|v|
+    b.f16                  F16   (2, 3)                          6         -1.5        65504        65504
+    a.f32                  F32   (3,)                            3         -2.5         3.25         3.25
+    c.f64                  F64   (1, 2)                          2       1e-300            2            2
+    d.i64                  I64   (2,)                            2           -5            7            7
+    e.u8                   U8    (3,)                            3            0          255          255
+    f.bf16                 BF16  (2,)                            2     0.100098            1            1
+ERROR: ising_decoder_surface_code_1_fast_r9_v1.0.77_fp16.safetensors does not have the published size/sha256 (1826360 bytes, 22db7ad25b584d7588493d6ef815381c8d1263cfb29f212391a591b285ad0a05)
+RESULT: FAILED
+pass  test_st_reader.test_published_files_are_recognised_by_hash_not_by_name   0.01s
+pass  test_st_reader.test_rejects_bad_files                     0.00s
+file        : /tmp/tmprd1o2i54/synthetic.safetensors
+size        : 487 bytes
+sha256      : 7ad21038a1771617c0eca59b1c18c5e5cf408f98e551a3227744819ba3d661ca
+header      : 416 bytes of JSON
+published   : NOT VERIFIED: the sha256 is not one of the two published values
+metadata    :
+    model_id           = 1
+    quant_format       = fp16
+tensors     : 6, 18 elements in total
+    key                    dtype shape                    elements          min          max       max|v|
+    b.f16                  F16   (2, 3)                          6         -1.5        65504        65504
+    a.f32                  F32   (3,)                            3         -2.5         3.25         3.25
+    c.f64                  F64   (1, 2)                          2       1e-300            2            2
+    d.i64                  I64   (2,)                            2           -5            7            7
+    e.u8                   U8    (3,)                            3            0          255          255
+    f.bf16                 BF16  (2,)                            2     0.100098            1            1
+RESULT: OK
+pass  test_st_reader.test_round_trip_and_hash                   0.01s
+pass  test_model.test_conv_accepts_exact_fractions              0.01s
+pass  test_model.test_conv_blocks_give_the_same_numbers         0.02s
+pass  test_model.test_conv_hand_case_channels                   0.00s
+pass  test_model.test_conv_hand_case_rows_and_columns           0.00s
+pass  test_model.test_conv_hand_case_time_axis                  0.00s
+pass  test_model.test_conv_matches_defining_formula             0.01s
+pass  test_model.test_gelu_values                               0.00s
+pass  test_model.test_load_synthetic_release_shaped_checkpoints   0.39s
+pass  test_model.test_low_precision_modes_run_and_stay_close    0.00s
+pass  test_model.test_rounding_rules                            0.00s
+pass  test_model.test_two_layer_scalar_network                  0.00s
+pass  test_model.test_weights_only_bound_by_hand                0.00s
+pass  test_encode.test_d3_table_by_hand                         0.01s
+pass  test_encode.test_decision_and_read_only_masks_and_the_counts_written_in_the_rules   0.01s
+pass  test_encode.test_encode_inverse_round_trip                0.00s
+pass  test_encode.test_masks_and_values                         0.00s
+pass  test_encode.test_output_voxel_meaning                     0.00s
+pass  test_encode.test_single_detector_lands_on_the_right_voxel   0.00s
+pass  test_encode.test_two_derivations_agree_at_all_distances   0.00s
+pass  test_circuit.test_counts_and_layout                       0.02s
+pass  test_circuit.test_d3_circuit_equals_hand_written_circuit   0.00s
+pass  test_circuit.test_d3_geometry_by_hand                     0.00s
+      d=5 T=5 X decomposed-model statistics: {'num_error_instructions': 1907, 'num_components': 3490, 'max_detectors_per_component': 2, 'components_joining_X_and_Z_detectors': 0, 'components_touching_readout_detectors': 0, 'components_flipping_the_observable': 307}
+      d=5 T=5 Z decomposed-model statistics: {'num_error_instructions': 1912, 'num_components': 3500, 'max_detectors_per_component': 2, 'components_joining_X_and_Z_detectors': 0, 'components_touching_readout_detectors': 0, 'components_flipping_the_observable': 309}
+pass  test_circuit.test_dem_statistics_report                   0.08s
+pass  test_circuit.test_fault_free_injection_gives_no_event     0.02s
+pass  test_circuit.test_noiseless_circuit_fires_no_detector     0.00s
+pass  test_circuit.test_two_paths_agree_d3_all_mechanisms       1.98s
+pass  test_circuit.test_two_paths_agree_d5_sample               4.34s
+pass  test_pipeline.test_decisions_are_exactly_the_voxels_that_change_the_output   7.60s
+pass  test_pipeline.test_end_to_end_with_a_network_that_always_corrects   0.00s
+      d=3 T=3 X: zero-correction pipeline differs from PyMatching alone on 0 of 400 shots; PyMatching alone wrong on 10
+      d=3 T=3 Z: zero-correction pipeline differs from PyMatching alone on 0 of 400 shots; PyMatching alone wrong on 12
+pass  test_pipeline.test_end_to_end_with_a_network_that_never_corrects   0.04s
+pass  test_pipeline.test_postprocess_hand_cases                 0.00s
+pass  test_pipeline.test_postprocess_matches_loop_oracle        0.01s
+pass  test_pipeline.test_threshold_is_inclusive                 0.00s
+pass  test_integration.test_compare_scenarios_on_a_fake_dump    2.30s
+pass  test_integration.test_scan_runs_resumes_and_applies_rule_2   0.50s
+[2026-11-21T12:08:24Z +    10.5s] basis X: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.6
+[2026-11-21T12:08:24Z +    10.5s] basis X: zero syndrome, mode fp16: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.600098
+[2026-11-21T12:08:24Z +    10.5s] basis Z: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.6
+[2026-11-21T12:08:24Z +    10.5s] basis Z: zero syndrome, mode fp16: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.600098
+[2026-11-21T12:08:24Z +    10.6s] basis X: 24 detectors, 178 mechanisms (undecomposed model at p=0.006); circuits {"0.003": "112f3cf511686ff35f98c04f014cb413e2e74096b76b76bc480733e99204676c", "0.006": "44a1b74d98f6d35beeefb798b6ac74b4d154489a72cfa780a1213901b59a7b44"}
+[2026-11-21T12:08:24Z +    10.6s] basis Z: 24 detectors, 177 mechanisms (undecomposed model at p=0.006); circuits {"0.003": "4e626fba0090b3fd0854094b5acee3911caf5862c54d91e351e13851c4213a61", "0.006": "64c39d6a89c6afe719648c2a9f4a73ca9d606c38fd7a55883c2b4db4aa3d054c"}
+[2026-11-21T12:08:24Z +    10.6s] search: batch 7; ledger: 0 started, 20110 allowed; checkpoint every 0 min; time limit none
+[2026-11-21T12:08:24Z +    10.6s] family A basis X: start (budget 10000; 0 already evaluated)
+[2026-11-21T12:08:24Z +    10.6s] basis X: family A: 62 edges in the matcher's graph at p=0.006; exact Dijkstra, then up to 400 runs
+[2026-11-21T12:08:24Z +    10.6s] basis X: family A: W_min 9.843032 (3 edges in the exact path, path 1); 400 runs; 1 distinct minimum-weight paths (path 1 included); 1 kept, 0 dropped (no mechanism), 0 dropped (repeated edge)
+[2026-11-21T12:08:24Z +    10.6s] checkpoint written (X 4, Z 0)
+[2026-11-21T12:08:24Z +    10.6s] family A basis X: candidates exhausted; 4 evaluated
+[2026-11-21T12:08:24Z +    10.6s] family A basis Z: start (budget 10000; 0 already evaluated)
+[2026-11-21T12:08:24Z +    10.6s] basis Z: family A: 62 edges in the matcher's graph at p=0.006; exact Dijkstra, then up to 400 runs
+[2026-11-21T12:08:24Z +    10.6s] basis Z: family A: W_min 10.338163 (3 edges in the exact path, path 1); 400 runs; 1 distinct minimum-weight paths (path 1 included); 1 kept, 0 dropped (no mechanism), 0 dropped (repeated edge)
+[2026-11-21T12:08:24Z +    10.7s] checkpoint written (X 4, Z 4)
+[2026-11-21T12:08:24Z +    10.7s] family A basis Z: candidates exhausted; 4 evaluated
+[2026-11-21T12:08:24Z +    10.7s] family B basis X: start (budget 30; 0 already evaluated)
+[2026-11-21T12:08:24Z +    10.7s] checkpoint written (X 7, Z 4)
+[2026-11-21T12:08:24Z +    10.7s] checkpoint written (X 11, Z 4)
+[2026-11-21T12:08:24Z +    10.7s] checkpoint written (X 15, Z 4)
+[2026-11-21T12:08:24Z +    10.7s] checkpoint written (X 18, Z 4)
+[2026-11-21T12:08:24Z +    10.7s] checkpoint written (X 22, Z 4)
+[2026-11-21T12:08:24Z +    10.7s] checkpoint written (X 25, Z 4)
+[2026-11-21T12:08:24Z +    10.8s] checkpoint written (X 29, Z 4)
+[2026-11-21T12:08:24Z +    10.8s] checkpoint written (X 33, Z 4)
+[2026-11-21T12:08:24Z +    10.8s] family B basis X: steps done; 29 evaluated
+[2026-11-21T12:08:24Z +    10.8s] family B basis Z: start (budget 30; 0 already evaluated)
+[2026-11-21T12:08:24Z +    10.8s] checkpoint written (X 33, Z 7)
+[2026-11-21T12:08:24Z +    10.8s] checkpoint written (X 33, Z 11)
+[2026-11-21T12:08:24Z +    10.8s] checkpoint written (X 33, Z 15)
+[2026-11-21T12:08:25Z +    10.8s] checkpoint written (X 33, Z 19)
+[2026-11-21T12:08:25Z +    10.8s] checkpoint written (X 33, Z 23)
+[2026-11-21T12:08:25Z +    10.9s] checkpoint written (X 33, Z 26)
+[2026-11-21T12:08:25Z +    10.9s] checkpoint written (X 33, Z 29)
+[2026-11-21T12:08:25Z +    10.9s] checkpoint written (X 33, Z 32)
+[2026-11-21T12:08:25Z +    10.9s] family B basis Z: steps done; 28 evaluated
+[2026-11-21T12:08:25Z +    10.9s] family C basis X: start (budget 25; 0 already evaluated)
+[2026-11-21T12:08:25Z +    10.9s] basis X: family C: 5363 pairs of mechanisms share a detector (budget 25)
+[2026-11-21T12:08:25Z +    10.9s] checkpoint written (X 40, Z 32)
+[2026-11-21T12:08:25Z +    10.9s] checkpoint written (X 47, Z 32)
+[2026-11-21T12:08:25Z +    10.9s] checkpoint written (X 54, Z 32)
+[2026-11-21T12:08:25Z +    10.9s] checkpoint written (X 58, Z 32)
+[2026-11-21T12:08:25Z +    10.9s] family C basis X: budget used; 25 evaluated
+[2026-11-21T12:08:25Z +    10.9s] family C basis Z: start (budget 25; 0 already evaluated)
+[2026-11-21T12:08:25Z +    10.9s] basis Z: family C: 5473 pairs of mechanisms share a detector (budget 25)
+[2026-11-21T12:08:25Z +    11.0s] checkpoint written (X 58, Z 39)
+[2026-11-21T12:08:25Z +    11.0s] checkpoint written (X 58, Z 46)
+[2026-11-21T12:08:25Z +    11.0s] checkpoint written (X 58, Z 53)
+[2026-11-21T12:08:25Z +    11.0s] checkpoint written (X 58, Z 57)
+[2026-11-21T12:08:25Z +    11.0s] family C basis Z: budget used; 25 evaluated
+SEARCH WITH 2 TO 4 FAULTS (PLAN_SESION_2.md) -- t
+finished: True   stop reason: None   cap of rule 3 reached: False
+numbers as PLAN_SESION_2.md fixes them: False  (differs in: d, T, budgets, cap, prior_evaluations, a_max_paths, a_max_runs, b_seeds, b_steps, nvidia_min_rows)
+readings and precisions: fixed in PLAN_SESION_2.md section 5 (2026-11-17, evening, before session 2 ran) and followed by the code: D1, rule 3 and session 1: 24,152 prior evaluations (session 1's 23,797 single faults at d = 9 and the 355 of its d = 3 code exercise), the search stops when the total reaches 500,000; D2, section 0: session 1's large outputs are not attached (its two small files travel SHA-256 pinned; the mechanism lists are rebuilt and checked); family A: the exact path is path 1, then the distinct paths of the randomised runs; family B: the chains advance together, the voxels of the score, the mutation draw, duplicate steps, integer acceptance; generators and order; hits and confirmation: the 16-bit emulation inside the search step, NVIDIA's module on at least 256 rows and at most 2,000 distinct hits per basis; section 4, the case below the cap
+weights SHA-256: None
+margin of rule 1b: 0.05 (PLAN_SESION_2.md section 0); emulation fp16/separate (default)
+evaluated and stored: 115; evaluations started (ledger): 115; cap 20110 minus prior evaluations 0
+stop rule 2, basis X: decisions equal to 1 on the zero syndrome: 0
+stop rule 2, basis Z: decisions equal to 1 on the zero syndrome: 0
+family A basis X: 4 of budget 10000 evaluated (candidates exhausted); unused 9996
+family A basis Z: 4 of budget 10000 evaluated (candidates exhausted); unused 9996
+family B basis X: 29 of budget 30 evaluated (steps done); unused 1
+family B basis Z: 28 of budget 30 evaluated (steps done); unused 2
+family C basis X: 25 of budget 25 evaluated (budget used); unused 0
+family C basis Z: 25 of budget 25 evaluated (budget used); unused 0
+family C basis X: 5363 pairs of mechanisms share a detector; fraction evaluated 0.004661570016781652, looked at 0.004661570016781652
+family C basis Z: 5473 pairs of mechanisms share a detector; fraction evaluated 0.004567878677142335, looked at 0.004567878677142335
+family A basis X: W_min 9.843032318320386 (3 edges); path 1 is the exact path: True; 400 runs; 1 distinct minimum-weight paths; kept 1; dropped 0 (no mechanism) and 0 (repeated edge)
+family A basis Z: W_min 10.338162521446053 (3 edges); path 1 is the exact path: True; 400 runs; 1 distinct minimum-weight paths; kept 1; dropped 0 (no mechanism) and 0 (repeated edge)
+basis X: 58 evaluated; HITS 22; both fail 14; inside the margin 37; largest s 38
+    p=0.003: PyMatching alone fails 20 | pipeline fails 36 | HITS 22 | both fail 14
+    p=0.006: PyMatching alone fails 20 | pipeline fails 36 | HITS 22 | both fail 14
+    emulation fp16/separate on 51 candidates: decisions differ on 0; emulated pipeline fails where PyMatching alone succeeds: p=0.003: 22 (not a hit in f64: 0), p=0.006: 22 (not a hit in f64: 0)
+    two-path check: {"checked": 36, "passed": true, "sample": "20 drawn with numpy default_rng(20261199) + every hit (at most 2000)", "seconds": 0.06342458724975586}
+basis Z: 57 evaluated; HITS 19; both fail 13; inside the margin 31; largest s 36
+    p=0.003: PyMatching alone fails 21 | pipeline fails 32 | HITS 19 | both fail 13
+    p=0.006: PyMatching alone fails 21 | pipeline fails 31 | HITS 18 | both fail 13
+    emulation fp16/separate on 46 candidates: decisions differ on 2; emulated pipeline fails where PyMatching alone succeeds: p=0.003: 19 (not a hit in f64: 0), p=0.006: 18 (not a hit in f64: 0)
+    two-path check: {"checked": 33, "passed": true, "sample": "20 drawn with numpy default_rng(20261200) + every hit (at most 2000)", "seconds": 0.05777239799499512}
+HITS IN ALL: 41  (each is only a candidate for a case: rule 4 asks for the confirmation)
+file for NVIDIA's module: {"bases": ["X", "Z"], "file": "t_hits_for_nvidia.npz", "file_sha256": "aef2ad2ab3083a9db2712261c0521f9e2bcb56c173ed0fe11a15623d07d319ee", "hits_per_basis": {"X": 22, "Z": 19}, "hits_sent_per_basis": {"X": 22, "Z": 19}, "n_rows": 22, "truncated": {"X": false, "Z": false}}
+pass  test_search_multi.test_a_whole_search_respects_the_plan_order_and_the_budgets   0.67s
+[2026-11-21T12:08:25Z +    11.2s] checkpoint written (X 6)
+[2026-11-21T12:08:25Z +    11.3s] checkpoint written (X 9)
+pass  test_search_multi.test_dedup_and_budget_of_a_stream       0.04s
+pass  test_search_multi.test_dijkstra_is_exact_and_gives_logical_operators   0.01s
+[2026-11-21T12:08:25Z +    11.3s] basis X: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.6
+[2026-11-21T12:08:25Z +    11.3s] basis X: zero syndrome, mode fp16: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.600098
+[2026-11-21T12:08:25Z +    11.3s] basis Z: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.6
+[2026-11-21T12:08:25Z +    11.3s] basis Z: zero syndrome, mode fp16: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.600098
+[2026-11-21T12:08:25Z +    11.3s] basis X: 24 detectors, 178 mechanisms (undecomposed model at p=0.006); circuits {"0.003": "112f3cf511686ff35f98c04f014cb413e2e74096b76b76bc480733e99204676c", "0.006": "44a1b74d98f6d35beeefb798b6ac74b4d154489a72cfa780a1213901b59a7b44"}
+[2026-11-21T12:08:25Z +    11.3s] basis Z: 24 detectors, 177 mechanisms (undecomposed model at p=0.006); circuits {"0.003": "4e626fba0090b3fd0854094b5acee3911caf5862c54d91e351e13851c4213a61", "0.006": "64c39d6a89c6afe719648c2a9f4a73ca9d606c38fd7a55883c2b4db4aa3d054c"}
+[2026-11-21T12:08:25Z +    11.3s] search: batch 7; ledger: 0 started, 190 allowed; checkpoint every 0 min; time limit none
+[2026-11-21T12:08:25Z +    11.3s] family A basis X: start (budget 40; 0 already evaluated)
+[2026-11-21T12:08:25Z +    11.3s] basis X: family A: 62 edges in the matcher's graph at p=0.006; exact Dijkstra, then up to 400 runs
+[2026-11-21T12:08:25Z +    11.3s] basis X: family A: W_min 9.843032 (3 edges in the exact path, path 1); 400 runs; 1 distinct minimum-weight paths (path 1 included); 1 kept, 0 dropped (no mechanism), 0 dropped (repeated edge)
+[2026-11-21T12:08:25Z +    11.3s] checkpoint written (X 4, Z 0)
+[2026-11-21T12:08:25Z +    11.3s] family A basis X: candidates exhausted; 4 evaluated
+[2026-11-21T12:08:25Z +    11.3s] family A basis Z: start (budget 40; 0 already evaluated)
+[2026-11-21T12:08:25Z +    11.3s] basis Z: family A: 62 edges in the matcher's graph at p=0.006; exact Dijkstra, then up to 400 runs
+[2026-11-21T12:08:25Z +    11.3s] basis Z: family A: W_min 10.338163 (3 edges in the exact path, path 1); 400 runs; 1 distinct minimum-weight paths (path 1 included); 1 kept, 0 dropped (no mechanism), 0 dropped (repeated edge)
+[2026-11-21T12:08:25Z +    11.4s] checkpoint written (X 4, Z 4)
+[2026-11-21T12:08:25Z +    11.4s] family A basis Z: candidates exhausted; 4 evaluated
+[2026-11-21T12:08:25Z +    11.4s] family B basis X: start (budget 30; 0 already evaluated)
+[2026-11-21T12:08:25Z +    11.4s] checkpoint written (X 7, Z 4)
+[2026-11-21T12:08:25Z +    11.4s] checkpoint written (X 11, Z 4)
+[2026-11-21T12:08:25Z +    11.4s] checkpoint written (X 15, Z 4)
+[2026-11-21T12:08:25Z +    11.4s] checkpoint written (X 18, Z 4)
+[2026-11-21T12:08:25Z +    11.4s] checkpoint written (X 22, Z 4)
+[2026-11-21T12:08:25Z +    11.4s] checkpoint written (X 25, Z 4)
+[2026-11-21T12:08:25Z +    11.5s] checkpoint written (X 29, Z 4)
+[2026-11-21T12:08:25Z +    11.5s] checkpoint written (X 33, Z 4)
+[2026-11-21T12:08:25Z +    11.5s] family B basis X: steps done; 29 evaluated
+[2026-11-21T12:08:25Z +    11.5s] family B basis Z: start (budget 30; 0 already evaluated)
+[2026-11-21T12:08:25Z +    11.5s] checkpoint written (X 33, Z 7)
+[2026-11-21T12:08:25Z +    11.5s] checkpoint written (X 33, Z 11)
+[2026-11-21T12:08:25Z +    11.5s] checkpoint written (X 33, Z 15)
+[2026-11-21T12:08:25Z +    11.5s] checkpoint written (X 33, Z 19)
+[2026-11-21T12:08:25Z +    11.5s] checkpoint written (X 33, Z 23)
+[2026-11-21T12:08:25Z +    11.6s] checkpoint written (X 33, Z 26)
+[2026-11-21T12:08:25Z +    11.6s] checkpoint written (X 33, Z 29)
+[2026-11-21T12:08:25Z +    11.6s] checkpoint written (X 33, Z 32)
+[2026-11-21T12:08:25Z +    11.6s] family B basis Z: steps done; 28 evaluated
+[2026-11-21T12:08:25Z +    11.6s] family C basis X: start (budget 25; 0 already evaluated)
+[2026-11-21T12:08:25Z +    11.6s] basis X: family C: 5363 pairs of mechanisms share a detector (budget 25)
+[2026-11-21T12:08:25Z +    11.6s] checkpoint written (X 40, Z 32)
+[2026-11-21T12:08:25Z +    11.6s] checkpoint written (X 47, Z 32)
+[2026-11-21T12:08:25Z +    11.6s] checkpoint written (X 54, Z 32)
+[2026-11-21T12:08:25Z +    11.6s] checkpoint written (X 58, Z 32)
+[2026-11-21T12:08:25Z +    11.6s] family C basis X: budget used; 25 evaluated
+[2026-11-21T12:08:25Z +    11.6s] family C basis Z: start (budget 25; 0 already evaluated)
+[2026-11-21T12:08:25Z +    11.6s] basis Z: family C: 5473 pairs of mechanisms share a detector (budget 25)
+[2026-11-21T12:08:25Z +    11.7s] checkpoint written (X 58, Z 39)
+[2026-11-21T12:08:25Z +    11.7s] checkpoint written (X 58, Z 46)
+[2026-11-21T12:08:25Z +    11.7s] checkpoint written (X 58, Z 53)
+[2026-11-21T12:08:25Z +    11.7s] checkpoint written (X 58, Z 57)
+[2026-11-21T12:08:25Z +    11.7s] family C basis Z: budget used; 25 evaluated
+SEARCH WITH 2 TO 4 FAULTS (PLAN_SESION_2.md) -- t
+finished: True   stop reason: None   cap of rule 3 reached: False
+numbers as PLAN_SESION_2.md fixes them: False  (differs in: d, T, budgets, cap, prior_evaluations, a_max_paths, a_max_runs, b_seeds, b_steps, nvidia_min_rows)
+readings and precisions: fixed in PLAN_SESION_2.md section 5 (2026-11-17, evening, before session 2 ran) and followed by the code: D1, rule 3 and session 1: 24,152 prior evaluations (session 1's 23,797 single faults at d = 9 and the 355 of its d = 3 code exercise), the search stops when the total reaches 500,000; D2, section 0: session 1's large outputs are not attached (its two small files travel SHA-256 pinned; the mechanism lists are rebuilt and checked); family A: the exact path is path 1, then the distinct paths of the randomised runs; family B: the chains advance together, the voxels of the score, the mutation draw, duplicate steps, integer acceptance; generators and order; hits and confirmation: the 16-bit emulation inside the search step, NVIDIA's module on at least 256 rows and at most 2,000 distinct hits per basis; section 4, the case below the cap
+weights SHA-256: None
+margin of rule 1b: 0.05 (PLAN_SESION_2.md section 0); emulation fp16/separate (default)
+evaluated and stored: 115; evaluations started (ledger): 115; cap 190 minus prior evaluations 0
+stop rule 2, basis X: decisions equal to 1 on the zero syndrome: 0
+stop rule 2, basis Z: decisions equal to 1 on the zero syndrome: 0
+family A basis X: 4 of budget 40 evaluated (candidates exhausted); unused 36
+family A basis Z: 4 of budget 40 evaluated (candidates exhausted); unused 36
+family B basis X: 29 of budget 30 evaluated (steps done); unused 1
+family B basis Z: 28 of budget 30 evaluated (steps done); unused 2
+family C basis X: 25 of budget 25 evaluated (budget used); unused 0
+family C basis Z: 25 of budget 25 evaluated (budget used); unused 0
+family C basis X: 5363 pairs of mechanisms share a detector; fraction evaluated 0.004661570016781652, looked at 0.004661570016781652
+family C basis Z: 5473 pairs of mechanisms share a detector; fraction evaluated 0.004567878677142335, looked at 0.004567878677142335
+family A basis X: W_min 9.843032318320386 (3 edges); path 1 is the exact path: True; 400 runs; 1 distinct minimum-weight paths; kept 1; dropped 0 (no mechanism) and 0 (repeated edge)
+family A basis Z: W_min 10.338162521446053 (3 edges); path 1 is the exact path: True; 400 runs; 1 distinct minimum-weight paths; kept 1; dropped 0 (no mechanism) and 0 (repeated edge)
+basis X: 58 evaluated; HITS 22; both fail 14; inside the margin 37; largest s 38
+    p=0.003: PyMatching alone fails 20 | pipeline fails 36 | HITS 22 | both fail 14
+    p=0.006: PyMatching alone fails 20 | pipeline fails 36 | HITS 22 | both fail 14
+    emulation fp16/separate on 51 candidates: decisions differ on 0; emulated pipeline fails where PyMatching alone succeeds: p=0.003: 22 (not a hit in f64: 0), p=0.006: 22 (not a hit in f64: 0)
+    two-path check: {"checked": 36, "passed": true, "sample": "20 drawn with numpy default_rng(20261199) + every hit (at most 2000)", "seconds": 0.06391263008117676}
+basis Z: 57 evaluated; HITS 19; both fail 13; inside the margin 31; largest s 36
+    p=0.003: PyMatching alone fails 21 | pipeline fails 32 | HITS 19 | both fail 13
+    p=0.006: PyMatching alone fails 21 | pipeline fails 31 | HITS 18 | both fail 13
+    emulation fp16/separate on 46 candidates: decisions differ on 2; emulated pipeline fails where PyMatching alone succeeds: p=0.003: 19 (not a hit in f64: 0), p=0.006: 18 (not a hit in f64: 0)
+    two-path check: {"checked": 33, "passed": true, "sample": "20 drawn with numpy default_rng(20261200) + every hit (at most 2000)", "seconds": 0.0585484504699707}
+HITS IN ALL: 41  (each is only a candidate for a case: rule 4 asks for the confirmation)
+file for NVIDIA's module: {"bases": ["X", "Z"], "file": "t_hits_for_nvidia.npz", "file_sha256": "aef2ad2ab3083a9db2712261c0521f9e2bcb56c173ed0fe11a15623d07d319ee", "hits_per_basis": {"X": 22, "Z": 19}, "hits_sent_per_basis": {"X": 22, "Z": 19}, "n_rows": 22, "truncated": {"X": false, "Z": false}}
+[2026-11-21T12:08:26Z +    11.9s] basis X: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.6
+[2026-11-21T12:08:26Z +    11.9s] basis X: zero syndrome, mode fp16: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.600098
+[2026-11-21T12:08:26Z +    11.9s] basis Z: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.6
+[2026-11-21T12:08:26Z +    11.9s] basis Z: zero syndrome, mode fp16: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.600098
+[2026-11-21T12:08:26Z +    11.9s] basis X: 24 detectors, 178 mechanisms (undecomposed model at p=0.006); circuits {"0.003": "112f3cf511686ff35f98c04f014cb413e2e74096b76b76bc480733e99204676c", "0.006": "44a1b74d98f6d35beeefb798b6ac74b4d154489a72cfa780a1213901b59a7b44"}
+[2026-11-21T12:08:26Z +    11.9s] basis Z: 24 detectors, 177 mechanisms (undecomposed model at p=0.006); circuits {"0.003": "4e626fba0090b3fd0854094b5acee3911caf5862c54d91e351e13851c4213a61", "0.006": "64c39d6a89c6afe719648c2a9f4a73ca9d606c38fd7a55883c2b4db4aa3d054c"}
+[2026-11-21T12:08:26Z +    11.9s] search: batch 7; ledger: 0 started, 190 allowed; checkpoint every 0 min; time limit none
+[2026-11-21T12:08:26Z +    11.9s] family A basis X: start (budget 40; 0 already evaluated)
+[2026-11-21T12:08:26Z +    11.9s] basis X: family A: 62 edges in the matcher's graph at p=0.006; exact Dijkstra, then up to 400 runs
+[2026-11-21T12:08:26Z +    11.9s] basis X: family A: W_min 9.843032 (3 edges in the exact path, path 1); 400 runs; 1 distinct minimum-weight paths (path 1 included); 1 kept, 0 dropped (no mechanism), 0 dropped (repeated edge)
+[2026-11-21T12:08:26Z +    11.9s] checkpoint written (X 2, Z 0)
+[2026-11-21T12:08:26Z +    11.9s] family A basis X: stopped: debug stop after 2 evaluations
+SEARCH WITH 2 TO 4 FAULTS (PLAN_SESION_2.md) -- t
+finished: False   stop reason: debug stop after 2 evaluations   cap of rule 3 reached: False
+numbers as PLAN_SESION_2.md fixes them: False  (differs in: d, T, budgets, cap, prior_evaluations, a_max_paths, a_max_runs, b_seeds, b_steps, nvidia_min_rows)
+readings and precisions: fixed in PLAN_SESION_2.md section 5 (2026-11-17, evening, before session 2 ran) and followed by the code: D1, rule 3 and session 1: 24,152 prior evaluations (session 1's 23,797 single faults at d = 9 and the 355 of its d = 3 code exercise), the search stops when the total reaches 500,000; D2, section 0: session 1's large outputs are not attached (its two small files travel SHA-256 pinned; the mechanism lists are rebuilt and checked); family A: the exact path is path 1, then the distinct paths of the randomised runs; family B: the chains advance together, the voxels of the score, the mutation draw, duplicate steps, integer acceptance; generators and order; hits and confirmation: the 16-bit emulation inside the search step, NVIDIA's module on at least 256 rows and at most 2,000 distinct hits per basis; section 4, the case below the cap
+weights SHA-256: None
+margin of rule 1b: 0.05 (PLAN_SESION_2.md section 0); emulation fp16/separate (default)
+evaluated and stored: 2; evaluations started (ledger): 2; cap 190 minus prior evaluations 0
+stop rule 2, basis X: decisions equal to 1 on the zero syndrome: 0
+stop rule 2, basis Z: decisions equal to 1 on the zero syndrome: 0
+family A basis X: 2 of budget 40 evaluated (stopped: debug stop after 2 evaluations); unused 38
+family A basis Z: 0 of budget 40 evaluated (None); unused 40
+family B basis X: 0 of budget 30 evaluated (None); unused 30
+family B basis Z: 0 of budget 30 evaluated (None); unused 30
+family C basis X: 0 of budget 25 evaluated (None); unused 25
+family C basis Z: 0 of budget 25 evaluated (None); unused 25
+family C basis X: None pairs of mechanisms share a detector; fraction evaluated None, looked at None
+family C basis Z: None pairs of mechanisms share a detector; fraction evaluated None, looked at None
+family A basis X: W_min 9.843032318320386 (3 edges); path 1 is the exact path: True; 400 runs; 1 distinct minimum-weight paths; kept 1; dropped 0 (no mechanism) and 0 (repeated edge)
+basis X: 2 evaluated; HITS 0; both fail 2; inside the margin 1; largest s 27
+    p=0.003: PyMatching alone fails 2 | pipeline fails 2 | HITS 0 | both fail 2
+    p=0.006: PyMatching alone fails 2 | pipeline fails 2 | HITS 0 | both fail 2
+    emulation fp16/separate on 2 candidates: decisions differ on 0; emulated pipeline fails where PyMatching alone succeeds: p=0.003: 0 (not a hit in f64: 0), p=0.006: 0 (not a hit in f64: 0)
+    two-path check: {"checked": 2, "passed": true, "sample": "2 drawn with numpy default_rng(20261199) + every hit (at most 2000)", "seconds": 0.007949590682983398}
+basis Z: 0 evaluated; HITS 0; both fail 0; inside the margin 0; largest s None
+    p=0.003: PyMatching alone fails 0 | pipeline fails 0 | HITS 0 | both fail 0
+    p=0.006: PyMatching alone fails 0 | pipeline fails 0 | HITS 0 | both fail 0
+HITS IN ALL: 0
+[2026-11-21T12:08:26Z +    12.0s] basis X: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.6
+[2026-11-21T12:08:26Z +    12.0s] basis X: zero syndrome, mode fp16: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.600098
+[2026-11-21T12:08:26Z +    12.0s] basis Z: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.6
+[2026-11-21T12:08:26Z +    12.0s] basis Z: zero syndrome, mode fp16: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.600098
+[2026-11-21T12:08:26Z +    12.0s] basis X: 24 detectors, 178 mechanisms (undecomposed model at p=0.006); circuits {"0.003": "112f3cf511686ff35f98c04f014cb413e2e74096b76b76bc480733e99204676c", "0.006": "44a1b74d98f6d35beeefb798b6ac74b4d154489a72cfa780a1213901b59a7b44"}
+[2026-11-21T12:08:26Z +    12.0s] basis Z: 24 detectors, 177 mechanisms (undecomposed model at p=0.006); circuits {"0.003": "4e626fba0090b3fd0854094b5acee3911caf5862c54d91e351e13851c4213a61", "0.006": "64c39d6a89c6afe719648c2a9f4a73ca9d606c38fd7a55883c2b4db4aa3d054c"}
+[2026-11-21T12:08:26Z +    12.0s] resumed from /tmp/ideaA_search_test_y7ley9so/t_checkpoint.npz: X 2, Z 0 candidates stored
+[2026-11-21T12:08:26Z +    12.0s] search: batch 7; ledger: 2 started, 188 allowed; checkpoint every 0 min; time limit none
+[2026-11-21T12:08:26Z +    12.0s] family A basis X: start (budget 40; 2 already evaluated)
+[2026-11-21T12:08:26Z +    12.0s] basis X: family A paths read from /tmp/ideaA_search_test_y7ley9so/t_X_paths.json (same code and arguments)
+[2026-11-21T12:08:26Z +    12.0s] checkpoint written (X 4, Z 0)
+[2026-11-21T12:08:26Z +    12.0s] family A basis X: candidates exhausted; 4 evaluated
+[2026-11-21T12:08:26Z +    12.0s] family A basis Z: start (budget 40; 0 already evaluated)
+[2026-11-21T12:08:26Z +    12.0s] basis Z: family A: 62 edges in the matcher's graph at p=0.006; exact Dijkstra, then up to 400 runs
+[2026-11-21T12:08:26Z +    12.0s] basis Z: family A: W_min 10.338163 (3 edges in the exact path, path 1); 400 runs; 1 distinct minimum-weight paths (path 1 included); 1 kept, 0 dropped (no mechanism), 0 dropped (repeated edge)
+[2026-11-21T12:08:26Z +    12.0s] checkpoint written (X 4, Z 4)
+[2026-11-21T12:08:26Z +    12.0s] family A basis Z: candidates exhausted; 4 evaluated
+[2026-11-21T12:08:26Z +    12.0s] family B basis X: start (budget 30; 0 already evaluated)
+[2026-11-21T12:08:26Z +    12.1s] checkpoint written (X 7, Z 4)
+[2026-11-21T12:08:26Z +    12.1s] checkpoint written (X 11, Z 4)
+[2026-11-21T12:08:26Z +    12.1s] checkpoint written (X 15, Z 4)
+[2026-11-21T12:08:26Z +    12.1s] checkpoint written (X 18, Z 4)
+[2026-11-21T12:08:26Z +    12.1s] family B basis X: stopped: debug stop after 20 evaluations
+SEARCH WITH 2 TO 4 FAULTS (PLAN_SESION_2.md) -- t
+finished: False   stop reason: debug stop after 20 evaluations   cap of rule 3 reached: False
+numbers as PLAN_SESION_2.md fixes them: False  (differs in: d, T, budgets, cap, prior_evaluations, a_max_paths, a_max_runs, b_seeds, b_steps, nvidia_min_rows)
+readings and precisions: fixed in PLAN_SESION_2.md section 5 (2026-11-17, evening, before session 2 ran) and followed by the code: D1, rule 3 and session 1: 24,152 prior evaluations (session 1's 23,797 single faults at d = 9 and the 355 of its d = 3 code exercise), the search stops when the total reaches 500,000; D2, section 0: session 1's large outputs are not attached (its two small files travel SHA-256 pinned; the mechanism lists are rebuilt and checked); family A: the exact path is path 1, then the distinct paths of the randomised runs; family B: the chains advance together, the voxels of the score, the mutation draw, duplicate steps, integer acceptance; generators and order; hits and confirmation: the 16-bit emulation inside the search step, NVIDIA's module on at least 256 rows and at most 2,000 distinct hits per basis; section 4, the case below the cap
+weights SHA-256: None
+margin of rule 1b: 0.05 (PLAN_SESION_2.md section 0); emulation fp16/separate (default)
+evaluated and stored: 22; evaluations started (ledger): 22; cap 190 minus prior evaluations 0
+stop rule 2, basis X: decisions equal to 1 on the zero syndrome: 0
+stop rule 2, basis Z: decisions equal to 1 on the zero syndrome: 0
+family A basis X: 4 of budget 40 evaluated (candidates exhausted); unused 36
+family A basis Z: 4 of budget 40 evaluated (candidates exhausted); unused 36
+family B basis X: 14 of budget 30 evaluated (stopped: debug stop after 20 evaluations); unused 16
+family B basis Z: 0 of budget 30 evaluated (None); unused 30
+family C basis X: 0 of budget 25 evaluated (None); unused 25
+family C basis Z: 0 of budget 25 evaluated (None); unused 25
+family C basis X: None pairs of mechanisms share a detector; fraction evaluated None, looked at None
+family C basis Z: None pairs of mechanisms share a detector; fraction evaluated None, looked at None
+family A basis X: W_min 9.843032318320386 (3 edges); path 1 is the exact path: True; 400 runs; 1 distinct minimum-weight paths; kept 1; dropped 0 (no mechanism) and 0 (repeated edge)
+family A basis Z: W_min 10.338162521446053 (3 edges); path 1 is the exact path: True; 400 runs; 1 distinct minimum-weight paths; kept 1; dropped 0 (no mechanism) and 0 (repeated edge)
+basis X: 18 evaluated; HITS 5; both fail 9; inside the margin 9; largest s 30
+    p=0.003: PyMatching alone fails 10 | pipeline fails 14 | HITS 5 | both fail 9
+    p=0.006: PyMatching alone fails 10 | pipeline fails 14 | HITS 5 | both fail 9
+    emulation fp16/separate on 15 candidates: decisions differ on 0; emulated pipeline fails where PyMatching alone succeeds: p=0.003: 5 (not a hit in f64: 0), p=0.006: 5 (not a hit in f64: 0)
+    two-path check: {"checked": 18, "passed": true, "sample": "18 drawn with numpy default_rng(20261199) + every hit (at most 2000)", "seconds": 0.033914804458618164}
+basis Z: 4 evaluated; HITS 0; both fail 3; inside the margin 2; largest s 36
+    p=0.003: PyMatching alone fails 4 | pipeline fails 3 | HITS 0 | both fail 3
+    p=0.006: PyMatching alone fails 4 | pipeline fails 3 | HITS 0 | both fail 3
+    emulation fp16/separate on 4 candidates: decisions differ on 0; emulated pipeline fails where PyMatching alone succeeds: p=0.003: 0 (not a hit in f64: 0), p=0.006: 0 (not a hit in f64: 0)
+    two-path check: {"checked": 4, "passed": true, "sample": "4 drawn with numpy default_rng(20261200) + every hit (at most 2000)", "seconds": 0.010923147201538086}
+HITS IN ALL: 5  (each is only a candidate for a case: rule 4 asks for the confirmation)
+file for NVIDIA's module: {"bases": ["X"], "file": "t_hits_for_nvidia.npz", "file_sha256": "f78ecbee17a3163992bc99f7e88b84bba0d3285b9088be06bad0e8e8e5eceedc", "hits_per_basis": {"X": 5}, "hits_sent_per_basis": {"X": 5}, "n_rows": 8, "truncated": {"X": false}}
+[2026-11-21T12:08:26Z +    12.2s] basis X: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.6
+[2026-11-21T12:08:26Z +    12.2s] basis X: zero syndrome, mode fp16: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.600098
+[2026-11-21T12:08:26Z +    12.2s] basis Z: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.6
+[2026-11-21T12:08:26Z +    12.2s] basis Z: zero syndrome, mode fp16: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.600098
+[2026-11-21T12:08:26Z +    12.2s] basis X: 24 detectors, 178 mechanisms (undecomposed model at p=0.006); circuits {"0.003": "112f3cf511686ff35f98c04f014cb413e2e74096b76b76bc480733e99204676c", "0.006": "44a1b74d98f6d35beeefb798b6ac74b4d154489a72cfa780a1213901b59a7b44"}
+[2026-11-21T12:08:26Z +    12.2s] basis Z: 24 detectors, 177 mechanisms (undecomposed model at p=0.006); circuits {"0.003": "4e626fba0090b3fd0854094b5acee3911caf5862c54d91e351e13851c4213a61", "0.006": "64c39d6a89c6afe719648c2a9f4a73ca9d606c38fd7a55883c2b4db4aa3d054c"}
+[2026-11-21T12:08:26Z +    12.2s] resumed from /tmp/ideaA_search_test_y7ley9so/t_checkpoint.npz: X 18, Z 4 candidates stored
+[2026-11-21T12:08:26Z +    12.2s] search: batch 7; ledger: 22 started, 168 allowed; checkpoint every 0 min; time limit none
+[2026-11-21T12:08:26Z +    12.2s] family A basis X: already done (candidates exhausted; 4 evaluated)
+[2026-11-21T12:08:26Z +    12.2s] family A basis Z: already done (candidates exhausted; 4 evaluated)
+[2026-11-21T12:08:26Z +    12.2s] family B basis X: start (budget 30; 14 already evaluated)
+[2026-11-21T12:08:26Z +    12.2s] checkpoint written (X 22, Z 4)
+[2026-11-21T12:08:26Z +    12.2s] checkpoint written (X 25, Z 4)
+[2026-11-21T12:08:26Z +    12.2s] checkpoint written (X 29, Z 4)
+[2026-11-21T12:08:26Z +    12.2s] checkpoint written (X 33, Z 4)
+[2026-11-21T12:08:26Z +    12.2s] family B basis X: steps done; 29 evaluated
+[2026-11-21T12:08:26Z +    12.2s] family B basis Z: start (budget 30; 0 already evaluated)
+[2026-11-21T12:08:26Z +    12.3s] checkpoint written (X 33, Z 7)
+[2026-11-21T12:08:26Z +    12.3s] checkpoint written (X 33, Z 11)
+[2026-11-21T12:08:26Z +    12.3s] checkpoint written (X 33, Z 15)
+[2026-11-21T12:08:26Z +    12.3s] checkpoint written (X 33, Z 19)
+[2026-11-21T12:08:26Z +    12.3s] checkpoint written (X 33, Z 23)
+[2026-11-21T12:08:26Z +    12.3s] checkpoint written (X 33, Z 26)
+[2026-11-21T12:08:26Z +    12.3s] checkpoint written (X 33, Z 29)
+[2026-11-21T12:08:26Z +    12.3s] checkpoint written (X 33, Z 32)
+[2026-11-21T12:08:26Z +    12.3s] family B basis Z: steps done; 28 evaluated
+[2026-11-21T12:08:26Z +    12.3s] family C basis X: start (budget 25; 0 already evaluated)
+[2026-11-21T12:08:26Z +    12.3s] basis X: family C: 5363 pairs of mechanisms share a detector (budget 25)
+[2026-11-21T12:08:26Z +    12.4s] checkpoint written (X 40, Z 32)
+[2026-11-21T12:08:26Z +    12.4s] checkpoint written (X 47, Z 32)
+[2026-11-21T12:08:26Z +    12.4s] checkpoint written (X 54, Z 32)
+[2026-11-21T12:08:26Z +    12.4s] checkpoint written (X 58, Z 32)
+[2026-11-21T12:08:26Z +    12.4s] family C basis X: budget used; 25 evaluated
+[2026-11-21T12:08:26Z +    12.4s] family C basis Z: start (budget 25; 0 already evaluated)
+[2026-11-21T12:08:26Z +    12.4s] basis Z: family C: 5473 pairs of mechanisms share a detector (budget 25)
+[2026-11-21T12:08:26Z +    12.4s] checkpoint written (X 58, Z 39)
+[2026-11-21T12:08:26Z +    12.4s] checkpoint written (X 58, Z 46)
+[2026-11-21T12:08:26Z +    12.4s] checkpoint written (X 58, Z 53)
+[2026-11-21T12:08:26Z +    12.5s] checkpoint written (X 58, Z 54)
+[2026-11-21T12:08:26Z +    12.5s] family C basis Z: stopped: debug stop after 90 evaluations
+SEARCH WITH 2 TO 4 FAULTS (PLAN_SESION_2.md) -- t
+finished: False   stop reason: debug stop after 90 evaluations   cap of rule 3 reached: False
+numbers as PLAN_SESION_2.md fixes them: False  (differs in: d, T, budgets, cap, prior_evaluations, a_max_paths, a_max_runs, b_seeds, b_steps, nvidia_min_rows)
+readings and precisions: fixed in PLAN_SESION_2.md section 5 (2026-11-17, evening, before session 2 ran) and followed by the code: D1, rule 3 and session 1: 24,152 prior evaluations (session 1's 23,797 single faults at d = 9 and the 355 of its d = 3 code exercise), the search stops when the total reaches 500,000; D2, section 0: session 1's large outputs are not attached (its two small files travel SHA-256 pinned; the mechanism lists are rebuilt and checked); family A: the exact path is path 1, then the distinct paths of the randomised runs; family B: the chains advance together, the voxels of the score, the mutation draw, duplicate steps, integer acceptance; generators and order; hits and confirmation: the 16-bit emulation inside the search step, NVIDIA's module on at least 256 rows and at most 2,000 distinct hits per basis; section 4, the case below the cap
+weights SHA-256: None
+margin of rule 1b: 0.05 (PLAN_SESION_2.md section 0); emulation fp16/separate (default)
+evaluated and stored: 112; evaluations started (ledger): 112; cap 190 minus prior evaluations 0
+stop rule 2, basis X: decisions equal to 1 on the zero syndrome: 0
+stop rule 2, basis Z: decisions equal to 1 on the zero syndrome: 0
+family A basis X: 4 of budget 40 evaluated (candidates exhausted); unused 36
+family A basis Z: 4 of budget 40 evaluated (candidates exhausted); unused 36
+family B basis X: 29 of budget 30 evaluated (steps done); unused 1
+family B basis Z: 28 of budget 30 evaluated (steps done); unused 2
+family C basis X: 25 of budget 25 evaluated (budget used); unused 0
+family C basis Z: 22 of budget 25 evaluated (stopped: debug stop after 90 evaluations); unused 3
+family C basis X: 5363 pairs of mechanisms share a detector; fraction evaluated 0.004661570016781652, looked at 0.004661570016781652
+family C basis Z: 5473 pairs of mechanisms share a detector; fraction evaluated 0.004019733235885255, looked at 0.004019733235885255
+family A basis X: W_min 9.843032318320386 (3 edges); path 1 is the exact path: True; 400 runs; 1 distinct minimum-weight paths; kept 1; dropped 0 (no mechanism) and 0 (repeated edge)
+family A basis Z: W_min 10.338162521446053 (3 edges); path 1 is the exact path: True; 400 runs; 1 distinct minimum-weight paths; kept 1; dropped 0 (no mechanism) and 0 (repeated edge)
+basis X: 58 evaluated; HITS 22; both fail 14; inside the margin 37; largest s 38
+    p=0.003: PyMatching alone fails 20 | pipeline fails 36 | HITS 22 | both fail 14
+    p=0.006: PyMatching alone fails 20 | pipeline fails 36 | HITS 22 | both fail 14
+    emulation fp16/separate on 51 candidates: decisions differ on 0; emulated pipeline fails where PyMatching alone succeeds: p=0.003: 22 (not a hit in f64: 0), p=0.006: 22 (not a hit in f64: 0)
+    two-path check: {"checked": 36, "passed": true, "sample": "20 drawn with numpy default_rng(20261199) + every hit (at most 2000)", "seconds": 0.0645911693572998}
+basis Z: 54 evaluated; HITS 18; both fail 13; inside the margin 29; largest s 36
+    p=0.003: PyMatching alone fails 21 | pipeline fails 31 | HITS 18 | both fail 13
+    p=0.006: PyMatching alone fails 21 | pipeline fails 30 | HITS 17 | both fail 13
+    emulation fp16/separate on 44 candidates: decisions differ on 2; emulated pipeline fails where PyMatching alone succeeds: p=0.003: 18 (not a hit in f64: 0), p=0.006: 17 (not a hit in f64: 0)
+    two-path check: {"checked": 33, "passed": true, "sample": "20 drawn with numpy default_rng(20261200) + every hit (at most 2000)", "seconds": 0.05769228935241699}
+HITS IN ALL: 40  (each is only a candidate for a case: rule 4 asks for the confirmation)
+file for NVIDIA's module: {"bases": ["X", "Z"], "file": "t_hits_for_nvidia.npz", "file_sha256": "6c9c7828c0b9907ca51feb57df7b5bd8e1db0fe986f6220d7e0bdd3b8dbf4264", "hits_per_basis": {"X": 22, "Z": 18}, "hits_sent_per_basis": {"X": 22, "Z": 18}, "n_rows": 22, "truncated": {"X": false, "Z": false}}
+[2026-11-21T12:08:26Z +    12.6s] basis X: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.6
+[2026-11-21T12:08:26Z +    12.6s] basis X: zero syndrome, mode fp16: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.600098
+[2026-11-21T12:08:26Z +    12.6s] basis Z: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.6
+[2026-11-21T12:08:26Z +    12.6s] basis Z: zero syndrome, mode fp16: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.600098
+[2026-11-21T12:08:26Z +    12.7s] basis X: 24 detectors, 178 mechanisms (undecomposed model at p=0.006); circuits {"0.003": "112f3cf511686ff35f98c04f014cb413e2e74096b76b76bc480733e99204676c", "0.006": "44a1b74d98f6d35beeefb798b6ac74b4d154489a72cfa780a1213901b59a7b44"}
+[2026-11-21T12:08:26Z +    12.7s] basis Z: 24 detectors, 177 mechanisms (undecomposed model at p=0.006); circuits {"0.003": "4e626fba0090b3fd0854094b5acee3911caf5862c54d91e351e13851c4213a61", "0.006": "64c39d6a89c6afe719648c2a9f4a73ca9d606c38fd7a55883c2b4db4aa3d054c"}
+[2026-11-21T12:08:26Z +    12.7s] resumed from /tmp/ideaA_search_test_y7ley9so/t_checkpoint.npz: X 58, Z 54 candidates stored
+[2026-11-21T12:08:26Z +    12.7s] search: batch 7; ledger: 112 started, 78 allowed; checkpoint every 0 min; time limit none
+[2026-11-21T12:08:26Z +    12.7s] family A basis X: already done (candidates exhausted; 4 evaluated)
+[2026-11-21T12:08:26Z +    12.7s] family A basis Z: already done (candidates exhausted; 4 evaluated)
+[2026-11-21T12:08:26Z +    12.7s] family B basis X: already done (steps done; 29 evaluated)
+[2026-11-21T12:08:26Z +    12.7s] family B basis Z: already done (steps done; 28 evaluated)
+[2026-11-21T12:08:26Z +    12.7s] family C basis X: already done (budget used; 25 evaluated)
+[2026-11-21T12:08:26Z +    12.7s] family C basis Z: start (budget 25; 22 already evaluated)
+[2026-11-21T12:08:26Z +    12.7s] basis Z: family C: 5473 pairs of mechanisms share a detector (budget 25)
+[2026-11-21T12:08:26Z +    12.7s] checkpoint written (X 58, Z 57)
+[2026-11-21T12:08:26Z +    12.7s] family C basis Z: budget used; 25 evaluated
+SEARCH WITH 2 TO 4 FAULTS (PLAN_SESION_2.md) -- t
+finished: True   stop reason: None   cap of rule 3 reached: False
+numbers as PLAN_SESION_2.md fixes them: False  (differs in: d, T, budgets, cap, prior_evaluations, a_max_paths, a_max_runs, b_seeds, b_steps, nvidia_min_rows)
+readings and precisions: fixed in PLAN_SESION_2.md section 5 (2026-11-17, evening, before session 2 ran) and followed by the code: D1, rule 3 and session 1: 24,152 prior evaluations (session 1's 23,797 single faults at d = 9 and the 355 of its d = 3 code exercise), the search stops when the total reaches 500,000; D2, section 0: session 1's large outputs are not attached (its two small files travel SHA-256 pinned; the mechanism lists are rebuilt and checked); family A: the exact path is path 1, then the distinct paths of the randomised runs; family B: the chains advance together, the voxels of the score, the mutation draw, duplicate steps, integer acceptance; generators and order; hits and confirmation: the 16-bit emulation inside the search step, NVIDIA's module on at least 256 rows and at most 2,000 distinct hits per basis; section 4, the case below the cap
+weights SHA-256: None
+margin of rule 1b: 0.05 (PLAN_SESION_2.md section 0); emulation fp16/separate (default)
+evaluated and stored: 115; evaluations started (ledger): 115; cap 190 minus prior evaluations 0
+stop rule 2, basis X: decisions equal to 1 on the zero syndrome: 0
+stop rule 2, basis Z: decisions equal to 1 on the zero syndrome: 0
+family A basis X: 4 of budget 40 evaluated (candidates exhausted); unused 36
+family A basis Z: 4 of budget 40 evaluated (candidates exhausted); unused 36
+family B basis X: 29 of budget 30 evaluated (steps done); unused 1
+family B basis Z: 28 of budget 30 evaluated (steps done); unused 2
+family C basis X: 25 of budget 25 evaluated (budget used); unused 0
+family C basis Z: 25 of budget 25 evaluated (budget used); unused 0
+family C basis X: 5363 pairs of mechanisms share a detector; fraction evaluated 0.004661570016781652, looked at 0.004661570016781652
+family C basis Z: 5473 pairs of mechanisms share a detector; fraction evaluated 0.004567878677142335, looked at 0.004567878677142335
+family A basis X: W_min 9.843032318320386 (3 edges); path 1 is the exact path: True; 400 runs; 1 distinct minimum-weight paths; kept 1; dropped 0 (no mechanism) and 0 (repeated edge)
+family A basis Z: W_min 10.338162521446053 (3 edges); path 1 is the exact path: True; 400 runs; 1 distinct minimum-weight paths; kept 1; dropped 0 (no mechanism) and 0 (repeated edge)
+basis X: 58 evaluated; HITS 22; both fail 14; inside the margin 37; largest s 38
+    p=0.003: PyMatching alone fails 20 | pipeline fails 36 | HITS 22 | both fail 14
+    p=0.006: PyMatching alone fails 20 | pipeline fails 36 | HITS 22 | both fail 14
+    emulation fp16/separate on 51 candidates: decisions differ on 0; emulated pipeline fails where PyMatching alone succeeds: p=0.003: 22 (not a hit in f64: 0), p=0.006: 22 (not a hit in f64: 0)
+    two-path check: {"checked": 36, "passed": true, "sample": "20 drawn with numpy default_rng(20261199) + every hit (at most 2000)", "seconds": 0.06479215621948242}
+basis Z: 57 evaluated; HITS 19; both fail 13; inside the margin 31; largest s 36
+    p=0.003: PyMatching alone fails 21 | pipeline fails 32 | HITS 19 | both fail 13
+    p=0.006: PyMatching alone fails 21 | pipeline fails 31 | HITS 18 | both fail 13
+    emulation fp16/separate on 46 candidates: decisions differ on 2; emulated pipeline fails where PyMatching alone succeeds: p=0.003: 19 (not a hit in f64: 0), p=0.006: 18 (not a hit in f64: 0)
+    two-path check: {"checked": 33, "passed": true, "sample": "20 drawn with numpy default_rng(20261200) + every hit (at most 2000)", "seconds": 0.05720639228820801}
+HITS IN ALL: 41  (each is only a candidate for a case: rule 4 asks for the confirmation)
+file for NVIDIA's module: {"bases": ["X", "Z"], "file": "t_hits_for_nvidia.npz", "file_sha256": "aef2ad2ab3083a9db2712261c0521f9e2bcb56c173ed0fe11a15623d07d319ee", "hits_per_basis": {"X": 22, "Z": 19}, "hits_sent_per_basis": {"X": 22, "Z": 19}, "n_rows": 22, "truncated": {"X": false, "Z": false}}
+pass  test_search_multi.test_exact_resume_after_interruptions   1.62s
+pass  test_search_multi.test_family_a_subsets_are_distinct_sets_of_the_right_sizes   0.00s
+[2026-11-21T12:08:27Z +    12.9s] basis X: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.6
+[2026-11-21T12:08:27Z +    12.9s] basis X: zero syndrome, mode fp16: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.600098
+[2026-11-21T12:08:27Z +    12.9s] basis X: 24 detectors, 178 mechanisms (undecomposed model at p=0.006); circuits {"0.003": "112f3cf511686ff35f98c04f014cb413e2e74096b76b76bc480733e99204676c", "0.006": "44a1b74d98f6d35beeefb798b6ac74b4d154489a72cfa780a1213901b59a7b44"}
+[2026-11-21T12:08:27Z +    12.9s] search: batch 7; ledger: 0 started, 43 allowed; checkpoint every 0 min; time limit none
+[2026-11-21T12:08:27Z +    12.9s] family A basis X: start (budget 40; 0 already evaluated)
+[2026-11-21T12:08:27Z +    12.9s] basis X: family A: 62 edges in the matcher's graph at p=0.006; exact Dijkstra, then up to 400 runs
+[2026-11-21T12:08:27Z +    12.9s] basis X: family A: W_min 9.843032 (3 edges in the exact path, path 1); 400 runs; 1 distinct minimum-weight paths (path 1 included); 1 kept, 0 dropped (no mechanism), 0 dropped (repeated edge)
+[2026-11-21T12:08:27Z +    12.9s] checkpoint written (X 4)
+[2026-11-21T12:08:27Z +    12.9s] family A basis X: candidates exhausted; 4 evaluated
+[2026-11-21T12:08:27Z +    12.9s] family B basis X: start (budget 3; 0 already evaluated)
+[2026-11-21T12:08:27Z +    13.0s] checkpoint written (X 7)
+[2026-11-21T12:08:27Z +    13.0s] family B basis X: budget used; 3 evaluated
+[2026-11-21T12:08:27Z +    13.0s] family C basis X: start (budget 0; 0 already evaluated)
+[2026-11-21T12:08:27Z +    13.0s] basis X: family C: 5363 pairs of mechanisms share a detector (budget 0)
+[2026-11-21T12:08:27Z +    13.0s] family C basis X: budget used; 0 evaluated
+SEARCH WITH 2 TO 4 FAULTS (PLAN_SESION_2.md) -- t
+finished: True   stop reason: None   cap of rule 3 reached: False
+numbers as PLAN_SESION_2.md fixes them: False  (differs in: d, T, bases, budgets, cap, prior_evaluations, a_max_paths, a_max_runs, b_seeds, b_steps, nvidia_min_rows)
+readings and precisions: fixed in PLAN_SESION_2.md section 5 (2026-11-17, evening, before session 2 ran) and followed by the code: D1, rule 3 and session 1: 24,152 prior evaluations (session 1's 23,797 single faults at d = 9 and the 355 of its d = 3 code exercise), the search stops when the total reaches 500,000; D2, section 0: session 1's large outputs are not attached (its two small files travel SHA-256 pinned; the mechanism lists are rebuilt and checked); family A: the exact path is path 1, then the distinct paths of the randomised runs; family B: the chains advance together, the voxels of the score, the mutation draw, duplicate steps, integer acceptance; generators and order; hits and confirmation: the 16-bit emulation inside the search step, NVIDIA's module on at least 256 rows and at most 2,000 distinct hits per basis; section 4, the case below the cap
+weights SHA-256: None
+margin of rule 1b: 0.05 (PLAN_SESION_2.md section 0); emulation fp16/separate (default)
+evaluated and stored: 7; evaluations started (ledger): 7; cap 43 minus prior evaluations 0
+stop rule 2, basis X: decisions equal to 1 on the zero syndrome: 0
+family A basis X: 4 of budget 40 evaluated (candidates exhausted); unused 36
+family B basis X: 3 of budget 3 evaluated (budget used); unused 0
+family C basis X: 0 of budget 0 evaluated (budget used); unused 0
+family C basis X: 5363 pairs of mechanisms share a detector; fraction evaluated 0.0, looked at 0.0
+family A basis X: W_min 9.843032318320386 (3 edges); path 1 is the exact path: True; 400 runs; 1 distinct minimum-weight paths; kept 1; dropped 0 (no mechanism) and 0 (repeated edge)
+basis X: 7 evaluated; HITS 1; both fail 4; inside the margin 3; largest s 29
+    p=0.003: PyMatching alone fails 5 | pipeline fails 5 | HITS 1 | both fail 4
+    p=0.006: PyMatching alone fails 5 | pipeline fails 5 | HITS 1 | both fail 4
+    emulation fp16/separate on 6 candidates: decisions differ on 0; emulated pipeline fails where PyMatching alone succeeds: p=0.003: 1 (not a hit in f64: 0), p=0.006: 1 (not a hit in f64: 0)
+HITS IN ALL: 1  (each is only a candidate for a case: rule 4 asks for the confirmation)
+file for NVIDIA's module: {"bases": ["X"], "file": "t_hits_for_nvidia.npz", "file_sha256": "60ffb351574a0d231e4c1704b0502a3edf8f7ef6c8c24092cfbe8b846c05f374", "hits_per_basis": {"X": 1}, "hits_sent_per_basis": {"X": 1}, "n_rows": 8, "truncated": {"X": false}}
+INFO family B, budget 3, 4 chains: the cut inside a step did not run
+pass  test_search_multi.test_family_b_stops_inside_a_step_at_its_budget   0.10s
+pass  test_search_multi.test_hit_classification_on_a_constructed_case   0.00s
+[2026-11-21T12:08:27Z +    13.0s] basis X: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.5
+[2026-11-21T12:08:27Z +    13.0s] basis X: zero syndrome, mode fp16: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.5
+[2026-11-21T12:08:27Z +    13.0s] basis Z: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.5
+[2026-11-21T12:08:27Z +    13.0s] basis Z: zero syndrome, mode fp16: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.5
+[2026-11-21T12:08:27Z +    13.0s] basis X: 24 detectors, 178 mechanisms (undecomposed model at p=0.006); circuits {"0.003": "112f3cf511686ff35f98c04f014cb413e2e74096b76b76bc480733e99204676c", "0.006": "44a1b74d98f6d35beeefb798b6ac74b4d154489a72cfa780a1213901b59a7b44"}
+[2026-11-21T12:08:27Z +    13.0s] basis Z: 24 detectors, 177 mechanisms (undecomposed model at p=0.006); circuits {"0.003": "4e626fba0090b3fd0854094b5acee3911caf5862c54d91e351e13851c4213a61", "0.006": "64c39d6a89c6afe719648c2a9f4a73ca9d606c38fd7a55883c2b4db4aa3d054c"}
+[2026-11-21T12:08:27Z +    13.0s] search: batch 7; ledger: 0 started, 190 allowed; checkpoint every 0 min; time limit none
+[2026-11-21T12:08:27Z +    13.0s] family A basis X: start (budget 40; 0 already evaluated)
+[2026-11-21T12:08:27Z +    13.0s] basis X: family A: 62 edges in the matcher's graph at p=0.006; exact Dijkstra, then up to 400 runs
+[2026-11-21T12:08:27Z +    13.0s] basis X: family A: W_min 9.843032 (3 edges in the exact path, path 1); 400 runs; 1 distinct minimum-weight paths (path 1 included); 1 kept, 0 dropped (no mechanism), 0 dropped (repeated edge)
+[2026-11-21T12:08:27Z +    13.0s] checkpoint written (X 4, Z 0)
+[2026-11-21T12:08:27Z +    13.0s] family A basis X: candidates exhausted; 4 evaluated
+[2026-11-21T12:08:27Z +    13.0s] family A basis Z: start (budget 40; 0 already evaluated)
+[2026-11-21T12:08:27Z +    13.0s] basis Z: family A: 62 edges in the matcher's graph at p=0.006; exact Dijkstra, then up to 400 runs
+[2026-11-21T12:08:27Z +    13.1s] basis Z: family A: W_min 10.338163 (3 edges in the exact path, path 1); 400 runs; 1 distinct minimum-weight paths (path 1 included); 1 kept, 0 dropped (no mechanism), 0 dropped (repeated edge)
+[2026-11-21T12:08:27Z +    13.1s] checkpoint written (X 4, Z 4)
+[2026-11-21T12:08:27Z +    13.1s] family A basis Z: candidates exhausted; 4 evaluated
+[2026-11-21T12:08:27Z +    13.1s] family B basis X: start (budget 30; 0 already evaluated)
+[2026-11-21T12:08:27Z +    13.1s] checkpoint written (X 7, Z 4)
+[2026-11-21T12:08:27Z +    13.1s] checkpoint written (X 11, Z 4)
+[2026-11-21T12:08:27Z +    13.1s] checkpoint written (X 15, Z 4)
+[2026-11-21T12:08:27Z +    13.1s] checkpoint written (X 19, Z 4)
+[2026-11-21T12:08:27Z +    13.1s] checkpoint written (X 23, Z 4)
+[2026-11-21T12:08:27Z +    13.2s] checkpoint written (X 27, Z 4)
+[2026-11-21T12:08:27Z +    13.2s] checkpoint written (X 31, Z 4)
+[2026-11-21T12:08:27Z +    13.2s] checkpoint written (X 34, Z 4)
+[2026-11-21T12:08:27Z +    13.2s] family B basis X: budget used; 30 evaluated
+[2026-11-21T12:08:27Z +    13.2s] family B basis Z: start (budget 30; 0 already evaluated)
+[2026-11-21T12:08:27Z +    13.2s] checkpoint written (X 34, Z 7)
+[2026-11-21T12:08:27Z +    13.2s] checkpoint written (X 34, Z 11)
+[2026-11-21T12:08:27Z +    13.2s] checkpoint written (X 34, Z 15)
+[2026-11-21T12:08:27Z +    13.2s] checkpoint written (X 34, Z 19)
+[2026-11-21T12:08:27Z +    13.3s] checkpoint written (X 34, Z 23)
+[2026-11-21T12:08:27Z +    13.3s] checkpoint written (X 34, Z 26)
+[2026-11-21T12:08:27Z +    13.3s] checkpoint written (X 34, Z 29)
+[2026-11-21T12:08:27Z +    13.3s] checkpoint written (X 34, Z 32)
+[2026-11-21T12:08:27Z +    13.3s] family B basis Z: steps done; 28 evaluated
+[2026-11-21T12:08:27Z +    13.3s] family C basis X: start (budget 25; 0 already evaluated)
+[2026-11-21T12:08:27Z +    13.3s] basis X: family C: 5363 pairs of mechanisms share a detector (budget 25)
+[2026-11-21T12:08:27Z +    13.3s] checkpoint written (X 41, Z 32)
+[2026-11-21T12:08:27Z +    13.3s] checkpoint written (X 48, Z 32)
+[2026-11-21T12:08:27Z +    13.3s] checkpoint written (X 55, Z 32)
+[2026-11-21T12:08:27Z +    13.4s] checkpoint written (X 59, Z 32)
+[2026-11-21T12:08:27Z +    13.4s] family C basis X: budget used; 25 evaluated
+[2026-11-21T12:08:27Z +    13.4s] family C basis Z: start (budget 25; 0 already evaluated)
+[2026-11-21T12:08:27Z +    13.4s] basis Z: family C: 5473 pairs of mechanisms share a detector (budget 25)
+[2026-11-21T12:08:27Z +    13.4s] checkpoint written (X 59, Z 39)
+[2026-11-21T12:08:27Z +    13.4s] checkpoint written (X 59, Z 46)
+[2026-11-21T12:08:27Z +    13.4s] checkpoint written (X 59, Z 53)
+[2026-11-21T12:08:27Z +    13.4s] checkpoint written (X 59, Z 57)
+[2026-11-21T12:08:27Z +    13.4s] family C basis Z: budget used; 25 evaluated
+SEARCH WITH 2 TO 4 FAULTS (PLAN_SESION_2.md) -- t
+finished: True   stop reason: None   cap of rule 3 reached: False
+numbers as PLAN_SESION_2.md fixes them: False  (differs in: d, T, budgets, cap, prior_evaluations, a_max_paths, a_max_runs, b_seeds, b_steps, nvidia_min_rows)
+readings and precisions: fixed in PLAN_SESION_2.md section 5 (2026-11-17, evening, before session 2 ran) and followed by the code: D1, rule 3 and session 1: 24,152 prior evaluations (session 1's 23,797 single faults at d = 9 and the 355 of its d = 3 code exercise), the search stops when the total reaches 500,000; D2, section 0: session 1's large outputs are not attached (its two small files travel SHA-256 pinned; the mechanism lists are rebuilt and checked); family A: the exact path is path 1, then the distinct paths of the randomised runs; family B: the chains advance together, the voxels of the score, the mutation draw, duplicate steps, integer acceptance; generators and order; hits and confirmation: the 16-bit emulation inside the search step, NVIDIA's module on at least 256 rows and at most 2,000 distinct hits per basis; section 4, the case below the cap
+weights SHA-256: None
+margin of rule 1b: 0.05 (PLAN_SESION_2.md section 0); emulation fp16/separate (default)
+evaluated and stored: 116; evaluations started (ledger): 116; cap 190 minus prior evaluations 0
+stop rule 2, basis X: decisions equal to 1 on the zero syndrome: 0
+stop rule 2, basis Z: decisions equal to 1 on the zero syndrome: 0
+family A basis X: 4 of budget 40 evaluated (candidates exhausted); unused 36
+family A basis Z: 4 of budget 40 evaluated (candidates exhausted); unused 36
+family B basis X: 30 of budget 30 evaluated (budget used); unused 0
+family B basis Z: 28 of budget 30 evaluated (steps done); unused 2
+family C basis X: 25 of budget 25 evaluated (budget used); unused 0
+family C basis Z: 25 of budget 25 evaluated (budget used); unused 0
+family C basis X: 5363 pairs of mechanisms share a detector; fraction evaluated 0.004661570016781652, looked at 0.004661570016781652
+family C basis Z: 5473 pairs of mechanisms share a detector; fraction evaluated 0.004567878677142335, looked at 0.004567878677142335
+family A basis X: W_min 9.843032318320386 (3 edges); path 1 is the exact path: True; 400 runs; 1 distinct minimum-weight paths; kept 1; dropped 0 (no mechanism) and 0 (repeated edge)
+family A basis Z: W_min 10.338162521446053 (3 edges); path 1 is the exact path: True; 400 runs; 1 distinct minimum-weight paths; kept 1; dropped 0 (no mechanism) and 0 (repeated edge)
+basis X: 59 evaluated; HITS 40; both fail 1; inside the margin 0; largest s 26
+    p=0.003: PyMatching alone fails 18 | pipeline fails 41 | HITS 40 | both fail 1
+    p=0.006: PyMatching alone fails 18 | pipeline fails 41 | HITS 40 | both fail 1
+    emulation fp16/separate on 41 candidates: decisions differ on 0; emulated pipeline fails where PyMatching alone succeeds: p=0.003: 40 (not a hit in f64: 0), p=0.006: 40 (not a hit in f64: 0)
+    two-path check: {"checked": 48, "passed": true, "sample": "20 drawn with numpy default_rng(20261199) + every hit (at most 2000)", "seconds": 0.08217310905456543}
+basis Z: 57 evaluated; HITS 0; both fail 25; inside the margin 0; largest s 17
+    p=0.003: PyMatching alone fails 25 | pipeline fails 25 | HITS 0 | both fail 25
+    p=0.006: PyMatching alone fails 25 | pipeline fails 25 | HITS 0 | both fail 25
+    emulation fp16/separate on 25 candidates: decisions differ on 0; emulated pipeline fails where PyMatching alone succeeds: p=0.003: 0 (not a hit in f64: 0), p=0.006: 0 (not a hit in f64: 0)
+    two-path check: {"checked": 20, "passed": true, "sample": "20 drawn with numpy default_rng(20261200) + every hit (at most 2000)", "seconds": 0.03696393966674805}
+HITS IN ALL: 40  (each is only a candidate for a case: rule 4 asks for the confirmation)
+file for NVIDIA's module: {"bases": ["X"], "file": "t_hits_for_nvidia.npz", "file_sha256": "36c32be94b355c76fcd78e9f873f44591a1d2be71013f72e9cd6d5a782b1188d", "hits_per_basis": {"X": 40}, "hits_sent_per_basis": {"X": 40}, "n_rows": 40, "truncated": {"X": false}}
+CONFIRMATION OF THE HITS WITH NVIDIA'S MODULE (PLAN_SESION_2.md section 2, step 2)
+verdict: AT LEAST ONE HIT HOLDS IN ALL FOUR OF NVIDIA'S AS-SHIPPED RUNS: still only a candidate for a case (rule 4 asks for steps 3 and 4 of the plan) (exit code 30)
+hits examined: 40; confirmed as shipped at some p: 40
+margin of rule 1b used: 0.05
+basis X hit record 4 members [38, 46, 65]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+basis X hit record 5 members [38, 92, 114]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+basis X hit record 7 members [38, 46]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+basis X hit record 8 members [38, 41, 92]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+basis X hit record 9 members [41, 51, 65]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+basis X hit record 11 members [38, 65, 102]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+basis X hit record 12 members [38, 41]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+basis X hit record 16 members [21, 38, 41]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+basis X hit record 17 members [41, 46, 65]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+basis X hit record 20 members [38, 41, 107]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+basis X hit record 21 members [41, 42]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+basis X hit record 22 members [36, 92]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+basis X hit record 23 members [38, 43, 65]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+basis X hit record 25 members [41, 114]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+basis X hit record 27 members [38, 42]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+basis X hit record 28 members [38, 41, 98]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+basis X hit record 30 members [39, 55, 92]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+basis X hit record 31 members [38, 40]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+basis X hit record 32 members [38, 62]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+basis X hit record 33 members [4, 41, 42]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+basis X hit record 34 members [29, 105]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+basis X hit record 35 members [33, 41]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+basis X hit record 36 members [44, 152]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+basis X hit record 37 members [12, 78]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+basis X hit record 39 members [63, 175]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+basis X hit record 40 members [140, 166]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+basis X hit record 42 members [46, 121]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+basis X hit record 43 members [44, 97]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+basis X hit record 44 members [144, 169]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+basis X hit record 45 members [151, 154]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+basis X hit record 46 members [20, 33]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+basis X hit record 47 members [45, 48]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+basis X hit record 48 members [124, 136]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+basis X hit record 50 members [57, 59]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+basis X hit record 51 members [52, 64]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+basis X hit record 52 members [58, 121]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+basis X hit record 53 members [75, 80]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+basis X hit record 54 members [24, 36]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+basis X hit record 57 members [104, 131]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+basis X hit record 58 members [60, 159]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+CONFIRMATION OF THE HITS WITH NVIDIA'S MODULE (PLAN_SESION_2.md section 2, step 2)
+verdict: AT LEAST ONE HIT HOLDS IN ALL FOUR OF NVIDIA'S AS-SHIPPED RUNS: still only a candidate for a case (rule 4 asks for steps 3 and 4 of the plan) (exit code 30)
+hits examined: 40; confirmed as shipped at some p: 40
+margin of rule 1b used: 0.05
+incomplete: no finished case of NVIDIA's module at p=0.006 (step 04 was cut by its time limit, or that case crashed: see the problems recorded by reference_dump.py); the hits are not judged at that p
+basis X hit record 4 members None: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: not examined by NVIDIA's module
+basis X hit record 5 members None: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: not examined by NVIDIA's module
+basis X hit record 7 members None: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: not examined by NVIDIA's module
+basis X hit record 8 members None: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: not examined by NVIDIA's module
+basis X hit record 9 members None: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: not examined by NVIDIA's module
+basis X hit record 11 members None: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: not examined by NVIDIA's module
+basis X hit record 12 members None: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: not examined by NVIDIA's module
+basis X hit record 16 members None: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: not examined by NVIDIA's module
+basis X hit record 17 members None: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: not examined by NVIDIA's module
+basis X hit record 20 members None: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: not examined by NVIDIA's module
+basis X hit record 21 members None: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: not examined by NVIDIA's module
+basis X hit record 22 members None: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: not examined by NVIDIA's module
+basis X hit record 23 members None: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: not examined by NVIDIA's module
+basis X hit record 25 members None: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: not examined by NVIDIA's module
+basis X hit record 27 members None: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: not examined by NVIDIA's module
+basis X hit record 28 members None: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: not examined by NVIDIA's module
+basis X hit record 30 members None: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: not examined by NVIDIA's module
+basis X hit record 31 members None: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: not examined by NVIDIA's module
+basis X hit record 32 members None: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: not examined by NVIDIA's module
+basis X hit record 33 members None: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: not examined by NVIDIA's module
+basis X hit record 34 members None: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: not examined by NVIDIA's module
+basis X hit record 35 members None: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: not examined by NVIDIA's module
+basis X hit record 36 members None: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: not examined by NVIDIA's module
+basis X hit record 37 members None: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: not examined by NVIDIA's module
+basis X hit record 39 members None: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: not examined by NVIDIA's module
+basis X hit record 40 members None: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: not examined by NVIDIA's module
+basis X hit record 42 members None: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: not examined by NVIDIA's module
+basis X hit record 43 members None: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: not examined by NVIDIA's module
+basis X hit record 44 members None: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: not examined by NVIDIA's module
+basis X hit record 45 members None: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: not examined by NVIDIA's module
+basis X hit record 46 members None: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: not examined by NVIDIA's module
+basis X hit record 47 members None: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: not examined by NVIDIA's module
+basis X hit record 48 members None: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: not examined by NVIDIA's module
+basis X hit record 50 members None: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: not examined by NVIDIA's module
+basis X hit record 51 members None: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: not examined by NVIDIA's module
+basis X hit record 52 members None: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: not examined by NVIDIA's module
+basis X hit record 53 members None: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: not examined by NVIDIA's module
+basis X hit record 54 members None: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: not examined by NVIDIA's module
+basis X hit record 57 members None: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: not examined by NVIDIA's module
+basis X hit record 58 members None: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: not examined by NVIDIA's module
+[2026-11-21T12:08:27Z +    13.7s] INCOMPLETE: fast_d3_T3_p0.0030/X: the dump lacks /tmp/ideaA_search_test_f8xxkn87/dump/fast_d3_T3_p0.0030/X/trainX_all.npy: a run of NVIDIA's did not finish
+CONFIRMATION OF THE HITS WITH NVIDIA'S MODULE (PLAN_SESION_2.md section 2, step 2)
+verdict: INCOMPLETE: a run of NVIDIA's (or every run at a p of the search) is missing or not as shipped; no hit confirmed (exit code 7)
+hits examined: 40; confirmed as shipped at some p: 0
+margin of rule 1b used: 0.05
+incomplete: fast_d3_T3_p0.0030/X: the dump lacks /tmp/ideaA_search_test_f8xxkn87/dump/fast_d3_T3_p0.0030/X/trainX_all.npy: a run of NVIDIA's did not finish (status of NVIDIA's runs of this basis in case.json: fp64=ok, asshipped=ok, asshipped_nocompile=ok)
+incomplete: no finished case of NVIDIA's module at p=0.006 (step 04 was cut by its time limit, or that case crashed: see the problems recorded by reference_dump.py); the hits are not judged at that p
+basis X hit record 4 members None: p=0.006: not examined by NVIDIA's module; p=0.003: not examined by NVIDIA's module
+basis X hit record 5 members None: p=0.006: not examined by NVIDIA's module; p=0.003: not examined by NVIDIA's module
+basis X hit record 7 members None: p=0.006: not examined by NVIDIA's module; p=0.003: not examined by NVIDIA's module
+basis X hit record 8 members None: p=0.006: not examined by NVIDIA's module; p=0.003: not examined by NVIDIA's module
+basis X hit record 9 members None: p=0.006: not examined by NVIDIA's module; p=0.003: not examined by NVIDIA's module
+basis X hit record 11 members None: p=0.006: not examined by NVIDIA's module; p=0.003: not examined by NVIDIA's module
+basis X hit record 12 members None: p=0.006: not examined by NVIDIA's module; p=0.003: not examined by NVIDIA's module
+basis X hit record 16 members None: p=0.006: not examined by NVIDIA's module; p=0.003: not examined by NVIDIA's module
+basis X hit record 17 members None: p=0.006: not examined by NVIDIA's module; p=0.003: not examined by NVIDIA's module
+basis X hit record 20 members None: p=0.006: not examined by NVIDIA's module; p=0.003: not examined by NVIDIA's module
+basis X hit record 21 members None: p=0.006: not examined by NVIDIA's module; p=0.003: not examined by NVIDIA's module
+basis X hit record 22 members None: p=0.006: not examined by NVIDIA's module; p=0.003: not examined by NVIDIA's module
+basis X hit record 23 members None: p=0.006: not examined by NVIDIA's module; p=0.003: not examined by NVIDIA's module
+basis X hit record 25 members None: p=0.006: not examined by NVIDIA's module; p=0.003: not examined by NVIDIA's module
+basis X hit record 27 members None: p=0.006: not examined by NVIDIA's module; p=0.003: not examined by NVIDIA's module
+basis X hit record 28 members None: p=0.006: not examined by NVIDIA's module; p=0.003: not examined by NVIDIA's module
+basis X hit record 30 members None: p=0.006: not examined by NVIDIA's module; p=0.003: not examined by NVIDIA's module
+basis X hit record 31 members None: p=0.006: not examined by NVIDIA's module; p=0.003: not examined by NVIDIA's module
+basis X hit record 32 members None: p=0.006: not examined by NVIDIA's module; p=0.003: not examined by NVIDIA's module
+basis X hit record 33 members None: p=0.006: not examined by NVIDIA's module; p=0.003: not examined by NVIDIA's module
+basis X hit record 34 members None: p=0.006: not examined by NVIDIA's module; p=0.003: not examined by NVIDIA's module
+basis X hit record 35 members None: p=0.006: not examined by NVIDIA's module; p=0.003: not examined by NVIDIA's module
+basis X hit record 36 members None: p=0.006: not examined by NVIDIA's module; p=0.003: not examined by NVIDIA's module
+basis X hit record 37 members None: p=0.006: not examined by NVIDIA's module; p=0.003: not examined by NVIDIA's module
+basis X hit record 39 members None: p=0.006: not examined by NVIDIA's module; p=0.003: not examined by NVIDIA's module
+basis X hit record 40 members None: p=0.006: not examined by NVIDIA's module; p=0.003: not examined by NVIDIA's module
+basis X hit record 42 members None: p=0.006: not examined by NVIDIA's module; p=0.003: not examined by NVIDIA's module
+basis X hit record 43 members None: p=0.006: not examined by NVIDIA's module; p=0.003: not examined by NVIDIA's module
+basis X hit record 44 members None: p=0.006: not examined by NVIDIA's module; p=0.003: not examined by NVIDIA's module
+basis X hit record 45 members None: p=0.006: not examined by NVIDIA's module; p=0.003: not examined by NVIDIA's module
+basis X hit record 46 members None: p=0.006: not examined by NVIDIA's module; p=0.003: not examined by NVIDIA's module
+basis X hit record 47 members None: p=0.006: not examined by NVIDIA's module; p=0.003: not examined by NVIDIA's module
+basis X hit record 48 members None: p=0.006: not examined by NVIDIA's module; p=0.003: not examined by NVIDIA's module
+basis X hit record 50 members None: p=0.006: not examined by NVIDIA's module; p=0.003: not examined by NVIDIA's module
+basis X hit record 51 members None: p=0.006: not examined by NVIDIA's module; p=0.003: not examined by NVIDIA's module
+basis X hit record 52 members None: p=0.006: not examined by NVIDIA's module; p=0.003: not examined by NVIDIA's module
+basis X hit record 53 members None: p=0.006: not examined by NVIDIA's module; p=0.003: not examined by NVIDIA's module
+basis X hit record 54 members None: p=0.006: not examined by NVIDIA's module; p=0.003: not examined by NVIDIA's module
+basis X hit record 57 members None: p=0.006: not examined by NVIDIA's module; p=0.003: not examined by NVIDIA's module
+basis X hit record 58 members None: p=0.006: not examined by NVIDIA's module; p=0.003: not examined by NVIDIA's module
+[2026-11-21T12:08:27Z +    13.8s] HARD: REAL DIFFERENCE (rule 1b) fast_d3_T3_p0.0060/X asshipped: 1 decisions differ from my double precision outside the margin 0.05
+[2026-11-21T12:08:27Z +    13.8s] HARD: REAL DIFFERENCE (rule 1b) fast_d3_T3_p0.0030/X asshipped: 1 decisions differ from my double precision outside the margin 0.05
+CONFIRMATION OF THE HITS WITH NVIDIA'S MODULE (PLAN_SESION_2.md section 2, step 2)
+verdict: A REAL DIFFERENCE, AN INCONSISTENCY OF NVIDIA'S ARRAYS OR STOP RULE 2 ON NVIDIA'S MODULE: see 'hard' (REGLAS_DE_PARADA.md: a real difference stops everything) (exit code 1)
+hits examined: 40; confirmed as shipped at some p: 0
+margin of rule 1b used: 0.05
+HARD: REAL DIFFERENCE (rule 1b) fast_d3_T3_p0.0060/X asshipped: 1 decisions differ from my double precision outside the margin 0.05
+HARD: REAL DIFFERENCE (rule 1b) fast_d3_T3_p0.0030/X asshipped: 1 decisions differ from my double precision outside the margin 0.05
+basis X hit record 4 members None: p=0.003: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True; p=0.006: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True
+basis X hit record 5 members None: p=0.003: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True; p=0.006: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True
+basis X hit record 7 members None: p=0.003: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True; p=0.006: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True
+basis X hit record 8 members None: p=0.003: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True; p=0.006: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True
+basis X hit record 9 members None: p=0.003: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True; p=0.006: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True
+basis X hit record 11 members None: p=0.003: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True; p=0.006: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True
+basis X hit record 12 members None: p=0.003: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True; p=0.006: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True
+basis X hit record 16 members None: p=0.003: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True; p=0.006: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True
+basis X hit record 17 members None: p=0.003: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True; p=0.006: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True
+basis X hit record 20 members None: p=0.003: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True; p=0.006: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True
+basis X hit record 21 members None: p=0.003: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True; p=0.006: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True
+basis X hit record 22 members None: p=0.003: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True; p=0.006: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True
+basis X hit record 23 members None: p=0.003: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True; p=0.006: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True
+basis X hit record 25 members None: p=0.003: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True; p=0.006: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True
+basis X hit record 27 members None: p=0.003: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True; p=0.006: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True
+basis X hit record 28 members None: p=0.003: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True; p=0.006: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True
+basis X hit record 30 members None: p=0.003: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True; p=0.006: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True
+basis X hit record 31 members None: p=0.003: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True; p=0.006: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True
+basis X hit record 32 members None: p=0.003: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True; p=0.006: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True
+basis X hit record 33 members None: p=0.003: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True; p=0.006: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True
+basis X hit record 34 members None: p=0.003: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True; p=0.006: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True
+basis X hit record 35 members None: p=0.003: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True; p=0.006: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True
+basis X hit record 36 members None: p=0.003: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True; p=0.006: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True
+basis X hit record 37 members None: p=0.003: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True; p=0.006: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True
+basis X hit record 39 members None: p=0.003: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True; p=0.006: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True
+basis X hit record 40 members None: p=0.003: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True; p=0.006: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True
+basis X hit record 42 members None: p=0.003: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True; p=0.006: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True
+basis X hit record 43 members None: p=0.003: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True; p=0.006: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True
+basis X hit record 44 members None: p=0.003: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True; p=0.006: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True
+basis X hit record 45 members None: p=0.003: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True; p=0.006: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True
+basis X hit record 46 members None: p=0.003: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True; p=0.006: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True
+basis X hit record 47 members None: p=0.003: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True; p=0.006: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True
+basis X hit record 48 members None: p=0.003: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True; p=0.006: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True
+basis X hit record 50 members None: p=0.003: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True; p=0.006: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True
+basis X hit record 51 members None: p=0.003: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True; p=0.006: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True
+basis X hit record 52 members None: p=0.003: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True; p=0.006: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True
+basis X hit record 53 members None: p=0.003: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True; p=0.006: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True
+basis X hit record 54 members None: p=0.003: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True; p=0.006: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True
+basis X hit record 57 members None: p=0.003: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True; p=0.006: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True
+basis X hit record 58 members None: p=0.003: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True; p=0.006: confirmed_as_shipped=None, copies_agree=True, mine_f64=True, nvidia_fp64=True
+pass  test_search_multi.test_hits_are_found_written_and_confirmed   0.82s
+pass  test_search_multi.test_mutations_stay_inside_the_allowed_moves   0.03s
+INFO d=3 basis X: shortest graph-like logical (Stim) 3 errors; equal to d: True
+INFO d=3 basis X: exact path at the real weights has 3 edges; at least d: True
+INFO d=3 basis Z: shortest graph-like logical (Stim) 3 errors; equal to d: True
+INFO d=3 basis Z: exact path at the real weights has 3 edges; at least d: True
+INFO d=5 basis X: shortest graph-like logical (Stim) 5 errors; equal to d: True
+INFO d=5 basis X: exact path at the real weights has 5 edges; at least d: True
+INFO d=5 basis Z: shortest graph-like logical (Stim) 5 errors; equal to d: True
+INFO d=5 basis Z: exact path at the real weights has 5 edges; at least d: True
+pass  test_search_multi.test_paths_are_minimum_logicals_at_uniform_weights   0.43s
+pass  test_search_multi.test_score_and_record_by_a_second_implementation   0.05s
+[2026-11-21T12:08:28Z +    14.3s] basis X: zero syndrome, mode f64: decisions equal to 1: 27; read-only cells equal to 1: 0; largest decision logit 1
+[2026-11-21T12:08:28Z +    14.3s] basis X: zero syndrome, mode fp16: decisions equal to 1: 27; read-only cells equal to 1: 0; largest decision logit 1
+[2026-11-21T12:08:28Z +    14.3s] basis Z: zero syndrome, mode f64: decisions equal to 1: 18; read-only cells equal to 1: 9; largest decision logit 1
+[2026-11-21T12:08:28Z +    14.3s] basis Z: zero syndrome, mode fp16: decisions equal to 1: 18; read-only cells equal to 1: 9; largest decision logit 1
+[2026-11-21T12:08:28Z +    14.3s] STOP RULE 2: the zero syndrome produces a correction; nothing is searched
+pass  test_search_multi.test_stop_rule_2_stops_the_search_before_anything   0.01s
+[2026-11-21T12:08:28Z +    14.3s] basis X: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.6
+[2026-11-21T12:08:28Z +    14.3s] basis X: zero syndrome, mode fp16: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.600098
+[2026-11-21T12:08:28Z +    14.3s] basis Z: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.6
+[2026-11-21T12:08:28Z +    14.3s] basis Z: zero syndrome, mode fp16: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.600098
+[2026-11-21T12:08:28Z +    14.3s] basis X: 24 detectors, 178 mechanisms (undecomposed model at p=0.006); circuits {"0.003": "112f3cf511686ff35f98c04f014cb413e2e74096b76b76bc480733e99204676c", "0.006": "44a1b74d98f6d35beeefb798b6ac74b4d154489a72cfa780a1213901b59a7b44"}
+[2026-11-21T12:08:28Z +    14.3s] basis Z: 24 detectors, 177 mechanisms (undecomposed model at p=0.006); circuits {"0.003": "4e626fba0090b3fd0854094b5acee3911caf5862c54d91e351e13851c4213a61", "0.006": "64c39d6a89c6afe719648c2a9f4a73ca9d606c38fd7a55883c2b4db4aa3d054c"}
+[2026-11-21T12:08:28Z +    14.4s] search: batch 7; ledger: 0 started, 30 allowed; checkpoint every 0 min; time limit none
+[2026-11-21T12:08:28Z +    14.4s] family A basis X: start (budget 40; 0 already evaluated)
+[2026-11-21T12:08:28Z +    14.4s] basis X: family A: 62 edges in the matcher's graph at p=0.006; exact Dijkstra, then up to 400 runs
+[2026-11-21T12:08:28Z +    14.4s] basis X: family A: W_min 9.843032 (3 edges in the exact path, path 1); 400 runs; 1 distinct minimum-weight paths (path 1 included); 1 kept, 0 dropped (no mechanism), 0 dropped (repeated edge)
+[2026-11-21T12:08:28Z +    14.4s] checkpoint written (X 4, Z 0)
+[2026-11-21T12:08:28Z +    14.4s] family A basis X: candidates exhausted; 4 evaluated
+[2026-11-21T12:08:28Z +    14.4s] family A basis Z: start (budget 40; 0 already evaluated)
+[2026-11-21T12:08:28Z +    14.4s] basis Z: family A: 62 edges in the matcher's graph at p=0.006; exact Dijkstra, then up to 400 runs
+[2026-11-21T12:08:28Z +    14.4s] basis Z: family A: W_min 10.338163 (3 edges in the exact path, path 1); 400 runs; 1 distinct minimum-weight paths (path 1 included); 1 kept, 0 dropped (no mechanism), 0 dropped (repeated edge)
+[2026-11-21T12:08:28Z +    14.4s] checkpoint written (X 4, Z 4)
+[2026-11-21T12:08:28Z +    14.4s] family A basis Z: candidates exhausted; 4 evaluated
+[2026-11-21T12:08:28Z +    14.4s] family B basis X: start (budget 30; 0 already evaluated)
+[2026-11-21T12:08:28Z +    14.4s] checkpoint written (X 7, Z 4)
+[2026-11-21T12:08:28Z +    14.5s] checkpoint written (X 11, Z 4)
+[2026-11-21T12:08:28Z +    14.5s] checkpoint written (X 15, Z 4)
+[2026-11-21T12:08:28Z +    14.5s] checkpoint written (X 18, Z 4)
+[2026-11-21T12:08:28Z +    14.5s] checkpoint written (X 22, Z 4)
+[2026-11-21T12:08:28Z +    14.5s] checkpoint written (X 25, Z 4)
+[2026-11-21T12:08:28Z +    14.5s] checkpoint written (X 26, Z 4)
+[2026-11-21T12:08:28Z +    14.5s] family B basis X: stopped: cap of rule 3
+SEARCH WITH 2 TO 4 FAULTS (PLAN_SESION_2.md) -- t
+finished: True   stop reason: cap of rule 3   cap of rule 3 reached: True
+numbers as PLAN_SESION_2.md fixes them: False  (differs in: d, T, budgets, cap, prior_evaluations, a_max_paths, a_max_runs, b_seeds, b_steps, nvidia_min_rows)
+readings and precisions: fixed in PLAN_SESION_2.md section 5 (2026-11-17, evening, before session 2 ran) and followed by the code: D1, rule 3 and session 1: 24,152 prior evaluations (session 1's 23,797 single faults at d = 9 and the 355 of its d = 3 code exercise), the search stops when the total reaches 500,000; D2, section 0: session 1's large outputs are not attached (its two small files travel SHA-256 pinned; the mechanism lists are rebuilt and checked); family A: the exact path is path 1, then the distinct paths of the randomised runs; family B: the chains advance together, the voxels of the score, the mutation draw, duplicate steps, integer acceptance; generators and order; hits and confirmation: the 16-bit emulation inside the search step, NVIDIA's module on at least 256 rows and at most 2,000 distinct hits per basis; section 4, the case below the cap
+weights SHA-256: None
+margin of rule 1b: 0.05 (PLAN_SESION_2.md section 0); emulation fp16/separate (default)
+evaluated and stored: 30; evaluations started (ledger): 30; cap 190 minus prior evaluations 160
+stop rule 2, basis X: decisions equal to 1 on the zero syndrome: 0
+stop rule 2, basis Z: decisions equal to 1 on the zero syndrome: 0
+family A basis X: 4 of budget 40 evaluated (candidates exhausted); unused 36
+family A basis Z: 4 of budget 40 evaluated (candidates exhausted); unused 36
+family B basis X: 22 of budget 30 evaluated (stopped: cap of rule 3); unused 8
+family B basis Z: 0 of budget 30 evaluated (None); unused 30
+family C basis X: 0 of budget 25 evaluated (None); unused 25
+family C basis Z: 0 of budget 25 evaluated (None); unused 25
+family C basis X: None pairs of mechanisms share a detector; fraction evaluated None, looked at None
+family C basis Z: None pairs of mechanisms share a detector; fraction evaluated None, looked at None
+family A basis X: W_min 9.843032318320386 (3 edges); path 1 is the exact path: True; 400 runs; 1 distinct minimum-weight paths; kept 1; dropped 0 (no mechanism) and 0 (repeated edge)
+family A basis Z: W_min 10.338162521446053 (3 edges); path 1 is the exact path: True; 400 runs; 1 distinct minimum-weight paths; kept 1; dropped 0 (no mechanism) and 0 (repeated edge)
+basis X: 26 evaluated; HITS 10; both fail 11; inside the margin 14; largest s 32
+    p=0.003: PyMatching alone fails 12 | pipeline fails 21 | HITS 10 | both fail 11
+    p=0.006: PyMatching alone fails 12 | pipeline fails 21 | HITS 10 | both fail 11
+    emulation fp16/separate on 23 candidates: decisions differ on 0; emulated pipeline fails where PyMatching alone succeeds: p=0.003: 10 (not a hit in f64: 0), p=0.006: 10 (not a hit in f64: 0)
+    two-path check: {"checked": 21, "passed": true, "sample": "20 drawn with numpy default_rng(20261199) + every hit (at most 2000)", "seconds": 0.0397186279296875}
+basis Z: 4 evaluated; HITS 0; both fail 3; inside the margin 2; largest s 36
+    p=0.003: PyMatching alone fails 4 | pipeline fails 3 | HITS 0 | both fail 3
+    p=0.006: PyMatching alone fails 4 | pipeline fails 3 | HITS 0 | both fail 3
+    emulation fp16/separate on 4 candidates: decisions differ on 0; emulated pipeline fails where PyMatching alone succeeds: p=0.003: 0 (not a hit in f64: 0), p=0.006: 0 (not a hit in f64: 0)
+    two-path check: {"checked": 4, "passed": true, "sample": "4 drawn with numpy default_rng(20261200) + every hit (at most 2000)", "seconds": 0.011115312576293945}
+HITS IN ALL: 10  (each is only a candidate for a case: rule 4 asks for the confirmation)
+file for NVIDIA's module: {"bases": ["X"], "file": "t_hits_for_nvidia.npz", "file_sha256": "5b5351e6e94f47c1436aa9d02d1d39bd5a6ea4b580667b601896f0ac762eef75", "hits_per_basis": {"X": 10}, "hits_sent_per_basis": {"X": 10}, "n_rows": 10, "truncated": {"X": false}}
+[2026-11-21T12:08:28Z +    14.6s] basis X: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.6
+[2026-11-21T12:08:28Z +    14.6s] basis X: zero syndrome, mode fp16: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.600098
+[2026-11-21T12:08:28Z +    14.6s] basis Z: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.6
+[2026-11-21T12:08:28Z +    14.6s] basis Z: zero syndrome, mode fp16: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.600098
+[2026-11-21T12:08:28Z +    14.6s] basis X: 24 detectors, 178 mechanisms (undecomposed model at p=0.006); circuits {"0.003": "112f3cf511686ff35f98c04f014cb413e2e74096b76b76bc480733e99204676c", "0.006": "44a1b74d98f6d35beeefb798b6ac74b4d154489a72cfa780a1213901b59a7b44"}
+[2026-11-21T12:08:28Z +    14.6s] basis Z: 24 detectors, 177 mechanisms (undecomposed model at p=0.006); circuits {"0.003": "4e626fba0090b3fd0854094b5acee3911caf5862c54d91e351e13851c4213a61", "0.006": "64c39d6a89c6afe719648c2a9f4a73ca9d606c38fd7a55883c2b4db4aa3d054c"}
+[2026-11-21T12:08:28Z +    14.6s] resumed from /tmp/ideaA_search_test_5b1tywz6/t_checkpoint.npz: X 26, Z 4 candidates stored
+[2026-11-21T12:08:28Z +    14.6s] search: batch 7; ledger: 30 started, 0 allowed; checkpoint every 0 min; time limit none
+[2026-11-21T12:08:28Z +    14.6s] family A basis X: already done (candidates exhausted; 4 evaluated)
+[2026-11-21T12:08:28Z +    14.6s] family A basis Z: already done (candidates exhausted; 4 evaluated)
+[2026-11-21T12:08:28Z +    14.6s] family B basis X: start (budget 30; 22 already evaluated)
+[2026-11-21T12:08:28Z +    14.6s] family B basis X: stopped: cap of rule 3
+SEARCH WITH 2 TO 4 FAULTS (PLAN_SESION_2.md) -- t
+finished: True   stop reason: cap of rule 3   cap of rule 3 reached: True
+numbers as PLAN_SESION_2.md fixes them: False  (differs in: d, T, budgets, cap, prior_evaluations, a_max_paths, a_max_runs, b_seeds, b_steps, nvidia_min_rows)
+readings and precisions: fixed in PLAN_SESION_2.md section 5 (2026-11-17, evening, before session 2 ran) and followed by the code: D1, rule 3 and session 1: 24,152 prior evaluations (session 1's 23,797 single faults at d = 9 and the 355 of its d = 3 code exercise), the search stops when the total reaches 500,000; D2, section 0: session 1's large outputs are not attached (its two small files travel SHA-256 pinned; the mechanism lists are rebuilt and checked); family A: the exact path is path 1, then the distinct paths of the randomised runs; family B: the chains advance together, the voxels of the score, the mutation draw, duplicate steps, integer acceptance; generators and order; hits and confirmation: the 16-bit emulation inside the search step, NVIDIA's module on at least 256 rows and at most 2,000 distinct hits per basis; section 4, the case below the cap
+weights SHA-256: None
+margin of rule 1b: 0.05 (PLAN_SESION_2.md section 0); emulation fp16/separate (default)
+evaluated and stored: 30; evaluations started (ledger): 30; cap 190 minus prior evaluations 160
+stop rule 2, basis X: decisions equal to 1 on the zero syndrome: 0
+stop rule 2, basis Z: decisions equal to 1 on the zero syndrome: 0
+family A basis X: 4 of budget 40 evaluated (candidates exhausted); unused 36
+family A basis Z: 4 of budget 40 evaluated (candidates exhausted); unused 36
+family B basis X: 22 of budget 30 evaluated (stopped: cap of rule 3); unused 8
+family B basis Z: 0 of budget 30 evaluated (None); unused 30
+family C basis X: 0 of budget 25 evaluated (None); unused 25
+family C basis Z: 0 of budget 25 evaluated (None); unused 25
+family C basis X: None pairs of mechanisms share a detector; fraction evaluated None, looked at None
+family C basis Z: None pairs of mechanisms share a detector; fraction evaluated None, looked at None
+family A basis X: W_min 9.843032318320386 (3 edges); path 1 is the exact path: True; 400 runs; 1 distinct minimum-weight paths; kept 1; dropped 0 (no mechanism) and 0 (repeated edge)
+family A basis Z: W_min 10.338162521446053 (3 edges); path 1 is the exact path: True; 400 runs; 1 distinct minimum-weight paths; kept 1; dropped 0 (no mechanism) and 0 (repeated edge)
+basis X: 26 evaluated; HITS 10; both fail 11; inside the margin 14; largest s 32
+    p=0.003: PyMatching alone fails 12 | pipeline fails 21 | HITS 10 | both fail 11
+    p=0.006: PyMatching alone fails 12 | pipeline fails 21 | HITS 10 | both fail 11
+    emulation fp16/separate on 23 candidates: decisions differ on 0; emulated pipeline fails where PyMatching alone succeeds: p=0.003: 10 (not a hit in f64: 0), p=0.006: 10 (not a hit in f64: 0)
+    two-path check: {"checked": 21, "passed": true, "sample": "20 drawn with numpy default_rng(20261199) + every hit (at most 2000)", "seconds": 0.039305686950683594}
+basis Z: 4 evaluated; HITS 0; both fail 3; inside the margin 2; largest s 36
+    p=0.003: PyMatching alone fails 4 | pipeline fails 3 | HITS 0 | both fail 3
+    p=0.006: PyMatching alone fails 4 | pipeline fails 3 | HITS 0 | both fail 3
+    emulation fp16/separate on 4 candidates: decisions differ on 0; emulated pipeline fails where PyMatching alone succeeds: p=0.003: 0 (not a hit in f64: 0), p=0.006: 0 (not a hit in f64: 0)
+    two-path check: {"checked": 4, "passed": true, "sample": "4 drawn with numpy default_rng(20261200) + every hit (at most 2000)", "seconds": 0.01128530502319336}
+HITS IN ALL: 10  (each is only a candidate for a case: rule 4 asks for the confirmation)
+file for NVIDIA's module: {"bases": ["X"], "file": "t_hits_for_nvidia.npz", "file_sha256": "5b5351e6e94f47c1436aa9d02d1d39bd5a6ea4b580667b601896f0ac762eef75", "hits_per_basis": {"X": 10}, "hits_sent_per_basis": {"X": 10}, "n_rows": 10, "truncated": {"X": false}}
+[2026-11-21T12:08:28Z +    14.7s] basis X: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.6
+[2026-11-21T12:08:28Z +    14.7s] basis X: zero syndrome, mode fp16: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.600098
+[2026-11-21T12:08:28Z +    14.7s] basis Z: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.6
+[2026-11-21T12:08:28Z +    14.7s] basis Z: zero syndrome, mode fp16: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.600098
+[2026-11-21T12:08:28Z +    14.7s] basis X: 24 detectors, 178 mechanisms (undecomposed model at p=0.006); circuits {"0.003": "112f3cf511686ff35f98c04f014cb413e2e74096b76b76bc480733e99204676c", "0.006": "44a1b74d98f6d35beeefb798b6ac74b4d154489a72cfa780a1213901b59a7b44"}
+[2026-11-21T12:08:28Z +    14.7s] basis Z: 24 detectors, 177 mechanisms (undecomposed model at p=0.006); circuits {"0.003": "4e626fba0090b3fd0854094b5acee3911caf5862c54d91e351e13851c4213a61", "0.006": "64c39d6a89c6afe719648c2a9f4a73ca9d606c38fd7a55883c2b4db4aa3d054c"}
+[2026-11-21T12:08:28Z +    14.7s] restart: the checkpoint was moved to /tmp/ideaA_search_test_5b1tywz6/t_checkpoint.npz.stale.20261121T120828Z (the ledger of rule 3 is kept and still counts)
+[2026-11-21T12:08:28Z +    14.7s] search: batch 7; ledger: 30 started, 0 allowed; checkpoint every 0 min; time limit none
+[2026-11-21T12:08:28Z +    14.7s] family A basis X: start (budget 40; 0 already evaluated)
+[2026-11-21T12:08:28Z +    14.7s] basis X: family A: 62 edges in the matcher's graph at p=0.006; exact Dijkstra, then up to 400 runs
+[2026-11-21T12:08:28Z +    14.7s] basis X: family A: W_min 9.843032 (3 edges in the exact path, path 1); 400 runs; 1 distinct minimum-weight paths (path 1 included); 1 kept, 0 dropped (no mechanism), 0 dropped (repeated edge)
+[2026-11-21T12:08:28Z +    14.7s] family A basis X: stopped: cap of rule 3
+SEARCH WITH 2 TO 4 FAULTS (PLAN_SESION_2.md) -- t
+finished: True   stop reason: cap of rule 3   cap of rule 3 reached: True
+numbers as PLAN_SESION_2.md fixes them: False  (differs in: d, T, budgets, cap, prior_evaluations, a_max_paths, a_max_runs, b_seeds, b_steps, nvidia_min_rows)
+readings and precisions: fixed in PLAN_SESION_2.md section 5 (2026-11-17, evening, before session 2 ran) and followed by the code: D1, rule 3 and session 1: 24,152 prior evaluations (session 1's 23,797 single faults at d = 9 and the 355 of its d = 3 code exercise), the search stops when the total reaches 500,000; D2, section 0: session 1's large outputs are not attached (its two small files travel SHA-256 pinned; the mechanism lists are rebuilt and checked); family A: the exact path is path 1, then the distinct paths of the randomised runs; family B: the chains advance together, the voxels of the score, the mutation draw, duplicate steps, integer acceptance; generators and order; hits and confirmation: the 16-bit emulation inside the search step, NVIDIA's module on at least 256 rows and at most 2,000 distinct hits per basis; section 4, the case below the cap
+weights SHA-256: None
+margin of rule 1b: 0.05 (PLAN_SESION_2.md section 0); emulation fp16/separate (default)
+evaluated and stored: 0; evaluations started (ledger): 30; cap 190 minus prior evaluations 160
+stop rule 2, basis X: decisions equal to 1 on the zero syndrome: 0
+stop rule 2, basis Z: decisions equal to 1 on the zero syndrome: 0
+family A basis X: 0 of budget 40 evaluated (stopped: cap of rule 3); unused 40
+family A basis Z: 0 of budget 40 evaluated (None); unused 40
+family B basis X: 0 of budget 30 evaluated (None); unused 30
+family B basis Z: 0 of budget 30 evaluated (None); unused 30
+family C basis X: 0 of budget 25 evaluated (None); unused 25
+family C basis Z: 0 of budget 25 evaluated (None); unused 25
+family C basis X: None pairs of mechanisms share a detector; fraction evaluated None, looked at None
+family C basis Z: None pairs of mechanisms share a detector; fraction evaluated None, looked at None
+family A basis X: W_min 9.843032318320386 (3 edges); path 1 is the exact path: True; 400 runs; 1 distinct minimum-weight paths; kept 1; dropped 0 (no mechanism) and 0 (repeated edge)
+family A basis Z: W_min 10.338162521446053 (3 edges); path 1 is the exact path: True; 400 runs; 1 distinct minimum-weight paths; kept 1; dropped 0 (no mechanism) and 0 (repeated edge)
+basis X: 0 evaluated; HITS 0; both fail 0; inside the margin 0; largest s None
+    p=0.003: PyMatching alone fails 0 | pipeline fails 0 | HITS 0 | both fail 0
+    p=0.006: PyMatching alone fails 0 | pipeline fails 0 | HITS 0 | both fail 0
+basis Z: 0 evaluated; HITS 0; both fail 0; inside the margin 0; largest s None
+    p=0.003: PyMatching alone fails 0 | pipeline fails 0 | HITS 0 | both fail 0
+    p=0.006: PyMatching alone fails 0 | pipeline fails 0 | HITS 0 | both fail 0
+HITS IN ALL: 0
+[2026-11-21T12:08:28Z +    14.8s] basis X: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.6
+[2026-11-21T12:08:28Z +    14.8s] basis X: zero syndrome, mode fp16: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.600098
+[2026-11-21T12:08:28Z +    14.8s] basis Z: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.6
+[2026-11-21T12:08:28Z +    14.8s] basis Z: zero syndrome, mode fp16: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.600098
+[2026-11-21T12:08:28Z +    14.8s] basis X: 24 detectors, 178 mechanisms (undecomposed model at p=0.006); circuits {"0.003": "112f3cf511686ff35f98c04f014cb413e2e74096b76b76bc480733e99204676c", "0.006": "44a1b74d98f6d35beeefb798b6ac74b4d154489a72cfa780a1213901b59a7b44"}
+[2026-11-21T12:08:28Z +    14.8s] basis Z: 24 detectors, 177 mechanisms (undecomposed model at p=0.006); circuits {"0.003": "4e626fba0090b3fd0854094b5acee3911caf5862c54d91e351e13851c4213a61", "0.006": "64c39d6a89c6afe719648c2a9f4a73ca9d606c38fd7a55883c2b4db4aa3d054c"}
+[2026-11-21T12:08:28Z +    14.8s] REFUSED: the ledger /tmp/ideaA_search_test_5b1tywz6/t_rule3_ledger.json was written with cap 190 and prior evaluations 160; this run asks for 190 and 0
+pass  test_search_multi.test_the_budget_guard_of_rule_3         0.46s
+[2026-11-21T12:08:28Z +    14.8s] basis X: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.6
+[2026-11-21T12:08:28Z +    14.8s] basis X: zero syndrome, mode fp16: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.600098
+[2026-11-21T12:08:28Z +    14.8s] basis Z: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.6
+[2026-11-21T12:08:28Z +    14.8s] basis Z: zero syndrome, mode fp16: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.600098
+[2026-11-21T12:08:28Z +    14.8s] basis X: 24 detectors, 178 mechanisms (undecomposed model at p=0.006); circuits {"0.003": "112f3cf511686ff35f98c04f014cb413e2e74096b76b76bc480733e99204676c", "0.006": "44a1b74d98f6d35beeefb798b6ac74b4d154489a72cfa780a1213901b59a7b44"}
+[2026-11-21T12:08:28Z +    14.8s] basis Z: 24 detectors, 177 mechanisms (undecomposed model at p=0.006); circuits {"0.003": "4e626fba0090b3fd0854094b5acee3911caf5862c54d91e351e13851c4213a61", "0.006": "64c39d6a89c6afe719648c2a9f4a73ca9d606c38fd7a55883c2b4db4aa3d054c"}
+[2026-11-21T12:08:29Z +    14.8s] search: batch 7; ledger: 0 started, 190 allowed; checkpoint every 0 min; time limit none
+[2026-11-21T12:08:29Z +    14.8s] family A basis X: start (budget 40; 0 already evaluated)
+[2026-11-21T12:08:29Z +    14.8s] basis X: family A: 62 edges in the matcher's graph at p=0.006; exact Dijkstra, then up to 400 runs
+[2026-11-21T12:08:29Z +    14.8s] basis X: family A: W_min 9.843032 (3 edges in the exact path, path 1); 400 runs; 1 distinct minimum-weight paths (path 1 included); 1 kept, 0 dropped (no mechanism), 0 dropped (repeated edge)
+[2026-11-21T12:08:29Z +    14.8s] checkpoint written (X 4, Z 0)
+[2026-11-21T12:08:29Z +    14.8s] family A basis X: candidates exhausted; 4 evaluated
+[2026-11-21T12:08:29Z +    14.9s] family A basis Z: start (budget 40; 0 already evaluated)
+[2026-11-21T12:08:29Z +    14.9s] basis Z: family A: 62 edges in the matcher's graph at p=0.006; exact Dijkstra, then up to 400 runs
+[2026-11-21T12:08:29Z +    14.9s] basis Z: family A: W_min 10.338163 (3 edges in the exact path, path 1); 400 runs; 1 distinct minimum-weight paths (path 1 included); 1 kept, 0 dropped (no mechanism), 0 dropped (repeated edge)
+[2026-11-21T12:08:29Z +    14.9s] checkpoint written (X 4, Z 4)
+[2026-11-21T12:08:29Z +    14.9s] family A basis Z: candidates exhausted; 4 evaluated
+[2026-11-21T12:08:29Z +    14.9s] family B basis X: start (budget 30; 0 already evaluated)
+[2026-11-21T12:08:29Z +    14.9s] checkpoint written (X 7, Z 4)
+[2026-11-21T12:08:29Z +    14.9s] checkpoint written (X 11, Z 4)
+[2026-11-21T12:08:29Z +    14.9s] checkpoint written (X 15, Z 4)
+[2026-11-21T12:08:29Z +    14.9s] checkpoint written (X 18, Z 4)
+[2026-11-21T12:08:29Z +    14.9s] checkpoint written (X 22, Z 4)
+[2026-11-21T12:08:29Z +    15.0s] checkpoint written (X 25, Z 4)
+[2026-11-21T12:08:29Z +    15.0s] checkpoint written (X 29, Z 4)
+[2026-11-21T12:08:29Z +    15.0s] checkpoint written (X 33, Z 4)
+[2026-11-21T12:08:29Z +    15.0s] family B basis X: steps done; 29 evaluated
+[2026-11-21T12:08:29Z +    15.0s] family B basis Z: start (budget 30; 0 already evaluated)
+[2026-11-21T12:08:29Z +    15.0s] checkpoint written (X 33, Z 7)
+[2026-11-21T12:08:29Z +    15.0s] checkpoint written (X 33, Z 11)
+[2026-11-21T12:08:29Z +    15.0s] checkpoint written (X 33, Z 15)
+[2026-11-21T12:08:29Z +    15.0s] checkpoint written (X 33, Z 19)
+[2026-11-21T12:08:29Z +    15.0s] checkpoint written (X 33, Z 23)
+[2026-11-21T12:08:29Z +    15.1s] checkpoint written (X 33, Z 26)
+[2026-11-21T12:08:29Z +    15.1s] checkpoint written (X 33, Z 29)
+[2026-11-21T12:08:29Z +    15.1s] checkpoint written (X 33, Z 32)
+[2026-11-21T12:08:29Z +    15.1s] family B basis Z: steps done; 28 evaluated
+[2026-11-21T12:08:29Z +    15.1s] family C basis X: start (budget 25; 0 already evaluated)
+[2026-11-21T12:08:29Z +    15.1s] basis X: family C: 5363 pairs of mechanisms share a detector (budget 25)
+[2026-11-21T12:08:29Z +    15.1s] checkpoint written (X 40, Z 32)
+[2026-11-21T12:08:29Z +    15.1s] checkpoint written (X 47, Z 32)
+[2026-11-21T12:08:29Z +    15.1s] checkpoint written (X 54, Z 32)
+[2026-11-21T12:08:29Z +    15.1s] checkpoint written (X 58, Z 32)
+[2026-11-21T12:08:29Z +    15.1s] family C basis X: budget used; 25 evaluated
+[2026-11-21T12:08:29Z +    15.1s] family C basis Z: start (budget 25; 0 already evaluated)
+[2026-11-21T12:08:29Z +    15.1s] basis Z: family C: 5473 pairs of mechanisms share a detector (budget 25)
+[2026-11-21T12:08:29Z +    15.2s] checkpoint written (X 58, Z 39)
+[2026-11-21T12:08:29Z +    15.2s] checkpoint written (X 58, Z 46)
+[2026-11-21T12:08:29Z +    15.2s] checkpoint written (X 58, Z 53)
+[2026-11-21T12:08:29Z +    15.2s] checkpoint written (X 58, Z 57)
+[2026-11-21T12:08:29Z +    15.2s] family C basis Z: budget used; 25 evaluated
+SEARCH WITH 2 TO 4 FAULTS (PLAN_SESION_2.md) -- t
+finished: True   stop reason: None   cap of rule 3 reached: False
+numbers as PLAN_SESION_2.md fixes them: False  (differs in: d, T, budgets, cap, prior_evaluations, a_max_paths, a_max_runs, b_seeds, b_steps, nvidia_min_rows)
+readings and precisions: fixed in PLAN_SESION_2.md section 5 (2026-11-17, evening, before session 2 ran) and followed by the code: D1, rule 3 and session 1: 24,152 prior evaluations (session 1's 23,797 single faults at d = 9 and the 355 of its d = 3 code exercise), the search stops when the total reaches 500,000; D2, section 0: session 1's large outputs are not attached (its two small files travel SHA-256 pinned; the mechanism lists are rebuilt and checked); family A: the exact path is path 1, then the distinct paths of the randomised runs; family B: the chains advance together, the voxels of the score, the mutation draw, duplicate steps, integer acceptance; generators and order; hits and confirmation: the 16-bit emulation inside the search step, NVIDIA's module on at least 256 rows and at most 2,000 distinct hits per basis; section 4, the case below the cap
+weights SHA-256: None
+margin of rule 1b: 0.05 (PLAN_SESION_2.md section 0); emulation fp16/separate (default)
+evaluated and stored: 115; evaluations started (ledger): 115; cap 190 minus prior evaluations 0
+stop rule 2, basis X: decisions equal to 1 on the zero syndrome: 0
+stop rule 2, basis Z: decisions equal to 1 on the zero syndrome: 0
+family A basis X: 4 of budget 40 evaluated (candidates exhausted); unused 36
+family A basis Z: 4 of budget 40 evaluated (candidates exhausted); unused 36
+family B basis X: 29 of budget 30 evaluated (steps done); unused 1
+family B basis Z: 28 of budget 30 evaluated (steps done); unused 2
+family C basis X: 25 of budget 25 evaluated (budget used); unused 0
+family C basis Z: 25 of budget 25 evaluated (budget used); unused 0
+family C basis X: 5363 pairs of mechanisms share a detector; fraction evaluated 0.004661570016781652, looked at 0.004661570016781652
+family C basis Z: 5473 pairs of mechanisms share a detector; fraction evaluated 0.004567878677142335, looked at 0.004567878677142335
+family A basis X: W_min 9.843032318320386 (3 edges); path 1 is the exact path: True; 400 runs; 1 distinct minimum-weight paths; kept 1; dropped 0 (no mechanism) and 0 (repeated edge)
+family A basis Z: W_min 10.338162521446053 (3 edges); path 1 is the exact path: True; 400 runs; 1 distinct minimum-weight paths; kept 1; dropped 0 (no mechanism) and 0 (repeated edge)
+basis X: 58 evaluated; HITS 22; both fail 14; inside the margin 37; largest s 38
+    p=0.003: PyMatching alone fails 20 | pipeline fails 36 | HITS 22 | both fail 14
+    p=0.006: PyMatching alone fails 20 | pipeline fails 36 | HITS 22 | both fail 14
+    emulation fp16/separate on 51 candidates: decisions differ on 0; emulated pipeline fails where PyMatching alone succeeds: p=0.003: 22 (not a hit in f64: 0), p=0.006: 22 (not a hit in f64: 0)
+    two-path check: {"checked": 36, "passed": true, "sample": "20 drawn with numpy default_rng(20261199) + every hit (at most 2000)", "seconds": 0.06269955635070801}
+basis Z: 57 evaluated; HITS 19; both fail 13; inside the margin 31; largest s 36
+    p=0.003: PyMatching alone fails 21 | pipeline fails 32 | HITS 19 | both fail 13
+    p=0.006: PyMatching alone fails 21 | pipeline fails 31 | HITS 18 | both fail 13
+    emulation fp16/separate on 46 candidates: decisions differ on 2; emulated pipeline fails where PyMatching alone succeeds: p=0.003: 19 (not a hit in f64: 0), p=0.006: 18 (not a hit in f64: 0)
+    two-path check: {"checked": 33, "passed": true, "sample": "20 drawn with numpy default_rng(20261200) + every hit (at most 2000)", "seconds": 0.05759596824645996}
+HITS IN ALL: 41  (each is only a candidate for a case: rule 4 asks for the confirmation)
+file for NVIDIA's module: {"bases": ["X", "Z"], "file": "t_hits_for_nvidia.npz", "file_sha256": "aef2ad2ab3083a9db2712261c0521f9e2bcb56c173ed0fe11a15623d07d319ee", "hits_per_basis": {"X": 22, "Z": 19}, "hits_sent_per_basis": {"X": 22, "Z": 19}, "n_rows": 22, "truncated": {"X": false, "Z": false}}
+[2026-11-21T12:08:29Z +    15.4s] basis X: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.6
+[2026-11-21T12:08:29Z +    15.4s] basis X: zero syndrome, mode fp16: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.600098
+[2026-11-21T12:08:29Z +    15.4s] basis Z: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.6
+[2026-11-21T12:08:29Z +    15.4s] basis Z: zero syndrome, mode fp16: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.600098
+[2026-11-21T12:08:29Z +    15.4s] basis X: 24 detectors, 178 mechanisms (undecomposed model at p=0.006); circuits {"0.003": "112f3cf511686ff35f98c04f014cb413e2e74096b76b76bc480733e99204676c", "0.006": "44a1b74d98f6d35beeefb798b6ac74b4d154489a72cfa780a1213901b59a7b44"}
+[2026-11-21T12:08:29Z +    15.4s] basis Z: 24 detectors, 177 mechanisms (undecomposed model at p=0.006); circuits {"0.003": "4e626fba0090b3fd0854094b5acee3911caf5862c54d91e351e13851c4213a61", "0.006": "64c39d6a89c6afe719648c2a9f4a73ca9d606c38fd7a55883c2b4db4aa3d054c"}
+[2026-11-21T12:08:29Z +    15.4s] search: batch 7; ledger: 0 started, 115 allowed; checkpoint every 0 min; time limit none
+[2026-11-21T12:08:29Z +    15.4s] family A basis X: start (budget 40; 0 already evaluated)
+[2026-11-21T12:08:29Z +    15.4s] basis X: family A: 62 edges in the matcher's graph at p=0.006; exact Dijkstra, then up to 400 runs
+[2026-11-21T12:08:29Z +    15.4s] basis X: family A: W_min 9.843032 (3 edges in the exact path, path 1); 400 runs; 1 distinct minimum-weight paths (path 1 included); 1 kept, 0 dropped (no mechanism), 0 dropped (repeated edge)
+[2026-11-21T12:08:29Z +    15.4s] checkpoint written (X 4, Z 0)
+[2026-11-21T12:08:29Z +    15.4s] family A basis X: candidates exhausted; 4 evaluated
+[2026-11-21T12:08:29Z +    15.4s] family A basis Z: start (budget 40; 0 already evaluated)
+[2026-11-21T12:08:29Z +    15.4s] basis Z: family A: 62 edges in the matcher's graph at p=0.006; exact Dijkstra, then up to 400 runs
+[2026-11-21T12:08:29Z +    15.5s] basis Z: family A: W_min 10.338163 (3 edges in the exact path, path 1); 400 runs; 1 distinct minimum-weight paths (path 1 included); 1 kept, 0 dropped (no mechanism), 0 dropped (repeated edge)
+[2026-11-21T12:08:29Z +    15.5s] checkpoint written (X 4, Z 4)
+[2026-11-21T12:08:29Z +    15.5s] family A basis Z: candidates exhausted; 4 evaluated
+[2026-11-21T12:08:29Z +    15.5s] family B basis X: start (budget 30; 0 already evaluated)
+[2026-11-21T12:08:29Z +    15.5s] checkpoint written (X 7, Z 4)
+[2026-11-21T12:08:29Z +    15.5s] checkpoint written (X 11, Z 4)
+[2026-11-21T12:08:29Z +    15.5s] checkpoint written (X 15, Z 4)
+[2026-11-21T12:08:29Z +    15.5s] checkpoint written (X 18, Z 4)
+[2026-11-21T12:08:29Z +    15.5s] checkpoint written (X 22, Z 4)
+[2026-11-21T12:08:29Z +    15.6s] checkpoint written (X 25, Z 4)
+[2026-11-21T12:08:29Z +    15.6s] checkpoint written (X 29, Z 4)
+[2026-11-21T12:08:29Z +    15.6s] checkpoint written (X 33, Z 4)
+[2026-11-21T12:08:29Z +    15.6s] family B basis X: steps done; 29 evaluated
+[2026-11-21T12:08:29Z +    15.6s] family B basis Z: start (budget 30; 0 already evaluated)
+[2026-11-21T12:08:29Z +    15.6s] checkpoint written (X 33, Z 7)
+[2026-11-21T12:08:29Z +    15.6s] checkpoint written (X 33, Z 11)
+[2026-11-21T12:08:29Z +    15.6s] checkpoint written (X 33, Z 15)
+[2026-11-21T12:08:29Z +    15.6s] checkpoint written (X 33, Z 19)
+[2026-11-21T12:08:29Z +    15.8s] checkpoint written (X 33, Z 23)
+[2026-11-21T12:08:29Z +    15.8s] checkpoint written (X 33, Z 26)
+[2026-11-21T12:08:29Z +    15.8s] checkpoint written (X 33, Z 29)
+[2026-11-21T12:08:29Z +    15.8s] checkpoint written (X 33, Z 32)
+[2026-11-21T12:08:29Z +    15.8s] family B basis Z: steps done; 28 evaluated
+[2026-11-21T12:08:29Z +    15.8s] family C basis X: start (budget 25; 0 already evaluated)
+[2026-11-21T12:08:29Z +    15.8s] basis X: family C: 5363 pairs of mechanisms share a detector (budget 25)
+[2026-11-21T12:08:29Z +    15.8s] checkpoint written (X 40, Z 32)
+[2026-11-21T12:08:30Z +    15.8s] checkpoint written (X 47, Z 32)
+[2026-11-21T12:08:30Z +    15.8s] checkpoint written (X 54, Z 32)
+[2026-11-21T12:08:30Z +    15.9s] checkpoint written (X 58, Z 32)
+[2026-11-21T12:08:30Z +    15.9s] family C basis X: budget used; 25 evaluated
+[2026-11-21T12:08:30Z +    15.9s] family C basis Z: start (budget 25; 0 already evaluated)
+[2026-11-21T12:08:30Z +    15.9s] basis Z: family C: 5473 pairs of mechanisms share a detector (budget 25)
+[2026-11-21T12:08:30Z +    15.9s] checkpoint written (X 58, Z 39)
+[2026-11-21T12:08:30Z +    15.9s] checkpoint written (X 58, Z 46)
+[2026-11-21T12:08:30Z +    15.9s] checkpoint written (X 58, Z 53)
+[2026-11-21T12:08:30Z +    15.9s] checkpoint written (X 58, Z 57)
+[2026-11-21T12:08:30Z +    15.9s] family C basis Z: budget used; 25 evaluated
+SEARCH WITH 2 TO 4 FAULTS (PLAN_SESION_2.md) -- t
+finished: True   stop reason: None   cap of rule 3 reached: True
+numbers as PLAN_SESION_2.md fixes them: False  (differs in: d, T, budgets, cap, prior_evaluations, a_max_paths, a_max_runs, b_seeds, b_steps, nvidia_min_rows)
+readings and precisions: fixed in PLAN_SESION_2.md section 5 (2026-11-17, evening, before session 2 ran) and followed by the code: D1, rule 3 and session 1: 24,152 prior evaluations (session 1's 23,797 single faults at d = 9 and the 355 of its d = 3 code exercise), the search stops when the total reaches 500,000; D2, section 0: session 1's large outputs are not attached (its two small files travel SHA-256 pinned; the mechanism lists are rebuilt and checked); family A: the exact path is path 1, then the distinct paths of the randomised runs; family B: the chains advance together, the voxels of the score, the mutation draw, duplicate steps, integer acceptance; generators and order; hits and confirmation: the 16-bit emulation inside the search step, NVIDIA's module on at least 256 rows and at most 2,000 distinct hits per basis; section 4, the case below the cap
+weights SHA-256: None
+margin of rule 1b: 0.05 (PLAN_SESION_2.md section 0); emulation fp16/separate (default)
+evaluated and stored: 115; evaluations started (ledger): 115; cap 190 minus prior evaluations 75
+stop rule 2, basis X: decisions equal to 1 on the zero syndrome: 0
+stop rule 2, basis Z: decisions equal to 1 on the zero syndrome: 0
+family A basis X: 4 of budget 40 evaluated (candidates exhausted); unused 36
+family A basis Z: 4 of budget 40 evaluated (candidates exhausted); unused 36
+family B basis X: 29 of budget 30 evaluated (steps done); unused 1
+family B basis Z: 28 of budget 30 evaluated (steps done); unused 2
+family C basis X: 25 of budget 25 evaluated (budget used); unused 0
+family C basis Z: 25 of budget 25 evaluated (budget used); unused 0
+family C basis X: 5363 pairs of mechanisms share a detector; fraction evaluated 0.004661570016781652, looked at 0.004661570016781652
+family C basis Z: 5473 pairs of mechanisms share a detector; fraction evaluated 0.004567878677142335, looked at 0.004567878677142335
+family A basis X: W_min 9.843032318320386 (3 edges); path 1 is the exact path: True; 400 runs; 1 distinct minimum-weight paths; kept 1; dropped 0 (no mechanism) and 0 (repeated edge)
+family A basis Z: W_min 10.338162521446053 (3 edges); path 1 is the exact path: True; 400 runs; 1 distinct minimum-weight paths; kept 1; dropped 0 (no mechanism) and 0 (repeated edge)
+basis X: 58 evaluated; HITS 22; both fail 14; inside the margin 37; largest s 38
+    p=0.003: PyMatching alone fails 20 | pipeline fails 36 | HITS 22 | both fail 14
+    p=0.006: PyMatching alone fails 20 | pipeline fails 36 | HITS 22 | both fail 14
+    emulation fp16/separate on 51 candidates: decisions differ on 0; emulated pipeline fails where PyMatching alone succeeds: p=0.003: 22 (not a hit in f64: 0), p=0.006: 22 (not a hit in f64: 0)
+    two-path check: {"checked": 36, "passed": true, "sample": "20 drawn with numpy default_rng(20261199) + every hit (at most 2000)", "seconds": 0.06322693824768066}
+basis Z: 57 evaluated; HITS 19; both fail 13; inside the margin 31; largest s 36
+    p=0.003: PyMatching alone fails 21 | pipeline fails 32 | HITS 19 | both fail 13
+    p=0.006: PyMatching alone fails 21 | pipeline fails 31 | HITS 18 | both fail 13
+    emulation fp16/separate on 46 candidates: decisions differ on 2; emulated pipeline fails where PyMatching alone succeeds: p=0.003: 19 (not a hit in f64: 0), p=0.006: 18 (not a hit in f64: 0)
+    two-path check: {"checked": 33, "passed": true, "sample": "20 drawn with numpy default_rng(20261200) + every hit (at most 2000)", "seconds": 0.058298349380493164}
+HITS IN ALL: 41  (each is only a candidate for a case: rule 4 asks for the confirmation)
+file for NVIDIA's module: {"bases": ["X", "Z"], "file": "t_hits_for_nvidia.npz", "file_sha256": "aef2ad2ab3083a9db2712261c0521f9e2bcb56c173ed0fe11a15623d07d319ee", "hits_per_basis": {"X": 22, "Z": 19}, "hits_sent_per_basis": {"X": 22, "Z": 19}, "n_rows": 22, "truncated": {"X": false, "Z": false}}
+pass  test_search_multi.test_the_cap_is_reported_when_the_budgets_fill_it   1.33s
+[2026-11-21T12:08:30Z +    16.1s] basis X: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.6
+[2026-11-21T12:08:30Z +    16.1s] basis X: zero syndrome, mode fp16: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.600098
+[2026-11-21T12:08:30Z +    16.1s] basis Z: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.6
+[2026-11-21T12:08:30Z +    16.1s] basis Z: zero syndrome, mode fp16: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.600098
+[2026-11-21T12:08:30Z +    16.1s] basis X: 24 detectors, 178 mechanisms (undecomposed model at p=0.006); circuits {"0.003": "112f3cf511686ff35f98c04f014cb413e2e74096b76b76bc480733e99204676c", "0.006": "44a1b74d98f6d35beeefb798b6ac74b4d154489a72cfa780a1213901b59a7b44"}
+[2026-11-21T12:08:30Z +    16.1s] basis Z: 24 detectors, 177 mechanisms (undecomposed model at p=0.006); circuits {"0.003": "4e626fba0090b3fd0854094b5acee3911caf5862c54d91e351e13851c4213a61", "0.006": "64c39d6a89c6afe719648c2a9f4a73ca9d606c38fd7a55883c2b4db4aa3d054c"}
+[2026-11-21T12:08:30Z +    16.1s] search: batch 7; ledger: 0 started, 190 allowed; checkpoint every 0 min; time limit none
+[2026-11-21T12:08:30Z +    16.1s] family A basis X: start (budget 40; 0 already evaluated)
+[2026-11-21T12:08:30Z +    16.1s] basis X: family A: 62 edges in the matcher's graph at p=0.006; exact Dijkstra, then up to 400 runs
+[2026-11-21T12:08:30Z +    16.2s] basis X: family A: W_min 9.843032 (3 edges in the exact path, path 1); 400 runs; 1 distinct minimum-weight paths (path 1 included); 1 kept, 0 dropped (no mechanism), 0 dropped (repeated edge)
+[2026-11-21T12:08:30Z +    16.2s] checkpoint written (X 4, Z 0)
+[2026-11-21T12:08:30Z +    16.2s] family A basis X: candidates exhausted; 4 evaluated
+[2026-11-21T12:08:30Z +    16.2s] family A basis Z: start (budget 40; 0 already evaluated)
+[2026-11-21T12:08:30Z +    16.2s] basis Z: family A: 62 edges in the matcher's graph at p=0.006; exact Dijkstra, then up to 400 runs
+[2026-11-21T12:08:30Z +    16.2s] basis Z: family A: W_min 10.338163 (3 edges in the exact path, path 1); 400 runs; 1 distinct minimum-weight paths (path 1 included); 1 kept, 0 dropped (no mechanism), 0 dropped (repeated edge)
+[2026-11-21T12:08:30Z +    16.2s] checkpoint written (X 4, Z 4)
+[2026-11-21T12:08:30Z +    16.2s] family A basis Z: candidates exhausted; 4 evaluated
+[2026-11-21T12:08:30Z +    16.2s] family B basis X: start (budget 30; 0 already evaluated)
+[2026-11-21T12:08:30Z +    16.2s] checkpoint written (X 7, Z 4)
+[2026-11-21T12:08:30Z +    16.2s] checkpoint written (X 11, Z 4)
+[2026-11-21T12:08:30Z +    16.3s] checkpoint written (X 15, Z 4)
+[2026-11-21T12:08:30Z +    16.3s] checkpoint written (X 16, Z 4)
+[2026-11-21T12:08:30Z +    16.3s] family B basis X: stopped: debug stop after 20 evaluations
+SEARCH WITH 2 TO 4 FAULTS (PLAN_SESION_2.md) -- t
+finished: False   stop reason: debug stop after 20 evaluations   cap of rule 3 reached: False
+numbers as PLAN_SESION_2.md fixes them: False  (differs in: d, T, budgets, cap, prior_evaluations, a_max_paths, a_max_runs, b_seeds, b_steps, nvidia_min_rows)
+readings and precisions: fixed in PLAN_SESION_2.md section 5 (2026-11-17, evening, before session 2 ran) and followed by the code: D1, rule 3 and session 1: 24,152 prior evaluations (session 1's 23,797 single faults at d = 9 and the 355 of its d = 3 code exercise), the search stops when the total reaches 500,000; D2, section 0: session 1's large outputs are not attached (its two small files travel SHA-256 pinned; the mechanism lists are rebuilt and checked); family A: the exact path is path 1, then the distinct paths of the randomised runs; family B: the chains advance together, the voxels of the score, the mutation draw, duplicate steps, integer acceptance; generators and order; hits and confirmation: the 16-bit emulation inside the search step, NVIDIA's module on at least 256 rows and at most 2,000 distinct hits per basis; section 4, the case below the cap
+weights SHA-256: None
+margin of rule 1b: 0.05 (PLAN_SESION_2.md section 0); emulation fp16/separate (default)
+evaluated and stored: 20; evaluations started (ledger): 20; cap 190 minus prior evaluations 0
+stop rule 2, basis X: decisions equal to 1 on the zero syndrome: 0
+stop rule 2, basis Z: decisions equal to 1 on the zero syndrome: 0
+family A basis X: 4 of budget 40 evaluated (candidates exhausted); unused 36
+family A basis Z: 4 of budget 40 evaluated (candidates exhausted); unused 36
+family B basis X: 12 of budget 30 evaluated (stopped: debug stop after 20 evaluations); unused 18
+family B basis Z: 0 of budget 30 evaluated (None); unused 30
+family C basis X: 0 of budget 25 evaluated (None); unused 25
+family C basis Z: 0 of budget 25 evaluated (None); unused 25
+family C basis X: None pairs of mechanisms share a detector; fraction evaluated None, looked at None
+family C basis Z: None pairs of mechanisms share a detector; fraction evaluated None, looked at None
+family A basis X: W_min 9.843032318320386 (3 edges); path 1 is the exact path: True; 400 runs; 1 distinct minimum-weight paths; kept 1; dropped 0 (no mechanism) and 0 (repeated edge)
+family A basis Z: W_min 10.338162521446053 (3 edges); path 1 is the exact path: True; 400 runs; 1 distinct minimum-weight paths; kept 1; dropped 0 (no mechanism) and 0 (repeated edge)
+basis X: 16 evaluated; HITS 4; both fail 8; inside the margin 8; largest s 30
+    p=0.003: PyMatching alone fails 9 | pipeline fails 12 | HITS 4 | both fail 8
+    p=0.006: PyMatching alone fails 9 | pipeline fails 12 | HITS 4 | both fail 8
+    emulation fp16/separate on 13 candidates: decisions differ on 0; emulated pipeline fails where PyMatching alone succeeds: p=0.003: 4 (not a hit in f64: 0), p=0.006: 4 (not a hit in f64: 0)
+    two-path check: {"checked": 16, "passed": true, "sample": "16 drawn with numpy default_rng(20261199) + every hit (at most 2000)", "seconds": 0.03063178062438965}
+basis Z: 4 evaluated; HITS 0; both fail 3; inside the margin 2; largest s 36
+    p=0.003: PyMatching alone fails 4 | pipeline fails 3 | HITS 0 | both fail 3
+    p=0.006: PyMatching alone fails 4 | pipeline fails 3 | HITS 0 | both fail 3
+    emulation fp16/separate on 4 candidates: decisions differ on 0; emulated pipeline fails where PyMatching alone succeeds: p=0.003: 0 (not a hit in f64: 0), p=0.006: 0 (not a hit in f64: 0)
+    two-path check: {"checked": 4, "passed": true, "sample": "4 drawn with numpy default_rng(20261200) + every hit (at most 2000)", "seconds": 0.010905742645263672}
+HITS IN ALL: 4  (each is only a candidate for a case: rule 4 asks for the confirmation)
+file for NVIDIA's module: {"bases": ["X"], "file": "t_hits_for_nvidia.npz", "file_sha256": "fdf6e9ae67f4b5dbe4294f2b8bc5b47b3148d7f30faaa870e60ea23d98563239", "hits_per_basis": {"X": 4}, "hits_sent_per_basis": {"X": 4}, "n_rows": 8, "truncated": {"X": false}}
+[2026-11-21T12:08:30Z +    16.3s] basis X: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.6
+[2026-11-21T12:08:30Z +    16.3s] basis X: zero syndrome, mode fp16: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.600098
+[2026-11-21T12:08:30Z +    16.3s] basis Z: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.6
+[2026-11-21T12:08:30Z +    16.3s] basis Z: zero syndrome, mode fp16: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.600098
+[2026-11-21T12:08:30Z +    16.4s] basis X: 24 detectors, 178 mechanisms (undecomposed model at p=0.006); circuits {"0.003": "112f3cf511686ff35f98c04f014cb413e2e74096b76b76bc480733e99204676c", "0.006": "44a1b74d98f6d35beeefb798b6ac74b4d154489a72cfa780a1213901b59a7b44"}
+[2026-11-21T12:08:30Z +    16.4s] basis Z: 24 detectors, 177 mechanisms (undecomposed model at p=0.006); circuits {"0.003": "4e626fba0090b3fd0854094b5acee3911caf5862c54d91e351e13851c4213a61", "0.006": "64c39d6a89c6afe719648c2a9f4a73ca9d606c38fd7a55883c2b4db4aa3d054c"}
+[2026-11-21T12:08:30Z +    16.4s] resumed from /tmp/ideaA_search_test_n7ro8ikt/t_checkpoint.npz: X 16, Z 4 candidates stored
+[2026-11-21T12:08:30Z +    16.4s] search: batch 7; ledger: 25 started, 165 allowed; checkpoint every 0 min; time limit none
+[2026-11-21T12:08:30Z +    16.4s] family A basis X: already done (candidates exhausted; 4 evaluated)
+[2026-11-21T12:08:30Z +    16.4s] family A basis Z: already done (candidates exhausted; 4 evaluated)
+[2026-11-21T12:08:30Z +    16.4s] family B basis X: start (budget 30; 12 already evaluated)
+[2026-11-21T12:08:30Z +    16.4s] checkpoint written (X 18, Z 4)
+[2026-11-21T12:08:30Z +    16.4s] checkpoint written (X 22, Z 4)
+[2026-11-21T12:08:30Z +    16.4s] checkpoint written (X 25, Z 4)
+[2026-11-21T12:08:30Z +    16.4s] checkpoint written (X 29, Z 4)
+[2026-11-21T12:08:30Z +    16.4s] checkpoint written (X 33, Z 4)
+[2026-11-21T12:08:30Z +    16.4s] family B basis X: steps done; 29 evaluated
+[2026-11-21T12:08:30Z +    16.4s] family B basis Z: start (budget 30; 0 already evaluated)
+[2026-11-21T12:08:30Z +    16.4s] checkpoint written (X 33, Z 7)
+[2026-11-21T12:08:30Z +    16.5s] checkpoint written (X 33, Z 11)
+[2026-11-21T12:08:30Z +    16.5s] checkpoint written (X 33, Z 15)
+[2026-11-21T12:08:30Z +    16.5s] checkpoint written (X 33, Z 19)
+[2026-11-21T12:08:30Z +    16.5s] checkpoint written (X 33, Z 23)
+[2026-11-21T12:08:30Z +    16.5s] checkpoint written (X 33, Z 26)
+[2026-11-21T12:08:30Z +    16.5s] checkpoint written (X 33, Z 29)
+[2026-11-21T12:08:30Z +    16.5s] checkpoint written (X 33, Z 32)
+[2026-11-21T12:08:30Z +    16.5s] family B basis Z: steps done; 28 evaluated
+[2026-11-21T12:08:30Z +    16.5s] family C basis X: start (budget 25; 0 already evaluated)
+[2026-11-21T12:08:30Z +    16.6s] basis X: family C: 5363 pairs of mechanisms share a detector (budget 25)
+[2026-11-21T12:08:30Z +    16.6s] checkpoint written (X 40, Z 32)
+[2026-11-21T12:08:30Z +    16.6s] checkpoint written (X 47, Z 32)
+[2026-11-21T12:08:30Z +    16.6s] checkpoint written (X 54, Z 32)
+[2026-11-21T12:08:30Z +    16.6s] checkpoint written (X 58, Z 32)
+[2026-11-21T12:08:30Z +    16.6s] family C basis X: budget used; 25 evaluated
+[2026-11-21T12:08:30Z +    16.6s] family C basis Z: start (budget 25; 0 already evaluated)
+[2026-11-21T12:08:30Z +    16.6s] basis Z: family C: 5473 pairs of mechanisms share a detector (budget 25)
+[2026-11-21T12:08:30Z +    16.6s] checkpoint written (X 58, Z 39)
+[2026-11-21T12:08:30Z +    16.6s] checkpoint written (X 58, Z 46)
+[2026-11-21T12:08:30Z +    16.7s] checkpoint written (X 58, Z 53)
+[2026-11-21T12:08:30Z +    16.7s] checkpoint written (X 58, Z 57)
+[2026-11-21T12:08:30Z +    16.7s] family C basis Z: budget used; 25 evaluated
+SEARCH WITH 2 TO 4 FAULTS (PLAN_SESION_2.md) -- t
+finished: True   stop reason: None   cap of rule 3 reached: False
+numbers as PLAN_SESION_2.md fixes them: False  (differs in: d, T, budgets, cap, prior_evaluations, a_max_paths, a_max_runs, b_seeds, b_steps, nvidia_min_rows)
+readings and precisions: fixed in PLAN_SESION_2.md section 5 (2026-11-17, evening, before session 2 ran) and followed by the code: D1, rule 3 and session 1: 24,152 prior evaluations (session 1's 23,797 single faults at d = 9 and the 355 of its d = 3 code exercise), the search stops when the total reaches 500,000; D2, section 0: session 1's large outputs are not attached (its two small files travel SHA-256 pinned; the mechanism lists are rebuilt and checked); family A: the exact path is path 1, then the distinct paths of the randomised runs; family B: the chains advance together, the voxels of the score, the mutation draw, duplicate steps, integer acceptance; generators and order; hits and confirmation: the 16-bit emulation inside the search step, NVIDIA's module on at least 256 rows and at most 2,000 distinct hits per basis; section 4, the case below the cap
+weights SHA-256: None
+margin of rule 1b: 0.05 (PLAN_SESION_2.md section 0); emulation fp16/separate (default)
+evaluated and stored: 115; evaluations started (ledger): 120; cap 190 minus prior evaluations 0
+stop rule 2, basis X: decisions equal to 1 on the zero syndrome: 0
+stop rule 2, basis Z: decisions equal to 1 on the zero syndrome: 0
+family A basis X: 4 of budget 40 evaluated (candidates exhausted); unused 36
+family A basis Z: 4 of budget 40 evaluated (candidates exhausted); unused 36
+family B basis X: 29 of budget 30 evaluated (steps done); unused 1
+family B basis Z: 28 of budget 30 evaluated (steps done); unused 2
+family C basis X: 25 of budget 25 evaluated (budget used); unused 0
+family C basis Z: 25 of budget 25 evaluated (budget used); unused 0
+family C basis X: 5363 pairs of mechanisms share a detector; fraction evaluated 0.004661570016781652, looked at 0.004661570016781652
+family C basis Z: 5473 pairs of mechanisms share a detector; fraction evaluated 0.004567878677142335, looked at 0.004567878677142335
+family A basis X: W_min 9.843032318320386 (3 edges); path 1 is the exact path: True; 400 runs; 1 distinct minimum-weight paths; kept 1; dropped 0 (no mechanism) and 0 (repeated edge)
+family A basis Z: W_min 10.338162521446053 (3 edges); path 1 is the exact path: True; 400 runs; 1 distinct minimum-weight paths; kept 1; dropped 0 (no mechanism) and 0 (repeated edge)
+basis X: 58 evaluated; HITS 22; both fail 14; inside the margin 37; largest s 38
+    p=0.003: PyMatching alone fails 20 | pipeline fails 36 | HITS 22 | both fail 14
+    p=0.006: PyMatching alone fails 20 | pipeline fails 36 | HITS 22 | both fail 14
+    emulation fp16/separate on 51 candidates: decisions differ on 0; emulated pipeline fails where PyMatching alone succeeds: p=0.003: 22 (not a hit in f64: 0), p=0.006: 22 (not a hit in f64: 0)
+    two-path check: {"checked": 36, "passed": true, "sample": "20 drawn with numpy default_rng(20261199) + every hit (at most 2000)", "seconds": 0.06596231460571289}
+basis Z: 57 evaluated; HITS 19; both fail 13; inside the margin 31; largest s 36
+    p=0.003: PyMatching alone fails 21 | pipeline fails 32 | HITS 19 | both fail 13
+    p=0.006: PyMatching alone fails 21 | pipeline fails 31 | HITS 18 | both fail 13
+    emulation fp16/separate on 46 candidates: decisions differ on 2; emulated pipeline fails where PyMatching alone succeeds: p=0.003: 19 (not a hit in f64: 0), p=0.006: 18 (not a hit in f64: 0)
+    two-path check: {"checked": 33, "passed": true, "sample": "20 drawn with numpy default_rng(20261200) + every hit (at most 2000)", "seconds": 0.06129169464111328}
+HITS IN ALL: 41  (each is only a candidate for a case: rule 4 asks for the confirmation)
+file for NVIDIA's module: {"bases": ["X", "Z"], "file": "t_hits_for_nvidia.npz", "file_sha256": "aef2ad2ab3083a9db2712261c0521f9e2bcb56c173ed0fe11a15623d07d319ee", "hits_per_basis": {"X": 22, "Z": 19}, "hits_sent_per_basis": {"X": 22, "Z": 19}, "n_rows": 22, "truncated": {"X": false, "Z": false}}
+[2026-11-21T12:08:31Z +    16.9s] basis X: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.6
+[2026-11-21T12:08:31Z +    16.9s] basis X: zero syndrome, mode fp16: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.600098
+[2026-11-21T12:08:31Z +    16.9s] basis Z: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.6
+[2026-11-21T12:08:31Z +    16.9s] basis Z: zero syndrome, mode fp16: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.600098
+[2026-11-21T12:08:31Z +    16.9s] basis X: 24 detectors, 178 mechanisms (undecomposed model at p=0.006); circuits {"0.003": "112f3cf511686ff35f98c04f014cb413e2e74096b76b76bc480733e99204676c", "0.006": "44a1b74d98f6d35beeefb798b6ac74b4d154489a72cfa780a1213901b59a7b44"}
+[2026-11-21T12:08:31Z +    16.9s] basis Z: 24 detectors, 177 mechanisms (undecomposed model at p=0.006); circuits {"0.003": "4e626fba0090b3fd0854094b5acee3911caf5862c54d91e351e13851c4213a61", "0.006": "64c39d6a89c6afe719648c2a9f4a73ca9d606c38fd7a55883c2b4db4aa3d054c"}
+[2026-11-21T12:08:31Z +    16.9s] resumed from /tmp/ideaA_search_test_n7ro8ikt/t_checkpoint.npz: X 58, Z 57 candidates stored
+[2026-11-21T12:08:31Z +    16.9s] REFUSED: the ledger of rule 3 (/tmp/ideaA_search_test_n7ro8ikt/t_rule3_ledger.json) counts 0 evaluations started, fewer than the 115 candidates stored in the checkpoint: the ledger was lost or replaced; nothing is evaluated
+pass  test_search_multi.test_the_ledger_and_the_checkpoint_after_a_crash   0.80s
+pass  test_search_multi.test_the_plan_is_what_the_code_runs     0.00s
+INFO cancellation check: centre 0.0, exact 2^-40 = 9.09e-13, radius 1.59e-09 (the gamma term), interval without it [-1e-290, 1e-290]
+pass  test_certify_interval.test_a_cancellation_that_only_the_gamma_term_covers   0.00s
+INFO random: largest output radius with 1e-13 assumed for np.tanh / np.exp 4.97e-10, with 1e-9 2.51e-06; holds True / True, min |centre| / radius 1.79e+08 / 3.65e+04
+INFO at the minimum of GELU: largest output radius with 1e-13 assumed for np.tanh / np.exp 2.28e-13, with 1e-9 1.85e-09; holds True / True, min |centre| / radius 1.18e+11 / 1.38e+07
+pass  test_certify_interval.test_a_larger_library_bound_widens_and_still_contains   0.02s
+pass  test_certify_interval.test_gamma_and_the_constants        0.00s
+INFO np.tanh: largest relative error seen 1.52e-16 (bound used 1e-13); np.exp: 1.1e-16 (bound 1e-13); my GELU: largest error / bound 0.00286
+pass  test_certify_interval.test_numpy_tanh_and_the_gelu_evaluation_stay_inside_their_bounds   1.22s
+INFO Fast-shaped at d = T = 9: plain f64 pass 0.076 s, certificate 0.235 s (ratio 3.1); holds True, uncertain 0 of 2097, largest output radius 6.47e-09, min |logit|/radius 268
+INFO Fast-shaped, rigorous with gmpy2 at d = T = 9: certificate 1.691 s, of which 1.320 s in the library for 442355 distinct arguments of 559872 interval ends (2.98 microseconds per call); holds True
+INFO Fast-shaped, rigorous with mpmath_iv at d = T = 5: certificate 6.519 s, of which 6.459 s in the library for 96000 distinct arguments of 96000 interval ends (67.28 microseconds per call); holds True
+INFO Accurate-shaped at d = T = 13: plain f64 pass 0.351 s, certificate 1.153 s (ratio 3.3); holds True, uncertain 0 of 6409, largest output radius 3.15e-06, min |logit|/radius 2.52
+INFO Accurate-shaped, rigorous with gmpy2 at d = T = 13: certificate 7.881 s, of which 5.875 s in the library for 2185547 distinct arguments of 2812160 interval ends (2.69 microseconds per call); holds True
+pass  test_certify_interval.test_run_time_on_release_shaped_random_networks  18.06s
+pass  test_certify_interval.test_the_decision_voxels_are_those_of_rule_1   0.01s
+pass  test_certify_interval.test_the_gelu_enclosure_on_adversarial_intervals   1.13s
+INFO random: largest output radius 5.24e-10, largest |logit| 110
+INFO random-wide: largest output radius 1.09e-09, largest |logit| 133
+INFO at the minimum of GELU: largest output radius 2.28e-13, largest |logit| 0.41
+INFO large pre-activations: largest output radius 4.65e-08, largest |logit| 1.01e+04
+pass  test_certify_interval.test_the_interval_pass_contains_the_float64_pass_and_an_mpmath_pass   1.33s
+INFO largest output radius: exact input 3.58e-10; input box 1e-6: 0.0135; input box 1e-3: 13.5
+pass  test_certify_interval.test_the_radius_grows_when_the_input_is_perturbed   0.01s
+INFO gmpy2: the rigorous certificate and the 1e-13 one agree on 8 shots of random small networks
+INFO mpmath_iv: the rigorous certificate and the 1e-13 one agree on 8 shots of random small networks
+pass  test_certify_interval.test_the_rigorous_certificate_agrees_with_the_1e13_version_on_random_small_networks   0.57s
+INFO rigorous enclosure, gmpy2: 142 intervals; rigorous end not inside the 1e-13 enclosure at 0 of them
+INFO rigorous enclosure, mpmath_iv: 142 intervals; rigorous end not inside the 1e-13 enclosure at 0 of them
+pass  test_certify_interval.test_the_rigorous_enclosure_on_adversarial_intervals   0.64s
+INFO rigorous GELU bounds, gmpy2: 344 points, 317 library arguments, largest width 1.5e+95
+INFO rigorous GELU bounds, mpmath_iv: 344 points, 317 library arguments, largest width 1.5e+95
+pass  test_certify_interval.test_the_rigorous_point_bounds_of_gelu   0.07s
+INFO rigorous tanh, gmpy2 2.2.1: 657 arguments, widest enclosure 1 units in the last place; load check {'arguments': 35, 'ok': True, 'widest_enclosure_in_ulps': 1}
+INFO rigorous tanh, mpmath_iv 1.3.0: 657 arguments, widest enclosure 1 units in the last place; load check {'arguments': 35, 'ok': True, 'widest_enclosure_in_ulps': 1}
+pass  test_certify_interval.test_the_rigorous_tanh_of_each_backend   0.24s
+INFO GELU shape proven by interval arithmetic (intervals used, after bisection): {"g' < 0 on [-2, XB_LO]": 1200, "g'' > 0, |g'| <= L_B on [XB_LO, XB_HI]": 100, "g' > 0 on [XB_HI, 0]": 700}
+pass  test_certify_interval.test_the_shape_of_gelu_proven_by_interval_arithmetic   0.49s
+INFO tanh-form GELU: minimum at x* = -0.752461422071, value -0.170040750571; max |g'| on the bracket 0.0236428
+pass  test_certify_interval.test_the_shape_of_gelu_that_the_enclosure_uses   0.35s
+pass  test_certify_interval.test_the_verdict_on_constructed_cases   0.02s
+pass  test_exact_matching.test_dijkstra_equals_floyd_warshall   0.09s
+/kaggle/working/ideaA_code/src/exact_matching.py:520: RuntimeWarning: invalid value encountered in subtract
+  num = np.abs(D - Dt)[both]
+pass  test_exact_matching.test_edge_sets_on_a_small_hand_made_graph   0.13s
+INFO near ties: eps_edge 4.77e-07, delta 1.91e-06 at weights near 8; accepted as strictly lighter in 300 draws: class 0 103, class 1 32
+pass  test_exact_matching.test_near_ties_that_only_the_discretisation_could_flip   0.05s
+INFO d=3 X p=0.006: M 6.437352, w_min 2.555893, C 2.60623e+06, eps_edge 1.92e-07, rho 7.51e-08, float_rel 1.27e-14, delta(30, 31) 4.58e-06 (the plan's fallback would be 3.1e-05); PyMatching 2.4.0; delta source: derived from PyMatching 2.4.0's source
+INFO d=3 Z p=0.006: M 6.437352, w_min 2.586985, C 2.60623e+06, eps_edge 1.92e-07, rho 7.42e-08, float_rel 1.27e-14, delta(30, 31) 4.52e-06 (the plan's fallback would be 3.1e-05); PyMatching 2.4.0; delta source: derived from PyMatching 2.4.0's source
+INFO d=5 X p=0.006: M 6.437352, w_min 2.555893, C 2.60623e+06, eps_edge 1.92e-07, rho 7.51e-08, float_rel 3.4e-14, delta(30, 31) 4.58e-06 (the plan's fallback would be 3.1e-05); PyMatching 2.4.0; delta source: derived from PyMatching 2.4.0's source
+INFO d=5 Z p=0.006: M 6.437352, w_min 2.566382, C 2.60623e+06, eps_edge 1.92e-07, rho 7.48e-08, float_rel 3.4e-14, delta(30, 31) 4.56e-06 (the plan's fallback would be 3.1e-05); PyMatching 2.4.0; delta source: derived from PyMatching 2.4.0's source
+pass  test_exact_matching.test_the_discretisation_bound_of_pymatching   0.04s
+INFO parity flip checked on 62 of 62 edges (d = 3, X)
+pass  test_exact_matching.test_the_doubled_graph_joins_the_layers_by_the_observable_parity   0.02s
+INFO d=3 X p=0.006: 4 detectors without a path to the boundary; PyMatching and the programme agree that a symptom on one of them has no matching
+INFO d=3 Z p=0.003: 4 detectors without a path to the boundary; PyMatching and the programme agree that a symptom on one of them has no matching
+INFO d=5 X p=0.006: 12 detectors without a path to the boundary; PyMatching and the programme agree that a symptom on one of them has no matching
+INFO d=5 Z p=0.006: 12 detectors without a path to the boundary; PyMatching and the programme agree that a symptom on one of them has no matching
+INFO d=5 X p=0.003: 12 detectors without a path to the boundary; PyMatching and the programme agree that a symptom on one of them has no matching
+INFO 600 symptoms compared with PyMatching; 0 with a gap within delta (either class allowed)
+pass  test_exact_matching.test_the_dynamic_programme_against_pymatching_on_random_symptoms   0.53s
+pass  test_exact_matching.test_the_dynamic_programme_equals_brute_force_over_all_matchings   0.23s
+INFO d=3 X p=0.006: 62 edges; rebuild max relative weight difference 0; 382 merges (0 with other observables); components ignored (not 1 or 2 detectors): 0
+INFO d=3 X p=0.003: 62 edges; rebuild max relative weight difference 0; 382 merges (0 with other observables); components ignored (not 1 or 2 detectors): 0
+INFO d=3 Z p=0.006: 62 edges; rebuild max relative weight difference 0; 388 merges (0 with other observables); components ignored (not 1 or 2 detectors): 0
+INFO d=3 Z p=0.003: 62 edges; rebuild max relative weight difference 0; 388 merges (0 with other observables); components ignored (not 1 or 2 detectors): 0
+INFO d=5 X p=0.006: 440 edges; rebuild max relative weight difference 0; 3050 merges (0 with other observables); components ignored (not 1 or 2 detectors): 0
+INFO d=5 X p=0.003: 440 edges; rebuild max relative weight difference 0; 3050 merges (0 with other observables); components ignored (not 1 or 2 detectors): 0
+INFO d=5 Z p=0.006: 440 edges; rebuild max relative weight difference 0; 3060 merges (0 with other observables); components ignored (not 1 or 2 detectors): 0
+INFO d=5 Z p=0.003: 440 edges; rebuild max relative weight difference 0; 3060 merges (0 with other observables); components ignored (not 1 or 2 detectors): 0
+pass  test_exact_matching.test_the_graph_rebuilt_from_the_model_is_the_matchers_graph   0.05s
+pass  test_exact_matching.test_the_verdicts_on_constructed_cases   0.19s
+pass  test_exact_matching.test_twenty_events_are_decided_and_twenty_one_are_not   0.51s
+[2026-11-21T12:08:57Z +    43.1s] d=5 basis X: 120 detectors, 1485 mechanisms; circuits {"0.003": "985efed81a0ab9c7a6206c93ca7c01897769950edcbef46b977d3ffc09b707a2", "0.006": "b1b360e9d41f7aebc4940b80320ce76e50e15cc50061d49cb609ed7c94a33364"} (0.1 s)
+[2026-11-21T12:08:57Z +    43.4s] d=7 basis X: 336 detectors, 5024 mechanisms; circuits {"0.003": "b13e3981f6bd0b483f7b60ab050be61b8329920c164737bb576ec150c271e304", "0.006": "4defff6e028d7c208760e0d0b0afed6b5dce056c830c84ac91a6245e36f63215"} (0.3 s)
+[2026-11-21T12:08:57Z +    43.6s] d=5 basis Z: 120 detectors, 1484 mechanisms; circuits {"0.003": "a9cca9db5c4ccd2688f81f50d15bfa2db41fb1fbe6a2e5a8adad49f94c00991c", "0.006": "5a25b527a4d00364040ed212644618fc8f959c73ec390bb5a088964886b112ab"} (0.1 s)
+[2026-11-21T12:08:58Z +    43.9s] d=7 basis Z: 336 detectors, 5023 mechanisms; circuits {"0.003": "7c46ae52c9547dcb37a079c73f9af961938c1ba437ccf66bdc4e88d25a8d121e", "0.006": "89cf9e178990a6070807ea85ac7ddf1920b6353fb90d905abeeaae33ede18e67"} (0.2 s)
+pass  test_session3.test_a_constructed_case_at_d5_goes_to_d7_with_the_right_corner_and_coordinates   0.99s
+pass  test_session3.test_a_no_of_rule_5a_or_5c_needs_the_whole_selection   0.01s
+[2026-11-21T12:08:58Z +    44.0s] d=3 basis X: 24 detectors, 178 mechanisms; circuits {"0.003": "112f3cf511686ff35f98c04f014cb413e2e74096b76b76bc480733e99204676c", "0.006": "44a1b74d98f6d35beeefb798b6ac74b4d154489a72cfa780a1213901b59a7b44"} (0.0 s)
+[2026-11-21T12:08:58Z +    44.0s] R4.3: rigorous library gmpy2 2.2.1 (MPFR MPFR 4.2.1)
+[2026-11-21T12:08:58Z +    44.1s] oracle d=3 basis X p=0.006: 62 edges; rebuild from the model equals matcher.edges(): True; derived from PyMatching 2.4.0's source; rho 7.51e-08
+[2026-11-21T12:08:58Z +    44.1s] oracle d=3 basis X p=0.003: 62 edges; rebuild from the model equals matcher.edges(): True; derived from PyMatching 2.4.0's source; rho 6.54e-08
+[2026-11-21T12:08:58Z +    44.2s] basis X: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.5
+pass  test_session3.test_my_copy_r43_r44_and_the_verdict_on_a_network_built_to_fail   0.14s
+pass  test_session3.test_not_possible_outside_the_patch_and_onto_another_instruction   0.04s
+pass  test_session3.test_rule5b_from_the_grid_values_decided    0.00s
+pass  test_session3.test_run_all_keeps_the_session2_list        0.00s
+[2026-11-21T12:08:58Z +    44.2s] d=3 basis X: 24 detectors, 178 mechanisms; circuits {"0.003": "112f3cf511686ff35f98c04f014cb413e2e74096b76b76bc480733e99204676c", "0.006": "44a1b74d98f6d35beeefb798b6ac74b4d154489a72cfa780a1213901b59a7b44"} (0.0 s)
+pass  test_session3.test_step07_translations_and_the_graceful_end_of_r43   0.12s
+pass  test_session3.test_the_circuit_layout_is_the_same_at_every_distance   0.01s
+pass  test_session3.test_the_d9_part_of_rule_5c_and_the_comparison_with_the_flagged_list   0.00s
+pass  test_session3.test_the_final_round_goes_to_the_final_round   0.06s
+[2026-11-21T12:08:58Z +    44.4s] d=3 basis X: 24 detectors, 178 mechanisms; circuits {"0.003": "112f3cf511686ff35f98c04f014cb413e2e74096b76b76bc480733e99204676c", "0.006": "44a1b74d98f6d35beeefb798b6ac74b4d154489a72cfa780a1213901b59a7b44"} (0.0 s)
+[2026-11-21T12:08:58Z +    44.4s] d=3 basis Z: 24 detectors, 177 mechanisms; circuits {"0.003": "4e626fba0090b3fd0854094b5acee3911caf5862c54d91e351e13851c4213a61", "0.006": "64c39d6a89c6afe719648c2a9f4a73ca9d606c38fd7a55883c2b4db4aa3d054c"} (0.0 s)
+pass  test_session3.test_the_grid_step_on_a_tiny_universe_at_d3   0.08s
+[2026-11-21T12:08:58Z +    44.5s] resumed from /tmp/ideaA_s3_test_znujeaur/ck.json: 1 items stored
+pass  test_session3.test_the_ledger_guard_and_the_checkpoint    0.04s
+pass  test_session3.test_the_plan_is_what_the_code_runs         0.00s
+pass  test_session3.test_the_prior_of_rule_3_from_an_earlier_session3_run   0.01s
+[2026-11-21T12:08:58Z +    44.5s] d=3 basis X: 24 detectors, 178 mechanisms; circuits {"0.003": "112f3cf511686ff35f98c04f014cb413e2e74096b76b76bc480733e99204676c", "0.006": "44a1b74d98f6d35beeefb798b6ac74b4d154489a72cfa780a1213901b59a7b44"} (0.0 s)
+pass  test_session3.test_the_r43_budget_is_enforced_inside_a_certificate   0.08s
+pass  test_session3.test_the_selection_of_the_cases_to_transfer   0.00s
+pass  test_session3.test_the_session2_inputs_when_the_dataset_carries_them   0.04s
+pass  test_session3.test_the_sums_the_grid_and_p_star           0.01s
+[2026-11-21T12:08:58Z +    44.7s] d=3 basis X: 24 detectors, 178 mechanisms; circuits {"0.003": "112f3cf511686ff35f98c04f014cb413e2e74096b76b76bc480733e99204676c", "0.006": "44a1b74d98f6d35beeefb798b6ac74b4d154489a72cfa780a1213901b59a7b44"} (0.0 s)
+[2026-11-21T12:08:59Z +    45.3s] d=3 basis Z: 24 detectors, 177 mechanisms; circuits {"0.003": "4e626fba0090b3fd0854094b5acee3911caf5862c54d91e351e13851c4213a61", "0.006": "64c39d6a89c6afe719648c2a9f4a73ca9d606c38fd7a55883c2b4db4aa3d054c"} (0.0 s)
+pass  test_session3.test_the_transfer_maps_a_fault_to_itself_when_d_is_the_same   3.96s
+pass  test_session3.test_translations_in_time_keep_the_faults_inside_and_change_nothing_else   0.18s
+------------------------------------------------------------------------------
+tests passed: 110   failed: 0   total time: 57.0s
+RESULT: OK

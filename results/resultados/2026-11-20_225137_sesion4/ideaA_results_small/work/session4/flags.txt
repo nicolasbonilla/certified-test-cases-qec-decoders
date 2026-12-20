@@ -1,0 +1,9 @@
+the run script declares 1 earlier run(s) of session 4: the ledger of the last one (session4_prior/) is added to the prior of rule 3; the program refuses to search if it is absent (plan section 1)
+the ledger of rule 3 reached the cap of 500,000 exactly as every family ended on its own (no family was stopped by the guard): rule 3 stops the search in the Accurate model (unless the session stops or the checks after the search did not pass: the summary says so)
+the search's start: the earlier run's checkpoint (/kaggle/working/ideaA_code/session4_prior/s4_accurate_d13_checkpoint.npz, SHA-256 8ea341fb1208c0cb58bd0791790feafce41e0a4a4a58339dcaa3bb2158eedc84)
+more than 2,000 hits in a basis: only the first 2,000 in evaluation order were sent to NVIDIA's module; the others are 'not decided' for R4.2 (plan section 3)
+NVIDIA's repository was cloned at the pinned commit because the search found hits; NVIDIA's code runs on the hit rows only (no zero-syndrome row, no calibration row), with the machine's own cuBLAS setting (CUBLAS_WORKSPACE_CONFIG not set), as in sessions 1-3
+confirm_hits.py skipped my 16-bit emulation (information only) because of the number of hits
+R4.3 ran in 12 starts inside its 180 min (171 min used): its memory guard (src/session4.py) stopped the process 11 times; no finished certificate was made twice, a certificate cut by the guard was made again from its start (its partial pass is counted); each start is in rule4/r43_starts.json, and the limits named in R4.3's cut texts are those of its last start
+R4.3 did not reach every hit: less than 3 min were left of the step's time limit (10 min) after 9768 s of certificates; the hits not reached are 'not decided' (counted)
+R4.4 did not reach every (hit, p): less than 0.5 min were left of the step's time limit (18 min); those not reached are 'not decided' (counted)

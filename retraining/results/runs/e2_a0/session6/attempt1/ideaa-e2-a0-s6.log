@@ -1,0 +1,47 @@
+[{"stream_name":"stdout","time":0.816130515,"data":"[   0.00 min] E2 role a0, session 6 (frozen e2_ler.py; Kaggle T4 x2; outputs sealed)\n"}
+,{"stream_name":"stdout","time":0.858572339,"data":"[   0.00 min] step gpus: rc=0; GPU0 Tesla T4; GPU1 Tesla T4\n"}
+,{"stream_name":"stdout","time":23.211197964,"data":"[   0.37 min] step code: package manifest 0ac2c6dbd6ec56202c0b03085307a2e0e3f78d34f60e0e758a8e8a489a153a0d = registered; 673 files verified; e2_ler.py f21a8d93d0fa9b99d965af925592f1581af56fc853388e244e0ad28069054be3; eval_common.py a35c4d59c06a0e46e83098223f2ba5bf5bed2f648fbb092f3da95aedd326a0ed\n"}
+,{"stream_name":"stdout","time":23.335157203,"data":"[   0.38 min] step weights: A0 ising_decoder_surface_code_1_fast_r9_v1.0.77_fp16.safetensors sha256 22db7ad25b584d7588493d6ef815381c8d1263cfb29f212391a591b285ad0a05\n"}
+,{"stream_name":"stdout","time":38.002019255,"data":"[   0.62 min] step pins: pip rc=0; versions {\"cudnn\": 92700, \"numpy\": \"2.1.3\", \"pymatching\": \"2.4.0\", \"python\": \"3.13.16\", \"scipy\": \"1.16.3\", \"stim\": \"1.16.0\", \"torch\": \"2.11.0+cu130\", \"torch_cuda\": \"13.0\"}\n"}
+,{"stream_name":"stdout","time":40.268959238,"data":"[   0.66 min] step gpu probe: process gpu0 (CUDA_VISIBLE_DEVICES=0) sees Tesla T4\n"}
+,{"stream_name":"stdout","time":42.460437081,"data":"[   0.69 min] step gpu probe: process gpu1 (CUDA_VISIBLE_DEVICES=1) sees Tesla T4\n"}
+,{"stream_name":"stdout","time":42.605216714,"data":"[   0.70 min] step registered lists: 36 registered lists in e2_ler.POINTS; this session runs 3 whole lists; session table names every registered list: True; re-run entries: []\n"}
+,{"stream_name":"stdout","time":43.196199386,"data":"[   0.71 min] step stim check: rc=0; 10 re-drawn reference chunks identical: True\n"}
+,{"stream_name":"stdout","time":33534.879525676,"data":"list s1101_d17_p0.003: process gpu0, exit code 0, status ok\n"}
+,{"stream_name":"stdout","time":33534.879580838,"data":"list s1101_d21_p0.003: process gpu1, exit code 0, status ok\n"}
+,{"stream_name":"stdout","time":33534.879618942,"data":"list s1102_d17_p0.003: process gpu0, exit code 0, status ok\n"}
+,{"stream_name":"stdout","time":33534.880843265,"data":"[ 558.90 min] sha256 97e444a1367757a3b2769cc0c12de36c79882723c45fb531d92f1d8d974b0364  SEALED_DO_NOT_OPEN/s1101_d17_p0.003/A0__s1101_d17_p0.003.npz\n"}
+,{"stream_name":"stdout","time":33534.880856601,"data":"[ 558.90 min] sha256 cfa8c6a0a7ab0c5c6451f6332844339f54fa5ef2a3bdcf437c0f48212cfba4df  SEALED_DO_NOT_OPEN/s1101_d17_p0.003/e2_stdout.txt\n"}
+,{"stream_name":"stdout","time":33534.880973886,"data":"[ 558.90 min] sha256 72928a03502e058aca5b47c5f47330f6cce215a6aa0741e711ce8e1559e0a7a8  SEALED_DO_NOT_OPEN/s1101_d17_p0.003/lists.json\n"}
+,{"stream_name":"stdout","time":33534.88098531,"data":"[ 558.90 min] sha256 4969b65db74ea00abeeecab195d8daba383118e1617f27c15d12d6b2576bc9f8  SEALED_DO_NOT_OPEN/s1101_d17_p0.003/summary_A0.json\n"}
+,{"stream_name":"stdout","time":33534.881082239,"data":"[ 558.90 min] sha256 8de7b78532554003ce003d409fd7452fc2b8fb54ddd26cb8aed01efd2619768f  SEALED_DO_NOT_OPEN/s1101_d17_p0.003/timing.json\n"}
+,{"stream_name":"stdout","time":33534.881102818,"data":"[ 558.90 min] sha256 430dfd65a2ba0bdaeb8f73ad1b5058af6307f8a81b03e7a48bbdf14c3863685c  SEALED_DO_NOT_OPEN/s1101_d21_p0.003/A0__s1101_d21_p0.003.npz\n"}
+,{"stream_name":"stdout","time":33534.88118163,"data":"[ 558.90 min] sha256 1355138a3e204bdeb0c61d8aca832c3499627b251cd24f3743f09865f26f6096  SEALED_DO_NOT_OPEN/s1101_d21_p0.003/e2_stdout.txt\n"}
+,{"stream_name":"stdout","time":33534.881377764,"data":"[ 558.90 min] sha256 de1502045eefd578469091db4a85627f93782eccab739d339452d5d507ded46b  SEALED_DO_NOT_OPEN/s1101_d21_p0.003/lists.json\n"}
+,{"stream_name":"stdout","time":33534.881397133,"data":"[ 558.90 min] sha256 4d36f3acd3af401cc83d603a962eb5cbf8e9034e3a1875254c6dd4fc071a71ad  SEALED_DO_NOT_OPEN/s1101_d21_p0.003/summary_A0.json\n"}
+,{"stream_name":"stdout","time":33534.881414723,"data":"[ 558.90 min] sha256 df8acb509bbaf6e752916f1121ec2b99dbd6f058f8dd4c0c10e1ed19b515c391  SEALED_DO_NOT_OPEN/s1101_d21_p0.003/timing.json\n"}
+,{"stream_name":"stdout","time":33534.881487766,"data":"[ 558.90 min] sha256 32bec0d2d9613f94bd5c1e0ef1340ae8c686b50f527af8c0baf0ae586bfeceef  SEALED_DO_NOT_OPEN/s1102_d17_p0.003/A0__s1102_d17_p0.003.npz\n"}
+,{"stream_name":"stdout","time":33534.881500162,"data":"[ 558.90 min] sha256 f9ce66febfdd026a8e1d2ac358fc7f31f1593f85ebeb01dccf057f3d0403bb2c  SEALED_DO_NOT_OPEN/s1102_d17_p0.003/e2_stdout.txt\n"}
+,{"stream_name":"stdout","time":33534.881546981,"data":"[ 558.90 min] sha256 5d7d6166117a41ab578c736e3da1fd50b6da52f331337436cb194c427c2f3ecc  SEALED_DO_NOT_OPEN/s1102_d17_p0.003/lists.json\n"}
+,{"stream_name":"stdout","time":33534.881615959,"data":"[ 558.90 min] sha256 cf53044cc17a357109c9a4ddca088e84b50da617bd698398bbd40d28dd58f5ce  SEALED_DO_NOT_OPEN/s1102_d17_p0.003/summary_A0.json\n"}
+,{"stream_name":"stdout","time":33534.881668118,"data":"[ 558.90 min] sha256 16bf8a98dfa284c368d64e9c5ec0a0a2f7530b819b9cc18d47a00a297ae99cf9  SEALED_DO_NOT_OPEN/s1102_d17_p0.003/timing.json\n"}
+,{"stream_name":"stdout","time":33534.881702613,"data":"[ 558.90 min] sha256 9bbeb7bb275ccff42f3e398d2f56d0888d5d04a24899c4252909a65f137897a8  SESSION_MANIFEST.json\n"}
+,{"stream_name":"stdout","time":33534.881756014,"data":"[ 558.90 min] sha256 42cefde36e69bf541ca1fa826b6a1886068aafcc9475f871d52a9a09d6d1a473  diagnostics/gpu_probe_0.txt\n"}
+,{"stream_name":"stdout","time":33534.881847031,"data":"[ 558.90 min] sha256 803cf60e86b5c9d1e41ec7a9b54e2cc808d6d31b70eb34576baa54b1669f7c2c  diagnostics/gpu_probe_1.txt\n"}
+,{"stream_name":"stdout","time":33534.881928934,"data":"[ 558.90 min] sha256 f564ebd0c965389db2f2f914cda491167667e23ebb70e7934d4e9f53a40fc8d5  diagnostics/nvidia_smi.txt\n"}
+,{"stream_name":"stdout","time":33534.881994392,"data":"[ 558.90 min] sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  diagnostics/pip_install.txt\n"}
+,{"stream_name":"stdout","time":33534.882007842,"data":"[ 558.90 min] sha256 a617cec329d97a91d399df46583b8b8639033e756ee571b4c9cf99840a18f4f4  diagnostics/registered_lists.txt\n"}
+,{"stream_name":"stdout","time":33534.882103109,"data":"[ 558.90 min] sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  diagnostics/s1101_d17_p0.003.stderr.txt\n"}
+,{"stream_name":"stdout","time":33534.882132786,"data":"[ 558.90 min] sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  diagnostics/s1101_d21_p0.003.stderr.txt\n"}
+,{"stream_name":"stdout","time":33534.882194542,"data":"[ 558.90 min] sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  diagnostics/s1102_d17_p0.003.stderr.txt\n"}
+,{"stream_name":"stdout","time":33534.882237755,"data":"[ 558.90 min] sha256 4d7603acb1f8db69c96cf4c5f4e5e0e01639608d488ef6ecdf8aef467bbd6012  diagnostics/stim_check.txt\n"}
+,{"stream_name":"stdout","time":33534.882303495,"data":"[ 558.90 min] sha256 b890c849b3208f2587f4ef465bdcef269122db2162244a105c3ed90aeac27c25  diagnostics/versions_probe.txt\n"}
+,{"stream_name":"stdout","time":33534.882377129,"data":"[ 558.90 min] session status: DONE\n"}
+,{"stream_name":"stdout","time":33534.882458544,"data":"[ 558.90 min] END\n"}
+,{"stream_name":"stderr","time":33536.905886623,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":33536.905911886,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":33537.149811215,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":33537.149837998,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":33537.890441881,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":33538.873983344,"data":"[NbConvertApp] Writing 425840 bytes to __results__.html\n"}
+]

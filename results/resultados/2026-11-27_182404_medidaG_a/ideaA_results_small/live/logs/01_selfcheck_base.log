@@ -1,0 +1,162 @@
+pass  test_st_reader.test_exact_rationals                       0.00s
+pass  test_st_reader.test_known_file_table_is_consistent        0.00s
+file        : /tmp/tmpwod5xq8n/renamed_copy.safetensors
+size        : 455 bytes
+sha256      : 5b3dc5103aaa19f62c1c223aaf335e0b92d1116d1e28a858405d9b446acc783e
+header      : 384 bytes of JSON
+published   : NOT VERIFIED: the sha256 is not one of the two published values
+metadata    :
+    k                  = v
+tensors     : 6, 18 elements in total
+    key                    dtype shape                    elements          min          max       max|v|
+    b.f16                  F16   (2, 3)                          6         -1.5        65504        65504
+    a.f32                  F32   (3,)                            3         -2.5         3.25         3.25
+    c.f64                  F64   (1, 2)                          2       1e-300            2            2
+    d.i64                  I64   (2,)                            2           -5            7            7
+    e.u8                   U8    (3,)                            3            0          255          255
+    f.bf16                 BF16  (2,)                            2     0.100098            1            1
+RESULT: OK
+file        : /tmp/tmpwod5xq8n/renamed_copy.safetensors
+size        : 455 bytes
+sha256      : 5b3dc5103aaa19f62c1c223aaf335e0b92d1116d1e28a858405d9b446acc783e
+header      : 384 bytes of JSON
+published   : NOT VERIFIED: the sha256 is not one of the two published values
+metadata    :
+    k                  = v
+tensors     : 6, 18 elements in total
+    key                    dtype shape                    elements          min          max       max|v|
+    b.f16                  F16   (2, 3)                          6         -1.5        65504        65504
+    a.f32                  F32   (3,)                            3         -2.5         3.25         3.25
+    c.f64                  F64   (1, 2)                          2       1e-300            2            2
+    d.i64                  I64   (2,)                            2           -5            7            7
+    e.u8                   U8    (3,)                            3            0          255          255
+    f.bf16                 BF16  (2,)                            2     0.100098            1            1
+ERROR: the sha256 5b3dc5103aaa19f62c1c223aaf335e0b92d1116d1e28a858405d9b446acc783e is not one of the two published values
+RESULT: FAILED
+file        : /tmp/tmpwod5xq8n/renamed_copy.safetensors
+size        : 455 bytes
+sha256      : 5b3dc5103aaa19f62c1c223aaf335e0b92d1116d1e28a858405d9b446acc783e
+header      : 384 bytes of JSON
+published   : NOT VERIFIED: the sha256 is not one of the two published values
+metadata    :
+    k                  = v
+tensors     : 6, 18 elements in total
+    key                    dtype shape                    elements          min          max       max|v|
+    b.f16                  F16   (2, 3)                          6         -1.5        65504        65504
+    a.f32                  F32   (3,)                            3         -2.5         3.25         3.25
+    c.f64                  F64   (1, 2)                          2       1e-300            2            2
+    d.i64                  I64   (2,)                            2           -5            7            7
+    e.u8                   U8    (3,)                            3            0          255          255
+    f.bf16                 BF16  (2,)                            2     0.100098            1            1
+ERROR: sha256 is 5b3dc5103aaa19f62c1c223aaf335e0b92d1116d1e28a858405d9b446acc783e, expected 0000000000000000000000000000000000000000000000000000000000000000
+RESULT: FAILED
+file        : /tmp/tmpwod5xq8n/renamed_copy.safetensors
+size        : 455 bytes
+sha256      : 5b3dc5103aaa19f62c1c223aaf335e0b92d1116d1e28a858405d9b446acc783e
+header      : 384 bytes of JSON
+published   : NOT VERIFIED: the sha256 is not one of the two published values
+metadata    :
+    k                  = v
+tensors     : 6, 18 elements in total
+    key                    dtype shape                    elements          min          max       max|v|
+    b.f16                  F16   (2, 3)                          6         -1.5        65504        65504
+    a.f32                  F32   (3,)                            3         -2.5         3.25         3.25
+    c.f64                  F64   (1, 2)                          2       1e-300            2            2
+    d.i64                  I64   (2,)                            2           -5            7            7
+    e.u8                   U8    (3,)                            3            0          255          255
+    f.bf16                 BF16  (2,)                            2     0.100098            1            1
+RESULT: OK
+file        : /tmp/tmpwod5xq8n/ising_decoder_surface_code_1_fast_r9_v1.0.77_fp16.safetensors
+size        : 455 bytes
+sha256      : 5b3dc5103aaa19f62c1c223aaf335e0b92d1116d1e28a858405d9b446acc783e
+header      : 384 bytes of JSON
+published   : NO: the name is a published file name but the sha256 DOES NOT MATCH the published 22db7ad25b584d7588493d6ef815381c8d1263cfb29f212391a591b285ad0a05
+metadata    :
+    k                  = v
+tensors     : 6, 18 elements in total
+    key                    dtype shape                    elements          min          max       max|v|
+    b.f16                  F16   (2, 3)                          6         -1.5        65504        65504
+    a.f32                  F32   (3,)                            3         -2.5         3.25         3.25
+    c.f64                  F64   (1, 2)                          2       1e-300            2            2
+    d.i64                  I64   (2,)                            2           -5            7            7
+    e.u8                   U8    (3,)                            3            0          255          255
+    f.bf16                 BF16  (2,)                            2     0.100098            1            1
+ERROR: ising_decoder_surface_code_1_fast_r9_v1.0.77_fp16.safetensors does not have the published size/sha256 (1826360 bytes, 22db7ad25b584d7588493d6ef815381c8d1263cfb29f212391a591b285ad0a05)
+RESULT: FAILED
+pass  test_st_reader.test_published_files_are_recognised_by_hash_not_by_name   0.01s
+pass  test_st_reader.test_rejects_bad_files                     0.00s
+file        : /tmp/tmp3t3fbr0h/synthetic.safetensors
+size        : 487 bytes
+sha256      : 7ad21038a1771617c0eca59b1c18c5e5cf408f98e551a3227744819ba3d661ca
+header      : 416 bytes of JSON
+published   : NOT VERIFIED: the sha256 is not one of the two published values
+metadata    :
+    model_id           = 1
+    quant_format       = fp16
+tensors     : 6, 18 elements in total
+    key                    dtype shape                    elements          min          max       max|v|
+    b.f16                  F16   (2, 3)                          6         -1.5        65504        65504
+    a.f32                  F32   (3,)                            3         -2.5         3.25         3.25
+    c.f64                  F64   (1, 2)                          2       1e-300            2            2
+    d.i64                  I64   (2,)                            2           -5            7            7
+    e.u8                   U8    (3,)                            3            0          255          255
+    f.bf16                 BF16  (2,)                            2     0.100098            1            1
+RESULT: OK
+pass  test_st_reader.test_round_trip_and_hash                   0.00s
+pass  test_model.test_conv_accepts_exact_fractions              0.01s
+pass  test_model.test_conv_blocks_give_the_same_numbers         0.03s
+pass  test_model.test_conv_hand_case_channels                   0.00s
+pass  test_model.test_conv_hand_case_rows_and_columns           0.00s
+pass  test_model.test_conv_hand_case_time_axis                  0.00s
+pass  test_model.test_conv_matches_defining_formula             0.01s
+pass  test_model.test_gelu_values                               0.00s
+pass  test_model.test_load_synthetic_release_shaped_checkpoints   0.37s
+pass  test_model.test_low_precision_modes_run_and_stay_close    0.00s
+pass  test_model.test_rounding_rules                            0.00s
+pass  test_model.test_two_layer_scalar_network                  0.00s
+pass  test_model.test_weights_only_bound_by_hand                0.00s
+pass  test_encode.test_d3_table_by_hand                         0.00s
+pass  test_encode.test_decision_and_read_only_masks_and_the_counts_written_in_the_rules   0.01s
+pass  test_encode.test_encode_inverse_round_trip                0.00s
+pass  test_encode.test_masks_and_values                         0.00s
+pass  test_encode.test_output_voxel_meaning                     0.00s
+pass  test_encode.test_single_detector_lands_on_the_right_voxel   0.00s
+pass  test_encode.test_two_derivations_agree_at_all_distances   0.00s
+pass  test_circuit.test_counts_and_layout                       0.02s
+pass  test_circuit.test_d3_circuit_equals_hand_written_circuit   0.00s
+pass  test_circuit.test_d3_geometry_by_hand                     0.00s
+      d=5 T=5 X decomposed-model statistics: {'num_error_instructions': 1907, 'num_components': 3490, 'max_detectors_per_component': 2, 'components_joining_X_and_Z_detectors': 0, 'components_touching_readout_detectors': 0, 'components_flipping_the_observable': 307}
+      d=5 T=5 Z decomposed-model statistics: {'num_error_instructions': 1912, 'num_components': 3500, 'max_detectors_per_component': 2, 'components_joining_X_and_Z_detectors': 0, 'components_touching_readout_detectors': 0, 'components_flipping_the_observable': 309}
+pass  test_circuit.test_dem_statistics_report                   0.08s
+pass  test_circuit.test_fault_free_injection_gives_no_event     0.03s
+pass  test_circuit.test_noiseless_circuit_fires_no_detector     0.00s
+pass  test_circuit.test_two_paths_agree_d3_all_mechanisms       1.68s
+pass  test_circuit.test_two_paths_agree_d5_sample               3.55s
+pass  test_pipeline.test_decisions_are_exactly_the_voxels_that_change_the_output   6.72s
+pass  test_pipeline.test_end_to_end_with_a_network_that_always_corrects   0.00s
+      d=3 T=3 X: zero-correction pipeline differs from PyMatching alone on 0 of 400 shots; PyMatching alone wrong on 10
+      d=3 T=3 Z: zero-correction pipeline differs from PyMatching alone on 0 of 400 shots; PyMatching alone wrong on 12
+pass  test_pipeline.test_end_to_end_with_a_network_that_never_corrects   0.03s
+pass  test_pipeline.test_postprocess_hand_cases                 0.00s
+pass  test_pipeline.test_postprocess_matches_loop_oracle        0.00s
+pass  test_pipeline.test_threshold_is_inclusive                 0.00s
+pass  test_integration.test_compare_scenarios_on_a_fake_dump    1.95s
+pass  test_integration.test_scan_runs_resumes_and_applies_rule_2   0.44s
+pass  test_screen_torch.test_compare_logits_and_violations_on_constructed_arrays   0.00s
+pass  test_screen_torch.test_gelu_is_the_tanh_form              0.02s
+INFO cpu: launch() and logits() bit for bit: True; the same call twice bit for bit: True; a shot's logits independent of the other shots of the call: True
+INFO cuda: launch() and logits() bit for bit: True; the same call twice bit for bit: True; a shot's logits independent of the other shots of the call: True
+pass  test_screen_torch.test_launch_gives_the_same_logits_and_is_deterministic   5.05s
+pass  test_screen_torch.test_run_network_screen_has_the_layout_of_pipeline   0.04s
+INFO block of shots at d = T = 13 with 128 channels: 8 on the processor, 64 with the card's budget
+pass  test_screen_torch.test_stop_rule_2_on_the_port_and_the_block_size   0.04s
+INFO cpu: float32 port against double precision, 6 layers of 16 channels at d = T = 5: largest |difference| 1.54e-07 (logits up to 0.383)
+INFO cuda: float32 port against double precision, 6 layers of 16 channels at d = T = 5: largest |difference| 2.16e-07 (logits up to 0.383)
+pass  test_screen_torch.test_the_32_bit_port_against_my_copy    0.12s
+pass  test_screen_torch.test_the_port_in_double_precision_is_my_copy   0.09s
+INFO torch 2.11.0+cu130, cuda 13.0, cudnn 92700; devices ['cpu', 'cuda']; settings {'torch': '2.11.0+cu130', 'cuda_runtime': '13.0', 'cublas_workspace_config': ':4096:8', 'allow_tf32_matmul': False, 'allow_tf32_cudnn': False, 'float32_matmul_precision': 'highest', 'deterministic_algorithms': True, 'cudnn_benchmark': False, 'cudnn_deterministic': True, 'cudnn_version': 92700, 'cuda_available': True, 'errors_while_setting': {}}
+pass  test_screen_torch.test_the_switches_of_the_plan           0.00s
+pass  test_screen_torch.test_weights_must_convert_exactly_and_other_refusals   0.01s
+------------------------------------------------------------------------------
+tests passed: 49   failed: 0   total time: 22.8s
+RESULT: OK

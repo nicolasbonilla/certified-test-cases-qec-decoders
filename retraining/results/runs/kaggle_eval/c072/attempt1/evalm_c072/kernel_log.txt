@@ -1,0 +1,17 @@
+[   0.00 min] evaluation session c072, mode cpu (frozen programs; outputs sealed)
+[   0.00 min] step machine: 4 CPU(s); GPUs: none
+[   0.77 min] step code: package manifest 0ac2c6dbd6ec56202c0b03085307a2e0e3f78d34f60e0e758a8e8a489a153a0d = registered; 673 files verified
+[   1.04 min] step pins: pip rc=0; versions {"gmpy2": "2.2.1", "mpmath": "1.3.0", "numpy": "2.1.3", "pymatching": "2.4.0", "python": "3.13.18", "scipy": "1.16.3", "stim": "1.16.0", "torch": "2.11.0+cpu"}
+[   1.04 min] step eval shim: sitecustomize.py 975f8812ef83a4678d3fae73b8366673950f1de05af549d515b73e4534bdc0e6
+[   1.04 min] step inputs: 1 model file(s) and no lists file verified by SHA-256
+[   1.05 min] step weight-load self-check (A4_1106, shim on): PASS
+task e1__A4_1106__p1: process p0, exit codes [0], status ok
+sha256 875c467f77fcd9b8ae0e572d4283e3dddd4d0c37521e40cd2cf0600e524fb744  SEALED_DO_NOT_OPEN/e1__A4_1106__p1/e1_A4_1106.json
+sha256 dc9c859c1d79d11a409ed6d6b2f3a0fea17f262daa1b191a6fe5caa97877cf01  SEALED_DO_NOT_OPEN/e1__A4_1106__p1/stdout.txt
+sha256 fb06508d03c1737ab51ca3d0842c64d6e26bef801135b3f77ec0dd911033cf1b  SESSION_MANIFEST.json
+sha256 8134762507a915560f26011942126c38f0e2736fd90cabe1b2ec1e54f90f86e4  diagnostics/e1__A4_1106__p1.stderr.txt
+sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  diagnostics/pip_install.txt
+sha256 828cd21c9b2138c489f322e3a7088b7ad1ea8d11f9d45361e1f094b537c9e8fb  diagnostics/versions_probe.txt
+sha256 b7dd96e17624da415c251d4569b56ebfcc27fbbf8c4ef4d9c3a2557f43f63fd6  diagnostics/weight_load_selfcheck.txt
+session status: DONE
+END

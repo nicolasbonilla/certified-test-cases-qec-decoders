@@ -1,0 +1,140 @@
+[session 2026-11-19T19:38:42Z] Idea A, session 3.  Output: /kaggle/temp/ideaA_work/session3
+[session 2026-11-19T19:38:42Z] machine: 4 logical CPUs; Linux 6.18.55+; Kaggle: 1; session cap: 540 min, of which 0 already used
+               total        used        free      shared  buff/cache   available
+Mem:              31           1          24           0           5          30
+Swap:              0           0           0
+        | RULES GATE: file /kaggle/working/ideaA_code/REGLAS_DE_PARADA.md
+        | RULES GATE: SHA-256 e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a (11544 bytes)
+        | RULES GATE: text of the 'Segundo cambio' block without its last line (lines 37-109): SHA-256 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d; pinned in rules_gate.py: 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d; identical: yes
+        | RULES GATE: ACCEPTED: line 111 of the rules file is the last line of the 'Segundo cambio' block and reads '> **Aceptación:** ACEPTADO por el autor el 16-11-2026'; the text of the block without that line is the pinned text (SHA-256 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d) (date 2026-11-16)
+[session 2026-11-19T19:38:42Z] stop rules file: /kaggle/working/ideaA_code/REGLAS_DE_PARADA.md; SHA-256 e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a; rules_gate.py found the author's acceptance
+[session 2026-11-19T19:38:42Z] plan of the session: /kaggle/working/ideaA_code/PLAN_SESION_3.md; SHA-256 26a42827b37f1e2b567437a1e4d1205e5dd7c252a10231760fb217e38e68d6fb
+[session 2026-11-19T19:38:43Z] START 00_gmpy2 (time limit 10 min); log: /kaggle/temp/ideaA_work/session3/logs/00_gmpy2.log
+[session 2026-11-19T19:38:45Z] END   00_gmpy2: exit code 0 after 0 min 2 s
+        | Collecting gmpy2==2.2.1
+        |   Downloading gmpy2-2.2.1-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (2.8 kB)
+        | Downloading gmpy2-2.2.1-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (1.7 MB)
+        |    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.7/1.7 MB 10.9 MB/s  0:00:00
+        | Installing collected packages: gmpy2
+        | Successfully installed gmpy2-2.2.1
+[session 2026-11-19T19:38:45Z] gmpy2 2.2.1 (the pinned version): R4.3 uses MPFR
+        | session-2 inputs: 490 hits (X 283, Z 207); three-fault hits 8; SHA-256 checked: 10 files
+        | rule 3, fast model: prior 121908 (sessions 1-2 121908)
+        | rule 3, accurate model: prior 0 (sessions 1-2 0)
+        | RESULT: INPUTS OK
+[session 2026-11-19T19:38:49Z] python: /usr/bin/python3; code hash: 3de9f6366b60aee3a152b2da83ef9017dbcd5541eeae0345c1d755fc9675c441; graphics card: Tesla T4 (CUDA compute capability 7.5); REQUIRE_GPU=1
+[session 2026-11-19T19:38:49Z] free disk space in the output folder: 2514 GB
+[session 2026-11-19T19:38:49Z] START 00_weights_fast (time limit 5 min); log: /kaggle/temp/ideaA_work/session3/logs/00_weights_fast.log
+[session 2026-11-19T19:38:49Z] END   00_weights_fast: exit code 0 after 0 min 0 s
+        |     receptive_field    = 9
+        | tensors     : 8, 912772 elements in total
+        |     key                    dtype shape                    elements          min          max       max|v|
+        |     net.0.bias             F16   (128,)                        128   [three statistics of the weight file removed in the public deposit]
+        |     net.0.weight           F16   (128, 4, 3, 3, 3)           13824   [three statistics of the weight file removed in the public deposit]
+        |     net.3.bias             F16   (128,)                        128   [three statistics of the weight file removed in the public deposit]
+        |     net.3.weight           F16   (128, 128, 3, 3, 3)        442368   [three statistics of the weight file removed in the public deposit]
+        |     net.6.bias             F16   (128,)                        128   [three statistics of the weight file removed in the public deposit]
+        |     net.6.weight           F16   (128, 128, 3, 3, 3)        442368   [three statistics of the weight file removed in the public deposit]
+        |     net.9.bias             F16   (4,)                            4   [three statistics of the weight file removed in the public deposit]
+        |     net.9.weight           F16   (4, 128, 3, 3, 3)           13824   [three statistics of the weight file removed in the public deposit]
+        | RESULT: OK
+[session 2026-11-19T19:38:49Z] START 00_model_fast (time limit 5 min); log: /kaggle/temp/ideaA_work/session3/logs/00_model_fast.log
+[session 2026-11-19T19:38:49Z] END   00_model_fast: exit code 0 after 0 min 0 s
+        | parameters       : 912772
+        | all values fp16  : True
+        |     layer         in   out       max|w|       max|b|     max_o sum|w|
+        |     net.0          4   128   [three statistics of the weight file removed in the public deposit]
+        |     net.3        128   128   [three statistics of the weight file removed in the public deposit]
+        |     net.6        128   128   [three statistics of the weight file removed in the public deposit]
+        |     net.9        128     4   [three statistics of the weight file removed in the public deposit]
+        | weights-only bound on |fp16 logit - exact logit| (the margin of the ORIGINAL stop rule 1,
+        | most favourable rounding model)           : 7.14148e+07
+        | weights-only bound on |logit|              : 1.76875e+10
+        | (compare_reference.py reports how many decisions such a margin would swallow)
+        | RESULT: OK
+[session 2026-11-19T19:38:49Z] START 00_weights_accurate (time limit 5 min); log: /kaggle/temp/ideaA_work/session3/logs/00_weights_accurate.log
+[session 2026-11-19T19:38:49Z] END   00_weights_accurate: exit code 0 after 0 min 0 s
+        |     net.0.weight           F16   (128, 4, 3, 3, 3)           13824   [three statistics of the weight file removed in the public deposit]
+        |     net.12.bias            F16   (128,)                        128   [three statistics of the weight file removed in the public deposit]
+        |     net.12.weight          F16   (128, 128, 3, 3, 3)        442368   [three statistics of the weight file removed in the public deposit]
+        |     net.15.bias            F16   (4,)                            4   [three statistics of the weight file removed in the public deposit]
+        |     net.15.weight          F16   (4, 128, 3, 3, 3)           13824   [three statistics of the weight file removed in the public deposit]
+        |     net.3.bias             F16   (128,)                        128   [three statistics of the weight file removed in the public deposit]
+        |     net.3.weight           F16   (128, 128, 3, 3, 3)        442368   [three statistics of the weight file removed in the public deposit]
+        |     net.6.bias             F16   (128,)                        128   [three statistics of the weight file removed in the public deposit]
+        |     net.6.weight           F16   (128, 128, 3, 3, 3)        442368   [three statistics of the weight file removed in the public deposit]
+        |     net.9.bias             F16   (128,)                        128   [three statistics of the weight file removed in the public deposit]
+        |     net.9.weight           F16   (128, 128, 3, 3, 3)        442368   [three statistics of the weight file removed in the public deposit]
+        | RESULT: OK
+[session 2026-11-19T19:38:49Z] START 00_model_accurate (time limit 5 min); log: /kaggle/temp/ideaA_work/session3/logs/00_model_accurate.log
+[session 2026-11-19T19:38:50Z] END   00_model_accurate: exit code 0 after 0 min 1 s
+        |     layer         in   out       max|w|       max|b|     max_o sum|w|
+        |     net.0          4   128   [three statistics of the weight file removed in the public deposit]
+        |     net.3        128   128   [three statistics of the weight file removed in the public deposit]
+        |     net.6        128   128   [three statistics of the weight file removed in the public deposit]
+        |     net.9        128   128   [three statistics of the weight file removed in the public deposit]
+        |     net.12       128   128   [three statistics of the weight file removed in the public deposit]
+        |     net.15       128     4   [three statistics of the weight file removed in the public deposit]
+        | weights-only bound on |fp16 logit - exact logit| (the margin of the ORIGINAL stop rule 1,
+        | most favourable rounding model)           : 1.74798e+13
+        | weights-only bound on |logit|              : 2.4121e+15
+        | (compare_reference.py reports how many decisions such a margin would swallow)
+        | RESULT: OK
+[session 2026-11-19T19:38:50Z] START 01_selfcheck (time limit 45 min); log: /kaggle/temp/ideaA_work/session3/logs/01_selfcheck.log
+[session 2026-11-19T19:39:29Z] END   01_selfcheck: exit code 1 after 0 min 39 s
+        | pass  test_session3.test_the_r43_budget_is_enforced_inside_a_certificate   0.05s
+        | pass  test_session3.test_the_selection_of_the_cases_to_transfer   0.00s
+        | pass  test_session3.test_the_session2_inputs_when_the_dataset_carries_them   0.03s
+        | pass  test_session3.test_the_sums_the_grid_and_p_star           0.01s
+        | [2026-11-19T19:39:25Z +    28.4s] d=3 basis X: 24 detectors, 178 mechanisms; circuits {"0.003": "112f3cf511686ff35f98c04f014cb413e2e74096b76b76bc480733e99204676c", "0.006": "44a1b74d98f6d35beeefb798b6ac74b4d154489a72cfa780a1213901b59a7b44"} (0.0 s)
+        | [2026-11-19T19:39:26Z +    28.9s] d=3 basis Z: 24 detectors, 177 mechanisms; circuits {"0.003": "4e626fba0090b3fd0854094b5acee3911caf5862c54d91e351e13851c4213a61", "0.006": "64c39d6a89c6afe719648c2a9f4a73ca9d606c38fd7a55883c2b4db4aa3d054c"} (0.0 s)
+        | pass  test_session3.test_the_transfer_maps_a_fault_to_itself_when_d_is_the_same   3.47s
+        | pass  test_session3.test_translations_in_time_keep_the_faults_inside_and_change_nothing_else   0.16s
+        | ------------------------------------------------------------------------------
+        | tests passed: 107   failed: 3   total time: 38.9s
+        | failed: test_exact_matching.test_the_dynamic_programme_against_pymatching_on_random_symptoms, test_exact_matching.test_the_dynamic_programme_equals_brute_force_over_all_matchings, test_exact_matching.test_twenty_events_are_decided_and_twenty_one_are_not
+        | RESULT: FAILED
+[session 2026-11-19T19:39:29Z] STOP: self-checks failed (/kaggle/temp/ideaA_work/session3/logs/01_selfcheck.log): nothing of the plan is run
+IDEA A -- SESSION 3 SUMMARY (PLAN_SESION_3.md: rule 4 for the hits of session 2, rule 5)
+written (UTC): 2026-11-19T19:39:30Z
+status       : STOPPED
+reason       : self-checks failed (/kaggle/temp/ideaA_work/session3/logs/01_selfcheck.log): nothing of the plan is run
+minutes used : 1 of 540; graphics card: Tesla T4 (CUDA compute capability 7.5)
+REGLAS_DE_PARADA.md SHA-256: e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a
+PLAN_SESION_3.md    SHA-256: 26a42827b37f1e2b567437a1e4d1205e5dd7c252a10231760fb217e38e68d6fb
+code: hash of src/ and vm/ 3de9f6366b60aee3a152b2da83ef9017dbcd5541eeae0345c1d755fc9675c441; fingerprint of the numerical code 8dd00f32591ce7a06fba614a8b08170ad3c9afe19c7f04b3e4659b76ede6fd7f
+
+STEPS (name, exit code, seconds; 124 = time limit, 125 = not started, session cap)
+  00_gmpy2    0    2
+  00_weights_fast    0    0
+  00_model_fast    0    0
+  00_weights_accurate    0    0
+  00_model_accurate    0    1
+  01_selfcheck    1    39
+
+RULE 5 (what is worth an article; each YES / no / NOT DECIDED)
+  5(a) a demonstrated case in the Accurate model (d = 13)                     : NOT DECIDED
+  5(b) p* > 1e-4 at d = 9 (sets certified at each grid value, plan section 4) : NOT DECIDED  (p* = None; section 4 (step 07) did not finish)
+       note: -
+  5(c) a 3-fault case demonstrated at d = 9, 11 and 13                        : NOT DECIDED  (d=9 NOT DECIDED, d=11 NOT DECIDED, d=13 NOT DECIDED)
+
+SECTION 1: RULE 4 FOR THE 490 HITS OF SESSION 2 (Fast, d = 9, T = 9)
+  NOT COMPLETE
+
+SECTIONS 2 AND 3: THE TRANSFER TO d' = 11 AND 13, AND THE ACCURATE MODEL AT d = 13
+  NOT COMPLETE
+
+SECTION 4: F_pipe AND F_PM ON THE 61-POINT GRID (d = 9)
+  NOT COMPLETE
+
+RULE 3 LEDGERS (session 3 + before; cap 500,000 per model)
+  accurate: 'before' = sessions 1-2 only (0); no earlier session-3 run was added
+  fast: 'before' = sessions 1-2 only (121908); no earlier session-3 run was added
+
+FLAGS
+  STOP: self-checks failed (/kaggle/temp/ideaA_work/session3/logs/01_selfcheck.log): nothing of the plan is run
+
+Exit code of this summary: 0 (0 no demonstrated case; 20 demonstrated cases, no condition of rule 5; 21 a condition of rule 5 holds; 11 a real difference on NVIDIA's module)
+Nothing was shut down or deleted by the session.
+
+[session 2026-11-19T19:39:30Z] Nothing was shut down or deleted. The coordinator decides what happens next.

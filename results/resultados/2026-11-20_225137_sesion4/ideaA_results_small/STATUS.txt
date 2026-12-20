@@ -1,0 +1,21 @@
+IDEA A, SESSION 4 ON KAGGLE -- STATUS
+status            : SESSION FINISHED: RULE 5(a) HOLDS: A DEMONSTRATED CASE IN THE ACCURATE MODEL (read SESSION4_SUMMARY.txt)
+reason            : -
+session exit code : 21   (0 = SESSION FINISHED: all steps ran; the search ended (exhausted or at the cap of rule 3) and found no hit; 10 = SESSION STOPPED: a refused start, a failed self-check, or the port check or the search could not run (on Kaggle a new push does NOT resume); 11 = SESSION STOPPED BY RULE 1 OR 2: a correction on the zero syndrome (my copy or the port) or a real difference on NVIDIA's module; REGLAS_DE_PARADA.md: everything stops; 13 = SESSION STOPPED: A DEFECT (a check of the search, a certificate module or the two paths; read the DEFECT files); 14 = SESSION ENDED WITH INCOMPLETE STEPS: the search was cut by its time limit, or R4.2 / R4.3 / R4.4 did not complete; some verdicts are 'not decided' (read the flags in SESSION4_SUMMARY.txt); 15 = SESSION STOPPED: THE 32-BIT SCREEN DISAGREES WITH MY COPY (step 01's port check or the search); 20 = SESSION FINISHED: hits, none of them a demonstrated case (read SESSION4_SUMMARY.txt); 21 = SESSION FINISHED: RULE 5(a) HOLDS: A DEMONSTRATED CASE IN THE ACCURATE MODEL (read SESSION4_SUMMARY.txt); None = the session did not run)
+set-up exit code  : 0
+minutes           : 227.8
+graphics card     : Tesla T4 (CUDA compute capability 7.5)
+Python / PyTorch  : 3.13.16 / 2.11.0+cu130
+rules file SHA-256: e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a
+rules accepted    : yes   (> **Aceptación:** ACEPTADO por el autor el 16-11-2026)
+rule text (block) : SHA-256 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d; identical to the text pinned in the code: yes
+plan file SHA-256 : 0ef808920f5d2e307fedbc7c8e38d9a4b3ce55e2554a10010ccd63655e786305   (PLAN_SESION_4.md of the code dataset; pinned in src/session4.py: 0ef808920f5d2e307fedbc7c8e38d9a4b3ce55e2554a10010ccd63655e786305; equal: yes)
+rule 3, Accurate  : prior of session 3 48, cap 500000 (src/search4.py; checked there against session 3's ledger)
+earlier runs      : declared in SESSION4_EARLIER_RUNS.txt: earlier_runs_of_session4: 1
+earlier session 4 : r43_checkpoint.json: SHA-256 e510e16fc59175b7afc3aa0e481d7ddd2bbb54fdb5550cecbd9acf1ede700858; r44_checkpoint.json: SHA-256 f9a4c5ad2af2ebcfe5435c0f4b8415c8d42167c89ebc985658afdd38669e1fc5; s4_accurate_d13_checkpoint.npz: SHA-256 8ea341fb1208c0cb58bd0791790feafce41e0a4a4a58339dcaa3bb2158eedc84; s4_rule3_ledger_accurate.json: prior 48 + started 499952, SHA-256 49ce89bd7ea2a77179a087a292aa6e8eb8c9386669dc036e2d2cea16f5b272cc
+for a later run   : /kaggle/working/ideaA_session4_prior.tar.gz (10.4 MB): s4_rule3_ledger_accurate.json, s4_accurate_d13_checkpoint.npz, s4_passes_not_candidates.json, r43_checkpoint.json, r44_checkpoint.json
+large outputs     : written to /kaggle/temp/ideaA_work; in the notebook output: ['/kaggle/working/ideaA_large_outputs/session4.tar (1.53 GB)']
+
+Kaggle's own status 'complete' only says that the notebook ended.  What the session found is in
+SESSION4_SUMMARY.txt (in this folder, when the session ran).
+Nothing was shut down or deleted.

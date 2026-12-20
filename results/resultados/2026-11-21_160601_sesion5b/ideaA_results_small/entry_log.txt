@@ -1,0 +1,200 @@
+[entry 2026-11-21T14:58:36Z +   0.0 min] Idea A, session 5, part B: entry file of the private Kaggle notebook
+[entry 2026-11-21T14:58:36Z +   0.0 min] ===== the machine =====
+[entry 2026-11-21T14:58:36Z +   0.0 min] graphics card (nvidia-smi): 0, Tesla T4, 15360 MiB, 580.178.04
+[entry 2026-11-21T14:58:36Z +   0.0 min] graphics card (nvidia-smi): 1, Tesla T4, 15360 MiB, 580.178.04
+[entry 2026-11-21T14:58:36Z +   0.0 min] Python 3.13.16; Linux-6.18.55+-x86_64-with-glibc2.39; 4 logical CPUs
+[entry 2026-11-21T14:58:49Z +   0.2 min] PyTorch 2.11.0+cu130; a graphics card is visible to PyTorch: True
+[entry 2026-11-21T14:58:49Z +   0.2 min] graphics card 0: Tesla T4, capability 7.5, 14.6 GB
+[entry 2026-11-21T14:58:49Z +   0.2 min] graphics card 1: Tesla T4, capability 7.5, 14.6 GB
+[entry 2026-11-21T14:58:49Z +   0.2 min] free disk space in /kaggle/working: 19.5 GB
+[entry 2026-11-21T14:58:49Z +   0.2 min] free disk space in /tmp: 2514.6 GB
+[entry 2026-11-21T14:58:49Z +   0.2 min] ===== the code dataset under /kaggle/input =====
+[entry 2026-11-21T14:58:53Z +   0.3 min] code found in /kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-decoder-audit-code (folders)
+[entry 2026-11-21T14:59:02Z +   0.4 min] code copied to /kaggle/working/ideaA_code (70 files); PLAN_SESION_5.md SHA-256 fdc0ebee66aadf5a99e6b78f228a8eafed9c2da8bf541b674c7b247626aaae9e (pinned in src/s5b_core.py: fdc0ebee66aadf5a99e6b78f228a8eafed9c2da8bf541b674c7b247626aaae9e)
+[entry 2026-11-21T14:59:02Z +   0.4 min] ===== the author's acceptance of stop rule 1 (REGLAS_DE_PARADA.md of the code dataset) =====
+[entry 2026-11-21T14:59:02Z +   0.4 min] RULES GATE: file /kaggle/working/ideaA_code/REGLAS_DE_PARADA.md
+[entry 2026-11-21T14:59:02Z +   0.4 min] RULES GATE: SHA-256 e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a (11544 bytes)
+[entry 2026-11-21T14:59:02Z +   0.4 min] RULES GATE: text of the 'Segundo cambio' block without its last line (lines 37-109): SHA-256 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d; pinned in rules_gate.py: 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d; identical: yes
+[entry 2026-11-21T14:59:02Z +   0.4 min] RULES GATE: ACCEPTED: line 111 of the rules file is the last line of the 'Segundo cambio' block and reads '> **Aceptación:** ACEPTADO por el autor el 16-11-2026'; the text of the block without that line is the pinned text (SHA-256 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d) (date 2026-11-16)
+[entry 2026-11-21T14:59:02Z +   0.4 min] ===== the weights dataset under /kaggle/input =====
+[entry 2026-11-21T14:59:02Z +   0.4 min] weight file (fast): /kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-nvidia-ising-weights/ising_decoder_surface_code_1_fast_r9_v1.0.77_fp16.safetensors, 1826360 bytes
+[entry 2026-11-21T14:59:02Z +   0.4 min] work folder candidate /kaggle/temp/ideaA_work: 2514.6 GB free
+[entry 2026-11-21T14:59:02Z +   0.4 min] START vm/setup.sh (Kaggle mode, part base): bash /kaggle/working/ideaA_code/vm/setup.sh  (stopped at the latest 15 min after the start of this file)
+[entry 2026-11-21T14:59:27Z +   0.8 min] END   vm/setup.sh (Kaggle mode, part base): exit code 0
+[entry 2026-11-21T14:59:27Z +   0.8 min] START vm/run_session5b.sh: bash /kaggle/working/ideaA_code/vm/run_session5b.sh  (stopped at the latest 540 min after the start of this file)
+[entry 2026-11-21T15:01:52Z +   3.3 min] END   vm/run_session5b.sh: exit code 10
+[entry 2026-11-21T15:01:52Z +   3.3 min] [collect] collected work: 25 small files copied (771018 bytes), 0 other files listed with their SHA-256 (0 bytes)
+[entry 2026-11-21T15:01:52Z +   3.3 min] [collect] small results in /kaggle/working/ideaA_results_small: 25 files, 771018 bytes; 0 other files (0 bytes) listed in LARGE_FILES_NOT_COPIED.tsv
+[entry 2026-11-21T15:01:52Z +   3.3 min] for a later run: /kaggle/working/ideaA_session5b_prior.tar.gz (0.0 MB): s5b_rule3_ledger_fast.json
+[entry 2026-11-21T15:01:52Z +   3.3 min] ===== SESSION5B_SUMMARY.txt =====
+[entry 2026-11-21T15:01:52Z +   3.3 min] IDEA A -- SESSION 5, PART B SUMMARY (PLAN_SESION_5.md sections 2-7: the Fast model's search at d' = 13, 17, 21; rule 4 on the hits of the list)
+[entry 2026-11-21T15:01:52Z +   3.3 min] written (UTC): 2026-11-21T15:01:50Z
+[entry 2026-11-21T15:01:52Z +   3.3 min] status       : STOPPED
+[entry 2026-11-21T15:01:52Z +   3.3 min] reason       : self-checks of part B failed (/kaggle/temp/ideaA_work/session5b/logs/01_selfcheck_5b.log): nothing of the plan is run
+[entry 2026-11-21T15:01:52Z +   3.3 min] minutes used : 3 of 540; graphics card: Tesla T4 (CUDA compute capability 7.5)
+[entry 2026-11-21T15:01:52Z +   3.3 min] REGLAS_DE_PARADA.md SHA-256: e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a
+[entry 2026-11-21T15:01:52Z +   3.3 min] PLAN_SESION_5.md    SHA-256: fdc0ebee66aadf5a99e6b78f228a8eafed9c2da8bf541b674c7b247626aaae9e (pinned in src/s5b_core.py: fdc0ebee66aadf5a99e6b78f228a8eafed9c2da8bf541b674c7b247626aaae9e)
+[entry 2026-11-21T15:01:52Z +   3.3 min] code: hash of src/ and vm/ fb465c41fb174f9c9725f27c1138357aefc1224555012e21d0bb6f0bfabead61
+[entry 2026-11-21T15:01:52Z +   3.3 min] earlier runs of part B declared by the run script: 0
+[entry 2026-11-21T15:01:52Z +   3.3 min] input compare_fast_d9_summary.json: SHA-256 cca2a5a4c20ae082ad5f8e79b165b16d475931e0a2128425267d0de9b52c0433
+[entry 2026-11-21T15:01:52Z +   3.3 min] input s3_rule3_ledger_fast.json: SHA-256 8e51bbe50ba2acad89f8c07e705b1856a8297c6023e40d63074bb9aa44dcbde5
+[entry 2026-11-21T15:01:52Z +   3.3 min] input section1_results.json: SHA-256 843b3f74f5682663cb951c5c3c0b5b91cb5b5186b22c093ea2ee9ebacb9eebb3
+[entry 2026-11-21T15:01:52Z +   3.3 min] input transfer_results.json: SHA-256 e32e5a511cfef57564027a13add4e06b54c59b9394253075f24680487483847d
+[entry 2026-11-21T15:01:52Z +   3.3 min] 
+[entry 2026-11-21T15:01:52Z +   3.3 min] STEPS AND TIMES (name, exit code, seconds; 124 = the step's time limit fired, 137 = killed after it, 125 = not started: the session cap; several rows 06_r43 = R4.3 started again inside its limit after its memory guard)
+[entry 2026-11-21T15:01:52Z +   3.3 min]   00_gmpy2    0    2
+[entry 2026-11-21T15:01:52Z +   3.3 min]   00_weights_fast    0    0
+[entry 2026-11-21T15:01:52Z +   3.3 min]   00_model_fast    0    0
+[entry 2026-11-21T15:01:52Z +   3.3 min]   01_selfcheck    0    86
+[entry 2026-11-21T15:01:52Z +   3.3 min]   01_selfcheck_5b    1    47
+[entry 2026-11-21T15:01:52Z +   3.3 min] 
+[entry 2026-11-21T15:01:52Z +   3.3 min] WHAT THE PLAN LETS THE RESULT SAY (section 5, read in advance; evaluated mechanically)
+[entry 2026-11-21T15:01:52Z +   3.3 min]   NOT DECIDED: the session stopped (exit 10: stopped early (a refused start, a failed self-check, a port check or a search could not run)): no sentence of PLAN_SESION_5.md section 5 is evaluated
+[entry 2026-11-21T15:01:52Z +   3.3 min]   hits in all 0; on the list 0; CERTIFIED FAILING SETS 0; smallest weight of a certified set: None
+[entry 2026-11-21T15:01:52Z +   3.3 min] INCOMPLETE: d' = 13: the port check did not run; d' = 13: the search did not run; d' = 17: the port check did not run; d' = 17: the search did not run; d' = 21: the port check did not run; d' = 21: the search did not run
+[entry 2026-11-21T15:01:52Z +   3.3 min] 
+[entry 2026-11-21T15:01:52Z +   3.3 min] DISTANCE d' = 13 (T = 13)
+[entry 2026-11-21T15:01:52Z +   3.3 min]   search: exit code None; ended False; cut: None; the allowance of the distance ended: None; cut by its time limit (not continued by a later run): None; numbers as planned None; start: None; None s
+[entry 2026-11-21T15:01:52Z +   3.3 min]   circuits (SHA-256 per p) and mechanisms: {"X": null, "Z": null}; {"X": null, "Z": null}
+[entry 2026-11-21T15:01:52Z +   3.3 min]   seeds: null
+[entry 2026-11-21T15:01:52Z +   3.3 min]   family T' basis X: None evaluated of budget None (None); by weight null; hits by weight null
+[entry 2026-11-21T15:01:52Z +   3.3 min]   family T' basis Z: None evaluated of budget None (None); by weight null; hits by weight null
+[entry 2026-11-21T15:01:52Z +   3.3 min]   family A' basis X: None evaluated of budget None (None); by weight null; hits by weight null
+[entry 2026-11-21T15:01:52Z +   3.3 min]   family A' basis Z: None evaluated of budget None (None); by weight null; hits by weight null
+[entry 2026-11-21T15:01:52Z +   3.3 min]   family D' basis X: None evaluated of budget None (None); by weight null; hits by weight null
+[entry 2026-11-21T15:01:52Z +   3.3 min]   family D' basis Z: None evaluated of budget None (None); by weight null; hits by weight null
+[entry 2026-11-21T15:01:52Z +   3.3 min]   family B' basis X: None evaluated of budget None (None); by weight null; hits by weight null
+[entry 2026-11-21T15:01:52Z +   3.3 min]   family B' basis Z: None evaluated of budget None (None); by weight null; hits by weight null
+[entry 2026-11-21T15:01:52Z +   3.3 min]   hits 0 (on the list 0; beyond the list {"X": 0, "Z": 0}); PyMatching alone fails {"X": null, "Z": null} (both fail {"X": null, "Z": null}): every one is in <tag>_pm_fail.json with its members
+[entry 2026-11-21T15:01:52Z +   3.3 min]   CERTIFIED 0 (at both p 0): by weight {} (p: {}); by family and weight {}; smallest weight None
+[entry 2026-11-21T15:01:52Z +   3.3 min]   family A', fraction of candidates that are hits, by weight, over completed batches: {"X": null, "Z": null}
+[entry 2026-11-21T15:01:52Z +   3.3 min]   family D', fraction of candidates that are hits, by weight, over completed batches: {"X": null, "Z": null}
+[entry 2026-11-21T15:01:52Z +   3.3 min]   family D', candidates and hits by time shift: {"X": null, "Z": null}
+[entry 2026-11-21T15:01:52Z +   3.3 min]   family D', candidates and hits by distance from the nearest boundary: {"X": null, "Z": null}
+[entry 2026-11-21T15:01:52Z +   3.3 min]   smallest margin: {"of_a_candidate": {"X": null, "Z": null}, "of_a_hit": {"X": null, "Z": null}, "r43_smallest_abs_centre_of_a_certified_set": null, "r43_smallest_margin_over_radius_of_a_certified_set": null}
+[entry 2026-11-21T15:01:52Z +   3.3 min]   the certificates disagree on 0 (hit, p)
+[entry 2026-11-21T15:01:52Z +   3.3 min]   not decided: 0 hits; steps not decided {}; by reason {}; failing steps {}
+[entry 2026-11-21T15:01:52Z +   3.3 min]   A2 (the matcher's guarantee, right class): certified sets {}; every decided (hit, p) {}
+[entry 2026-11-21T15:01:52Z +   3.3 min]   screen: re-evaluated None (screen hits None, inside the margin None, the 1 % sample None); screened, not re-evaluated null; allowance null
+[entry 2026-11-21T15:01:52Z +   3.3 min]       Delta_near (limit 1e-3): none; Delta_all (limit 0.01): none
+[entry 2026-11-21T15:01:52Z +   3.3 min]   port check: not run
+[entry 2026-11-21T15:01:52Z +   3.3 min]   checks after the search (two paths: 200 per basis and every hit of the list; D': 500 per basis and every D' hit of the list): null
+[entry 2026-11-21T15:01:52Z +   3.3 min]   R4.2: NVIDIA's code ran: False; rows None per basis (None), reserved in the ledger before the dump: None; comparison: exit code None; None; confirmed as shipped None of None
+[entry 2026-11-21T15:01:52Z +   3.3 min] 
+[entry 2026-11-21T15:01:52Z +   3.3 min] DISTANCE d' = 17 (T = 17)
+[entry 2026-11-21T15:01:52Z +   3.3 min]   search: exit code None; ended False; cut: None; the allowance of the distance ended: None; cut by its time limit (not continued by a later run): None; numbers as planned None; start: None; None s
+[entry 2026-11-21T15:01:52Z +   3.3 min]   circuits (SHA-256 per p) and mechanisms: {"X": null, "Z": null}; {"X": null, "Z": null}
+[entry 2026-11-21T15:01:52Z +   3.3 min]   seeds: null
+[entry 2026-11-21T15:01:52Z +   3.3 min]   family T' basis X: None evaluated of budget None (None); by weight null; hits by weight null
+[entry 2026-11-21T15:01:52Z +   3.3 min]   family T' basis Z: None evaluated of budget None (None); by weight null; hits by weight null
+[entry 2026-11-21T15:01:52Z +   3.3 min]   family A' basis X: None evaluated of budget None (None); by weight null; hits by weight null
+[entry 2026-11-21T15:01:52Z +   3.3 min]   family A' basis Z: None evaluated of budget None (None); by weight null; hits by weight null
+[entry 2026-11-21T15:01:52Z +   3.3 min]   family D' basis X: None evaluated of budget None (None); by weight null; hits by weight null
+[entry 2026-11-21T15:01:52Z +   3.3 min]   family D' basis Z: None evaluated of budget None (None); by weight null; hits by weight null
+[entry 2026-11-21T15:01:52Z +   3.3 min]   family B' basis X: None evaluated of budget None (None); by weight null; hits by weight null
+[entry 2026-11-21T15:01:52Z +   3.3 min]   family B' basis Z: None evaluated of budget None (None); by weight null; hits by weight null
+[entry 2026-11-21T15:01:52Z +   3.3 min]   hits 0 (on the list 0; beyond the list {"X": 0, "Z": 0}); PyMatching alone fails {"X": null, "Z": null} (both fail {"X": null, "Z": null}): every one is in <tag>_pm_fail.json with its members
+[entry 2026-11-21T15:01:52Z +   3.3 min]   CERTIFIED 0 (at both p 0): by weight {} (p: {}); by family and weight {}; smallest weight None
+[entry 2026-11-21T15:01:52Z +   3.3 min]   family A', fraction of candidates that are hits, by weight, over completed batches: {"X": null, "Z": null}
+[entry 2026-11-21T15:01:52Z +   3.3 min]   family D', fraction of candidates that are hits, by weight, over completed batches: {"X": null, "Z": null}
+[entry 2026-11-21T15:01:52Z +   3.3 min]   family D', candidates and hits by time shift: {"X": null, "Z": null}
+[entry 2026-11-21T15:01:52Z +   3.3 min]   family D', candidates and hits by distance from the nearest boundary: {"X": null, "Z": null}
+[entry 2026-11-21T15:01:52Z +   3.3 min]   smallest margin: {"of_a_candidate": {"X": null, "Z": null}, "of_a_hit": {"X": null, "Z": null}, "r43_smallest_abs_centre_of_a_certified_set": null, "r43_smallest_margin_over_radius_of_a_certified_set": null}
+[entry 2026-11-21T15:01:52Z +   3.3 min]   the certificates disagree on 0 (hit, p)
+[entry 2026-11-21T15:01:52Z +   3.3 min]   not decided: 0 hits; steps not decided {}; by reason {}; failing steps {}
+[entry 2026-11-21T15:01:52Z +   3.3 min]   A2 (the matcher's guarantee, right class): certified sets {}; every decided (hit, p) {}
+[entry 2026-11-21T15:01:52Z +   3.3 min]   screen: re-evaluated None (screen hits None, inside the margin None, the 1 % sample None); screened, not re-evaluated null; allowance null
+[entry 2026-11-21T15:01:52Z +   3.3 min]       Delta_near (limit 1e-3): none; Delta_all (limit 0.01): none
+[entry 2026-11-21T15:01:52Z +   3.3 min]   port check: not run
+[entry 2026-11-21T15:01:52Z +   3.3 min]   checks after the search (two paths: 200 per basis and every hit of the list; D': 500 per basis and every D' hit of the list): null
+[entry 2026-11-21T15:01:52Z +   3.3 min]   R4.2: NVIDIA's code ran: False; rows None per basis (None), reserved in the ledger before the dump: None; comparison: exit code None; None; confirmed as shipped None of None
+[entry 2026-11-21T15:01:52Z +   3.3 min] 
+[entry 2026-11-21T15:01:52Z +   3.3 min] DISTANCE d' = 21 (T = 21)
+[entry 2026-11-21T15:01:52Z +   3.3 min]   search: exit code None; ended False; cut: None; the allowance of the distance ended: None; cut by its time limit (not continued by a later run): None; numbers as planned None; start: None; None s
+[entry 2026-11-21T15:01:52Z +   3.3 min]   circuits (SHA-256 per p) and mechanisms: {"X": null, "Z": null}; {"X": null, "Z": null}
+[entry 2026-11-21T15:01:52Z +   3.3 min]   seeds: null
+[entry 2026-11-21T15:01:52Z +   3.3 min]   family T' basis X: None evaluated of budget None (None); by weight null; hits by weight null
+[entry 2026-11-21T15:01:52Z +   3.3 min]   family T' basis Z: None evaluated of budget None (None); by weight null; hits by weight null
+[entry 2026-11-21T15:01:52Z +   3.3 min]   family A' basis X: None evaluated of budget None (None); by weight null; hits by weight null
+[entry 2026-11-21T15:01:52Z +   3.3 min]   family A' basis Z: None evaluated of budget None (None); by weight null; hits by weight null
+[entry 2026-11-21T15:01:52Z +   3.3 min]   family D' basis X: None evaluated of budget None (None); by weight null; hits by weight null
+[entry 2026-11-21T15:01:52Z +   3.3 min]   family D' basis Z: None evaluated of budget None (None); by weight null; hits by weight null
+[entry 2026-11-21T15:01:52Z +   3.3 min]   family B' basis X: None evaluated of budget None (None); by weight null; hits by weight null
+[entry 2026-11-21T15:01:52Z +   3.3 min]   family B' basis Z: None evaluated of budget None (None); by weight null; hits by weight null
+[entry 2026-11-21T15:01:52Z +   3.3 min]   hits 0 (on the list 0; beyond the list {"X": 0, "Z": 0}); PyMatching alone fails {"X": null, "Z": null} (both fail {"X": null, "Z": null}): every one is in <tag>_pm_fail.json with its members
+[entry 2026-11-21T15:01:52Z +   3.3 min]   CERTIFIED 0 (at both p 0): by weight {} (p: {}); by family and weight {}; smallest weight None
+[entry 2026-11-21T15:01:52Z +   3.3 min]   family A', fraction of candidates that are hits, by weight, over completed batches: {"X": null, "Z": null}
+[entry 2026-11-21T15:01:52Z +   3.3 min]   family D', fraction of candidates that are hits, by weight, over completed batches: {"X": null, "Z": null}
+[entry 2026-11-21T15:01:52Z +   3.3 min]   family D', candidates and hits by time shift: {"X": null, "Z": null}
+[entry 2026-11-21T15:01:52Z +   3.3 min]   family D', candidates and hits by distance from the nearest boundary: {"X": null, "Z": null}
+[entry 2026-11-21T15:01:52Z +   3.3 min]   smallest margin: {"of_a_candidate": {"X": null, "Z": null}, "of_a_hit": {"X": null, "Z": null}, "r43_smallest_abs_centre_of_a_certified_set": null, "r43_smallest_margin_over_radius_of_a_certified_set": null}
+[entry 2026-11-21T15:01:52Z +   3.3 min]   the certificates disagree on 0 (hit, p)
+[entry 2026-11-21T15:01:52Z +   3.3 min]   not decided: 0 hits; steps not decided {}; by reason {}; failing steps {}
+[entry 2026-11-21T15:01:52Z +   3.3 min]   A2 (the matcher's guarantee, right class): certified sets {}; every decided (hit, p) {}
+[entry 2026-11-21T15:01:52Z +   3.3 min]   screen: re-evaluated None (screen hits None, inside the margin None, the 1 % sample None); screened, not re-evaluated null; allowance null
+[entry 2026-11-21T15:01:52Z +   3.3 min]       Delta_near (limit 1e-3): none; Delta_all (limit 0.01): none
+[entry 2026-11-21T15:01:52Z +   3.3 min]   port check: not run
+[entry 2026-11-21T15:01:52Z +   3.3 min]   checks after the search (two paths: 200 per basis and every hit of the list; D': 500 per basis and every D' hit of the list): null
+[entry 2026-11-21T15:01:52Z +   3.3 min]   R4.2: NVIDIA's code ran: False; rows None per basis (None), reserved in the ledger before the dump: None; comparison: exit code None; None; confirmed as shipped None of None
+[entry 2026-11-21T15:01:52Z +   3.3 min] 
+[entry 2026-11-21T15:01:52Z +   3.3 min] RULE 4 (plan section 4): R4.2, then R4.3 and R4.4 by distance 21, 17, 13 in rotation, 25 hits at a time
+[entry 2026-11-21T15:01:52Z +   3.3 min]   R4.3: None hits; certified None, failed None, not decided None (not reached None); 0 s of certificates of the None min; per distance null; seconds per certificate null
+[entry 2026-11-21T15:01:52Z +   3.3 min]         rigorous library: None None; gmpy2 pinned None (installed version is the pin: None); the fallback: None; starts of the step (memory guard): 0
+[entry 2026-11-21T15:01:52Z +   3.3 min]         checks on every hit made in the R4.3 step: null
+[entry 2026-11-21T15:01:52Z +   3.3 min]   R4.4: max events None; None (hit, p): holds None, does not hold None, not decided None (more events None, not reached None)
+[entry 2026-11-21T15:01:52Z +   3.3 min]   A2 inside R4.4, after its certificates (None): verdicts null; not reached inside R4.4's limit: None; errors: None
+[entry 2026-11-21T15:01:52Z +   3.3 min] 
+[entry 2026-11-21T15:01:52Z +   3.3 min] RULE 3 LEDGER OF THE FAST MODEL (cap 500,000; every forward pass of my copy and NVIDIA's rows on the hits)
+[entry 2026-11-21T15:01:52Z +   3.3 min]   prior 132857 (session 3: 131291; reserved for part A: 1566; earlier runs of part B: 0) + started in this run 0 = 132857 of 500000; left 367143
+[entry 2026-11-21T15:01:52Z +   3.3 min]   planned for part B 362000 (the plan's total 363566 minus part A's 1566); counted in this run 0, in earlier runs 0; beyond a planned ROW 0 (the total is enforced: the 5143 passes not planned cannot be used)
+[entry 2026-11-21T15:01:52Z +   3.3 min]     port_check_screen      d' = 13   planned     600; this run       0; earlier runs       0
+[entry 2026-11-21T15:01:52Z +   3.3 min]     port_check_f64         d' = 13   planned     600; this run       0; earlier runs       0
+[entry 2026-11-21T15:01:52Z +   3.3 min]     search_screen          d' = 13   planned   90000; this run       0; earlier runs       0
+[entry 2026-11-21T15:01:52Z +   3.3 min]     search_f64             d' = 13   planned   15000; this run       0; earlier runs       0
+[entry 2026-11-21T15:01:52Z +   3.3 min]     rule4_reevaluation     d' = 13   planned     600; this run       0; earlier runs       0
+[entry 2026-11-21T15:01:52Z +   3.3 min]     r43_passes             d' = 13   planned    1200; this run       0; earlier runs       0
+[entry 2026-11-21T15:01:52Z +   3.3 min]     nvidia_rows            d' = 13   planned    6000; this run       0; earlier runs       0
+[entry 2026-11-21T15:01:52Z +   3.3 min]     port_check_screen      d' = 17   planned     600; this run       0; earlier runs       0
+[entry 2026-11-21T15:01:52Z +   3.3 min]     port_check_f64         d' = 17   planned     600; this run       0; earlier runs       0
+[entry 2026-11-21T15:01:52Z +   3.3 min]     search_screen          d' = 17   planned  100000; this run       0; earlier runs       0
+[entry 2026-11-21T15:01:52Z +   3.3 min]     search_f64             d' = 17   planned   15000; this run       0; earlier runs       0
+[entry 2026-11-21T15:01:52Z +   3.3 min]     rule4_reevaluation     d' = 17   planned     600; this run       0; earlier runs       0
+[entry 2026-11-21T15:01:52Z +   3.3 min]     r43_passes             d' = 17   planned    1200; this run       0; earlier runs       0
+[entry 2026-11-21T15:01:52Z +   3.3 min]     nvidia_rows            d' = 17   planned    6000; this run       0; earlier runs       0
+[entry 2026-11-21T15:01:52Z +   3.3 min]     port_check_screen      d' = 21   planned     600; this run       0; earlier runs       0
+[entry 2026-11-21T15:01:52Z +   3.3 min]     port_check_f64         d' = 21   planned     600; this run       0; earlier runs       0
+[entry 2026-11-21T15:01:52Z +   3.3 min]     search_screen          d' = 21   planned  100000; this run       0; earlier runs       0
+[entry 2026-11-21T15:01:52Z +   3.3 min]     search_f64             d' = 21   planned   15000; this run       0; earlier runs       0
+[entry 2026-11-21T15:01:52Z +   3.3 min]     rule4_reevaluation     d' = 21   planned     600; this run       0; earlier runs       0
+[entry 2026-11-21T15:01:52Z +   3.3 min]     r43_passes             d' = 21   planned    1200; this run       0; earlier runs       0
+[entry 2026-11-21T15:01:52Z +   3.3 min]     nvidia_rows            d' = 21   planned    6000; this run       0; earlier runs       0
+[entry 2026-11-21T15:01:52Z +   3.3 min]   counted apart (stop rule 2, confirm_hits.py's own pass, what NVIDIA's records say ran): null
+[entry 2026-11-21T15:01:52Z +   3.3 min] 
+[entry 2026-11-21T15:01:52Z +   3.3 min] FLAGS
+[entry 2026-11-21T15:01:52Z +   3.3 min]   STOP: self-checks of part B failed (/kaggle/temp/ideaA_work/session5b/logs/01_selfcheck_5b.log): nothing of the plan is run
+[entry 2026-11-21T15:01:52Z +   3.3 min] 
+[entry 2026-11-21T15:01:52Z +   3.3 min] Exit code of this summary: 10 (stopped early (a refused start, a failed self-check, a port check or a search could not run)).  0 no hit; 14 incomplete; 20 hits, none certified; 21 a certified failing set; 11 a real difference or stop rule 2; 13 a defect; 15 the 32-bit screen disagrees with my copy
+[entry 2026-11-21T15:01:52Z +   3.3 min] Nothing was shut down or deleted by the session.  Nothing was published.
+[entry 2026-11-21T15:01:52Z +   3.3 min] ===== STATUS =====
+[entry 2026-11-21T15:01:52Z +   3.3 min] IDEA A, SESSION 5 PART B ON KAGGLE -- STATUS
+[entry 2026-11-21T15:01:52Z +   3.3 min] status            : SESSION STOPPED: a refused start, a failed self-check, or a port check or a search could not run (on Kaggle a new push does NOT resume)
+[entry 2026-11-21T15:01:52Z +   3.3 min] reason            : -
+[entry 2026-11-21T15:01:52Z +   3.3 min] session exit code : 10   (0 = SESSION FINISHED: all steps ran; every search ended and found no hit; 10 = SESSION STOPPED: a refused start, a failed self-check, or a port check or a search could not run (on Kaggle a new push does NOT resume); 11 = SESSION STOPPED BY RULE 1 OR 2: a correction on the zero syndrome (my copy or the port) or a failed hard check on NVIDIA's module; everything stops; 13 = SESSION STOPPED: A DEFECT (a check of a search, a certificate module or the two paths; read the DEFECT files); 14 = SESSION ENDED WITH INCOMPLETE STEPS: a search was cut by its time limit, or R4.2 / R4.3 / R4.4 did not complete; some verdicts are 'not decided' (read the flags in SESSION5B_SUMMARY.txt); 15 = SESSION STOPPED: THE 32-BIT SCREEN DISAGREES WITH MY COPY (a port check or a search); 20 = SESSION FINISHED: hits, none of them a certified failing set (read SESSION5B_SUMMARY.txt); 21 = SESSION FINISHED: AT LEAST ONE CERTIFIED FAILING SET OF THE FAST MODEL (read SESSION5B_SUMMARY.txt); None = the session did not run)
+[entry 2026-11-21T15:01:52Z +   3.3 min] set-up exit code  : 0
+[entry 2026-11-21T15:01:52Z +   3.3 min] minutes           : 3.3
+[entry 2026-11-21T15:01:52Z +   3.3 min] graphics card     : Tesla T4 (CUDA compute capability 7.5)
+[entry 2026-11-21T15:01:52Z +   3.3 min] Python / PyTorch  : 3.13.16 / 2.11.0+cu130
+[entry 2026-11-21T15:01:52Z +   3.3 min] rules file SHA-256: e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a
+[entry 2026-11-21T15:01:52Z +   3.3 min] rules accepted    : yes   (> **Aceptación:** ACEPTADO por el autor el 16-11-2026)
+[entry 2026-11-21T15:01:52Z +   3.3 min] rule text (block) : SHA-256 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d; identical to the text pinned in the code: yes
+[entry 2026-11-21T15:01:52Z +   3.3 min] plan file SHA-256 : fdc0ebee66aadf5a99e6b78f228a8eafed9c2da8bf541b674c7b247626aaae9e   (PLAN_SESION_5.md of the code dataset; pinned in src/s5b_core.py: fdc0ebee66aadf5a99e6b78f228a8eafed9c2da8bf541b674c7b247626aaae9e; equal: yes)
+[entry 2026-11-21T15:01:52Z +   3.3 min] rule 3, Fast model: prior 131291 (session 3) + 1566 (reserved for part A), cap 500000, planned in session 5 363566 (src/s5b_core.py; checked there against session 3's ledger)
+[entry 2026-11-21T15:01:52Z +   3.3 min] earlier runs      : declared in SESSION5B_EARLIER_RUNS.txt: earlier_runs_of_session5b: 0
+[entry 2026-11-21T15:01:52Z +   3.3 min] earlier part B    : none (no session5b_prior/ in the code dataset: nothing is added to the prior)
+[entry 2026-11-21T15:01:52Z +   3.3 min] for a later run   : /kaggle/working/ideaA_session5b_prior.tar.gz (0.0 MB): s5b_rule3_ledger_fast.json
+[entry 2026-11-21T15:01:52Z +   3.3 min] large outputs     : written to /kaggle/temp/ideaA_work; in the notebook output: None
+[entry 2026-11-21T15:01:52Z +   3.3 min] 
+[entry 2026-11-21T15:01:52Z +   3.3 min] Kaggle's own status 'complete' only says that the notebook ended.  What the session found is in
+[entry 2026-11-21T15:01:52Z +   3.3 min] SESSION5B_SUMMARY.txt (in this folder, when the session ran).
+[entry 2026-11-21T15:01:52Z +   3.3 min] Nothing was shut down or deleted.
+[entry 2026-11-21T15:01:52Z +   3.3 min] large outputs: wrote /kaggle/working/ideaA_large_outputs/session5b.tar (0.00 GB)

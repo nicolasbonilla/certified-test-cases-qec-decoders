@@ -1,0 +1,19 @@
+IDEA A, SESSION 3 ON KAGGLE -- STATUS
+status            : SESSION FINISHED: AT LEAST ONE CONDITION OF RULE 5 HOLDS (read SESSION3_SUMMARY.txt)
+reason            : -
+session exit code : 21   (0 = SESSION FINISHED: all steps ran; no hit of session 2 is a demonstrated case; 10 = SESSION STOPPED: a refused start, a failed self-check, or section 1 did not finish (on Kaggle a new push does NOT resume); 11 = SESSION STOPPED BY RULE 1 OR 2: a real difference or a correction on the zero syndrome (NVIDIA's module or my copy); REGLAS_DE_PARADA.md: everything stops; read the HARD lines; 13 = SESSION STOPPED: A CERTIFICATE MODULE OF RULE 4 CONTRADICTED ITSELF (a defect; read DEFECT_*.json); 14 = SESSION ENDED WITH INCOMPLETE STEPS: some verdicts are 'not decided' (read the flags in SESSION3_SUMMARY.txt); 20 = SESSION FINISHED: at least one demonstrated case; no condition of rule 5 holds; 21 = SESSION FINISHED: AT LEAST ONE CONDITION OF RULE 5 HOLDS (read SESSION3_SUMMARY.txt); None = the session did not run)
+set-up exit code  : 0
+minutes           : 27.5
+graphics card     : Tesla T4 (CUDA compute capability 7.5)
+Python / PyTorch  : 3.13.16 / 2.11.0+cu130
+rules file SHA-256: e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a
+rules accepted    : yes   (> **Aceptación:** ACEPTADO por el autor el 16-11-2026)
+rule text (block) : SHA-256 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d; identical to the text pinned in the code: yes
+plan file SHA-256 : 26a42827b37f1e2b567437a1e4d1205e5dd7c252a10231760fb217e38e68d6fb   (PLAN_SESION_3.md of the code dataset)
+prior evaluations : Fast 121908, Accurate 0   (rule 3, sessions 1 and 2; src/s3_common.py, checked there against session 2's ledger)
+earlier session 3 : none (no session3_prior/ in the code dataset: nothing is added to the prior)
+large outputs     : written to /kaggle/temp/ideaA_work; in the notebook output: ['/kaggle/working/ideaA_large_outputs/session3.tar (0.22 GB)']
+
+Kaggle's own status 'complete' only says that the notebook ended.  What the session found is in
+SESSION3_SUMMARY.txt (in this folder, when the session ran).
+Nothing was shut down or deleted.

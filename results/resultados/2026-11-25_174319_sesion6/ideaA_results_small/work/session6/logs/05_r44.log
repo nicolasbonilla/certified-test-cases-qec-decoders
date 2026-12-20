@@ -1,0 +1,9 @@
+[2026-11-25T16:41:01Z +     2.6s] R4.4: up to 24 events (memory available (MemAvailable of /proc/meminfo) >= 4 x the subset table's peak at 24 events (about 0.7 GB, PLAN_SESION_4.md section 3); else 20 events)
+[2026-11-25T16:41:04Z +     5.9s] R4.4 oracle d'=17 basis X p=0.006: 25472 edges, rebuild check True, derived from PyMatching 2.4.0's source, max events 24; components joining X and Z detectors 0 (3.3 s)
+/kaggle/working/ideaA_code/src/exact_matching.py:520: RuntimeWarning: invalid value encountered in subtract
+  num = np.abs(D - Dt)[both]
+[2026-11-25T16:41:08Z +     9.3s] R4.4 oracle d'=17 basis X p=0.003: 25472 edges, rebuild check True, derived from PyMatching 2.4.0's source, max events 24; components joining X and Z detectors 0 (3.3 s)
+[2026-11-25T16:41:12Z +    14.0s] R4.4 oracle d'=17 basis Z p=0.006: 25472 edges, rebuild check True, derived from PyMatching 2.4.0's source, max events 24; components joining X and Z detectors 0 (3.3 s)
+[2026-11-25T16:41:16Z +    17.6s] R4.4 oracle d'=17 basis Z p=0.003: 25472 edges, rebuild check True, derived from PyMatching 2.4.0's source, max events 24; components joining X and Z detectors 0 (3.5 s)
+[2026-11-25T16:41:29Z +    30.2s] R4.4: 512 (hit, p): holds 512, does not hold 0, not decided 0 (more than 24 events 0, not reached 0); the matcher's guarantee: verdicts {'below': 512} (not reached inside the limit: 0; errors: 0)
+RESULT: R4.4 ended: holds 512, does not hold 0, not decided 0; the matcher's guarantee: verdicts {"below": 512} (not reached inside the limit: 0)

@@ -1,0 +1,54 @@
+pass  test_session7.test_pure_part_b_certified_at_p_0_006_and_its_exit_codes                      0.23s
+pass  test_session7.test_pure_positions_to_mechanisms_and_the_chain_of_path_1                     0.01s
+pass  test_session7.test_pure_the_candidates_file_has_exactly_the_148_of_the_plan                 0.03s
+pass  test_session7.test_pure_the_ledger_counts_first_by_use_and_never_passes_496708              0.39s
+pass  test_session7.test_pure_the_order_of_rule_4_and_the_two_proofs                              0.00s
+pass  test_session7.test_pure_the_plan_arithmetic_and_the_pins                                    0.01s
+pass  test_session7.test_pure_the_prior_is_read_from_the_ledger_of_session_6_and_the_two_parts    0.07s
+INFO notebook_s7a is not next to the code dataset here (on Kaggle only the dataset travels): not checked
+INFO notebook_s7b is not next to the code dataset here (on Kaggle only the dataset travels): not checked
+INFO notebook_s7_selfcheck is not next to the code dataset here (on Kaggle only the dataset travels): not checked
+pass  test_session7.test_pure_the_run_scripts_and_the_notebooks_carry_the_plan                    0.00s
+pass  test_session7.test_pure_the_sentences_and_the_exit_code_of_part_a_on_made_up_outcomes       0.42s
+[2026-11-25T21:43:05Z +    12.7s] d=21 basis X: 9240 detectors, 185029 mechanisms (12.5 s)
+[2026-11-25T21:43:06Z +    13.4s] basis X: path 1 is a chain of 21 mechanisms from boundary to boundary, empty syndrome, flips the observable; rounds of its detectors [1]; it starts and ends at {'position_0': 'X check at (2, 2), round 1', 'position_20': 'X check at (40, 40), round 1'}; computed again: equal
+[2026-11-25T21:43:18Z +    25.7s] d=21 basis Z: 9240 detectors, 185028 mechanisms (12.3 s)
+[2026-11-25T21:43:19Z +    26.5s] basis Z: path 1 is a chain of 21 mechanisms from boundary to boundary, empty syndrome, flips the observable; rounds of its detectors [1]; it starts and ends at {'position_0': 'Z check at (38, 40), round 1', 'position_20': 'Z check at (4, 2), round 1'}; computed again: equal
+[2026-11-25T21:43:22Z +    29.6s] basis X: 3 candidates evaluated in this start (3 s since the start of the step)
+[2026-11-25T21:43:25Z +    32.8s] basis Z: 3 candidates evaluated in this start (6 s since the start of the step)
+[2026-11-25T21:43:25Z +    32.8s] basis X: 0 candidates evaluated in this start (0 s since the start of the step)
+[2026-11-25T21:43:25Z +    32.8s] basis Z: 0 candidates evaluated in this start (0 s since the start of the step)
+[2026-11-25T21:43:26Z +    33.2s] R4.3: rigorous library gmpy2 2.2.1 (MPFR MPFR 4.2.1)
+[2026-11-25T21:43:30Z +    37.7s] d'=21 basis X: 9240 detectors, 185029 mechanisms, the search's circuits (4.6 s)
+[2026-11-25T21:43:45Z +    52.7s] R4.3: 1 hits on the list; certified 1, failed 0, not decided 0 (not reached 0, no pass left 0); 9 s of certificates; rigorous library: gmpy2
+[2026-11-25T21:43:54Z +    61.9s] R4.4 oracle d'=21 basis X p=0.006: 49400 edges, rebuild check True, derived from PyMatching 2.4.0's source, max events 20; components joining X and Z detectors 0 (8.6 s)
+/kaggle/working/ideaA_code/src/exact_matching.py:520: RuntimeWarning: invalid value encountered in subtract
+  num = np.abs(D - Dt)[both]
+[2026-11-25T21:44:03Z +    70.6s] R4.4 oracle d'=21 basis X p=0.003: 49400 edges, rebuild check True, derived from PyMatching 2.4.0's source, max events 20; components joining X and Z detectors 0 (8.5 s)
+[2026-11-25T21:44:03Z +    70.7s] R4.4: 2 (hit, p): holds 0, does not hold 0, not decided 2 (more than 20 events 2, not reached 0); the matcher's guarantee: verdicts {} (not reached inside the limit: 0; errors: 0)
+INFO d = 21, random network of the Fast architecture: 6 candidates in 6 s (1.0 s each); one set through rule 4: R4.3 holds True in 21 s with its states and the fault-injection check (certificate 8.9 s, library gmpy2); R4.4 in 17 s: holds 0, does not hold 0, not decided 2 (s: decided; s': more than 20 events (116): not decided); peak memory of this test process (it also holds the two states of the candidates step, which R4.3's own process does not): 4.6 GB
+pass  test_session7.test_real_d21_a_tiny_end_to_end_run_with_a_random_network                    73.83s
+INFO d = 21 basis X: path 1 is a chain; rounds of its detectors [1]; it starts and ends at {"position_0": "X check at (2, 2), round 1", "position_20": "X check at (40, 40), round 1"}; computed again (information): equal
+INFO d = 21 basis Z: path 1 is a chain; rounds of its detectors [1]; it starts and ends at {"position_0": "Z check at (38, 40), round 1", "position_20": "Z check at (4, 2), round 1"}; computed again (information): equal
+[2026-11-25T21:44:03Z +    70.8s] d=21 basis X: 9240 detectors, 185029 mechanisms (0.0 s)
+[2026-11-25T21:44:04Z +    71.8s] basis X: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.600098
+[2026-11-25T21:44:05Z +    72.8s] basis Z: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -0.600098
+INFO d = 21: the pins hold and path 1 is a chain in both bases; states and gate built in 26 s
+pass  test_session7.test_real_d21_the_gate_and_stop_rule_2_with_a_random_network                  1.96s
+[2026-11-25T21:44:06Z +    74.2s] d=9 basis X: 720 detectors, 11899 mechanisms (0.0 s)
+[2026-11-25T21:44:07Z +    74.2s] basis X: path 1 is a chain of 9 mechanisms from boundary to boundary, empty syndrome, flips the observable; rounds of its detectors [1]; it starts and ends at {'position_0': 'X check at (2, 2), round 1', 'position_8': 'X check at (16, 16), round 1'}; computed again: equal
+[2026-11-25T21:44:07Z +    74.2s] d=9 basis Z: 720 detectors, 11898 mechanisms (0.0 s)
+[2026-11-25T21:44:07Z +    74.2s] basis Z: path 1 is a chain of 9 mechanisms from boundary to boundary, empty syndrome, flips the observable; rounds of its detectors [1]; it starts and ends at {'position_0': 'Z check at (14, 16), round 1', 'position_8': 'Z check at (4, 2), round 1'}; computed again: equal
+[2026-11-25T21:44:07Z +    74.3s] basis X: 4 candidates evaluated in this start (0 s since the start of the step)
+[2026-11-25T21:44:07Z +    74.4s] basis Z: 4 candidates evaluated in this start (0 s since the start of the step)
+[2026-11-25T21:44:07Z +    74.8s] d'=9 basis X: 720 detectors, 11899 mechanisms, the search's circuits (0.4 s)
+[2026-11-25T21:44:08Z +    76.0s] R4.3: 4 hits on the list; certified 4, failed 0, not decided 0 (not reached 0, no pass left 0); 1 s of certificates; rigorous library: gmpy2
+[2026-11-25T21:44:09Z +    76.6s] R4.4 oracle d'=9 basis X p=0.006: 3296 edges, rebuild check True, derived from PyMatching 2.4.0's source, max events 20; components joining X and Z detectors 0 (0.6 s)
+[2026-11-25T21:44:10Z +    77.2s] R4.4 oracle d'=9 basis X p=0.003: 3296 edges, rebuild check True, derived from PyMatching 2.4.0's source, max events 20; components joining X and Z detectors 0 (0.6 s)
+[2026-11-25T21:44:10Z +    77.2s] R4.4: 8 (hit, p): holds 0, does not hold 0, not decided 8 (more than 20 events 8, not reached 0); the matcher's guarantee: verdicts {} (not reached inside the limit: 0; errors: 0)
+[2026-11-25T21:44:10Z +    77.6s] d'=9 basis X: 720 detectors, 11899 mechanisms, the search's circuits (0.3 s)
+INFO d = 9, random network: R4.3 certified 4, failed 0, not decided 0; R4.4 holds 0, does not hold 0, not decided 8; W_min / 2: {}; the file for NVIDIA's module: 256 rows per basis (X)
+pass  test_session7.test_real_d9_the_whole_chain_of_both_parts_with_a_random_network              4.82s
+------------------------------------------------------------------------------
+tests passed: 12   failed: 0   total time: 81.8s
+RESULT: OK

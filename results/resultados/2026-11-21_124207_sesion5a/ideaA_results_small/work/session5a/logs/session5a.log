@@ -1,0 +1,208 @@
+[session 2026-11-21T11:38:37Z] Idea A, session 5, part A (no graphics card).  Output: /kaggle/temp/ideaA_work/session5a
+[session 2026-11-21T11:38:37Z] machine: 4 logical CPUs; Linux 6.18.55+; Kaggle: 1; session cap: 550 min, of which 2 already used
+               total        used        free      shared  buff/cache   available
+Mem:              31           0          24           0           5          30
+Swap:              0           0           0
+        | RULES GATE: file /kaggle/working/ideaA_code/REGLAS_DE_PARADA.md
+        | RULES GATE: SHA-256 e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a (11544 bytes)
+        | RULES GATE: text of the 'Segundo cambio' block without its last line (lines 37-109): SHA-256 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d; pinned in rules_gate.py: 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d; identical: yes
+        | RULES GATE: ACCEPTED: line 111 of the rules file is the last line of the 'Segundo cambio' block and reads '> **Aceptación:** ACEPTADO por el autor el 16-11-2026'; the text of the block without that line is the pinned text (SHA-256 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d) (date 2026-11-16)
+[session 2026-11-21T11:38:38Z] stop rules file: /kaggle/working/ideaA_code/REGLAS_DE_PARADA.md; SHA-256 e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a; rules_gate.py found the author's acceptance
+[session 2026-11-21T11:38:38Z] plan of the session: /kaggle/working/ideaA_code/PLAN_SESION_5.md; SHA-256 fdc0ebee66aadf5a99e6b78f228a8eafed9c2da8bf541b674c7b247626aaae9e (src/session5a.py check-inputs compares it with the value pinned in src/s5a_inputs.py)
+[session 2026-11-21T11:38:38Z] earlier runs of part A declared: 0; session5a_prior/ present: 0
+        | PLAN_SESION_5.md SHA-256 fdc0ebee66aadf5a99e6b78f228a8eafed9c2da8bf541b674c7b247626aaae9e (the pinned value)
+        | REGLAS_DE_PARADA.md SHA-256 e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a (the accepted file)
+        | inputs of sessions 2-4: 16 files with their pinned SHA-256 (the list of plan section 0)
+        | the deposit's copy: 484 files, 225673406 bytes; manifest SHA-256 7d4a084b9d3632616539172de35346b9937b460781ea53fbbf3be8d93bbbd08e (the pinned value); its copy of the plan is the pinned plan
+        | certified sets: Fast d=9 490 (8 with three faults, 480 at both p), d=11 11, d=13 1; Accurate d=13 584; two proofs only: 25 translations in time at d=9, 1337 sets of the Accurate model (and 8 more at one p only)
+        | A3: 26 + 9 pairs (set, p) of the flagged lists of sessions 2 and 4 (17 + 6 sets); 61 grid values
+        | A4: 32 sets in the plan's order; the seven drawn positions: [366, 450, 557, 210, 467, 569, 524] (numpy 2.1.3)
+        | rule 3, Fast model: prior 131291 (plan section 0) + 0 of earlier runs of part A (declared: 0); part A may still use 1566 of its 1566 passes; internal file certified_sets.json SHA-256 c09405a4d00181d830e7d541f1d544f7c0b350971240a8f4215cdaf1879bdce2
+        | RESULT: INPUTS OK
+[session 2026-11-21T11:38:42Z] START 00_gmpy2 (time limit 5 min); log: /kaggle/temp/ideaA_work/session5a/logs/00_gmpy2.log
+[session 2026-11-21T11:38:45Z] END   00_gmpy2: exit code 0 after 0 min 3 s
+        | Collecting gmpy2==2.2.1
+        |   Downloading gmpy2-2.2.1-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (2.8 kB)
+        | Downloading gmpy2-2.2.1-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (1.7 MB)
+        |    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.7/1.7 MB 8.7 MB/s  0:00:00
+        | Installing collected packages: gmpy2
+        | Successfully installed gmpy2-2.2.1
+[session 2026-11-21T11:38:45Z] gmpy2 2.2.1 (the pinned version)
+[session 2026-11-21T11:38:45Z] START 00_python_flint (time limit 5 min); log: /kaggle/temp/ideaA_work/session5a/logs/00_python_flint.log
+[session 2026-11-21T11:38:48Z] END   00_python_flint: exit code 0 after 0 min 3 s
+        | Collecting python-flint==0.9.0
+        |   Downloading python_flint-0.9.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (23 kB)
+        | Downloading python_flint-0.9.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (10.2 MB)
+        |    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 10.2/10.2 MB 33.8 MB/s  0:00:00
+        | Installing collected packages: python-flint
+        | Successfully installed python-flint-0.9.0
+[session 2026-11-21T11:38:49Z] python-flint 0.9.0 (the pinned version)
+[session 2026-11-21T11:38:49Z] START 00_python_sat (time limit 5 min); log: /kaggle/temp/ideaA_work/session5a/logs/00_python_sat.log
+[session 2026-11-21T11:38:52Z] END   00_python_sat: exit code 0 after 0 min 3 s
+        | Collecting python-sat==1.9.dev24
+        |   Downloading python_sat-1.9.dev24-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (1.8 kB)
+        | Requirement already satisfied: six in /usr/local/lib/python3.13/dist-packages (from python-sat==1.9.dev24) (1.17.0)
+        | Downloading python_sat-1.9.dev24-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (4.1 MB)
+        |    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.1/4.1 MB 18.4 MB/s  0:00:00
+        | Installing collected packages: python-sat
+        | Successfully installed python-sat-1.9.dev24
+[session 2026-11-21T11:38:53Z] python-sat 1.9.dev24 (the pinned version)
+[session 2026-11-21T11:38:55Z] stim 1.16.0; pymatching 2.4.0; numpy 2.1.3 (stim and pymatching were installed by vm/setup.sh, pinned there)
+        | Python 3.13.18; numpy 2.1.3; stim 1.16.0; pymatching 2.4.0; mpmath 1.3.0; gmpy2 2.2.1
+        | A1: Stim's calls present: {"Circuit.search_for_undetectable_logical_errors": true, "DetectorErrorModel.shortest_error_sat_problem": false, "DetectorErrorModel.shortest_graphlike_error": true}; python-sat 1.9.dev24, RC2 on a problem of cost 2 gives 2; the process memory limit (RLIMIT_AS) now reads [-1, -1]
+        | A4: python-flint 0.9.0 at 128 bits; 1/3 is a ball of radius 1.47e-39; comparisons of balls are True only when certain; tanh(1) = (e^2 - 1)/(e^2 + 1), sqrt(2)^2 = 2, pi between its known digits; arb_mat products: whole numbers exact, balls tight; tiny self-test against the double-precision copy: largest relative difference 4.26e-15, largest logit radius 5.29e-36
+        | R4.3's rigorous library: gmpy2 2.2.1
+        | RESULT: PROBE: SOMETHING OPTIONAL IS MISSING (read the lines above)
+[session 2026-11-21T11:38:56Z] FLAG: the probe found something missing or not as expected (python-sat, python-flint or the rigorous library of R4.3): read /kaggle/temp/ideaA_work/session5a/logs/00_probe.log; A1's exact minimum is then 'not decided' and/or A4 'not done'
+[session 2026-11-21T11:38:56Z] python: /usr/bin/python3; code hash: fb465c41fb174f9c9725f27c1138357aefc1224555012e21d0bb6f0bfabead61; free disk space in the output folder: 2514 GB
+[session 2026-11-21T11:38:57Z] START 00_weights_fast (time limit 5 min); log: /kaggle/temp/ideaA_work/session5a/logs/00_weights_fast.log
+[session 2026-11-21T11:38:57Z] END   00_weights_fast: exit code 0 after 0 min 0 s
+        |     num_filters        = [128, 128, 128, 4]
+        |     quant_format       = fp16
+        |     receptive_field    = 9
+        | tensors     : 8, 912772 elements in total
+        |     key                    dtype shape                    elements          min          max       max|v|
+        |     net.0.bias             F16   (128,)                        128   [three statistics of the weight file removed in the public deposit]
+        |     net.0.weight           F16   (128, 4, 3, 3, 3)           13824   [three statistics of the weight file removed in the public deposit]
+        |     net.3.bias             F16   (128,)                        128   [three statistics of the weight file removed in the public deposit]
+        |     net.3.weight           F16   (128, 128, 3, 3, 3)        442368   [three statistics of the weight file removed in the public deposit]
+        |     net.6.bias             F16   (128,)                        128   [three statistics of the weight file removed in the public deposit]
+        |     net.6.weight           F16   (128, 128, 3, 3, 3)        442368   [three statistics of the weight file removed in the public deposit]
+        |     net.9.bias             F16   (4,)                            4   [three statistics of the weight file removed in the public deposit]
+        |     net.9.weight           F16   (4, 128, 3, 3, 3)           13824   [three statistics of the weight file removed in the public deposit]
+        | RESULT: OK
+[session 2026-11-21T11:38:57Z] START 00_model_fast (time limit 5 min); log: /kaggle/temp/ideaA_work/session5a/logs/00_model_fast.log
+[session 2026-11-21T11:38:57Z] END   00_model_fast: exit code 0 after 0 min 0 s
+        | metadata         : {'receptive_field': '9', 'model_id': '1', 'model_version': 'predecoder_memory_v1', 'num_filters': '[128, 128, 128, 4]', 'quant_format': 'fp16', 'kernel_size': '[3, 3, 3, 3]'}
+        | convolutions     : 4   receptive field R = 9
+        | parameters       : 912772
+        | all values fp16  : True
+        |     layer         in   out       max|w|       max|b|     max_o sum|w|
+        |     net.0          4   128   [three statistics of the weight file removed in the public deposit]
+        |     net.3        128   128   [three statistics of the weight file removed in the public deposit]
+        |     net.6        128   128   [three statistics of the weight file removed in the public deposit]
+        |     net.9        128     4   [three statistics of the weight file removed in the public deposit]
+        | weights-only bound on |fp16 logit - exact logit| (the margin of the ORIGINAL stop rule 1,
+        | most favourable rounding model)           : 7.14148e+07
+        | weights-only bound on |logit|              : 1.76875e+10
+        | (compare_reference.py reports how many decisions such a margin would swallow)
+        | RESULT: OK
+[session 2026-11-21T11:38:57Z] START 00_weights_accurate (time limit 5 min); log: /kaggle/temp/ideaA_work/session5a/logs/00_weights_accurate.log
+[session 2026-11-21T11:38:58Z] END   00_weights_accurate: exit code 0 after 0 min 1 s
+        |     key                    dtype shape                    elements          min          max       max|v|
+        |     net.0.bias             F16   (128,)                        128   [three statistics of the weight file removed in the public deposit]
+        |     net.0.weight           F16   (128, 4, 3, 3, 3)           13824   [three statistics of the weight file removed in the public deposit]
+        |     net.12.bias            F16   (128,)                        128   [three statistics of the weight file removed in the public deposit]
+        |     net.12.weight          F16   (128, 128, 3, 3, 3)        442368   [three statistics of the weight file removed in the public deposit]
+        |     net.15.bias            F16   (4,)                            4   [three statistics of the weight file removed in the public deposit]
+        |     net.15.weight          F16   (4, 128, 3, 3, 3)           13824   [three statistics of the weight file removed in the public deposit]
+        |     net.3.bias             F16   (128,)                        128   [three statistics of the weight file removed in the public deposit]
+        |     net.3.weight           F16   (128, 128, 3, 3, 3)        442368   [three statistics of the weight file removed in the public deposit]
+        |     net.6.bias             F16   (128,)                        128   [three statistics of the weight file removed in the public deposit]
+        |     net.6.weight           F16   (128, 128, 3, 3, 3)        442368   [three statistics of the weight file removed in the public deposit]
+        |     net.9.bias             F16   (128,)                        128   [three statistics of the weight file removed in the public deposit]
+        |     net.9.weight           F16   (128, 128, 3, 3, 3)        442368   [three statistics of the weight file removed in the public deposit]
+        | RESULT: OK
+[session 2026-11-21T11:38:58Z] START 00_model_accurate (time limit 5 min); log: /kaggle/temp/ideaA_work/session5a/logs/00_model_accurate.log
+[session 2026-11-21T11:38:58Z] END   00_model_accurate: exit code 0 after 0 min 0 s
+        | parameters       : 1797764
+        | all values fp16  : True
+        |     layer         in   out       max|w|       max|b|     max_o sum|w|
+        |     net.0          4   128   [three statistics of the weight file removed in the public deposit]
+        |     net.3        128   128   [three statistics of the weight file removed in the public deposit]
+        |     net.6        128   128   [three statistics of the weight file removed in the public deposit]
+        |     net.9        128   128   [three statistics of the weight file removed in the public deposit]
+        |     net.12       128   128   [three statistics of the weight file removed in the public deposit]
+        |     net.15       128     4   [three statistics of the weight file removed in the public deposit]
+        | weights-only bound on |fp16 logit - exact logit| (the margin of the ORIGINAL stop rule 1,
+        | most favourable rounding model)           : 1.74798e+13
+        | weights-only bound on |logit|              : 2.4121e+15
+        | (compare_reference.py reports how many decisions such a margin would swallow)
+        | RESULT: OK
+[session 2026-11-21T11:38:58Z] START 01_selfcheck_sessions_1_3 (time limit 12 min); log: /kaggle/temp/ideaA_work/session5a/logs/01_selfcheck_sessions_1_3.log
+[session 2026-11-21T11:39:57Z] END   01_selfcheck_sessions_1_3: exit code 0 after 0 min 59 s
+        | pass  test_session3.test_the_plan_is_what_the_code_runs         0.00s
+        | pass  test_session3.test_the_prior_of_rule_3_from_an_earlier_session3_run   0.01s
+        | [2026-11-21T11:39:53Z +    46.6s] d=3 basis X: 24 detectors, 178 mechanisms; circuits {"0.003": "112f3cf511686ff35f98c04f014cb413e2e74096b76b76bc480733e99204676c", "0.006": "44a1b74d98f6d35beeefb798b6ac74b4d154489a72cfa780a1213901b59a7b44"} (0.0 s)
+        | pass  test_session3.test_the_r43_budget_is_enforced_inside_a_certificate   0.08s
+        | pass  test_session3.test_the_selection_of_the_cases_to_transfer   0.00s
+        | pass  test_session3.test_the_session2_inputs_when_the_dataset_carries_them   0.04s
+        | pass  test_session3.test_the_sums_the_grid_and_p_star           0.01s
+        | [2026-11-21T11:39:53Z +    46.8s] d=3 basis X: 24 detectors, 178 mechanisms; circuits {"0.003": "112f3cf511686ff35f98c04f014cb413e2e74096b76b76bc480733e99204676c", "0.006": "44a1b74d98f6d35beeefb798b6ac74b4d154489a72cfa780a1213901b59a7b44"} (0.0 s)
+        | [2026-11-21T11:39:53Z +    47.3s] d=3 basis Z: 24 detectors, 177 mechanisms; circuits {"0.003": "4e626fba0090b3fd0854094b5acee3911caf5862c54d91e351e13851c4213a61", "0.006": "64c39d6a89c6afe719648c2a9f4a73ca9d606c38fd7a55883c2b4db4aa3d054c"} (0.0 s)
+        | pass  test_session3.test_the_transfer_maps_a_fault_to_itself_when_d_is_the_same   3.81s
+        | pass  test_session3.test_translations_in_time_keep_the_faults_inside_and_change_nothing_else   0.18s
+        | ------------------------------------------------------------------------------
+        | tests passed: 110   failed: 0   total time: 58.7s
+        | RESULT: OK
+[session 2026-11-21T11:39:57Z] START 01_selfcheck_5a (time limit 29 min); log: /kaggle/temp/ideaA_work/session5a/logs/01_selfcheck_5a.log
+[session 2026-11-21T11:40:28Z] END   01_selfcheck_5a: exit code 1 after 0 min 31 s
+        |   level0           mismatch  at least one mismatch (exit code 1)
+        |       [FAIL] paper x
+        | 
+        | RULE 3, FAST MODEL (part A's own ledger; part B's prior is 132857 whatever part A did)
+        |   prior 131291 + started in this run 3 = 131294 of 500000; part A in all its runs: 3 of its 1566 (A4 3 of 60, A5 0 of 1506; unattributed 0)
+        |   counted apart (sets of the Accurate model, in no ledger): A4 0, A5 0
+        | 
+        | Nothing was shut down or deleted.  No candidate was searched; NVIDIA's code was not downloaded or run.
+        | 
+        | pass  test_session5a.test_the_summary_and_its_exit_codes                       0.04s
+        | ------------------------------------------------------------------------------
+        | tests passed: 22   failed: 2   skipped: 0   total time: 30.1s
+        | failed: test_a1_one_call_through_the_real_worker_with_the_real_limits, test_a1_stims_calls_and_rc2_at_distance_3
+        | RESULT: FAILED
+[session 2026-11-21T11:40:28Z] STOP: the self-checks of part A failed (/kaggle/temp/ideaA_work/session5a/logs/01_selfcheck_5a.log): nothing of the plan is run
+IDEA A -- SESSION 5, PART A -- SUMMARY (no graphics card; no new fault set evaluated by either network)
+status       : STOPPED
+reason       : the self-checks of part A failed (/kaggle/temp/ideaA_work/session5a/logs/01_selfcheck_5a.log): nothing of the plan is run
+exit code    : 14  (0 every analysis ran to its end; 14 something is incomplete; 13 a defect)
+plan SHA-256 : fdc0ebee66aadf5a99e6b78f228a8eafed9c2da8bf541b674c7b247626aaae9e  (pinned in src/s5a_inputs.py: fdc0ebee66aadf5a99e6b78f228a8eafed9c2da8bf541b674c7b247626aaae9e)
+rules SHA-256: e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a
+code hash    : fb465c41fb174f9c9725f27c1138357aefc1224555012e21d0bb6f0bfabead61;  minutes: 4 of 550;  earlier runs of part A declared: 0
+
+INCOMPLETE:
+  - A1 did not run
+  - A2 did not run
+  - A3 did not run
+  - A4 did not run
+  - A5 did not run
+
+STEPS (name, exit code, seconds):
+  00_gmpy2                         0        3
+  00_python_flint                  0        3
+  00_python_sat                    0        3
+  00_weights_fast                  0        0
+  00_model_fast                    0        0
+  00_weights_accurate              0        1
+  00_model_accurate                0        0
+  01_selfcheck_sessions_1_3        0       59
+  01_selfcheck_5a                  1       31
+
+FLAGS:
+  - the probe found something missing or not as expected (python-sat, python-flint or the rigorous library of R4.3): read /kaggle/temp/ideaA_work/session5a/logs/00_probe.log; A1's exact minimum is then 'not decided' and/or A4 'not done'
+  - STOP: the self-checks of part A failed (/kaggle/temp/ideaA_work/session5a/logs/01_selfcheck_5a.log): nothing of the plan is run
+
+INPUTS (plan section 0): 16 files of sessions 2-4 pinned; the deposit's copy 484 files, manifest 7d4a084b9d3632616539172de35346b9937b460781ea53fbbf3be8d93bbbd08e
+  certified sets: Fast d=9 490 (8 three-fault, 480 at both p), d=11 11, d=13 1; Accurate d=13 584; two proofs only: 25 translations at d=9, 1337 Accurate sets (8 more at one p only)
+
+A1. FAULT DISTANCE OF THE CIRCUITS (p = 0.006, T = d; each call in its own process, 12 GB and its time limit)
+  not run
+
+A2. THE MATCHER'S GUARANTEE (exact W_min(p); verdict of the RIGHT class on the observable-carrying part)
+  not run
+
+A3. THE RECORDED FAILURES OF PYMATCHING ALONE (no network evaluated)
+  not run
+
+A4. INDEPENDENT RE-EVALUATION IN BALL ARITHMETIC (Arb through python-flint, 128 bits)
+  not run
+
+A5. THE DEPOSIT'S VERIFICATION SCRIPT (a test of the script, not a new result)
+  not run
+
+RULE 3, FAST MODEL (part A's own ledger; part B's prior is 132857 whatever part A did)
+  no pass of the Fast network was made or counted (no ledger file): prior 131291, part A used 0 of 1566
+
+Nothing was shut down or deleted.  No candidate was searched; NVIDIA's code was not downloaded or run.
+
+[session 2026-11-21T11:40:28Z] Nothing was shut down or deleted. The coordinator decides what happens next.

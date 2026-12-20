@@ -1,0 +1,19 @@
+IDEA A, MEASUREMENT F ON KAGGLE -- STATUS
+status            : MEASUREMENT FINISHED; AT LEAST ONE VALUE OF p WAS CUT BY THE CLOCK (it is given with the shots made)
+reason            : -
+session exit code : 14   (0 = MEASUREMENT FINISHED: all four values of p ran to their number of shots; 10 = MEASUREMENT STOPPED EARLY: a refused start, a failed self-check, the cap of double-precision passes, a kill, a defect or an error (plan section 5: after the cap of double-precision passes, a signal or a kill from outside, a p that is 'complete' or 'cut' keeps its sentences and the p in progress has none; after a defect or an unexpected error NO sentence is said for any p; F_SUMMARY.txt says which of the two it is, 'EXIT 10, THE CAUSE'; nothing is resumed or repeated); 11 = MEASUREMENT STOPPED BY RULE 2: the zero syndrome gives a correction; no shot was sampled; 14 = MEASUREMENT FINISHED; AT LEAST ONE VALUE OF p WAS CUT BY THE CLOCK (it is given with the shots made); 15 = MEASUREMENT STOPPED: THE 32-BIT SCREEN DISAGREES WITH MY COPY (the port check, or a re-evaluated shot): no sentence is said for any p; nothing is resumed or repeated; None = the measurement did not run)
+set-up exit code  : 0
+minutes           : 468.9
+graphics card     : Tesla T4 (CUDA compute capability 7.5)
+Python / PyTorch  : 3.13.16 / 2.11.0+cu130
+rules file SHA-256: e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a
+rules accepted    : yes   (> **Aceptación:** ACEPTADO por el autor el 16-11-2026)
+plan file SHA-256 : 1ddfaa0d46b376f8a5d98c1fc4a55d21f8e9ee561fcb7e3cd1b4fd4890192a03   (PLAN_MEDIDA_F.md of the code dataset; pinned in src/f_core.py: 1ddfaa0d46b376f8a5d98c1fc4a55d21f8e9ee561fcb7e3cd1b4fd4890192a03; equal: yes)
+own ledger        : f_ledger.json of the measurement; caps 60000000 screened shots and 400000 double-precision passes (src/f_core.py).  The ledger of the searches is not read or written by this measurement
+earlier run       : none (no f_prior/ in the code dataset: this is the one run the plan foresees)
+work folder       : /kaggle/working/ideaA_work   (the checkpoint and the ledger are in /kaggle/working/ideaA_work/measure_f)
+last copy made while running: 2026-11-26T05:19:51Z
+
+Kaggle's own status 'complete' only says that the notebook ended.  What the measurement found is in
+F_SUMMARY.txt and f_results.json (in this folder, when the measurement ran).
+Nothing was shut down or deleted.

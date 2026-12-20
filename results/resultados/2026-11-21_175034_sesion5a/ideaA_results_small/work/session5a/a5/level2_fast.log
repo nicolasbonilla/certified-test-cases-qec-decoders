@@ -1,0 +1,39 @@
+[PASS] weights            ising_decoder_surface_code_1_fast_r9_v1.0.77_fp16.safetensors is the audited file -- SHA-256 22db7ad25b584d7588493d6ef815381c8d1263cfb29f212391a591b285ad0a05
+[PASS] environment        numpy 2.1.3
+[PASS] environment        stim 1.16.0
+[PASS] environment        pymatching 2.4.0
+[PASS] environment        gmpy2 2.2.1
+[PASS] environment        mpmath 1.3.0
+    fast_d9: 25 of 490 sets done
+    fast_d9: 50 of 490 sets done
+    fast_d9: 75 of 490 sets done
+    fast_d9: 100 of 490 sets done
+    fast_d9: 125 of 490 sets done
+    fast_d9: 150 of 490 sets done
+    fast_d9: 175 of 490 sets done
+    fast_d9: 200 of 490 sets done
+    fast_d9: 225 of 490 sets done
+    fast_d9: 250 of 490 sets done
+    fast_d9: 275 of 490 sets done
+    fast_d9: 300 of 490 sets done
+    fast_d9: 325 of 490 sets done
+    fast_d9: 350 of 490 sets done
+    fast_d9: 375 of 490 sets done
+    fast_d9: 400 of 490 sets done
+    fast_d9: 425 of 490 sets done
+    fast_d9: 450 of 490 sets done
+    fast_d9: 475 of 490 sets done
+    fast_d9: 490 of 490 sets done
+[PASS] interval           fast_d9: tanh enclosed by gmpy2 2.2.1 (MPFR 4.2.1), correctly rounded
+[PASS] sets               fast_d9: decisions, residual, logical frame, margin and interval certificate of 490 sets equal the stored ones
+    fast_d11: 11 of 11 sets done
+[PASS] interval           fast_d11: tanh enclosed by gmpy2 2.2.1 (MPFR 4.2.1), correctly rounded
+[PASS] sets               fast_d11: decisions, residual, logical frame, margin and interval certificate of 11 sets equal the stored ones
+    fast_d13: 1 of 1 sets done
+[PASS] interval           fast_d13: tanh enclosed by gmpy2 2.2.1 (MPFR 4.2.1), correctly rounded
+[PASS] sets               fast_d13: decisions, residual, logical frame, margin and interval certificate of 1 sets equal the stored ones
+[INFO] decisions          largest relative difference of the smallest |logit| -- 2.87e-12 (tolerance 1e-09)
+[INFO] interval           largest relative difference of the certified margin (not a pass criterion) -- 4.45e-12
+
+LEVEL 2: PASS  (12 checks passed, 0 failed, 2 informative, 0 skipped; 502 sets compared, 0 failed; 863.1 s)
+report: /kaggle/temp/ideaA_work/session5a/a5/level2_fast_report.json

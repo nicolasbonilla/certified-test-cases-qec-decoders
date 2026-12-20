@@ -1,0 +1,43 @@
+[2026-11-20T18:09:10Z +     7.0s] basis X: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -4.77909
+[2026-11-20T18:09:11Z +     7.5s] basis Z: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -4.94858
+[2026-11-20T18:09:13Z +     9.4s] d=13 basis X: 2184 detectors, 40073 mechanisms; circuits {"0.003": "5031c3136af9197d9f41613f7f76ef76adcef52567a5a886821d90bf72cf04d9", "0.006": "497e212e7596ee9facd2030210d8d0a7886bd567de56102114f4d596123601ca"} (1.7 s)
+[2026-11-20T18:09:15Z +    11.1s] d=13 basis Z: 2184 detectors, 40072 mechanisms; circuits {"0.003": "80fc9ab72879016efdd95f037952a2ca5b582625ac84bd4be315d202db5ab40e", "0.006": "c944e5f37b91a00de5d1c084e4c5d260c621e5b0c5ec16f54323c8724cd30fa3"} (1.6 s)
+[2026-11-20T18:09:19Z +    15.3s] basis X: location table of Stim's explanation (d=13): 121239 locations, 0 ambiguous (2.7 s)
+[2026-11-20T18:09:44Z +    40.8s] basis X: family T: 283 of 283 images possible (25.5 s)
+[2026-11-20T18:09:48Z +    44.9s] basis Z: location table of Stim's explanation (d=13): 121240 locations, 0 ambiguous (2.7 s)
+[2026-11-20T18:10:08Z +    64.1s] basis Z: family T: 207 of 207 images possible (19.3 s)
+[2026-11-20T18:10:10Z +    66.5s] resumed from /kaggle/temp/ideaA_work/session4/search/s4_accurate_d13_checkpoint.npz: X 250015, Z 249937 candidates stored
+[2026-11-20T18:10:10Z +    66.7s] search: batch 256; ledger: prior 500000, 0 started, 0 allowed; start: the earlier run's checkpoint (/kaggle/working/ideaA_code/session4_prior/s4_accurate_d13_checkpoint.npz, SHA-256 8ea341fb1208c0cb58bd0791790feafce41e0a4a4a58339dcaa3bb2158eedc84)
+[2026-11-20T18:10:10Z +    66.7s] family S basis X: already done (budget used; 40073 evaluated)
+[2026-11-20T18:10:10Z +    66.7s] family S basis Z: already done (budget used; 40072 evaluated)
+[2026-11-20T18:10:10Z +    66.7s] family T basis X: already done (budget used; 283 evaluated)
+[2026-11-20T18:10:10Z +    66.7s] family T basis Z: already done (budget used; 207 evaluated)
+[2026-11-20T18:10:10Z +    66.7s] family D basis X: already done (budget used; 55000 evaluated)
+[2026-11-20T18:10:10Z +    66.7s] family D basis Z: already done (budget used; 55000 evaluated)
+[2026-11-20T18:10:10Z +    66.7s] family A basis X: already done (budget used; 90000 evaluated)
+[2026-11-20T18:10:10Z +    66.7s] family A basis Z: already done (budget used; 90000 evaluated)
+[2026-11-20T18:10:10Z +    66.7s] family B basis X: already done (budget used; 64659 evaluated)
+[2026-11-20T18:10:10Z +    66.7s] family B basis Z: already done (budget used; 64658 evaluated)
+SESSION 4, THE ACCURATE MODEL'S SEARCH (PLAN_SESION_4.md sections 1-2) -- s4_accurate_d13
+exit code 8; finished: True; stop reason: None; cap of rule 3 reached: True (a family stopped by its guard: False); all families ended: True
+numbers as the plan fixes them: True
+weights SHA-256: a78bc059543aca37a56ca6c7c4ebb791df7830f274a3bfc773e6605ce07e925b; margin 0.014029439426623824; start: the earlier run's checkpoint (/kaggle/working/ideaA_code/session4_prior/s4_accurate_d13_checkpoint.npz, SHA-256 8ea341fb1208c0cb58bd0791790feafce41e0a4a4a58339dcaa3bb2158eedc84)
+rule 3: prior 500000 (session 3: 48; earlier runs of session 4: 499952), started in this folder 0, allowance left 0
+passes that are not candidates (counted apart): {"port_check_f64": 2000, "port_check_screen": 2000, "rule2_zero_syndrome_f64": 2, "rule2_zero_syndrome_port": 2}
+stop rule 2, basis X: decisions equal to 1 on the zero syndrome: my copy 0, the port 0
+stop rule 2, basis Z: decisions equal to 1 on the zero syndrome: my copy 0, the port 0
+family S basis X: 40073 of budget 40073 evaluated (budget used)
+family S basis Z: 40072 of budget 40072 evaluated (budget used)
+family T basis X: 283 of budget 283 evaluated (budget used)
+family T basis Z: 207 of budget 207 evaluated (budget used)
+family D basis X: 55000 of budget 55000 evaluated (budget used)
+family D basis Z: 55000 of budget 55000 evaluated (budget used)
+family A basis X: 90000 of budget 90000 evaluated (budget used)
+family A basis Z: 90000 of budget 90000 evaluated (budget used)
+family B basis X: 64659 of budget 64659 evaluated (budget used)
+family B basis Z: 64658 of budget 64658 evaluated (budget used)
+basis X: 250015 evaluated; HITS 11061; both fail 4; inside the margin 8475
+basis Z: 249937 evaluated; HITS 10964; both fail 1; inside the margin 7951
+screen: re-evaluated 42591 (screen hits 22025, inside the margin 16426, 1 % sample 5028); Delta_near largest 2.9741056558257872e-05, Delta_all largest 6.09978708610015e-05
+HITS IN ALL: 22025 (each is only a candidate for a case: rule 4 asks for the demonstration)
+[2026-11-20T18:14:56Z +   352.1s] search: exit code 8; finished True; hits 22025

@@ -1,0 +1,203 @@
+IDEA A -- SESSION 4 SUMMARY (PLAN_SESION_4.md: the Accurate model's own search at d = 13, T = 13; rule 4 on its hits; rule 5(a))
+written (UTC): 2026-11-20T16:57:57Z
+status       : THE STEPS ENDED; SOME DID NOT COMPLETE (read the flags)
+reason       : verdicts that depend on an incomplete step are 'not decided'
+minutes used : 260 of 540; graphics card: Tesla T4 (CUDA compute capability 7.5)
+REGLAS_DE_PARADA.md SHA-256: e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a
+PLAN_SESION_4.md    SHA-256: 0ef808920f5d2e307fedbc7c8e38d9a4b3ce55e2554a10010ccd63655e786305 (pinned in src/session4.py: 0ef808920f5d2e307fedbc7c8e38d9a4b3ce55e2554a10010ccd63655e786305)
+code: hash of src/ and vm/ 4b2bda5040f3707252b0a7dadcf3379fb373c773f2533a5f16cb5108c2f7681a; fingerprint of the search's code 24d36d38aa257f7729ae44e64f8c97727c7a18a7a1d07e1c91fb1c500ba7e2b8
+earlier runs of session 4 declared by the run script: 0
+
+STEPS (name, exit code, seconds; 124 = the step's time limit fired (a search that then ended on its own is said in the FLAGS, with its own exit code), 137 = killed after it, 125 = not started: the session cap of 540 min)
+  00_gmpy2    0    2
+  00_weights_accurate    0    1
+  00_model_accurate    0    0
+  01_selfcheck    0    84
+  01_port_check    0    396
+  02_search    8    10675
+  03a_nvidia_rows    0    1
+  03b_setup_nvidia    0    47
+  03c_dump_nvidia    0    516
+  03d_confirm_nvidia    30    799
+  03e_nvidia_passes    0    1
+  04_r43    137    2012
+  05_r44    0    1075
+
+RULE 5(a): a demonstrated case in the Accurate model (d = 13): NOT DECIDED
+  (not decided: 22023 hits are 'not decided' at some p (first: X:49571, X:49603, X:49628, X:49635, X:49665); they may be demonstrated in a later run without new candidates (plan section 1))
+  demonstrated cases: 0 (at both p: 0); smallest number of faults of a demonstrated case: None
+  rule 5(b) and 5(c): not re-evaluated in session 4 (decided in session 3 for the Fast model; plan section 4)
+RULE 3: THE LEDGER OF RULE 3 REACHED THE CAP OF 500000 exactly as every family ended on its own (budget used, candidates exhausted or steps made; 500000 counted in all: the prior 48 and 499952 in this run's folder; no family was stopped by the guard): rule 3 stops the search in the Accurate model as it says
+INCOMPLETE: R4.2: hits beyond the first 2,000 of a basis were not sent to NVIDIA's module (plan section 3); R4.3 did not run; R4.4 did not reach every (hit, p) (less than 0.5 min were left of the step's time limit (18 min))
+
+THE SEARCH (plan sections 1-2)
+  exit code 8; finished True; stop reason None; cap reached True (a family stopped by its guard False); all families ended True; start: fresh
+  numbers as the plan fixes them: True; weights a78bc059543aca37a56ca6c7c4ebb791df7830f274a3bfc773e6605ce07e925b; margin 0.014029439426623824
+  stop rule 2, basis X: decisions equal to 1 on the zero syndrome: my copy 0, the port 0
+  stop rule 2, basis Z: decisions equal to 1 on the zero syndrome: my copy 0, the port 0
+  family S basis X: 40073 evaluated of budget 40073 (budget used); hits 0; demonstrated 0 (both p 0); not demonstrated 0; not decided 0
+  family S basis Z: 40072 evaluated of budget 40072 (budget used); hits 0; demonstrated 0 (both p 0); not demonstrated 0; not decided 0
+  family T basis X: 283 evaluated of budget 283 (budget used); hits 0; demonstrated 0 (both p 0); not demonstrated 0; not decided 0
+      images possible 283 of 283; not possible by reason {}
+  family T basis Z: 207 evaluated of budget 207 (budget used); hits 0; demonstrated 0 (both p 0); not demonstrated 0; not decided 0
+      images possible 207 of 207; not possible by reason {}
+  family D basis X: 55000 evaluated of budget 55000 (budget used); hits 150; demonstrated 0 (both p 0); not demonstrated 0; not decided 150
+      steps not decided: {"R4.3 at p=0.003": 150, "R4.3 at p=0.006": 150}
+      cases reached 132 of 283 (not reached 151, completed 131); placements in the domains reached 70094, looked at 69466, possible 62095, family T's own skipped 132; generation 98 s
+      placements not possible, by reason: {"not in the explanation table": 175, "outside the patch": 7196}
+  family D basis Z: 55000 evaluated of budget 55000 (budget used); hits 181; demonstrated 0 (both p 0); not demonstrated 0; not decided 181
+      steps not decided: {"R4.3 at p=0.003": 181, "R4.3 at p=0.006": 181}
+      cases reached 121 of 207 (not reached 86, completed 120); placements in the domains reached 63933, looked at 63421, possible 58169, family T's own skipped 121; generation 88 s
+      placements not possible, by reason: {"not in the explanation table": 50, "outside the patch": 5202}
+  family A basis X: 90000 evaluated of budget 90000 (budget used); hits 10510; demonstrated 0 (both p 0); not demonstrated 2; not decided 10508
+      failing steps: {"R4.2 (NVIDIA's module as shipped) at p=0.003": 2, "R4.2 (NVIDIA's module as shipped) at p=0.006": 2}
+      steps not decided: {"R4.2 (NVIDIA's module as shipped) at p=0.003": 8660, "R4.2 (NVIDIA's module as shipped) at p=0.006": 8660, "R4.3 at p=0.003": 10510, "R4.3 at p=0.006": 10510, "R4.4 at p=0.003": 6794, "R4.4 at p=0.006": 6794}
+      W_min 48.553358341762845; paths kept 27 (at W_min 1, above 26); largest weight taken 49.16368744392966, used 49.12522856810361; paths dropped (no mechanism 0, a repeated edge or mechanism 0); 20000 runs, 27 distinct paths found (1 at W_min); 148 s
+  family A basis Z: 90000 evaluated of budget 90000 (budget used); hits 10638; demonstrated 0 (both p 0); not demonstrated 0; not decided 10638
+      steps not decided: {"R4.2 (NVIDIA's module as shipped) at p=0.003": 8819, "R4.2 (NVIDIA's module as shipped) at p=0.006": 8819, "R4.3 at p=0.003": 10638, "R4.3 at p=0.006": 10638, "R4.4 at p=0.003": 9974, "R4.4 at p=0.006": 9974}
+      W_min 49.0789843568228; paths kept 142 (at W_min 1, above 141); largest weight taken 49.22245171162448, used 49.07913609869443; paths dropped (no mechanism 0, a repeated edge or mechanism 0); 20000 runs, 142 distinct paths found (1 at W_min); 151 s
+  family B basis X: 64659 evaluated of budget 64659 (budget used); hits 401; demonstrated 0 (both p 0); not demonstrated 0; not decided 401
+      failing steps: {"R4.4 at p=0.003": 12, "a hit at this p in my copy (double precision) at p=0.003": 14, "a hit at this p in my copy (double precision) at p=0.006": 2}
+      steps not decided: {"R4.2 (NVIDIA's module as shipped) at p=0.003": 401, "R4.2 (NVIDIA's module as shipped) at p=0.006": 401, "R4.3 at p=0.003": 401, "R4.3 at p=0.006": 401, "R4.4 at p=0.003": 187, "R4.4 at p=0.006": 187}
+      steps made 193 of at most 1000; seeds 500; budget 64659 (the plan's 64659 + moved in {"A": 0, "D": 0, "T": 0}); kept moves 1701
+  family B basis Z: 64658 evaluated of budget 64658 (budget used); hits 145; demonstrated 0 (both p 0); not demonstrated 0; not decided 145
+      failing steps: {"a hit at this p in my copy (double precision) at p=0.003": 1, "a hit at this p in my copy (double precision) at p=0.006": 1}
+      steps not decided: {"R4.2 (NVIDIA's module as shipped) at p=0.003": 145, "R4.2 (NVIDIA's module as shipped) at p=0.006": 145, "R4.3 at p=0.003": 145, "R4.3 at p=0.006": 145, "R4.4 at p=0.003": 56, "R4.4 at p=0.006": 56}
+      steps made 195 of at most 1000; seeds 500; budget 64658 (the plan's 64658 + moved in {"A": 0, "D": 0, "T": 0}); kept moves 1101
+  basis X: 250015 evaluated; hits 11061; both fail 4; a decision inside the margin 8475; per p {"0.003": {"HITS (pipeline fails, PyMatching alone succeeds)": 11047, "both_fail": 2, "pipeline_failures": 11049, "pymatching_alone_failures": 7}, "0.006": {"HITS (pipeline fails, PyMatching alone succeeds)": 11059, "both_fail": 4, "pipeline_failures": 11063, "pymatching_alone_failures": 11}}
+    family D hits by size: {"1": 0, "2": 0, "3": 0, "4": 150, "5": 0, "6": 0}
+    family A hits by size: {"1": 0, "2": 0, "3": 0, "4": 0, "5": 799, "6": 9711}
+    family B hits by size: {"1": 0, "2": 0, "3": 0, "4": 2, "5": 212, "6": 187}
+  basis Z: 249937 evaluated; hits 10964; both fail 1; a decision inside the margin 7951; per p {"0.003": {"HITS (pipeline fails, PyMatching alone succeeds)": 10963, "both_fail": 0, "pipeline_failures": 10963, "pymatching_alone_failures": 0}, "0.006": {"HITS (pipeline fails, PyMatching alone succeeds)": 10963, "both_fail": 1, "pipeline_failures": 10964, "pymatching_alone_failures": 5}}
+    family D hits by size: {"1": 0, "2": 0, "3": 0, "4": 181, "5": 0, "6": 0}
+    family A hits by size: {"1": 0, "2": 0, "3": 0, "4": 0, "5": 664, "6": 9974}
+    family B hits by size: {"1": 0, "2": 0, "3": 0, "4": 0, "5": 89, "6": 56}
+
+THE 32-BIT SCREEN (plan section 2)
+  a candidate decided by the screen alone has every decision with |logit_32| > the margin; that it is not a hit in double precision rests on the measured Delta (limits 1e-3 near the threshold, 0.01 over all decisions, checked on every re-evaluated candidate), not on a proof (PLAN_SESION_4.md section 2)
+  re-evaluated in double precision 42591: screen hits 22025, a screen decision inside the margin 16426, the 1 % sample 5028; screen hits that are not hits in double precision 0
+  Delta_near (|logit_64| < 1; limit 1e-3): n 42591, largest 2.97e-05, 99.9% 2.23e-05, median 4.85e-06
+  Delta_all (all decisions; limit 0.01): n 42591, largest 6.1e-05, 99.9% 4.74e-05, median 3.33e-05
+    basis X family S: re-evaluated 391; Delta_near n 391, largest 2.36e-06, 99.9% 2.32e-06, median 0; Delta_all n 391, largest 5.63e-05, 99.9% 5.13e-05, median 3.14e-05
+    basis X family T: re-evaluated 20; Delta_near n 20, largest 1.45e-05, 99.9% 1.44e-05, median 6.25e-06; Delta_all n 20, largest 3.96e-05, 99.9% 3.96e-05, median 3.12e-05
+    basis X family D: re-evaluated 2840; Delta_near n 2840, largest 2.55e-05, 99.9% 2.12e-05, median 5.97e-06; Delta_all n 2840, largest 4.83e-05, 99.9% 4.58e-05, median 3.15e-05
+    basis X family A: re-evaluated 12647; Delta_near n 12647, largest 2.86e-05, 99.9% 2.14e-05, median 3.4e-06; Delta_all n 12647, largest 4.95e-05, 99.9% 4.75e-05, median 3.17e-05
+    basis X family B: re-evaluated 5678; Delta_near n 5678, largest 2.97e-05, 99.9% 2.36e-05, median 6.89e-06; Delta_all n 5678, largest 5.4e-05, 99.9% 5.23e-05, median 3.17e-05
+    basis Z family S: re-evaluated 378; Delta_near n 378, largest 2.97e-06, 99.9% 2.97e-06, median 0; Delta_all n 378, largest 4.62e-05, 99.9% 4.56e-05, median 3.42e-05
+    basis Z family T: re-evaluated 14; Delta_near n 14, largest 1.14e-05, 99.9% 1.14e-05, median 5.3e-06; Delta_all n 14, largest 3.71e-05, 99.9% 3.71e-05, median 3.42e-05
+    basis Z family D: re-evaluated 2588; Delta_near n 2588, largest 2.67e-05, 99.9% 2.07e-05, median 5.61e-06; Delta_all n 2588, largest 4.74e-05, 99.9% 4.45e-05, median 3.42e-05
+    basis Z family A: re-evaluated 12466; Delta_near n 12466, largest 2.53e-05, 99.9% 2.23e-05, median 3.94e-06; Delta_all n 12466, largest 4.69e-05, 99.9% 4.12e-05, median 3.41e-05
+    basis Z family B: re-evaluated 5569; Delta_near n 5569, largest 2.71e-05, 99.9% 2.19e-05, median 6.6e-06; Delta_all n 5569, largest 6.1e-05, 99.9% 4.65e-05, median 3.42e-05
+  the screen: PyTorch port of src/model.py (im2col + torch.matmul per block, bias added after, GELU tanh), written from model.py, not from NVIDIA's code; its decisions decide nothing by themselves, float32, on the graphics card True (Tesla T4); TensorFloat-32 probe exact True
+  step 01's port check: passed True; basis X: 1000 inputs, Delta_near largest 1.675014690039056e-05, Delta_all largest 4.876972043632577e-05, 0 violating a limit; basis Z: 1000 inputs, Delta_near largest 1.8787737016134898e-05, Delta_all largest 6.306300116776242e-05, 0 violating a limit
+
+RULE 4 ON THE HITS (plan section 3)
+  R4.2: file for NVIDIA's module s4_accurate_d13_hits_for_nvidia.npz (SHA-256 3feeab68aca401517d25fdc6c5a4640dcb77fdd253198985952aa9fd7e7fe07a): bases ['X', 'Z'], 2000 rows, hits {"X": 11061, "Z": 10964}, sent {"X": 2000, "Z": 2000}, truncated {"X": true, "Z": true}
+        NVIDIA's dump: deployed tier complete, compiled mode confirmed True, exact tier complete True, no zero row True, commit 12bbeb13c5cfc1a064171ac91b07aea61f2eaae8
+        comparison: exit code 30; AT LEAST ONE HIT HOLDS IN ALL FOUR OF NVIDIA'S AS-SHIPPED RUNS: still only a candidate for a case (rule 4 asks for steps 3 and 4 of the plan); confirmed as shipped 3998 of 4000; zero-syndrome row: not asked: NVIDIA's code ran on the hits only (PLAN_SESION_4.md section 3); stop rule 2 on NVIDIA's module stands from session 1
+  R4.3: None hits; certified None, failed None, not decided None (not reached None); 0 s of certificates of the None min budget
+        order: None
+        rigorous library: None None; gmpy2 pinned None (installed version is the pin: None); the fallback: None
+        information (the version that assumes 1e-13 for numpy's tanh and exp): {}
+        two paths: None; checked in the R4.3 step: None
+        the re-evaluation differs from the search's record (information): null
+  R4.4: max events 24 (memory available 32112603136 bytes, needed 2800000000: condition holds True); 44050 (hit, p): holds 10016, does not hold 12, not decided 34022 (more events 0, not reached 34022); CUT: less than 0.5 min were left of the step's time limit (18 min)
+  the hits (evaluation order; the first 60):
+    X:49571  family D, 4 faults, members [3078, 5454, 5694, 6174] (case X:123, placement {"a": -2, "b": 2, "dt": 1}): p=0.003 not decided (R4.3); p=0.006 not decided (R4.3)
+    X:49603  family D, 4 faults, members [6680, 8886, 9126, 9606] (case X:123, placement {"a": -2, "b": 2, "dt": 2}): p=0.003 not decided (R4.3); p=0.006 not decided (R4.3)
+    X:49628  family D, 4 faults, members [3040, 5418, 5658, 6138] (case X:123, placement {"a": -2, "b": 0, "dt": 1}): p=0.003 not decided (R4.3); p=0.006 not decided (R4.3)
+    X:49635  family D, 4 faults, members [10112, 12318, 12558, 13038] (case X:123, placement {"a": -2, "b": 2, "dt": 3}): p=0.003 not decided (R4.3); p=0.006 not decided (R4.3)
+    X:49665  family D, 4 faults, members [6644, 8850, 9090, 9570] (case X:123, placement {"a": -2, "b": 0, "dt": 2}): p=0.003 not decided (R4.3); p=0.006 not decided (R4.3)
+    X:49672  family D, 4 faults, members [13544, 15750, 15990, 16470] (case X:123, placement {"a": -2, "b": 2, "dt": 4}): p=0.003 not decided (R4.3); p=0.006 not decided (R4.3)
+    X:49696  family D, 4 faults, members [3000, 5382, 5622, 6102] (case X:123, placement {"a": -2, "b": -2, "dt": 1}): p=0.003 not decided (R4.3); p=0.006 not decided (R4.3)
+    X:49701  family D, 4 faults, members [10076, 12282, 12522, 13002] (case X:123, placement {"a": -2, "b": 0, "dt": 3}): p=0.003 not decided (R4.3); p=0.006 not decided (R4.3)
+    X:49708  family D, 4 faults, members [16976, 19182, 19422, 19902] (case X:123, placement {"a": -2, "b": 2, "dt": 5}): p=0.003 not decided (R4.3); p=0.006 not decided (R4.3)
+    X:49735  family D, 4 faults, members [6608, 8814, 9054, 9534] (case X:123, placement {"a": -2, "b": -2, "dt": 2}): p=0.003 not decided (R4.3); p=0.006 not decided (R4.3)
+    X:49740  family D, 4 faults, members [13508, 15714, 15954, 16434] (case X:123, placement {"a": -2, "b": 0, "dt": 4}): p=0.003 not decided (R4.3); p=0.006 not decided (R4.3)
+    X:49747  family D, 4 faults, members [20408, 22614, 22854, 23334] (case X:123, placement {"a": -2, "b": 2, "dt": 6}): p=0.003 not decided (R4.3); p=0.006 not decided (R4.3)
+    X:49771  family D, 4 faults, members [10040, 12246, 12486, 12966] (case X:123, placement {"a": -2, "b": -2, "dt": 3}): p=0.003 not decided (R4.3); p=0.006 not decided (R4.3)
+    X:49776  family D, 4 faults, members [16940, 19146, 19386, 19866] (case X:123, placement {"a": -2, "b": 0, "dt": 5}): p=0.003 not decided (R4.3); p=0.006 not decided (R4.3)
+    X:49783  family D, 4 faults, members [23840, 26046, 26286, 26766] (case X:123, placement {"a": -2, "b": 2, "dt": 7}): p=0.003 not decided (R4.3); p=0.006 not decided (R4.3)
+    X:49808  family D, 4 faults, members [13472, 15678, 15918, 16398] (case X:123, placement {"a": -2, "b": -2, "dt": 4}): p=0.003 not decided (R4.3); p=0.006 not decided (R4.3)
+    X:49813  family D, 4 faults, members [20372, 22578, 22818, 23298] (case X:123, placement {"a": -2, "b": 0, "dt": 6}): p=0.003 not decided (R4.3); p=0.006 not decided (R4.3)
+    X:49820  family D, 4 faults, members [27272, 29478, 29718, 30198] (case X:123, placement {"a": -2, "b": 2, "dt": 8}): p=0.003 not decided (R4.3); p=0.006 not decided (R4.3)
+    X:49840  family D, 4 faults, members [16904, 19110, 19350, 19830] (case X:123, placement {"a": -2, "b": -2, "dt": 5}): p=0.003 not decided (R4.3); p=0.006 not decided (R4.3)
+    X:49845  family D, 4 faults, members [23804, 26010, 26250, 26730] (case X:123, placement {"a": -2, "b": 0, "dt": 7}): p=0.003 not decided (R4.3); p=0.006 not decided (R4.3)
+    X:49852  family D, 4 faults, members [30704, 32910, 33150, 33630] (case X:123, placement {"a": -2, "b": 2, "dt": 9}): p=0.003 not decided (R4.3); p=0.006 not decided (R4.3)
+    X:49872  family D, 4 faults, members [20336, 22542, 22782, 23262] (case X:123, placement {"a": -2, "b": -2, "dt": 6}): p=0.003 not decided (R4.3); p=0.006 not decided (R4.3)
+    X:49877  family D, 4 faults, members [27236, 29442, 29682, 30162] (case X:123, placement {"a": -2, "b": 0, "dt": 8}): p=0.003 not decided (R4.3); p=0.006 not decided (R4.3)
+    X:49884  family D, 4 faults, members [34136, 36342, 36582, 37062] (case X:123, placement {"a": -2, "b": 2, "dt": 10}): p=0.003 not decided (R4.3); p=0.006 not decided (R4.3)
+    X:49897  family D, 4 faults, members [23768, 25974, 26214, 26694] (case X:123, placement {"a": -2, "b": -2, "dt": 7}): p=0.003 not decided (R4.3); p=0.006 not decided (R4.3)
+    X:49902  family D, 4 faults, members [30668, 32874, 33114, 33594] (case X:123, placement {"a": -2, "b": 0, "dt": 9}): p=0.003 not decided (R4.3); p=0.006 not decided (R4.3)
+    X:49922  family D, 4 faults, members [27200, 29406, 29646, 30126] (case X:123, placement {"a": -2, "b": -2, "dt": 8}): p=0.003 not decided (R4.3); p=0.006 not decided (R4.3)
+    X:49927  family D, 4 faults, members [34100, 36306, 36546, 37026] (case X:123, placement {"a": -2, "b": 0, "dt": 10}): p=0.003 not decided (R4.3); p=0.006 not decided (R4.3)
+    X:49938  family D, 4 faults, members [30632, 32838, 33078, 33558] (case X:123, placement {"a": -2, "b": -2, "dt": 9}): p=0.003 not decided (R4.3); p=0.006 not decided (R4.3)
+    X:49954  family D, 4 faults, members [34064, 36270, 36510, 36990] (case X:123, placement {"a": -2, "b": -2, "dt": 10}): p=0.003 not decided (R4.3); p=0.006 not decided (R4.3)
+    X:54412  family D, 4 faults, members [36786, 36799, 37026, 37266] (case X:419, placement {"a": -1, "b": 1, "dt": 10}): p=0.003 not decided (R4.3); p=0.006 not decided (R4.3)
+    X:54438  family D, 4 faults, members [36750, 36763, 36990, 37230] (case X:419, placement {"a": -1, "b": -1, "dt": 10}): p=0.003 not decided (R4.3); p=0.006 not decided (R4.3)
+    X:58834  family D, 4 faults, members [1176, 2618, 2861, 3126] (case X:899, placement {"a": 2, "b": -4, "dt": 0}): p=0.003 not decided (R4.3); p=0.006 not decided (R4.3)
+    X:67024  family D, 4 faults, members [1890, 2141, 2404, 2667] (case X:1622, placement {"a": 1, "b": -1, "dt": 0}): p=0.003 not decided (R4.3); p=0.006 not decided (R4.3)
+    X:67032  family D, 4 faults, members [5597, 5826, 6066, 6306] (case X:1622, placement {"a": 1, "b": -1, "dt": 1}): p=0.003 not decided (R4.3); p=0.006 not decided (R4.3)
+    X:67048  family D, 4 faults, members [9029, 9258, 9498, 9738] (case X:1622, placement {"a": 1, "b": -1, "dt": 2}): p=0.003 not decided (R4.3); p=0.006 not decided (R4.3)
+    X:67064  family D, 4 faults, members [12461, 12690, 12930, 13170] (case X:1622, placement {"a": 1, "b": -1, "dt": 3}): p=0.003 not decided (R4.3); p=0.006 not decided (R4.3)
+    X:67090  family D, 4 faults, members [15893, 16122, 16362, 16602] (case X:1622, placement {"a": 1, "b": -1, "dt": 4}): p=0.003 not decided (R4.3); p=0.006 not decided (R4.3)
+    X:67116  family D, 4 faults, members [19325, 19554, 19794, 20034] (case X:1622, placement {"a": 1, "b": -1, "dt": 5}): p=0.003 not decided (R4.3); p=0.006 not decided (R4.3)
+    X:67150  family D, 4 faults, members [22757, 22986, 23226, 23466] (case X:1622, placement {"a": 1, "b": -1, "dt": 6}): p=0.003 not decided (R4.3); p=0.006 not decided (R4.3)
+    X:67174  family D, 4 faults, members [19389, 19626, 19866, 20106] (case X:1622, placement {"a": 1, "b": 3, "dt": 5}): p=0.003 not decided (R4.3); p=0.006 not decided (R4.3)
+    X:67184  family D, 4 faults, members [26189, 26418, 26658, 26898] (case X:1622, placement {"a": 1, "b": -1, "dt": 7}): p=0.003 not decided (R4.3); p=0.006 not decided (R4.3)
+    X:67212  family D, 4 faults, members [22821, 23058, 23298, 23538] (case X:1622, placement {"a": 1, "b": 3, "dt": 6}): p=0.003 not decided (R4.3); p=0.006 not decided (R4.3)
+    X:67222  family D, 4 faults, members [29621, 29850, 30090, 30330] (case X:1622, placement {"a": 1, "b": -1, "dt": 8}): p=0.003 not decided (R4.3); p=0.006 not decided (R4.3)
+    X:67260  family D, 4 faults, members [33053, 33282, 33522, 33762] (case X:1622, placement {"a": 1, "b": -1, "dt": 9}): p=0.003 not decided (R4.3); p=0.006 not decided (R4.3)
+    X:67261  family D, 4 faults, members [33081, 33318, 33558, 33798] (case X:1622, placement {"a": 1, "b": 1, "dt": 9}): p=0.003 not decided (R4.3); p=0.006 not decided (R4.3)
+    X:67299  family D, 4 faults, members [36485, 36714, 36954, 37194] (case X:1622, placement {"a": 1, "b": -1, "dt": 10}): p=0.003 not decided (R4.3); p=0.006 not decided (R4.3)
+    X:67300  family D, 4 faults, members [36513, 36750, 36990, 37230] (case X:1622, placement {"a": 1, "b": 1, "dt": 10}): p=0.003 not decided (R4.3); p=0.006 not decided (R4.3)
+    X:67328  family D, 4 faults, members [33117, 33354, 33594, 33834] (case X:1622, placement {"a": 1, "b": 3, "dt": 9}): p=0.003 not decided (R4.3); p=0.006 not decided (R4.3)
+    X:67360  family D, 4 faults, members [36549, 36786, 37026, 37266] (case X:1622, placement {"a": 1, "b": 3, "dt": 10}): p=0.003 not decided (R4.3); p=0.006 not decided (R4.3)
+    X:67382  family D, 4 faults, members [33153, 33390, 33630, 33870] (case X:1622, placement {"a": 1, "b": 5, "dt": 9}): p=0.003 not decided (R4.3); p=0.006 not decided (R4.3)
+    X:67406  family D, 4 faults, members [36585, 36822, 37062, 37302] (case X:1622, placement {"a": 1, "b": 5, "dt": 10}): p=0.003 not decided (R4.3); p=0.006 not decided (R4.3)
+    X:67435  family D, 4 faults, members [36621, 36858, 37098, 37338] (case X:1622, placement {"a": 1, "b": 7, "dt": 10}): p=0.003 not decided (R4.3); p=0.006 not decided (R4.3)
+    X:92051  family D, 4 faults, members [130, 1908, 2631, 2651] (case X:6504, placement {"a": 2, "b": 0, "dt": 0}): p=0.003 not decided (R4.3); p=0.006 not decided (R4.3)
+    X:92055  family D, 4 faults, members [1691, 5612, 6274, 6290] (case X:6504, placement {"a": 2, "b": 0, "dt": 1}): p=0.003 not decided (R4.3); p=0.006 not decided (R4.3)
+    X:92059  family D, 4 faults, members [149, 1946, 2671, 2692] (case X:6504, placement {"a": 2, "b": 2, "dt": 0}): p=0.003 not decided (R4.3); p=0.006 not decided (R4.3)
+    X:92064  family D, 4 faults, members [5414, 9044, 9706, 9722] (case X:6504, placement {"a": 2, "b": 0, "dt": 2}): p=0.003 not decided (R4.3); p=0.006 not decided (R4.3)
+    X:92068  family D, 4 faults, members [1731, 5646, 6310, 6327] (case X:6504, placement {"a": 2, "b": 2, "dt": 1}): p=0.003 not decided (R4.3); p=0.006 not decided (R4.3)
+    X:92073  family D, 4 faults, members [8846, 12476, 13138, 13154] (case X:6504, placement {"a": 2, "b": 0, "dt": 3}): p=0.003 not decided (R4.3); p=0.006 not decided (R4.3)
+    X:92077  family D, 4 faults, members [168, 1986, 2711, 2732] (case X:6504, placement {"a": 2, "b": 4, "dt": 0}): p=0.003 not decided (R4.3); p=0.006 not decided (R4.3)
+
+RULE 3 LEDGER OF THE ACCURATE MODEL (cap 500,000)
+  prior 48 (session 3: 48; earlier runs of session 4: 0) + started in this run's folder 499952 = 500000 of 500000
+  passes that are not candidates (counted apart, never in the ledger): {"confirm_hits_my_copy_f64": 4000, "nvidia_compile_warmup_rows": 8, "nvidia_hooked_rows": 24000, "nvidia_unmodified_program_rows": 16000, "port_check_f64": 2000, "port_check_screen": 2000, "r43_passes": 620, "reevaluation_f64": 42591, "rule2_zero_syndrome_f64": 2, "rule2_zero_syndrome_port": 2, "rule4_reevaluation": 5344}
+
+INPUTS AND TIMES
+  input compare_accurate_d13_summary.json: SHA-256 cb993891657342a98a568525c0992813fcb87a601eeede091967b1c908c06690
+  input compare_fast_d9_summary.json: SHA-256 cca2a5a4c20ae082ad5f8e79b165b16d475931e0a2128425267d0de9b52c0433
+  input confirm_hits.csv: SHA-256 f3cef411d21cc5ff931c4759ba04ff5ee6a502e1e378234e48832f0981f013b0
+  input confirm_summary.json: SHA-256 f8f554b1cbc849f5bbbf2b500b26b9e9d3a5d00c7ec3ebadcd63e2ade3ab25b7
+  input fast_d9_T9_multi_X_paths.json: SHA-256 7d35aa17eea3ff6c2af2c6f25b4ad213859e8911ad2fa0b181d60c112913e3a8
+  input fast_d9_T9_multi_Z_paths.json: SHA-256 d71b86e433531db78044ddc3e1b2daa660f59aacdf2ff52b1488aa7057b082f5
+  input fast_d9_T9_multi_flagged.csv: SHA-256 06d31384be5cb4ccc230967f3dd677b26f9458241d91072b0a67b6805351558a
+  input fast_d9_T9_multi_hits_for_nvidia.json: SHA-256 e4556317981bf42bda2961729ebdf5264ad793da14ff1f34b7978993afaab4c1
+  input fast_d9_T9_multi_rule3_ledger.json: SHA-256 19e9014da2b3c98b1b9621987c5eee42142ec922672d118412b512120bc737f6
+  input fast_d9_T9_multi_summary.json: SHA-256 7a2b5ed6822cf152bd92d77dfaf121d8b35561527d077b671e7bf2e2a2d66775
+  input s3_rule3_ledger_accurate.json: SHA-256 91e410f7ca53d96bbd42ab2f63fcd46314f7d64177690c3161f14312cc021656
+  input s3_rule3_ledger_fast.json: SHA-256 8e51bbe50ba2acad89f8c07e705b1856a8297c6023e40d63074bb9aa44dcbde5
+  input section1_results.json: SHA-256 843b3f74f5682663cb951c5c3c0b5b91cb5b5186b22c093ea2ee9ebacb9eebb3
+  input session3_summary.json: SHA-256 3a084b1e512ba1672cb0667b11aa17e4324b8942377a458977d32c586fa32b07
+  input transfer_results.json: SHA-256 e32e5a511cfef57564027a13add4e06b54c59b9394253075f24680487483847d
+  set-up of the search (s): {"family_t_X": 24.3, "family_t_Z": 18.2, "frames_X": 1.5, "frames_Z": 1.4, "state_X": 1.7, "state_Z": 1.6, "table_X": 2.7, "table_Z": 2.8}
+  explanation table basis X: 121239 locations, 0 ambiguous, 2 s
+  explanation table basis Z: 121240 locations, 0 ambiguous, 2 s
+  the search's parts (s): {"f64": 8424.2, "family_a_paths": 299.5, "matching": 36.7, "postprocess": 235.3, "record": 65.3, "screen_launch": 335.5, "screen_wait": 651.5}
+  the search step in all: 10667.180030107498 s
+
+FLAGS
+  the ledger of rule 3 reached the cap of 500,000 exactly as every family ended on its own (no family was stopped by the guard): rule 3 stops the search in the Accurate model (unless the session stops or the checks after the search did not pass: the summary says so)
+  more than 2,000 hits in a basis: only the first 2,000 in evaluation order were sent to NVIDIA's module; the others are 'not decided' for R4.2 (plan section 3)
+  NVIDIA's repository was cloned at the pinned commit because the search found hits; NVIDIA's code runs on the hit rows only (no zero-syndrome row, no calibration row), with the machine's own cuBLAS setting (CUBLAS_WORKSPACE_CONFIG not set), as in sessions 1-3
+  confirm_hits.py skipped my 16-bit emulation (information only) because of the number of hits
+  R4.3 did not complete (exit code 137; /kaggle/temp/ideaA_work/session4/logs/04_r43.log): the hits without R4.3 are 'not decided'
+  R4.4 did not reach every (hit, p): less than 0.5 min were left of the step's time limit (18 min); those not reached are 'not decided' (counted)
+
+Exit code of this summary: 20 (hits, none demonstrated).  0 no hit; 14 incomplete (no hit file after the search had started counting, so whether there are hits is not known; or the search's step limit was reached); 20 hits, none demonstrated; 21 rule 5(a) holds; 11 a real difference or stop rule 2; 13 a defect; 15 the 32-bit screen disagrees with my copy
+Nothing was shut down or deleted by the session.  Nothing was published.
+

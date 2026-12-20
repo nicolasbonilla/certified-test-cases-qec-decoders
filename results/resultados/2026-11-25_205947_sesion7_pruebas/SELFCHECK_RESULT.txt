@@ -1,0 +1,52 @@
+SELF-CHECKS OF SESSION 7 (PLAN_SESION_7.md; AND OF SESSION 6) ON A MACHINE WITHOUT A GRAPHICS CARD
+result : PASSED
+reason : exit codes: test_session7.py --all 0, test_session6.py 0
+minutes: 3.4
+Nothing of the plan was run: no candidate, no certificate on a hit of the real network; a RANDOM network only; NVIDIA's code was not downloaded; nothing is counted in the rule-3 ledger.
+
+9e71ecc189c439ccdfadbf9c0adb9a5c8124f414b099d7aea5978242104c657a  PLAN_SESION_7.md
+e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a  REGLAS_DE_PARADA.md
+02f560114f4e334dbc960e9795abeff2ec89f488c187035460ebbcafc4e9b8cd  SESSION7_EARLIER_RUNS.txt
+436eb13b1c23315c329739b6dbe8a00a7adf64a85b454c0b29d45f90c6e4567a  vm/run_session7a.sh
+8704918442a6865db0207c462cce8648b00f81d6870f7545e2a7c67b7666477f  vm/run_session7b.sh
+4e1d8604c65dadb1d28b5b6cffdcfe39293456278a37f4d20552861353a6bb1d  src/s7_core.py
+79e932ac11fb7b23867f6cf6e4a45155c5af2d9b4dcce9e4564a3994ee59a466  src/s7_ledger.py
+563a54e8a379aa1befd4765adea9591f7c135bea1d2e2870e67c99d63eab62ca  src/s7_eval.py
+4c2f14c7b2e956ad0192f9f6f90a54647809ec40bb4d6c4dd45a1ae16407adef  src/s7_rule4.py
+1ef848cb19ca2b21649a407a09a6f37302f6af53b9b4b3655effdf867a7bca1c  src/s7_summary.py
+d370f23eae3313a3096ed4616729a702817a60444c81c20fbf46aa84ab2da91e  src/session7.py
+af7c6e196ac38ff1aac8861152752cfafb5573ebd9df91e40f17bf7f61228df1  src/tests/test_session7.py
+6665c45451fedf116e9663602ef6ff4465e87f5ef8de93dc02005808e7688187  src/tests/test_session6.py
+b3cec0fb8178463ab39707fbf22dc7821f83198ad9ec2ea595fa271b0ef87ca2  src/s6_rule4.py
+27f10ed125f97385e131f7ad638acb77cb990222a1b3777d5381361bd5cafa3a  src/s6_core.py
+06a49b1c5559bff89b3c478f4d54000852e596ce08931c946be8fc3d515afd5d  src/s5b_rule4.py
+44a5fba9b1b39aecbb1715189d1ddc2d7d88c6ab2145c13239522f57baa4c270  src/search4.py
+3390d3d713be293e1e642af9abc7c0c13769b5d55fa7a4103c67c13084e679ca  src/search_multi.py
+94beed41c3542c3bdfc2de2ef2c11c54c181825858f0ab2785a4e422debc7eb6  src/certify_interval.py
+47e7cc5eaaccce06e00f4a6303065916b374cf6f7abaf242e2a512301591fc0b  src/exact_matching.py
+46f2a0d2ed5e6e62fb3aae28419a48bd0f9af93b714a229eb72dbd846ab54d22  src/s5a_radius.py
+0a1b0fa2c7944d921bdb46a641d1d2f2d34f0d358aabeea600a31e0fc2b76734  src/confirm_hits.py
+3348ee8cc01fe8df32c58c8bea684e13d334e6d8d1855fb382a706751ad782b0  src/reference_dump.py
+8f392081baf5cfd7f0b0bf4bcac74b33253772edd1058d13667b4120abd920cd  src/pipeline.py
+cea492bf3a6ebf7ff68e69a1bb3f77487af6547980968297fe91cf287a3e6543  src/model.py
+323500578fd9c5cbc632aec328e2c898239b8f2a4431b38714e85ec8fb4581cc  src/circuit.py
+424a9d40fb9c79a62fb017f2634ba24c6a30ce2dd627dceeb1695b2b3facc6e9  session7_inputs/s7_candidates.json
+34fd42a48c7bd24fed55c6d6ef8d428c79d55be3529e4a21bc2434a7c56a86db  session7_inputs/s5b_fast_d21_X_paths.json
+255371843146dcc37670deec7ba80cec4bc59837443d238a1c5a521c4e1d4bf8  session7_inputs/s5b_fast_d21_Z_paths.json
+784008cf51f505c25128bdc14e9c29f8d56ffacd07102a4d8f752b8e6fa08426  session7_inputs/s5b_fast_d21_summary.json
+ff5ebf67f4774e784aa43de11f325fb3f5bc34dfb72baf816f0982ee7a77dc6d  session7_inputs/s6_rule3_ledger_fast.json
+cca2a5a4c20ae082ad5f8e79b165b16d475931e0a2128425267d0de9b52c0433  session7_inputs/compare_fast_d9_summary.json
+hash of src/ and vm/ as vm/run_session7a.sh and vm/run_session7b.sh compute it: cc7fd16b22a34a14170092c2be5c74ed891b62973e7ccfa0cbaef7461673cd34
+versions: python 3.13.18; torch 2.11.0+cpu; numpy 2.1.3; stim 1.16.0; pymatching 2.4.0; gmpy2 2.2.1; mpmath 1.3.0; cuda available: False
+src/tests/test_session7.py --all: exit code 0 in 0.9 min (step 01 of part A runs it with --real, without the timing of W_min, and gives it about 20 min)
+src/tests/test_session6.py      : exit code 0 in 2.0 min (step 01 of part A gives it 10 min)
+what the tests of session 7 measured:
+  INFO notebook_s7a is not next to the code dataset here (on Kaggle only the dataset travels): not checked
+  INFO notebook_s7b is not next to the code dataset here (on Kaggle only the dataset travels): not checked
+  INFO notebook_s7_selfcheck is not next to the code dataset here (on Kaggle only the dataset travels): not checked
+  INFO d = 21, random network of the Fast architecture: 6 candidates in 3 s (0.6 s each); one set through rule 4: R4.3 holds True in 12 s with its states and the fault-injection check (certificate 4.9 s, library gmpy2); R4.4 in 10 s: holds 0, does not hold 0, not decided 2 (s: decided; s': more than 20 events (116): not decided); peak memory of this test process (it also holds the two states of the candidates step, which R4.3's own process does not): 4.6 GB
+  INFO d = 21 basis X: path 1 is a chain; rounds of its detectors [1]; computed again (information): equal
+  INFO d = 21 basis Z: path 1 is a chain; rounds of its detectors [1]; computed again (information): equal
+  INFO d = 21: the pins hold and path 1 is a chain in both bases; states and gate built in 16 s
+  INFO d = 9, random network: R4.3 certified 4, failed 0, not decided 0; R4.4 holds 0, does not hold 0, not decided 8; W_min / 2: {}; the file for NVIDIA's module: 256 rows per basis (X)
+  INFO d = 21, basis X, p = 0.006: the oracle of R4.4 built in 5 s; W_min = 79.521619 computed in 0 s (R4.4 keeps 360 s per graph; four graphs in the session)

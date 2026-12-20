@@ -1,0 +1,293 @@
+{
+  "T": 9,
+  "argv": [
+    "/kaggle/working/ideaA_code/src/scan_weight1.py",
+    "--weights",
+    "/kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-nvidia-ising-weights/ising_decoder_surface_code_1_fast_r9_v1.0.77_fp16.safetensors",
+    "--expect-sha256",
+    "22db7ad25b584d7588493d6ef815381c8d1263cfb29f212391a591b285ad0a05",
+    "--d",
+    "9",
+    "--bases",
+    "X,Z",
+    "--ps",
+    "0.006,0.003",
+    "--out",
+    "/kaggle/temp/ideaA_work/session1/scan_fast_d9",
+    "--compare-summary",
+    "/kaggle/temp/ideaA_work/session1/compare_fast_d9/compare_summary.json"
+  ],
+  "bases": {
+    "X": {
+      "T": 9,
+      "abnormal_count": 0,
+      "abnormal_details_first_200": [],
+      "basis": "X",
+      "circuit_sha256": {
+        "0.003": "0fa86bd7b534da215f58cb4611236db52d60ddc588da819b0d547a91026195e2",
+        "0.006": "2f0e9b8d357fd57b289185ce23ecf4550e66f399354cc35ea26865df8cf939fe"
+      },
+      "d": 9,
+      "files": {
+        "abnormal_csv": "fast_d9_T9_X_abnormal.csv",
+        "checkpoint": "fast_d9_T9_X.ckpt.npz",
+        "mechanisms": "fast_d9_T9_X_mechanisms.npz",
+        "results": "fast_d9_T9_X_results.npz",
+        "two_path": "fast_d9_T9_X_twopath.json"
+      },
+      "lp": {
+        "bias_mode": "separate",
+        "decisions_differ_from_f64": 0,
+        "mechanisms": 2,
+        "mode": "fp16",
+        "residual_differs_from_f64": 0,
+        "seconds": 0.11255121231079102
+      },
+      "margin_used_for_flagging": 0.014380839148401492,
+      "mechanisms_with_a_decision_inside_the_margin": 2,
+      "mechanisms_with_margin_below": {
+        "0.001": 0,
+        "0.01": 2,
+        "0.1": 25
+      },
+      "mechanisms_with_nonzero_residual_f64": 719,
+      "mechanisms_with_residual_heavier_than_syndrome_f64": 0,
+      "mechanisms_without_any_decision_f64": 73,
+      "num_detectors": 720,
+      "num_mechanisms": 11899,
+      "num_scanned": 11899,
+      "per_p": {
+        "0.003": {
+          "WITNESSES_f64 (pipeline fails, PyMatching alone succeeds)": 0,
+          "WITNESSES_fp16 (among the emulated)": 0,
+          "baseline_failure_indices": [],
+          "baseline_failures": 0,
+          "both_fail_f64": 0,
+          "emulated_mechanisms": 2,
+          "final_prediction_differs_f64_vs_fp16": 0,
+          "pipeline_failures_f64": 0,
+          "pipeline_failures_fp16 (among the emulated)": 0,
+          "witness_indices_f64": [],
+          "witness_indices_fp16": []
+        },
+        "0.006": {
+          "WITNESSES_f64 (pipeline fails, PyMatching alone succeeds)": 0,
+          "WITNESSES_fp16 (among the emulated)": 0,
+          "baseline_failure_indices": [],
+          "baseline_failures": 0,
+          "both_fail_f64": 0,
+          "emulated_mechanisms": 2,
+          "final_prediction_differs_f64_vs_fp16": 0,
+          "pipeline_failures_f64": 0,
+          "pipeline_failures_fp16 (among the emulated)": 0,
+          "witness_indices_f64": [],
+          "witness_indices_fp16": []
+        }
+      },
+      "ps": [
+        0.006,
+        0.003
+      ],
+      "raw_weight_histogram": [
+        0,
+        200,
+        3224,
+        1944,
+        6531
+      ],
+      "residual_weight_histogram_f64": [
+        11180,
+        719
+      ],
+      "scan_seconds_this_run": 447.184912443161,
+      "seconds": 456.20074343681335,
+      "seconds_per_mechanism": 0.03758172249932261,
+      "smallest_margin_f64": 0.00653589749811756,
+      "two_path_check": {
+        "checked": 500,
+        "mode": "sample of 500",
+        "passed": true,
+        "seconds": 8.235432386398315
+      }
+    },
+    "Z": {
+      "T": 9,
+      "abnormal_count": 0,
+      "abnormal_details_first_200": [],
+      "basis": "Z",
+      "circuit_sha256": {
+        "0.003": "08fadb55e9b763334da2373c9e09baa95f5f1ce0d2f9558e9f72970387bc8bc6",
+        "0.006": "31630d37b979a95bf322970d5bb05975b5248c649269d42683a07d8965b77fda"
+      },
+      "d": 9,
+      "files": {
+        "abnormal_csv": "fast_d9_T9_Z_abnormal.csv",
+        "checkpoint": "fast_d9_T9_Z.ckpt.npz",
+        "mechanisms": "fast_d9_T9_Z_mechanisms.npz",
+        "results": "fast_d9_T9_Z_results.npz",
+        "two_path": "fast_d9_T9_Z_twopath.json"
+      },
+      "lp": {
+        "bias_mode": "separate",
+        "decisions_differ_from_f64": 0,
+        "mechanisms": 4,
+        "mode": "fp16",
+        "residual_differs_from_f64": 0,
+        "seconds": 0.20843100547790527
+      },
+      "margin_used_for_flagging": 0.014380839148401492,
+      "mechanisms_with_a_decision_inside_the_margin": 4,
+      "mechanisms_with_margin_below": {
+        "0.001": 3,
+        "0.01": 4,
+        "0.1": 31
+      },
+      "mechanisms_with_nonzero_residual_f64": 726,
+      "mechanisms_with_residual_heavier_than_syndrome_f64": 0,
+      "mechanisms_without_any_decision_f64": 73,
+      "num_detectors": 720,
+      "num_mechanisms": 11898,
+      "num_scanned": 11898,
+      "per_p": {
+        "0.003": {
+          "WITNESSES_f64 (pipeline fails, PyMatching alone succeeds)": 0,
+          "WITNESSES_fp16 (among the emulated)": 0,
+          "baseline_failure_indices": [],
+          "baseline_failures": 0,
+          "both_fail_f64": 0,
+          "emulated_mechanisms": 4,
+          "final_prediction_differs_f64_vs_fp16": 0,
+          "pipeline_failures_f64": 0,
+          "pipeline_failures_fp16 (among the emulated)": 0,
+          "witness_indices_f64": [],
+          "witness_indices_fp16": []
+        },
+        "0.006": {
+          "WITNESSES_f64 (pipeline fails, PyMatching alone succeeds)": 0,
+          "WITNESSES_fp16 (among the emulated)": 0,
+          "baseline_failure_indices": [],
+          "baseline_failures": 0,
+          "both_fail_f64": 0,
+          "emulated_mechanisms": 4,
+          "final_prediction_differs_f64_vs_fp16": 0,
+          "pipeline_failures_f64": 0,
+          "pipeline_failures_fp16 (among the emulated)": 0,
+          "witness_indices_f64": [],
+          "witness_indices_fp16": []
+        }
+      },
+      "ps": [
+        0.006,
+        0.003
+      ],
+      "raw_weight_histogram": [
+        0,
+        200,
+        3223,
+        1944,
+        6531
+      ],
+      "residual_weight_histogram_f64": [
+        11172,
+        722,
+        0,
+        4
+      ],
+      "scan_seconds_this_run": 449.0694932937622,
+      "seconds": 458.0894441604614,
+      "seconds_per_mechanism": 0.03774327583765058,
+      "smallest_margin_f64": 0.0007839147725947626,
+      "two_path_check": {
+        "checked": 500,
+        "mode": "sample of 500",
+        "passed": true,
+        "seconds": 8.162291765213013
+      }
+    }
+  },
+  "code_fingerprint": "98ac871a2a3d1a323a0f04d2833d3e2c1070ab71f72aa9327f2bd69716266cec",
+  "d": 9,
+  "finished": true,
+  "finished_utc": "2026-11-16T18:46:37Z",
+  "lp_bias": "separate",
+  "lp_mode": "fp16",
+  "lp_scope": "flagged",
+  "margin": 0.014380839148401492,
+  "margin_source": "stop rule 1b margin from /kaggle/temp/ideaA_work/session1/compare_fast_d9/compare_summary.json",
+  "ps": [
+    0.006,
+    0.003
+  ],
+  "rule2_violated": false,
+  "started_utc": "2026-11-16T18:31:22Z",
+  "tag": "fast_d9_T9",
+  "versions": {
+    "machine": "x86_64",
+    "mpmath": "1.3.0",
+    "numpy": "2.1.3",
+    "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+    "pymatching": "2.4.0",
+    "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+    "stim": "1.16.0"
+  },
+  "weights": "/kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-nvidia-ising-weights/ising_decoder_surface_code_1_fast_r9_v1.0.77_fp16.safetensors",
+  "weights_metadata": {
+    "kernel_size": "[3, 3, 3, 3]",
+    "model_id": "1",
+    "model_version": "predecoder_memory_v1",
+    "num_filters": "[128, 128, 128, 4]",
+    "quant_format": "fp16",
+    "receptive_field": "9"
+  },
+  "weights_sha256": "22db7ad25b584d7588493d6ef815381c8d1263cfb29f212391a591b285ad0a05",
+  "zero_syndrome": {
+    "X": {
+      "f64": {
+        "largest_decision_logit": -4.6952834305319815,
+        "largest_logit_any_voxel": -4.6952834305319815,
+        "n_decisions_on": 0,
+        "n_never_read_cells_on": 0,
+        "n_read_only_cells_on": 0,
+        "pre_L": 0,
+        "read_voxels_on": [],
+        "residual_weight": 0,
+        "smallest_abs_decision_logit": 4.6952834305319815
+      },
+      "fp16": {
+        "largest_decision_logit": -4.6953125,
+        "largest_logit_any_voxel": -4.6953125,
+        "n_decisions_on": 0,
+        "n_never_read_cells_on": 0,
+        "n_read_only_cells_on": 0,
+        "pre_L": 0,
+        "read_voxels_on": [],
+        "residual_weight": 0,
+        "smallest_abs_decision_logit": 4.6953125
+      }
+    },
+    "Z": {
+      "f64": {
+        "largest_decision_logit": -4.7544271347371305,
+        "largest_logit_any_voxel": -4.7544271347371305,
+        "n_decisions_on": 0,
+        "n_never_read_cells_on": 0,
+        "n_read_only_cells_on": 0,
+        "pre_L": 0,
+        "read_voxels_on": [],
+        "residual_weight": 0,
+        "smallest_abs_decision_logit": 4.7544271347371305
+      },
+      "fp16": {
+        "largest_decision_logit": -4.75390625,
+        "largest_logit_any_voxel": -4.75390625,
+        "n_decisions_on": 0,
+        "n_never_read_cells_on": 0,
+        "n_read_only_cells_on": 0,
+        "pre_L": 0,
+        "read_voxels_on": [],
+        "residual_weight": 0,
+        "smallest_abs_decision_logit": 4.75390625
+      }
+    }
+  }
+}

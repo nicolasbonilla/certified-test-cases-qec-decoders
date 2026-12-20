@@ -1,0 +1,7 @@
+PAIRS AT d = 9 (PLAN_ESTUDIO_PAREJAS_D9.md) -- crosscheck run
+status: ended normally (exit 0)
+NOT part of the enumeration (mode crosscheck)
+throughput: {"pairs": 250000, "seconds_screening": 206.17568826675415, "pairs_per_second": 1212.5580959698075, "blocks": [["X-0000", 206.17568826675415, 2579]]}
+double precision: 2579 passes, 0.0568 s per pass per worker
+ledger (own; never added to rule 3's): {"f64:crosscheck": 2579, "f64:pairs": 0, "f64:port_check": 256, "f64:rule2": 2, "f64:selfcheck": 0, "interval": 0, "screen:crosscheck": 250000, "screen:pairs": 0, "screen:port_check": 256, "screen:rule2": 2, "screen:selfcheck": 396}
+timing (s): {"units": 2.3, "encode": 0.0, "launch": 180.2, "wait": 0.9, "postprocess": 21.0, "matching": 1.3, "sample_hash": 0.5, "bookkeeping": 0.1, "close": 0.3}

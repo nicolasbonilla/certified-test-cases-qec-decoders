@@ -1,0 +1,288 @@
+--- a/code/training/train.py
++++ b/code/training/train.py
+@@ -882,5 +882,5 @@
+     import random
+     if dist.rank == 0:
+-        base_seed = random.randint(0, 2**31 - 1)
++        base_seed = int(os.environ["PREDECODER_BASE_SEED"])  # PATCH P1 (review 68 A-2)
+     else:
+         base_seed = 0
+@@ -893,4 +893,12 @@
+     if dist.rank == 0:
+         print(f"🎲 Random base seed for this session: {base_seed}")
++
++    # PATCH P1 (review 68 A-2): seed host, numpy and torch per rank
++    _patch_s = int(base_seed) + 7919 * int(dist.rank)
++    random.seed(_patch_s)
++    np.random.seed(_patch_s % (2**32))
++    torch.manual_seed(_patch_s)
++    if torch.cuda.is_available():
++        torch.cuda.manual_seed_all(_patch_s)
+ 
+     # Get p settings
+
+--- a/code/data/generator_torch.py
++++ b/code/data/generator_torch.py
+@@ -262,4 +262,6 @@
+ 
+         seed = int(base_seed) + int(self.global_rank) * 1_000_000 + int(seed_offset)
++
++        self._patch_key = '%d/%d/%d' % (int(base_seed), int(self.global_rank), int(seed_offset))  # PATCH P2h (review 71 N-9)
+         torch.manual_seed(seed)
+         if torch.cuda.is_available():
+@@ -294,6 +296,7 @@
+         else:
+             sim = self.sim
+-        trainX, trainY = sim.generate_batch(batch_size=int(batch_size))
+-
++        import hashlib as _p2h  # PATCH P2h
++        _p2s = int.from_bytes(_p2h.sha256(('%s/%d' % (self._patch_key, int(step))).encode()).digest()[:8], 'little') % (2**62)
++        trainX, trainY = sim.generate_batch(batch_size=int(batch_size), seed=_p2s)  # PATCH P2h
+         if return_timing:
+             timing = {"generator_total_s": time.perf_counter() - t0}
+
+--- a/code/workflows/config_validator.py
++++ b/code/workflows/config_validator.py
+@@ -586,5 +586,5 @@
+         merged.batch_schedule.final = 1024
+     else:
+-        merged.batch_schedule.initial = 512
++        merged.batch_schedule.initial = 2048  # PATCH P3 (review 68 A-8)
+         merged.batch_schedule.final = 2048
+     # "First epoch only" initial, then final for all later epochs.
+
+--- a/code/workflows/config_validator.py
++++ b/code/workflows/config_validator.py
+@@ -525,5 +525,5 @@
+ 
+     # Enforce public invariants (hidden from user)
+-    merged.enable_fp16 = False
++    merged.enable_fp16 = (os.environ.get("FEAS_FP16", "0") == "1")
+     merged.enable_bf16 = False
+     merged.enable_matmul_tf32 = True
+@@ -572,4 +572,6 @@
+             raise ValueError(f"No public LR mapping for model_id={model_spec.model_id!r}")
+     merged.optimizer.lr = float(lr)
++    if os.environ.get("FEAS_LR"):
++        merged.optimizer.lr = float(os.environ["FEAS_LR"])
+ 
+     # Public release: production-like batch schedule defaults.
+
+--- a/code/training/train.py
++++ b/code/training/train.py
+@@ -439,4 +439,7 @@
+     profile_warmup_steps=2,
+     profile_generator_subphases=False,
++    p6_start_step=0,  # PATCH P6R
++    p6_hook=None,  # PATCH P6R
++    p6_loss0=0.0,  # PATCH P6R
+ ):
+     """Training epoch using the configured on-the-fly data generator."""
+@@ -452,5 +455,5 @@
+     running_loss = 0.0
+     last_loss = 0.0
+-    epoch_total_loss = 0.0
++    epoch_total_loss = float(p6_loss0)  # PATCH P6R (0.0 unless resumed mid-epoch)
+     accumulated_samples = 0
+     accumulated_batches = 0
+@@ -459,5 +462,5 @@
+ 
+     # Pre-generate first batch before loop
+-    global_step_for_gen = cumulative_steps_before_epoch
++    global_step_for_gen = cumulative_steps_before_epoch + int(p6_start_step)  # PATCH P6R
+     next_data = generator.generate_batch(
+         step=global_step_for_gen,
+@@ -483,5 +486,5 @@
+ 
+     with ThreadPoolExecutor(max_workers=1) as prefetch_pool:
+-        for step in range(steps_per_epoch):
++        for step in range(int(p6_start_step), steps_per_epoch):  # PATCH P6R
+             if rank == 0 and (step < 2 or step % 200 == 0):
+                 current_time = time.time()
+@@ -623,4 +626,11 @@
+                 running_loss = 0.0
+                 accumulated_batches = 0
++
++            # PATCH P6R: checkpoint hook right after an optimizer update (all ranks, same steps)
++            if p6_hook is not None and should_update:
++                p6_hook(epoch=epoch_number, next_step=step + 1, steps_per_epoch=steps_per_epoch,
++                        global_step=global_step, cum_before=cumulative_steps_before_epoch,
++                        loss_sum=epoch_total_loss, skipped=optimizer_step_skipped,
++                        accumulate_steps=accumulate_steps)
+ 
+             # Get the next batch: from the prefetch worker (eager generation) or
+@@ -784,4 +794,8 @@
+         torch.backends.cudnn.benchmark = bool(cfg.enable_cudnn_benchmark)
+         torch.backends.cudnn.deterministic = False
++        # PATCH P6R (preregistration): determinism switches for the exact-resume runs
++        if os.environ.get("P6_DETERMINISTIC", "0") == "1":
++            import p6_resume as _p6r_det
++            _p6r_det.configure_determinism()
+ 
+     epochs_since_best = 0
+@@ -1203,4 +1217,11 @@
+             )
+ 
++    # PATCH P4h/P4v/P5h (preregistration): arm noise, validation noise, fixed-example mixing
++    import p6_resume as _p6r
++    train_generator, val_generator = _p6r.wire_generators(
++        train_generator, val_generator, cfg=cfg, dist=dist, base_seed=base_seed,
++        gen_common=locals().get("_gen_torch_common"), nm_dict=locals().get("nm_dict"),
++        user_noise_model=locals().get("user_noise_model_obj"), code_name=code_name)
++
+     # Create test generator
+     test_distance_override = getattr(cfg.test, 'distance', None)
+@@ -1538,4 +1559,19 @@
+         pass
+ 
++    # PATCH P6R (preregistration): exact resume from our own checkpoint (restored LAST, after every
++    # generator construction and NVIDIA's own load, so nothing can reseed or overwrite it afterwards)
++    import p6_resume as _p6r
++    _p6_ctl = _p6r.Controller(dist=dist, base_model=base_model, ema_model=ema_model, optimizer=optimizer,
++                              scheduler=scheduler, scaler=scaler, train_generator=train_generator,
++                              val_generator=val_generator, cfg=cfg,
++                              use_channels_last_3d=use_channels_last_3d,
++                              best_vloss=best_vloss, epochs_since_best=epochs_since_best)
++    _p6_state = _p6_ctl.restore()
++    if _p6_state is not None:
++        init_epoch = int(_p6_state["epoch"])
++        global_step = int(_p6_state["global_step"])
++        best_vloss = float(_p6_state["best_vloss"])
++        epochs_since_best = int(_p6_state["epochs_since_best"])
++
+     epoch_times = []
+     cumulative_steps = 0
+@@ -1590,8 +1626,11 @@
+ 
+         if epoch == init_epoch:
+-            cumulative_steps = 0
++            cumulative_steps = _p6_ctl.cum_before_start()  # PATCH P6R (NVIDIA: 0)
+ 
+         avg_loss, global_step = train_epoch(
+             generator=train_generator,
++            p6_start_step=_p6_ctl.start_step_for(epoch),  # PATCH P6R
++            p6_hook=_p6_ctl.hook,  # PATCH P6R
++            p6_loss0=_p6_ctl.loss0_for(epoch),  # PATCH P6R
+             steps_per_epoch=steps_per_epoch,
+             cumulative_steps_before_epoch=cumulative_steps,
+@@ -1660,4 +1699,8 @@
+             torch.cuda.empty_cache()
+ 
++        # PATCH P6R: final record before NVIDIA's end-of-run LER check
++        if epoch == cfg.train.epochs - 1:
++            _p6_ctl.finish(global_step=global_step, last_vloss=avg_vloss)
++
+         # Compute LER and syndrome density if enabled
+         use_ler_for_early_stopping = getattr(cfg, 'validation_ler', False)
+@@ -1848,4 +1891,6 @@
+             torch.cuda.empty_cache()
+ 
++        _p6_ctl.note_epoch_end(epoch=epoch, best_vloss=best_vloss,  # PATCH P6R
++                               epochs_since_best=epochs_since_best)
+         # Save periodic checkpoint
+         if dist.rank == 0 and (epoch + 1) % cfg.train.checkpoint_interval == 0:
+@@ -1861,4 +1906,7 @@
+             )
+ 
++    # PATCH P6R: final checkpoint, final EMA/training weights, fixed metric, records
++    _p6_ctl.finish(global_step=global_step, last_vloss=locals().get("avg_vloss"))
++
+     for generator in (train_generator, val_generator):
+         close_generator = getattr(generator, "close", None)
+
+--- a/code/training/train.py
++++ b/code/training/train.py
+@@ -82,4 +82,13 @@
+     reshape_Xstabilizers_to_grid_vectorized, reshape_Zstabilizers_to_grid_vectorized
+ )
++
++
++def _p7_all_reduce_avg(t):
++    """PATCH P7: ReduceOp.AVG (NVIDIA) or, on the gloo shared-GPU runs, SUM / world size (gloo has no AVG)."""
++    if os.environ.get("P6_SHARED_GPU", "0") == "1":
++        torch.distributed.all_reduce(t, op=torch.distributed.ReduceOp.SUM)
++        t.div_(torch.distributed.get_world_size())
++    else:
++        torch.distributed.all_reduce(t, op=torch.distributed.ReduceOp.AVG)
+ 
+ 
+@@ -1203,4 +1212,6 @@
+                 use_parallel_spacelike=bool(getattr(cfg.data, "use_parallel_spacelike", False)),
+             )
++            if os.environ.get("P6_SHARED_GPU", "0") == "1":  # PATCH P7: generators on the shared physical GPU;
++                _gen_torch_common["device"] = dist.device  # rank args stay logical
+             train_generator = QCDataGeneratorTorch(
+                 mode="train",
+@@ -1388,5 +1399,5 @@
+         model = DDP(
+             model,
+-            device_ids=[dist.local_rank],
++            device_ids=[(dist.device.index if os.environ.get("P6_SHARED_GPU", "0") == "1" else dist.local_rank)],  # PATCH P7
+             output_device=dist.device,
+             broadcast_buffers=dist.broadcast_buffers,
+@@ -1688,9 +1699,9 @@
+         if torch.distributed.is_available() and torch.distributed.is_initialized():
+             t = torch.tensor([avg_loss], device=dist.device)
+-            torch.distributed.all_reduce(t, op=torch.distributed.ReduceOp.AVG)
++            _p7_all_reduce_avg(t)  # PATCH P7
+             avg_loss = float(t.item())
+ 
+             v = torch.tensor([avg_vloss], device=dist.device)
+-            torch.distributed.all_reduce(v, op=torch.distributed.ReduceOp.AVG)
++            _p7_all_reduce_avg(v)  # PATCH P7
+             avg_vloss = float(v.item())
+ 
+@@ -1744,5 +1755,5 @@
+                 ) and torch.distributed.is_initialized():
+                     sd_tensor = torch.tensor([syndrome_density_reduction], device=dist.device)
+-                    torch.distributed.all_reduce(sd_tensor, op=torch.distributed.ReduceOp.AVG)
++                    _p7_all_reduce_avg(sd_tensor)  # PATCH P7
+                     syndrome_density_reduction = float(sd_tensor.item())
+ 
+@@ -1776,5 +1787,5 @@
+                 ) and torch.distributed.is_initialized():
+                     ler_tensor = torch.tensor([validation_ler], device=dist.device)
+-                    torch.distributed.all_reduce(ler_tensor, op=torch.distributed.ReduceOp.AVG)
++                    _p7_all_reduce_avg(ler_tensor)  # PATCH P7
+                     validation_ler = float(ler_tensor.item())
+ 
+
+--- a/code/training/train.py
++++ b/code/training/train.py
+@@ -451,4 +451,5 @@
+     p6_hook=None,  # PATCH P6R
+     p6_loss0=0.0,  # PATCH P6R
++    p6_extra_loss=None,  # PATCH P8/P9
+ ):
+     """Training epoch using the configured on-the-fly data generator."""
+@@ -562,4 +563,6 @@
+                 outputs = model(trainX)
+                 loss = loss_fn(outputs, trainY)
++            if p6_extra_loss is not None:  # PATCH P8/P9 (variants A3L2SP / A3PCT)
++                loss = loss + p6_extra_loss(outputs=outputs, trainX=trainX, trainY=trainY)
+ 
+             scaler.scale(loss).backward()
+@@ -1644,4 +1647,5 @@
+             p6_hook=_p6_ctl.hook,  # PATCH P6R
+             p6_loss0=_p6_ctl.loss0_for(epoch),  # PATCH P6R
++            p6_extra_loss=_p6_ctl.extra_loss,  # PATCH P8/P9
+             steps_per_epoch=steps_per_epoch,
+             cumulative_steps_before_epoch=cumulative_steps,
+
+--- a/code/training/distributed.py
++++ b/code/training/distributed.py
+@@ -52,4 +52,7 @@
+             return
+         backend = "nccl" if torch.cuda.is_available() else "gloo"
++        if os.environ.get("P6_SHARED_GPU", "0") == "1":  # PATCH P7: two ranks share one GPU -> gloo
++            backend = "gloo"
++            torch.cuda.set_device(local_rank % torch.cuda.device_count())
+         if backend == "nccl":
+             torch.cuda.set_device(local_rank)
+@@ -73,4 +76,6 @@
+         if torch.cuda.is_available():
+             self.device = torch.device("cuda", local_rank)
++            if os.environ.get("P6_SHARED_GPU", "0") == "1":  # PATCH P7: physical device of a logical rank
++                self.device = torch.device("cuda", local_rank % torch.cuda.device_count())
+         else:
+             self.device = torch.device("cpu")

@@ -1,0 +1,197 @@
+{
+ "comparison": {
+  "study_settings": {
+   "hours_for_N_2e7_training_loop_only": 3.35,
+   "samples_per_s": 1658.3
+  },
+  "t4ref_amp_1gpu": {
+   "l4_epoch1_samples_per_s": 2254.7,
+   "s_ratio": 1.373,
+   "t4_epoch1_samples_per_s": 1642.0
+  }
+ },
+ "env": {
+  "attempt": "2",
+  "capability": [
+   8,
+   9
+  ],
+  "cudnn": 91900,
+  "device_count": 1,
+  "driver": "580.178.04",
+  "gpus": [
+   "0, NVIDIA L4, 8.9, 23034 MiB, 580.178.04"
+  ],
+  "image": "projects/deeplearning-platform-release/global/images/pytorch-2-9-cu129-ubuntu-2404-nvidia-580-v20261125",
+  "job": "speedtest-l4",
+  "kernel": "7.0.0-1018-gcp",
+  "pip_freeze_relevant": [
+   "cuda-bindings==12.9.11",
+   "cupy-cuda12x==14.2.0",
+   "cuquantum-python-cu12==26.11.0",
+   "custabilizer-cu12==0.5.0",
+   "gmpy2==2.2.1",
+   "hydra-core==1.3.8",
+   "numpy==2.1.3",
+   "nvidia-cublas-cu12==12.8.4.1",
+   "nvidia-cudnn-cu12==9.19.0.56",
+   "nvidia-nccl-cu12==2.28.9",
+   "omegaconf==2.3.1",
+   "PyMatching==2.4.0",
+   "safetensors==0.8.0",
+   "scipy==1.16.3",
+   "stim==1.16.0",
+   "torch==2.11.0+cu128",
+   "triton==3.6.0"
+  ],
+  "python": "3.12.3",
+  "torch": "2.11.0+cu128",
+  "torch_cuda": "12.8"
+ },
+ "note": "epoch 1 (per-GPU batch 2048) is the number comparable with the plan's 2,751 samples/s; it is a short window (18-36 steps) exactly as on the T4, so it includes the same warm-up effects",
+ "runs": {
+  "study_settings": {
+   "effective_batch": {
+    "0": {
+     "accumulate": 2,
+     "effective": 4096,
+     "per_gpu": 2048,
+     "world": 1
+    }
+   },
+   "error_lines": [
+    "Traceback (most recent call last):",
+    "RuntimeError: The buffer has already been freed.",
+    "Traceback (most recent call last):",
+    "RuntimeError: The buffer has already been freed.",
+    "Traceback (most recent call last):",
+    "RuntimeError: The buffer has already been freed.",
+    "Traceback (most recent call last):",
+    "RuntimeError: The buffer has already been freed."
+   ],
+   "gpus": 1,
+   "name": "study_settings",
+   "rc": 0,
+   "samples_per_epoch": 122880,
+   "settings": {
+    "arm": "A1",
+    "ckpt_every_updates": 10,
+    "code": "study (P1,P2h,P3,F1,F2,P4v,P6R)",
+    "deterministic": true,
+    "fp16_amp": true,
+    "gpus": 1,
+    "seed": 1100
+   },
+   "train_epochs": [
+    {
+     "avg_loss": "0.01168",
+     "epoch": 0,
+     "ms_per_batch": 1235.8,
+     "per_gpu_batch": 2048,
+     "samples": 122880,
+     "samples_per_s": 1658.3,
+     "seconds": 74.1,
+     "steps": 60
+    }
+   ],
+   "train_seconds_total": 74.1,
+   "validation": [
+    {
+     "seconds": 26.3,
+     "steps": 32
+    }
+   ],
+   "wall_s": 119.9
+  },
+  "t4ref_amp_1gpu": {
+   "effective_batch": {
+    "0": {
+     "accumulate": 2,
+     "effective": 1024,
+     "per_gpu": 512,
+     "world": 1
+    },
+    "1": {
+     "accumulate": 2,
+     "effective": 4096,
+     "per_gpu": 2048,
+     "world": 1
+    }
+   },
+   "error_lines": [],
+   "gpus": 1,
+   "name": "t4ref_amp_1gpu",
+   "rc": 139,
+   "samples_per_epoch": 73728,
+   "settings": {
+    "code": "t4ref (F1/F2)",
+    "cudnn_benchmark": true,
+    "deterministic": false,
+    "epochs": 2,
+    "fp16_amp": true,
+    "gpus": 1,
+    "samples_per_epoch": 73728,
+    "skip_noise_upscaling": true
+   },
+   "train_epochs": [
+    {
+     "avg_loss": "0.00339",
+     "epoch": 0,
+     "ms_per_batch": 532.9,
+     "per_gpu_batch": 512,
+     "samples": 73728,
+     "samples_per_s": 961.3,
+     "seconds": 76.7,
+     "steps": 144
+    },
+    {
+     "avg_loss": "0.00341",
+     "epoch": 1,
+     "ms_per_batch": 909.6,
+     "per_gpu_batch": 2048,
+     "samples": 73728,
+     "samples_per_s": 2254.7,
+     "seconds": 32.7,
+     "steps": 36
+    }
+   ],
+   "train_seconds_total": 109.4,
+   "validation": [
+    {
+     "seconds": 15.6,
+     "steps": 32
+    },
+    {
+     "seconds": 5.2,
+     "steps": 8
+    }
+   ],
+   "wall_s": 226.4
+  }
+ },
+ "t4_reference": {
+  "main_2gpu_amp": {
+   "epoch0_bs512_samples_per_s": 1599.3,
+   "epoch1_bs2048_samples_per_s": 2751.0,
+   "epoch1_seconds": 26.8,
+   "epoch1_steps": 18,
+   "overhead_s": 83.0,
+   "wall_s": 166.4
+  },
+  "main_amp_1gpu": {
+   "epoch0_bs512_samples_per_s": 912.5,
+   "epoch1_bs2048_samples_per_s": 1642.0,
+   "epoch1_seconds": 44.9,
+   "epoch1_steps": 36,
+   "overhead_s": 51.2,
+   "wall_s": 197.4
+  },
+  "main_fp32_1gpu": {
+   "epoch1_bs2048_samples_per_s": 290.6,
+   "epoch1_seconds": 253.7,
+   "epoch1_steps": 36
+  },
+  "source": "kaggle/resultados/2026-11-30_195632_train_feasibility/feas_results/summary.json"
+ },
+ "what": "L4 throughput of NVIDIA's training loop, same settings as the T4 measurement (report 65)"
+}

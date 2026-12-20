@@ -1,0 +1,74 @@
+[2026-11-16T17:27:31Z +     0.0s] NVIDIA repository: /tmp/ideaA_nvidia/Ising-Decoding at commit 12bbeb13c5cfc1a064171ac91b07aea61f2eaae8
+[2026-11-16T17:27:36Z +     4.7s] torch 2.11.0+cu130, stim 1.16.0, pymatching 2.4.0, numpy 2.1.3, device cuda (Tesla T4, compute capability [7, 5]), 2 CPU threads
+[2026-11-16T17:27:36Z +     4.7s] environment mirrored from NVIDIA's launcher: {"CUDNN_V8_API_ENABLED": "1", "HDF5_USE_FILE_LOCKING": "FALSE", "OMP_NUM_THREADS": "4"}
+[2026-11-16T17:27:36Z +     4.7s] variants: fp64, fp32, asshipped, asshipped_nocompile; unmodified program: auto
+[2026-11-16T17:27:36Z +     4.7s] model accurate: /kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-nvidia-ising-weights/ising_decoder_surface_code_1_accurate_r13_v1.0.86_fp16.safetensors (sha256 a78bc059543aca37a56ca6c7c4ebb791df7830f274a3bfc773e6605ce07e925b)
+[2026-11-16T17:27:36Z +     4.8s]   metadata {'receptive_field': '13', 'kernel_size': '[3, 3, 3, 3, 3, 3]', 'num_filters': '[128, 128, 128, 128, 128, 4]', 'model_id': '4', 'quant_format': 'fp16', 'model_version': 'predecoder_memory_v1'}; 1797764 parameters; keys net.0.weight, net.0.bias, net.3.weight, net.3.bias, net.6.weight, net.6.bias, net.9.weight, net.9.bias, net.12.weight, net.12.bias, net.15.weight, net.15.bias
+[2026-11-16T17:27:36Z +     4.8s] case accurate_d13_T13_p0.0060: config config_qec_decoder_r9_fp8; batch 2048 (as shipped) / 256 (fp64, fp32)
+[2026-11-16T17:27:36Z +     4.8s]   basis X: building NVIDIA's circuit, sampling 2550 test shots and 500 calibration shots
+[2026-11-16T17:27:37Z +     5.7s]   basis X: variant fp64 on cuda
+[2026-11-16T17:28:08Z +    37.0s]     fp64 X (test): 768 / 2550 shots, 0.0403 s per shot
+[2026-11-16T17:28:39Z +    67.1s]     fp64 X (test): 1536 / 2550 shots, 0.0398 s per shot
+[2026-11-16T17:29:09Z +    97.4s]     fp64 X (test): 2304 / 2550 shots, 0.0397 s per shot
+[2026-11-16T17:29:54Z +   142.7s]     ok: 2550 shots in 136.9 s (0.0427 s per shot), logits torch.float64, torch.compile called=False (module wrapped after the warm-up: not applicable), 46 logical errors (PyMatching alone: 59); zero syndrome: 0 thresholded outputs equal to 1 over all voxels
+[2026-11-16T17:29:54Z +   142.7s]   basis X: variant fp32 on cuda
+[2026-11-16T17:30:07Z +   155.5s]     ok: 2550 shots in 12.8 s (0.0041 s per shot), logits torch.float32, torch.compile called=False (module wrapped after the warm-up: not applicable), 46 logical errors (PyMatching alone: 59); zero syndrome: 0 thresholded outputs equal to 1 over all voxels
+[2026-11-16T17:30:07Z +   155.5s]   basis X: variant asshipped on cuda
+W1116 17:30:15.623000 921 torch/_inductor/utils.py:1731] [0/0] Not enough SMs to use max_autotune_gemm mode
+[2026-11-16T17:30:16Z +   165.0s]     asshipped X: after the warm-up NVIDIA's module runs torch._dynamo.eval_frame.OptimizedModule; wrapped by torch.compile: CONFIRMED; graphs compiled during the warm-up (PyTorch's own counters, information): 1
+[2026-11-16T17:30:23Z +   171.3s]     ok: 2550 shots in 15.7 s (0.0023 s per shot), logits torch.float16, torch.compile called=True (module wrapped after the warm-up: CONFIRMED), 46 logical errors (PyMatching alone: 59); zero syndrome: 0 thresholded outputs equal to 1 over all voxels
+[2026-11-16T17:30:23Z +   171.3s]   basis X: variant asshipped_nocompile on cuda
+[2026-11-16T17:30:25Z +   173.8s]     ok: 2550 shots in 2.5 s (0.0008 s per shot), logits torch.float16, torch.compile called=False (module wrapped after the warm-up: not applicable), 46 logical errors (PyMatching alone: 59); zero syndrome: 0 thresholded outputs equal to 1 over all voxels
+[2026-11-16T17:30:25Z +   173.8s]   basis Z: building NVIDIA's circuit, sampling 2550 test shots and 500 calibration shots
+[2026-11-16T17:30:26Z +   174.7s]   basis Z: variant fp64 on cuda
+[2026-11-16T17:30:57Z +   205.5s]     fp64 Z (test): 768 / 2550 shots, 0.0400 s per shot
+[2026-11-16T17:31:28Z +   236.4s]     fp64 Z (test): 1536 / 2550 shots, 0.0401 s per shot
+[2026-11-16T17:31:58Z +   267.1s]     fp64 Z (test): 2304 / 2550 shots, 0.0401 s per shot
+[2026-11-16T17:32:44Z +   312.3s]     ok: 2550 shots in 137.5 s (0.0430 s per shot), logits torch.float64, torch.compile called=False (module wrapped after the warm-up: not applicable), 38 logical errors (PyMatching alone: 48); zero syndrome: 0 thresholded outputs equal to 1 over all voxels
+[2026-11-16T17:32:44Z +   312.3s]   basis Z: variant fp32 on cuda
+[2026-11-16T17:32:56Z +   325.0s]     ok: 2550 shots in 12.7 s (0.0041 s per shot), logits torch.float32, torch.compile called=False (module wrapped after the warm-up: not applicable), 38 logical errors (PyMatching alone: 48); zero syndrome: 0 thresholded outputs equal to 1 over all voxels
+[2026-11-16T17:32:56Z +   325.0s]   basis Z: variant asshipped on cuda
+[2026-11-16T17:32:57Z +   325.1s]     asshipped Z: after the warm-up NVIDIA's module runs torch._dynamo.eval_frame.OptimizedModule; wrapped by torch.compile: CONFIRMED; graphs compiled during the warm-up (PyTorch's own counters, information): 0
+[2026-11-16T17:32:59Z +   327.4s]     ok: 2550 shots in 2.4 s (0.0008 s per shot), logits torch.float16, torch.compile called=True (module wrapped after the warm-up: CONFIRMED), 38 logical errors (PyMatching alone: 48); zero syndrome: 0 thresholded outputs equal to 1 over all voxels
+[2026-11-16T17:32:59Z +   327.4s]   basis Z: variant asshipped_nocompile on cuda
+[2026-11-16T17:33:01Z +   330.0s]     ok: 2550 shots in 2.5 s (0.0008 s per shot), logits torch.float16, torch.compile called=False (module wrapped after the warm-up: not applicable), 38 logical errors (PyMatching alone: 48); zero syndrome: 0 thresholded outputs equal to 1 over all voxels
+[2026-11-16T17:33:01Z +   330.0s]     NVIDIA's launcher (torch.compile=1), 2550 shots per basis
+[2026-11-16T17:33:36Z +   364.8s]     unmodified program (compile1, launcher): {"X": {"baseline_mismatches": 0, "compared_on": 2550, "compared_with": "asshipped", "final_mismatches": 0, "logical_errors_baseline": 59, "logical_errors_pipeline": 46, "n_shots": 2550, "observables_mismatches": 0, "residual_shots_differing": 0}, "Z": {"baseline_mismatches": 0, "compared_on": 2550, "compared_with": "asshipped", "final_mismatches": 0, "logical_errors_baseline": 48, "logical_errors_pipeline": 38, "n_shots": 2550, "observables_mismatches": 0, "residual_shots_differing": 0}}
+[2026-11-16T17:33:36Z +   364.8s]     NVIDIA's launcher (torch.compile=0), 2550 shots per basis
+[2026-11-16T17:34:04Z +   392.1s]     unmodified program (compile0, launcher): {"X": {"baseline_mismatches": 0, "compared_on": 2550, "compared_with": "asshipped_nocompile", "final_mismatches": 0, "logical_errors_baseline": 59, "logical_errors_pipeline": 46, "n_shots": 2550, "observables_mismatches": 0, "residual_shots_differing": 0}, "Z": {"baseline_mismatches": 0, "compared_on": 2550, "compared_with": "asshipped_nocompile", "final_mismatches": 0, "logical_errors_baseline": 48, "logical_errors_pipeline": 38, "n_shots": 2550, "observables_mismatches": 0, "residual_shots_differing": 0}}
+[2026-11-16T17:34:04Z +   392.1s] case accurate_d13_T13_p0.0060: done in 6.5 min
+[2026-11-16T17:34:04Z +   392.2s] case accurate_d13_T13_p0.0030: config config_public; batch 2048 (as shipped) / 256 (fp64, fp32)
+[2026-11-16T17:34:04Z +   392.2s]   basis X: building NVIDIA's circuit, sampling 2550 test shots and 500 calibration shots
+[2026-11-16T17:34:04Z +   392.7s]   basis X: variant fp64 on cuda
+[2026-11-16T17:34:35Z +   423.6s]     fp64 X (test): 768 / 2550 shots, 0.0401 s per shot
+[2026-11-16T17:35:06Z +   454.4s]     fp64 X (test): 1536 / 2550 shots, 0.0401 s per shot
+[2026-11-16T17:35:36Z +   485.0s]     fp64 X (test): 2304 / 2550 shots, 0.0400 s per shot
+[2026-11-16T17:36:22Z +   530.2s]     ok: 2550 shots in 137.4 s (0.0430 s per shot), logits torch.float64, torch.compile called=False (module wrapped after the warm-up: not applicable), 0 logical errors (PyMatching alone: 1); zero syndrome: 0 thresholded outputs equal to 1 over all voxels
+[2026-11-16T17:36:22Z +   530.2s]   basis X: variant fp32 on cuda
+[2026-11-16T17:36:34Z +   542.8s]     ok: 2550 shots in 12.6 s (0.0041 s per shot), logits torch.float32, torch.compile called=False (module wrapped after the warm-up: not applicable), 0 logical errors (PyMatching alone: 1); zero syndrome: 0 thresholded outputs equal to 1 over all voxels
+[2026-11-16T17:36:34Z +   542.8s]   basis X: variant asshipped on cuda
+[2026-11-16T17:36:34Z +   542.9s]     asshipped X: after the warm-up NVIDIA's module runs torch._dynamo.eval_frame.OptimizedModule; wrapped by torch.compile: CONFIRMED; graphs compiled during the warm-up (PyTorch's own counters, information): 0
+[2026-11-16T17:36:37Z +   545.2s]     ok: 2550 shots in 2.3 s (0.0007 s per shot), logits torch.float16, torch.compile called=True (module wrapped after the warm-up: CONFIRMED), 0 logical errors (PyMatching alone: 1); zero syndrome: 0 thresholded outputs equal to 1 over all voxels
+[2026-11-16T17:36:37Z +   545.2s]   basis X: variant asshipped_nocompile on cuda
+[2026-11-16T17:36:39Z +   547.6s]     ok: 2550 shots in 2.4 s (0.0008 s per shot), logits torch.float16, torch.compile called=False (module wrapped after the warm-up: not applicable), 0 logical errors (PyMatching alone: 1); zero syndrome: 0 thresholded outputs equal to 1 over all voxels
+[2026-11-16T17:36:39Z +   547.6s]   basis Z: building NVIDIA's circuit, sampling 2550 test shots and 500 calibration shots
+[2026-11-16T17:36:40Z +   548.2s]   basis Z: variant fp64 on cuda
+[2026-11-16T17:37:10Z +   579.0s]     fp64 Z (test): 768 / 2550 shots, 0.0400 s per shot
+[2026-11-16T17:37:41Z +   609.7s]     fp64 Z (test): 1536 / 2550 shots, 0.0400 s per shot
+[2026-11-16T17:38:12Z +   640.3s]     fp64 Z (test): 2304 / 2550 shots, 0.0400 s per shot
+[2026-11-16T17:38:57Z +   685.5s]     ok: 2550 shots in 137.2 s (0.0429 s per shot), logits torch.float64, torch.compile called=False (module wrapped after the warm-up: not applicable), 0 logical errors (PyMatching alone: 0); zero syndrome: 0 thresholded outputs equal to 1 over all voxels
+[2026-11-16T17:38:57Z +   685.5s]   basis Z: variant fp32 on cuda
+[2026-11-16T17:39:10Z +   698.1s]     ok: 2550 shots in 12.6 s (0.0041 s per shot), logits torch.float32, torch.compile called=False (module wrapped after the warm-up: not applicable), 0 logical errors (PyMatching alone: 0); zero syndrome: 0 thresholded outputs equal to 1 over all voxels
+[2026-11-16T17:39:10Z +   698.1s]   basis Z: variant asshipped on cuda
+[2026-11-16T17:39:10Z +   698.2s]     asshipped Z: after the warm-up NVIDIA's module runs torch._dynamo.eval_frame.OptimizedModule; wrapped by torch.compile: CONFIRMED; graphs compiled during the warm-up (PyTorch's own counters, information): 0
+[2026-11-16T17:39:12Z +   700.4s]     ok: 2550 shots in 2.2 s (0.0007 s per shot), logits torch.float16, torch.compile called=True (module wrapped after the warm-up: CONFIRMED), 0 logical errors (PyMatching alone: 0); zero syndrome: 0 thresholded outputs equal to 1 over all voxels
+[2026-11-16T17:39:12Z +   700.4s]   basis Z: variant asshipped_nocompile on cuda
+[2026-11-16T17:39:14Z +   702.8s]     ok: 2550 shots in 2.3 s (0.0008 s per shot), logits torch.float16, torch.compile called=False (module wrapped after the warm-up: not applicable), 0 logical errors (PyMatching alone: 0); zero syndrome: 0 thresholded outputs equal to 1 over all voxels
+[2026-11-16T17:39:14Z +   702.8s]     NVIDIA's launcher (torch.compile=1), 2550 shots per basis
+[2026-11-16T17:39:48Z +   736.4s]     unmodified program (compile1, launcher): {"X": {"baseline_mismatches": 0, "compared_on": 2550, "compared_with": "asshipped", "final_mismatches": 0, "logical_errors_baseline": 1, "logical_errors_pipeline": 0, "n_shots": 2550, "observables_mismatches": 0, "residual_shots_differing": 0}, "Z": {"baseline_mismatches": 0, "compared_on": 2550, "compared_with": "asshipped", "final_mismatches": 0, "logical_errors_baseline": 0, "logical_errors_pipeline": 0, "n_shots": 2550, "observables_mismatches": 0, "residual_shots_differing": 0}}
+[2026-11-16T17:39:48Z +   736.4s]     NVIDIA's launcher (torch.compile=0), 2550 shots per basis
+[2026-11-16T17:40:14Z +   762.6s]     unmodified program (compile0, launcher): {"X": {"baseline_mismatches": 0, "compared_on": 2550, "compared_with": "asshipped_nocompile", "final_mismatches": 0, "logical_errors_baseline": 1, "logical_errors_pipeline": 0, "n_shots": 2550, "observables_mismatches": 0, "residual_shots_differing": 0}, "Z": {"baseline_mismatches": 0, "compared_on": 2550, "compared_with": "asshipped_nocompile", "final_mismatches": 0, "logical_errors_baseline": 0, "logical_errors_pipeline": 0, "n_shots": 2550, "observables_mismatches": 0, "residual_shots_differing": 0}}
+[2026-11-16T17:40:14Z +   762.7s] case accurate_d13_T13_p0.0030: done in 6.2 min
+[2026-11-16T17:40:14Z +   762.7s] cases written: 2 of 2; problems recorded: 0
+[2026-11-16T17:40:14Z +   762.7s] deployed 16-bit tier (graphics card): complete
+[2026-11-16T17:40:14Z +   762.7s] RESULT: OK (exact tier complete)

@@ -1,0 +1,32 @@
+{
+ "a0_sha256": "22db7ad25b584d7588493d6ef815381c8d1263cfb29f212391a591b285ad0a05",
+ "a3_ema_fp16_sha256": "072637dd203fe520befcfba4865cd5dab1f14434ff34868c28ba301bb3cd956c",
+ "a3_ema_fp32_sha256": "6bdfa0637861c2355c2badcc1f93aeec6276a7d9f9b3109eb94b5228a19b924b",
+ "a3_job": "train-a3-s1101-f5-ws2s",
+ "all_checks_pass": true,
+ "attempt": 1,
+ "checks": {
+  "chosen_hash_matches_tool_record": true,
+  "exit_code_0": true,
+  "four_mixing_weights": true,
+  "one_chosen_model": true,
+  "seed_matches": true,
+  "tool_read_registered_a0": true,
+  "tool_read_the_run_ema_fp32": true,
+  "w1_export_equals_run_ema_fp16": true
+ },
+ "files_sha256": {
+  "SEALED_DO_NOT_OPEN/p6_wiseft_stdout.txt": "68abb8f2351fbfe83a600d8e83cff3da33c3feb5ba8afa1199a7357c344b9598",
+  "SEALED_DO_NOT_OPEN/wiseft.json": "9683ae3b2d8591d521af37600207ec83d6373efbabf1e9f450ab1b0be2d2c377",
+  "WISE_1101__ema_fp16.safetensors": "00cbb6fcac71795d86604e4c41ae22b4506c8c748b57d2d8cd871a32d3100af6"
+ },
+ "format": "p6-wiseft-model/1",
+ "job": "wiseft-b001",
+ "job_sh_sha256": "21456abce86fcaee70cf5f06bc0ff7feb5c0625986d258cd57e0c91fc6cc8a60",
+ "label": "WISE_1101",
+ "note": "BCE per mixing weight and the chosen weight are in SEALED_DO_NOT_OPEN/wiseft.json",
+ "program": "audit/gcp_kit/jobs/lib/p6_wiseft.py",
+ "seed": 1101,
+ "spec_sha256": "e1fdceada520ce43f9ced214506bb71273f60e62afb1bf955d79a8d37c1aa939",
+ "wise_fp16_sha256": "00cbb6fcac71795d86604e4c41ae22b4506c8c748b57d2d8cd871a32d3100af6"
+}

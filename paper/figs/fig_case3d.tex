@@ -1,0 +1,250 @@
+\makeatletter
+\ifx\documentclass\@twoclasseserror\def\PsixAlone{0}\else\def\PsixAlone{1}\fi
+\makeatother
+\ifnum\PsixAlone=1
+\documentclass[10pt,border=1pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{amsmath,amssymb}\usepackage{xcolor}
+\usepackage{tikz}\usepackage{pgfplots}\pgfplotsset{compat=1.17}
+\input{figstyle}
+\begin{document}
+\fi
+\ifdefined\PsixStyleLoaded\else\errmessage{fig_case3d.tex: put \string\input{figs/figstyle} in the preamble}\fi
+\begingroup
+\providecommand{\FCdir}{}%
+\input{\FCdir fig_case_params.tex}%
+\pgfplotstableread[col sep=comma]{\FCdir fig_case_data.csv}\FCtable
+\pgfplotstablegetrowsof{\FCtable}\pgfmathtruncatemacro{\FCrowsm}{\pgfplotsretval-1}%
+\pgfplotstableread[col sep=comma]{\FCdir fig_case3d_pairs.csv}\FCpairs
+\pgfplotstablegetrowsof{\FCpairs}\pgfmathtruncatemacro{\FCpairsm}{\pgfplotsretval-1}%
+\def\PsxAng{25}%
+\def\PsxU{0.230}%
+\def\PsxH{2.00}%
+\def\PsxSgn{-1}%
+\providecommand{\PsxSheetOp}{0.90}%
+\providecommand{\PsxSlab}{1.0pt}%
+\providecommand{\PsxLetters}{1}%
+\pgfmathsetmacro{\PsxCu}{\PsxSgn*cos(\PsxAng)*\PsxU}\pgfmathsetmacro{\PsxSu}{\PsxSgn*sin(\PsxAng)*\PsxU}%
+\pgfmathtruncatemacro{\PsxTwoD}{2*\FCd}\pgfmathtruncatemacro{\PsxTwoDm}{2*\FCd-1}%
+\pgfplotsforeachungrouped \PsxR in {0,...,\FCrowsm}{%
+  \pgfplotsforeachungrouped \PsxC in {code,t,p,x,y,x2,y2,n}{%
+    \pgfplotstablegetelem{\PsxR}{\PsxC}\of\FCtable
+    \expandafter\edef\csname PsxD\PsxR\PsxC\endcsname{\pgfplotsretval}}}%
+\def\PsxRow#1{%
+  \edef\FCcode{\csname PsxD#1code\endcsname}\edef\FCt{\csname PsxD#1t\endcsname}%
+  \edef\FCp{\csname PsxD#1p\endcsname}\edef\FCx{\csname PsxD#1x\endcsname}\edef\FCy{\csname PsxD#1y\endcsname}%
+  \edef\FCxx{\csname PsxD#1x2\endcsname}\edef\FCyy{\csname PsxD#1y2\endcsname}\edef\FCn{\csname PsxD#1n\endcsname}}%
+\def\PsxTzero{99}\def\PsxTlast{0}%
+\edef\PsxTmp{\noexpand\pgfplotsforeachungrouped \noexpand\PsxT in {\FCrounds}}%
+\PsxTmp{\ifnum\PsxT<\PsxTzero \edef\PsxTzero{\PsxT}\fi\ifnum\PsxT>\PsxTlast \edef\PsxTlast{\PsxT}\fi}%
+\def\PsxFaults{}%
+\pgfplotsforeachungrouped \PsxR in {0,...,\FCrowsm}{\PsxRow{\PsxR}%
+  \ifnum\FCcode=4
+    \expandafter\ifx\csname PsxFmin\FCn\endcsname\relax
+      \expandafter\edef\csname PsxFmin\FCn\endcsname{\FCt}\expandafter\edef\csname PsxFmax\FCn\endcsname{\FCt}%
+      \expandafter\edef\csname PsxFx\FCn\endcsname{\FCx}\expandafter\edef\csname PsxFy\FCn\endcsname{\FCy}%
+      \ifx\PsxFaults\empty \edef\PsxFaults{\FCn}\else \edef\PsxFaults{\PsxFaults,\FCn}\fi
+    \else
+      \ifnum\FCt<\csname PsxFmin\FCn\endcsname\relax \expandafter\edef\csname PsxFmin\FCn\endcsname{\FCt}\fi
+      \ifnum\FCt>\csname PsxFmax\FCn\endcsname\relax \expandafter\edef\csname PsxFmax\FCn\endcsname{\FCt}\fi
+    \fi
+  \fi
+  \ifnum\FCcode=8 \expandafter\def\csname PsxRes\FCx,\FCy,\FCt\endcsname{1}\fi}%
+\def\PsxPt#1#2#3#4{\coordinate (#1) at ({((#2)+(#3))*\PsxCu},{((#3)-(#2))*\PsxSu+((#4)-\PsxTzero)*\PsxH});}%
+\def\FCpos#1#2#3#4{%
+  \pgfmathsetmacro#3{ifthenelse(#1==0,0.5,ifthenelse(#1==\PsxTwoD,\PsxTwoD-0.5,#1))}%
+  \pgfmathsetmacro#4{ifthenelse(#2==0,0.5,ifthenelse(#2==\PsxTwoD,\PsxTwoD-0.5,#2))}}%
+\def\PsxTile#1#2#3{%
+  \ifnum#2=0 \path[#1] (1,#3-1) arc[start angle=270, end angle=90, radius=1] -- cycle;
+  \else\ifnum#2=\PsxTwoD \path[#1] (\PsxTwoDm,#3-1) arc[start angle=-90, end angle=90, radius=1] -- cycle;
+  \else\ifnum#3=0 \path[#1] (#2-1,1) arc[start angle=180, end angle=360, radius=1] -- cycle;
+  \else\ifnum#3=\PsxTwoD \path[#1] (#2-1,\PsxTwoDm) arc[start angle=180, end angle=0, radius=1] -- cycle;
+  \else \path[#1] (#2-1,#3-1) rectangle (#2+1,#3+1);
+  \fi\fi\fi\fi}%
+\tikzset{PsxSheet/.style={shift={(0,{((#1)-\PsxTzero)*\PsxH})}, cm={\PsxCu,-\PsxSu,\PsxCu,\PsxSu,(0,0)}}}%
+\def\PsxInPlane#1#2{%
+  \foreach \PsxR in {0,...,\FCrowsm}{\PsxRow{\PsxR}\ifnum\FCt=#1\relax\ifnum\FCcode=3 \PsxTile{FClit}{\FCx}{\FCy}\fi\fi}%
+  \foreach \PsxR in {0,...,\FCrowsm}{\PsxRow{\PsxR}\ifnum\FCt=#1\relax
+    \ifnum\FCcode=1
+      \FCpos{\FCxx}{\FCyy}{\FCqx}{\FCqy}%
+      \pgfmathparse{veclen(\FCx-\FCqx,\FCy-\FCqy)}%
+      \ifdim\pgfmathresult pt>1.6pt \draw[FCfaultline, FCfar] (\FCx,\FCy) -- (\FCqx,\FCqy);
+      \else \draw[FCfaultline] (\FCx,\FCy) -- (\FCqx,\FCqy);\fi
+    \fi
+    \ifnum#2=1 \ifnum\FCcode=5
+      \ifnum\FCn=1 %
+        \pgfmathsetmacro{\PsxEx}{\FCx+1.05*(\FCxx-\FCx)}\pgfmathsetmacro{\PsxEy}{\FCy+1.05*(\FCyy-\FCy)}%
+        \draw[FCnetline] (\FCx,\FCy) -- (\PsxEx,\PsxEy);
+        \pgfmathtruncatemacro{\PsxOnY}{ifthenelse(\FCyy==0,1,ifthenelse(\FCyy==\PsxTwoD,1,0))}%
+        \ifnum\PsxOnY=1 \draw[FCnetbar] (\PsxEx-0.95,\PsxEy) -- (\PsxEx+0.95,\PsxEy);
+        \else \draw[FCnetbar] (\PsxEx,\PsxEy-0.95) -- (\PsxEx,\PsxEy+0.95);\fi
+      \else \FCpos{\FCxx}{\FCyy}{\FCqx}{\FCqy}\draw[FCnetline] (\FCx,\FCy) -- (\FCqx,\FCqy);\fi
+    \fi\fi
+  \fi}%
+  \foreach \PsxR in {0,...,\FCrowsm}{\PsxRow{\PsxR}\ifnum\FCt=#1\relax
+    \FCpos{\FCx}{\FCy}{\FCpx}{\FCpy}%
+    \ifcase\FCcode\relax\or\or
+      \draw[FCtwice] (\FCpx,\FCpy) circle[radius=0.36];%
+    \or
+      \fill[p6fault] (\FCpx,\FCpy) circle[radius=0.46];%
+    \or
+      \fill[p6fault] (\FCx,\FCy) circle[radius=0.22];%
+    \or\or
+      \ifnum#2=1 \ifnum\PsxLetters=0 \fill[p6net] (\FCx-0.40,\FCy-0.40) rectangle (\FCx+0.40,\FCy+0.40);\fi\fi%
+    \or\or
+      \ifnum#2=1 \draw[FCresid] (\FCpx,\FCpy) circle[radius=0.70];\fi%
+    \fi
+  \fi}}%
+\def\PsxRisers#1#2#3{%
+  \pgfmathtruncatemacro{\PsxTm}{#1-1}%
+  \foreach \PsxK in \PsxFaults {%
+    \ifnum\csname PsxFmin\PsxK\endcsname<#1\relax \ifnum\csname PsxFmax\PsxK\endcsname>\PsxTm\relax
+      \PsxPt{PsxA}{\csname PsxFx\PsxK\endcsname}{\csname PsxFy\PsxK\endcsname}{\PsxTm}%
+      \PsxPt{PsxB}{\csname PsxFx\PsxK\endcsname}{\csname PsxFy\PsxK\endcsname}{#1}%
+      \draw[FCfaultline, #3] (PsxA) -- (PsxB);
+    \fi\fi}%
+  \ifnum#2=1
+  \foreach \PsxR in {0,...,\FCrowsm}{\PsxRow{\PsxR}\ifnum\FCt=#1\relax\ifnum\FCcode=10
+    \FCpos{\FCx}{\FCy}{\FCpx}{\FCpy}%
+    \PsxPt{PsxA}{\FCpx}{\FCpy}{\PsxTm}\PsxPt{PsxB}{\FCpx}{\FCpy}{#1}%
+    \def\PsxTipA{0}\def\PsxTipB{0}%
+    \expandafter\ifx\csname PsxRes\FCx,\FCy,\PsxTm\endcsname\relax\else\def\PsxTipA{1}\fi
+    \expandafter\ifx\csname PsxRes\FCx,\FCy,#1\endcsname\relax\else\def\PsxTipB{1}\fi
+    \ifnum\PsxTipA\PsxTipB=10 \draw[FCmflip, #3, {Stealth[length=1.9mm,width=1.7mm]}-, shorten <=1.6pt] (PsxA) -- (PsxB);
+    \else\ifnum\PsxTipA\PsxTipB=01 \draw[FCmflip, #3, -{Stealth[length=1.9mm,width=1.7mm]}, shorten >=1.6pt] (PsxA) -- (PsxB);
+    \else \draw[FCmflip, #3] (PsxA) -- (PsxB);\fi\fi
+  \fi\fi}%
+  \fi}%
+\def\PsxStack#1{%
+  \foreach \PsxT in \FCrounds {%
+    \PsxRisers{\PsxT}{#1}{}%
+    \begin{scope}[yshift=-\PsxSlab, PsxSheet=\PsxT, p6/sheet/.style={fill=black!24}, p6/tileZ/.style={},
+                  p6/hair/.style={}, p6/rim/.style={}, p6/logical/.style={fill=black!24}, p6/qubit/.style={}]
+      \PsixPatch{\FCd}{\FCbasis}%
+    \end{scope}
+    \begin{scope}[PsxSheet=\PsxT]
+      \PsixPatch{\FCd}{\FCbasis}%
+      \PsxInPlane{\PsxT}{#1}%
+    \end{scope}
+    \PsxRisers{\PsxT}{#1}{opacity=0.55}}%
+  \foreach \PsxR in {0,...,\FCpairsm}{%
+    \pgfplotstablegetelem{\PsxR}{set}\of\FCpairs \edef\PsxSet{\pgfplotsretval}%
+    \def\PsxWant{s}\ifnum#1=1 \def\PsxWant{sp}\fi
+    \ifx\PsxSet\PsxWant
+      \pgfplotstablegetelem{\PsxR}{xa}\of\FCpairs \edef\Pxa{\pgfplotsretval}%
+      \pgfplotstablegetelem{\PsxR}{ya}\of\FCpairs \edef\Pya{\pgfplotsretval}%
+      \pgfplotstablegetelem{\PsxR}{ta}\of\FCpairs \edef\Pta{\pgfplotsretval}%
+      \pgfplotstablegetelem{\PsxR}{xb}\of\FCpairs \edef\Pxb{\pgfplotsretval}%
+      \pgfplotstablegetelem{\PsxR}{yb}\of\FCpairs \edef\Pyb{\pgfplotsretval}%
+      \pgfplotstablegetelem{\PsxR}{tb}\of\FCpairs \edef\Ptb{\pgfplotsretval}%
+      \pgfplotstablegetelem{\PsxR}{b}\of\FCpairs \edef\Pb{\pgfplotsretval}%
+      \FCpos{\Pxa}{\Pya}{\Pax}{\Pay}\FCpos{\Pxb}{\Pyb}{\Pbx}{\Pby}%
+      \PsxPt{PsxA}{\Pax}{\Pay}{\Pta}%
+      \ifnum\Pb<0 %
+        \pgfmathsetmacro{\Pbx}{ifthenelse(\Pxb==0,0.4,ifthenelse(\Pxb==\PsxTwoD,\PsxTwoD-0.4,\Pxb))}%
+        \pgfmathsetmacro{\Pby}{ifthenelse(\Pyb==0,0.4,ifthenelse(\Pyb==\PsxTwoD,\PsxTwoD-0.4,\Pyb))}%
+        \PsxPt{PsxB}{\Pbx}{\Pby}{\Ptb}%
+        \draw[FCpair, shorten <=1.7mm] (PsxA) .. controls ($(PsxA)!0.30!(PsxB)+(0,0.27)$) and ($(PsxA)!0.72!(PsxB)+(0,0.24)$) .. (PsxB);
+        \begin{scope}[PsxSheet=\Ptb]
+          \ifnum\Pyb=\Pya\relax \draw[FCpairbar] (\Pbx,\Pby-0.95) -- (\Pbx,\Pby+0.95);
+          \else \draw[FCpairbar] (\Pbx-0.95,\Pby) -- (\Pbx+0.95,\Pby);\fi
+        \end{scope}
+      \else
+        \PsxPt{PsxB}{\Pbx}{\Pby}{\Ptb}%
+        \ifnum\Pta=\Ptb\relax
+          \draw[FCpair, shorten <=1.5mm, shorten >=1.5mm] (PsxA) .. controls ($(PsxA)!0.15!(PsxB)+(0,-0.42)$) and ($(PsxA)!0.85!(PsxB)+(0,-0.42)$) .. (PsxB);
+        \else
+          \path let \p1=($(PsxB)-(PsxA)$) in coordinate (PsxC1) at ($(PsxA)+(-0.02*\x1,0.57*\y1)$)
+                                             coordinate (PsxC2) at ($(PsxB)+(-0.48*\x1,0.27*\y1)$);
+          \draw[FCpair, shorten <=1.4mm, shorten >=1.7mm] (PsxA) .. controls (PsxC1) and (PsxC2) .. (PsxB);
+        \fi
+        \begin{scope}[PsxSheet=\Ptb]
+          \draw[FCpairring] (\Pbx,\Pby) circle[radius=0.74];
+        \end{scope}
+      \fi
+      \ifnum\Pb<0 \else
+        \begin{scope}[PsxSheet=\Pta]
+          \draw[FCpairring] (\Pax,\Pay) circle[radius=0.74];
+        \end{scope}
+      \fi
+    \fi}%
+  \ifnum#1=1 \ifnum\PsxLetters=1
+    \foreach \PsxR in {0,...,\FCrowsm}{\PsxRow{\PsxR}\ifnum\FCcode=6
+      \PsxPt{PsxF}{\FCx}{\FCy}{\FCt}%
+      \node[fill=p6net, draw=white, line width=0.4pt, text=white, font=\PsixS\bfseries, inner sep=0pt,
+            minimum size=2.45mm] at (PsxF) {\FCp};
+    \fi}%
+  \fi\fi
+  \foreach \PsxK in \PsxFaults {%
+    \pgfmathsetmacro{\PsxTmid}{\csname PsxFmin\PsxK\endcsname+0.25*(\csname PsxFmax\PsxK\endcsname-\csname PsxFmin\PsxK\endcsname)}%
+    \PsxPt{PsxF}{\csname PsxFx\PsxK\endcsname}{\csname PsxFy\PsxK\endcsname}{\PsxTmid}%
+    \fill[p6fault, draw=white, line width=0.4pt] ($(PsxF)+(-1.5mm,0)$) -- ($(PsxF)+(0,1.5mm)$) -- ($(PsxF)+(1.5mm,0)$) -- ($(PsxF)+(0,-1.5mm)$) -- cycle;
+    \node[inner sep=0pt, text=white, font=\PsixS\bfseries] at (PsxF) {\PsxK};}%
+}%
+\def\PsxRounds#1{%
+  \PsxPt{PsxA}{17.6}{17.6}{\PsxTzero}\PsxPt{PsxB}{17.6}{17.6}{\PsxTlast}%
+  \draw[p6/thin, -{Stealth[length=1.5mm,width=1.2mm]}] ($(PsxA)+(0,-0.02)$) -- ($(PsxB)+(0,0.62)$);
+  \ifnum#1=1 \node[p6/M, text=p6mute, anchor=south] at ($(PsxB)+(0,0.62)$) {time};\fi
+  \foreach \PsxT in \FCrounds {%
+    \PsxPt{PsxA}{17.6}{17.6}{\PsxT}%
+    \node[p6/M, anchor=east, text=p6ink] at ($(PsxA)+(-0.07,0)$) {$t=\PsxT$};}}%
+\def\PsxCaseA{Z:11602}%
+\begin{tikzpicture}[line cap=round, line join=round,
+    FClit/.style={fill=p6fault!22},
+    FCfaultline/.style={draw=p6fault, line width=0.9pt},
+    FCfar/.style={line width=0.6pt, dash pattern=on 1.4pt off 1.1pt, line cap=butt},
+    FCtwice/.style={draw=p6fault, fill=white, line width=0.6pt},
+    FCnetline/.style={draw=p6net, line width=1.1pt},
+    FCnetbar/.style={draw=p6net, line width=1.7pt, line cap=butt},
+    FCmflip/.style={draw=p6net, line width=1.1pt},
+    FCresid/.style={draw=p6ink, line width=1.1pt},
+    FCpair/.style={draw=p6matchink, line width=0.3pt, double=p6match, double distance=1.7pt, line cap=butt},
+    FCpairring/.style={draw=p6match, line width=1.3pt},
+    FCpairbar/.style={draw=p6matchink, line width=0.3pt, double=p6match, double distance=1.7pt, line cap=butt},
+    p6/sheet/.style={fill=white, fill opacity=\PsxSheetOp},
+    FCnote/.style={p6/M, inner sep=1.3pt, fill=white, fill opacity=0.86, text opacity=1, rounded corners=1pt},
+    p6/tileZ/.style={fill=black!6},
+    p6/hair/.style={draw=black!20, line width=0.2pt},
+    p6/rim/.style={draw=black!42, line width=0.3pt},
+  ]
+  \begin{scope}[shift={(8.15,0)}]
+    \PsxRounds{1}\PsxStack{0}%
+    \node[p6/L, anchor=west] at (-8.05,6.02) {\textbf{(a)}\enspace\textbf{PyMatching alone}\enspace\PsixYes\ predicts no logical flip: right};
+    \ifx\FCcase\PsxCaseA
+      \PsxPt{Pev}{2}{4}{1}\PsxPt{Pft}{3}{5}{1}\PsxPt{Ptw}{4}{6}{1}%
+      \draw[p6/leader] (-1.02,-0.84) -| ($(Pev)+(0,-0.115)$);
+      \node[FCnote, anchor=west, text=p6fault] at (-1.02,-0.84) {detection event};
+      \draw[p6/leader] (-1.02,-1.17) -| ($(Pft)+(0,-0.16)$);
+      \node[FCnote, anchor=west, text=p6fault] at (-1.02,-1.17) {fault};
+      \draw[p6/leader] (-1.02,-1.50) -| ($(Ptw)+(0,-0.10)$);
+      \node[FCnote, anchor=west, text=p6fault] at (-1.02,-1.50) {flipped twice: no event};
+      \node[FCnote, anchor=west, text=p6matchink, align=left] at (-1.55,3.0) {minimum-weight\\pairing};
+    \fi
+    \ifx\FCcase\PsxCaseA \node[p6/L, anchor=south west] at (-2.05,4.80) {support of $Z_L$};\fi
+    \begin{scope}[shift={(-7.55,-1.02)}, cm={\PsxCu,-\PsxSu,\PsxCu,\PsxSu,(0,0)}]
+      \path[fill=white, p6/hair] (-1,-1) rectangle (1,1);
+    \end{scope}
+    \node[p6/M, anchor=west] at (-7.25,-1.02) {$X$ check};
+    \begin{scope}[shift={(-7.55,-1.50)}, cm={\PsxCu,-\PsxSu,\PsxCu,\PsxSu,(0,0)}]
+      \path[p6/tileZ, p6/hair] (-1,-1) rectangle (1,1);
+    \end{scope}
+    \node[p6/M, anchor=west] at (-7.25,-1.50) {$Z$ check};
+    \draw[p6/thin, -{Stealth[length=1.3mm,width=1.1mm]}] (0.00,0.17) -- ++({-0.50*cos(\PsxAng)},{0.50*sin(\PsxAng)}) node[p6/M, anchor=south, inner sep=1.5pt] {$x$};
+    \draw[p6/thin, -{Stealth[length=1.3mm,width=1.1mm]}] (0.00,-0.17) -- ++({-0.50*cos(\PsxAng)},{-0.50*sin(\PsxAng)}) node[p6/M, anchor=north, inner sep=1.5pt] {$y$};
+  \end{scope}
+  \begin{scope}[shift={(17.15,0)}]
+    \PsxRounds{0}\PsxStack{1}%
+    \node[p6/L, anchor=west] at (-8.05,6.02) {\textbf{(b)}\enspace\textbf{Pre-decoder, then PyMatching}\enspace\PsixNo\ predicts a logical flip: wrong};
+    \ifx\FCcase\PsxCaseA
+      \PsxPt{Pxa}{1}{3}{1}\PsxPt{Pzc}{7}{11}{2}\PsxPt{Pmf}{8}{10}{2}\PsxPt{Pbd}{8}{18}{2}%
+      \draw[p6/leader] (-0.84,-0.93) -- ($(Pxa)+(0,-0.13)$);
+      \node[FCnote, fill=none, anchor=north east, text=p6net, align=right] at (-0.10,-0.86) {$X$ corrections\\reach the boundary,\\crossing \PsixSub{Z}{L}};
+      \node[FCnote, anchor=north, text=p6net] at ($(Pzc)+(0,-0.30)$) {$Z$ correction};
+      \node[FCnote, anchor=east, text=p6net] at ($(Pmf)+(-0.16,0.52)$) {measurement flip};
+      \node[FCnote, anchor=east, text=p6matchink, align=right] at ($(Pbd)+(-0.26,0.0)$) {residual event,\\matched to\\the boundary};
+    \fi
+    \ifx\FCcase\PsxCaseA \node[p6/L, anchor=south west] at (-1.55,4.72) {$Z_L$};\fi
+  \end{scope}
+\end{tikzpicture}%
+\endgroup
+\ifnum\PsixAlone=1 \def\PsixEnd{\end{document}}\else\let\PsixEnd\relax\fi
+\PsixEnd

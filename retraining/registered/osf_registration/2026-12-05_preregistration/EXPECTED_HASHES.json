@@ -1,0 +1,18 @@
+{
+ "format": "p6-expected/2",
+ "what": "Hashes fixed by this preregistration. A study run whose record differs from any of them is not DONE (gcp_kit/jobs/lib/p6_verify_final.py); stage_inputs.sh and the orchestrator refuse to stage or push a code package whose manifest differs.",
+ "code_manifest_sha256": "0ac2c6dbd6ec56202c0b03085307a2e0e3f78d34f60e0e758a8e8a489a153a0d",
+ "_code_manifest_note": "SHA-256 of STAGE_MANIFEST.sha256 inside code/p6_code.tar.gz, as built by gcp_kit/stage_tools.py (nvidia, ours, tar): NVIDIA Ising-Decoding at 2747f529 (each file checked against its git blob SHA-1; canonical tree listing; NVIDIA_VERIFY.json), the code and data files of MANIFEST.sha256 that the jobs use, STAGED_FILES.json",
+ "patch_diff_sha256": "efa4cb54b77319f69de64b4cd3706c4fab53146553e8d642233c1ab6ca592c83",
+ "_patch_diff_note": "SHA-256 of the unified diff that data_prep/nvidia_patches_p6.py (apply_study) makes to NVIDIA's files at 2747f529",
+ "pool_arrays_sha256": {
+  "certified": "0c056d9d9e1a17babb4f31f1f3d08b2b59befa687e463edb6644cae1a4468320",
+  "a5v3": "acb39144fa1670ee7b3472cca5d2cd00036345c6711b836efa7c585a2e1a9279"
+ },
+ "_pool_note": "certified = the 294 training cases of the training split data_prep/split_d9_v2.json (X 170, Z 124), arms A3, A4, A3L2SP, A3PCT; a5v3 = the 207 matched A5 controls of training cases (X 110, Z 97), arm A5; SHA-256 over the arrays case_id, basis, trainX, trainY (p6_prepare.py pool)",
+ "data_manifest_sha256": "4ca842e16575388cc20fee025d36f2894e076532eb17105a8dad8cd2ae9dc202",
+ "_data_manifest_note": "SHA-256 of DATA_MANIFEST.sha256 as written by stage_tools.py data: the released weights and the four data files (each file is also checked by its own hash)",
+ "released_weights_sha256": "22db7ad25b584d7588493d6ef815381c8d1263cfb29f212391a591b285ad0a05",
+ "nvidia_commit": "2747f529d7056e20ec3d70870a107801fdc7fa3c",
+ "gcp_image": "pytorch-2-9-cu129-ubuntu-2404-nvidia-580-v20261125"
+}

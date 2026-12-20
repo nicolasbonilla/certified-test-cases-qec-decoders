@@ -1,0 +1,33 @@
+[QCDataGeneratorTorch] precomputed DEM metadata mismatch (missing p artifact for basis X) -> building in-memory DEM bundle at p=0.005, noise_model=25p
+[QCDataGeneratorTorch] precomputed DEM metadata mismatch (missing p artifact for basis X) -> building in-memory DEM bundle at p=0.005, noise_model=25p
+[QCDataGeneratorTorch] precomputed DEM metadata mismatch (missing p artifact for basis X) -> building in-memory DEM bundle at p=0.005, noise_model=25p
+[QCDataGeneratorTorch] precomputed DEM metadata mismatch (missing p artifact for basis X) -> building in-memory DEM bundle at p=0.005, noise_model=25p
+[QCDataGeneratorTorch] precomputed DEM metadata mismatch (missing p artifact for basis X) -> building in-memory DEM bundle at p=0.005, noise_model=25p
+[QCDataGeneratorTorch] precomputed DEM metadata mismatch (missing p artifact for basis X) -> building in-memory DEM bundle at p=0.005, noise_model=25p
+[QCDataGeneratorTorch] precomputed DEM metadata mismatch (missing p artifact for basis X) -> building in-memory DEM bundle at p=0.005, noise_model=25p
+[QCDataGeneratorTorch] precomputed DEM metadata mismatch (missing p artifact for basis X) -> building in-memory DEM bundle at p=0.005, noise_model=25p
+[P6] wiring: {"base_seed": 1103, "batch_hashes_first_steps": 20, "fixed": {"frac": 0.05, "npz": "pool_A3.npz", "per_gpu_batch": 2048, "pool_arrays_sha256": "0c056d9d9e1a17babb4f31f1f3d08b2b59befa687e463edb6644cae1a4468320", "pool_sizes": {"X": 170, "Z": 124}}, "mix_member_0.006_equals_A1_noise": {"X": true, "Z": true}, "noise": "mix (0.001, 0.0015, 0.002, 0.003, 0.006) (noise_mix.py)", "rank": 0, "validation": "config noise model (p = 0.003, not upscaled), same for every arm", "world_size": 2}
+/work/wiseft/repo/code/qec/surface_code/homological_equivalence_torch.py:1948: RuntimeWarning: Int8 GEMM failed on cuda:0, permanently falling back to float32 for weight reduction: "addmm_cuda" not implemented for 'Char'
+  cfg = _weight_reduction(cfg, cache)
+---- [dem_sampling] Using cuST BitMatrixSampler path (max_shots=2048, gpu_native=True, matrix=sparse CSR, device_id=0)
+WISEFT seed 1103 chosen alpha 0.25
+Exception ignored in: <function _ManagedOptions.__del__ at 0x7f8a10fef880>
+Traceback (most recent call last):
+  File "/work/venv/lib/python3.12/site-packages/cuquantum/stabilizer/_options.py", line 162, in __del__
+  File "/work/venv/lib/python3.12/site-packages/nvmath/memory.py", line 51, in free
+RuntimeError: The buffer has already been freed.
+Exception ignored in: <function _ManagedOptions.__del__ at 0x7f8a10fef880>
+Traceback (most recent call last):
+  File "/work/venv/lib/python3.12/site-packages/cuquantum/stabilizer/_options.py", line 162, in __del__
+  File "/work/venv/lib/python3.12/site-packages/nvmath/memory.py", line 51, in free
+RuntimeError: The buffer has already been freed.
+Exception ignored in: <function _ManagedOptions.__del__ at 0x7f8a10fef880>
+Traceback (most recent call last):
+  File "/work/venv/lib/python3.12/site-packages/cuquantum/stabilizer/_options.py", line 162, in __del__
+  File "/work/venv/lib/python3.12/site-packages/nvmath/memory.py", line 51, in free
+RuntimeError: The buffer has already been freed.
+Exception ignored in: <function _ManagedOptions.__del__ at 0x7f8a10fef880>
+Traceback (most recent call last):
+  File "/work/venv/lib/python3.12/site-packages/cuquantum/stabilizer/_options.py", line 162, in __del__
+  File "/work/venv/lib/python3.12/site-packages/nvmath/memory.py", line 51, in free
+RuntimeError: The buffer has already been freed.

@@ -1,0 +1,55 @@
+{
+  "code_fingerprint": "8dd00f32591ce7a06fba614a8b08170ad3c9afe19c7f04b3e4659b76ede6fd7f",
+  "code_hash_of_src_and_vm": "3de9f6366b60aee3a152b2da83ef9017dbcd5541eeae0345c1d755fc9675c441",
+  "confirmations": [],
+  "exit_code": 0,
+  "gpu": "Tesla T4 (CUDA compute capability 7.5)",
+  "images": {
+    "accurate_d13": [],
+    "fast_d11": [],
+    "fast_d13": []
+  },
+  "ledger_priors": {
+    "accurate": {
+      "earlier_session3_evaluations": 0,
+      "earlier_session3_ledger": null,
+      "prior": 0,
+      "sessions_1_2": 0
+    },
+    "fast": {
+      "earlier_session3_evaluations": 0,
+      "earlier_session3_ledger": null,
+      "prior": 121908,
+      "sessions_1_2": 121908
+    }
+  },
+  "ledgers": {},
+  "minutes": "1 of 540",
+  "plan_sha256": "26a42827b37f1e2b567437a1e4d1205e5dd7c252a10231760fb217e38e68d6fb",
+  "r43_shared_budget": null,
+  "real_difference_on_nvidia_module": [],
+  "reason": "self-checks failed (/kaggle/temp/ideaA_work/session3/logs/01_selfcheck.log): nothing of the plan is run",
+  "rule5": {
+    "a": null,
+    "a_reason": null,
+    "b": null,
+    "b_detail": {
+      "holds": null,
+      "reason": "section 4 (step 07) did not finish"
+    },
+    "c": null,
+    "c_parts": {
+      "at_d11_fast": null,
+      "at_d13_fast": null,
+      "three_fault_case_demonstrated_at_d9": null
+    },
+    "c_reason": null
+  },
+  "rules_sha256": "e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a",
+  "section1_complete": false,
+  "section4_complete": false,
+  "selection_of_the_transferred_cases": null,
+  "status": "STOPPED",
+  "transfer_complete": false,
+  "written_utc": "2026-11-19T19:39:30Z"
+}

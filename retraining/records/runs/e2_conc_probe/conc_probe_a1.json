@@ -1,0 +1,97 @@
+{
+ "format": "p6-e2-conc-probe/1",
+ "list": "s1101_d9_p0.003 (first half of seed 1101's registered list, as in the registered equivalence evidence)",
+ "model": "A0 (released), no fine-tuned model",
+ "note": "shots_per_s = processes x shots / wall time of the step (start-up and calibration included); no error count and no logical error rate is written here",
+ "rows": {
+  "q1": {
+   "every_output_identical_to_A0big": true,
+   "identical_by_process": [
+    true
+   ],
+   "processes": 1,
+   "program_seconds_by_process": [
+    513.6
+   ],
+   "ratio_to_q1": 1.0,
+   "shots": 1179648,
+   "shots_per_s": 2295.0,
+   "threads_per_worker": 4,
+   "utilisation": {
+    "cpu_busy_pct_mean": 49.8,
+    "gpu_mem_pct_max": 30,
+    "gpu_sm_pct_mean": 59.3
+   },
+   "wall_s": 514
+  },
+  "q2": {
+   "every_output_identical_to_A0big": true,
+   "identical_by_process": [
+    true,
+    true
+   ],
+   "processes": 2,
+   "program_seconds_by_process": [
+    866.2,
+    835.2
+   ],
+   "ratio_to_q1": 1.186,
+   "shots": 2359296,
+   "shots_per_s": 2721.2,
+   "threads_per_worker": 2,
+   "utilisation": {
+    "cpu_busy_pct_mean": 64.1,
+    "gpu_mem_pct_max": 40,
+    "gpu_sm_pct_mean": 70.8
+   },
+   "wall_s": 867
+  },
+  "q3": {
+   "every_output_identical_to_A0big": true,
+   "identical_by_process": [
+    true,
+    true
+   ],
+   "processes": 2,
+   "program_seconds_by_process": [
+    1180.0,
+    1178.9
+   ],
+   "ratio_to_q1": 0.871,
+   "shots": 2359296,
+   "shots_per_s": 1999.4,
+   "threads_per_worker": 4,
+   "utilisation": {
+    "cpu_busy_pct_mean": 78.2,
+    "gpu_mem_pct_max": 43,
+    "gpu_sm_pct_mean": 51.6
+   },
+   "wall_s": 1180
+  },
+  "q4": {
+   "every_output_identical_to_A0big": true,
+   "identical_by_process": [
+    true,
+    true,
+    true
+   ],
+   "processes": 3,
+   "program_seconds_by_process": [
+    1331.1,
+    1353.5,
+    1356.8
+   ],
+   "ratio_to_q1": 1.136,
+   "shots": 3538944,
+   "shots_per_s": 2607.9,
+   "threads_per_worker": 2,
+   "utilisation": {
+    "cpu_busy_pct_mean": 84.6,
+    "gpu_mem_pct_max": 39,
+    "gpu_sm_pct_mean": 68.9
+   },
+   "wall_s": 1357
+  }
+ },
+ "vcpus": 8
+}

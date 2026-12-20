@@ -1,0 +1,131 @@
+{
+ "interrupted_not_recorded": [],
+ "merged_utc": "2026-12-19T10:18:23Z",
+ "never_added_to": "the ledgers of rule 3 of the audit (REGLAS_DE_PARADA.md): this study has its own",
+ "open": {},
+ "passes_not_attributed_to_a_run (the timing run)": {
+  "f64:crosscheck": 0,
+  "f64:pairs": 5287,
+  "f64:port_check": 256,
+  "f64:rule2": 2,
+  "f64:selfcheck": 0,
+  "interval": 0,
+  "screen:crosscheck": 0,
+  "screen:pairs": 500000,
+  "screen:port_check": 256,
+  "screen:rule2": 2,
+  "screen:selfcheck": 396
+ },
+ "plan_sha256": "e0b713bf2db563de1df56429123fafd0671dee76faea522c712206ab28554788",
+ "runs": [
+  {
+   "ended_utc": "2026-12-19T00:12:50Z",
+   "mode": "crosscheck",
+   "notebook": "ideaa-pairs-d9-a2s1101-run1",
+   "part": null,
+   "run": 1,
+   "started_utc": "2026-12-19T00:05:24Z",
+   "status": "ended normally",
+   "uses": {
+    "f64:crosscheck": 2576,
+    "f64:pairs": 0,
+    "f64:port_check": 256,
+    "f64:rule2": 2,
+    "f64:selfcheck": 0,
+    "interval": 0,
+    "screen:crosscheck": 250000,
+    "screen:pairs": 0,
+    "screen:port_check": 256,
+    "screen:rule2": 2,
+    "screen:selfcheck": 396
+   },
+   "worker": "cc0"
+  },
+  {
+   "ended_utc": "2026-12-19T00:12:40Z",
+   "mode": "crosscheck",
+   "notebook": "ideaa-pairs-d9-a2s1101-run1",
+   "part": null,
+   "run": 1,
+   "started_utc": "2026-12-19T00:05:24Z",
+   "status": "ended normally",
+   "uses": {
+    "f64:crosscheck": 2576,
+    "f64:pairs": 0,
+    "f64:port_check": 256,
+    "f64:rule2": 2,
+    "f64:selfcheck": 0,
+    "interval": 0,
+    "screen:crosscheck": 250000,
+    "screen:pairs": 0,
+    "screen:port_check": 256,
+    "screen:rule2": 2,
+    "screen:selfcheck": 396
+   },
+   "worker": "cc1"
+  },
+  {
+   "ended_utc": "2026-12-19T10:16:12Z",
+   "mode": "full",
+   "notebook": "ideaa-pairs-d9-a2s1101-run1",
+   "part": 0,
+   "run": 1,
+   "started_utc": "2026-12-19T00:12:59Z",
+   "status": "ended normally",
+   "uses": {
+    "f64:crosscheck": 0,
+    "f64:pairs": 378228,
+    "f64:port_check": 256,
+    "f64:rule2": 2,
+    "f64:selfcheck": 0,
+    "interval": 0,
+    "screen:crosscheck": 0,
+    "screen:pairs": 35000000,
+    "screen:port_check": 256,
+    "screen:rule2": 2,
+    "screen:selfcheck": 396
+   },
+   "worker": "gpu0"
+  },
+  {
+   "ended_utc": "2026-12-19T10:18:20Z",
+   "mode": "full",
+   "notebook": "ideaa-pairs-d9-a2s1101-run1",
+   "part": 1,
+   "run": 1,
+   "started_utc": "2026-12-19T00:12:59Z",
+   "status": "ended normally",
+   "uses": {
+    "f64:crosscheck": 0,
+    "f64:pairs": 388941,
+    "f64:port_check": 256,
+    "f64:rule2": 2,
+    "f64:selfcheck": 0,
+    "interval": 0,
+    "screen:crosscheck": 0,
+    "screen:pairs": 35787151,
+    "screen:port_check": 256,
+    "screen:rule2": 2,
+    "screen:selfcheck": 396
+   },
+   "worker": "gpu1"
+  }
+ ],
+ "study": "PLAN_ESTUDIO_PAREJAS_D9.md",
+ "timing_runs_included": [
+  "2026-12-14T10:20:56Z"
+ ],
+ "uses": {
+  "f64:crosscheck": 5152,
+  "f64:pairs": 772456,
+  "f64:port_check": 1280,
+  "f64:rule2": 10,
+  "f64:selfcheck": 0,
+  "interval": 0,
+  "screen:crosscheck": 500000,
+  "screen:pairs": 71287151,
+  "screen:port_check": 1280,
+  "screen:rule2": 10,
+  "screen:selfcheck": 1980
+ }
+}

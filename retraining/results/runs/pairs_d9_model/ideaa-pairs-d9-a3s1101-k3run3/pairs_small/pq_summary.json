@@ -1,0 +1,142 @@
+{
+ "amendment": "PLAN_ESTUDIO_PAREJAS_D9_ENMIENDA_1.md",
+ "blocks_recorded": 471,
+ "blocks_without_record": {
+  "card 0": 54,
+  "card 1": 43
+ },
+ "cards": "two cards (amendment 1)",
+ "exit_code": 0,
+ "failing_pairs_f64": 0,
+ "ledger": {
+  "interrupted_not_recorded": [],
+  "runs": 12,
+  "uses": {
+   "f64:crosscheck": 15588,
+   "f64:pairs": 1297298,
+   "f64:port_check": 3328,
+   "f64:rule2": 26,
+   "f64:selfcheck": 0,
+   "interval": 0,
+   "screen:crosscheck": 1500000,
+   "screen:pairs": 118037151,
+   "screen:port_check": 3328,
+   "screen:rule2": 26,
+   "screen:selfcheck": 5148
+  }
+ },
+ "study": "PLAN_ESTUDIO_PAREJAS_D9.md",
+ "utc": "2026-12-15T16:25:23Z",
+ "verdict": {
+  "case": "c",
+  "complete": false,
+  "counts": {
+   "0.003": {
+    "final_both_wrong": 0,
+    "final_failing": 0,
+    "matcher_wrong": 0,
+    "outcome_changed_by_f64": 0,
+    "screen_both_wrong": 0,
+    "screen_failing": 0
+   },
+   "0.006": {
+    "final_both_wrong": 0,
+    "final_failing": 0,
+    "matcher_wrong": 0,
+    "outcome_changed_by_f64": 0,
+    "screen_both_wrong": 0,
+    "screen_failing": 0
+   },
+   "decisions_differing_inside_the_margin": 3,
+   "decisions_differing_outside_the_margin": 0,
+   "delta_all_max": 8.812836642135835e-05,
+   "delta_near_max": 2.521048166359563e-05,
+   "empty_syndrome": 0,
+   "in_margin": 117433,
+   "nonzero_residual_screen": 12366279,
+   "pairs": 117537151,
+   "reevaluated": 1291938,
+   "sample": 1175698
+  },
+  "failing_pairs_f64": 0,
+  "mode": "full",
+  "note": "the enumeration of plan section 1",
+  "per_basis": {
+   "X": {
+    "blocks_done": 284,
+    "blocks_in_all": 284,
+    "counts": {
+     "0.003": {
+      "final_both_wrong": 0,
+      "final_failing": 0,
+      "matcher_wrong": 0,
+      "outcome_changed_by_f64": 0,
+      "screen_both_wrong": 0,
+      "screen_failing": 0
+     },
+     "0.006": {
+      "final_both_wrong": 0,
+      "final_failing": 0,
+      "matcher_wrong": 0,
+      "outcome_changed_by_f64": 0,
+      "screen_both_wrong": 0,
+      "screen_failing": 0
+     },
+     "decisions_differing_inside_the_margin": 1,
+     "decisions_differing_outside_the_margin": 0,
+     "delta_all_max": 6.552286308192379e-05,
+     "delta_near_max": 2.521048166359563e-05,
+     "empty_syndrome": 0,
+     "in_margin": 82759,
+     "nonzero_residual_screen": 8528662,
+     "pairs": 70787151,
+     "reevaluated": 789563,
+     "sample": 707637
+    },
+    "fraction_evaluated": 1.0,
+    "pairs_evaluated": 70787151,
+    "pairs_in_all": 70787151
+   },
+   "Z": {
+    "blocks_done": 187,
+    "blocks_in_all": 284,
+    "counts": {
+     "0.003": {
+      "final_both_wrong": 0,
+      "final_failing": 0,
+      "matcher_wrong": 0,
+      "outcome_changed_by_f64": 0,
+      "screen_both_wrong": 0,
+      "screen_failing": 0
+     },
+     "0.006": {
+      "final_both_wrong": 0,
+      "final_failing": 0,
+      "matcher_wrong": 0,
+      "outcome_changed_by_f64": 0,
+      "screen_both_wrong": 0,
+      "screen_failing": 0
+     },
+     "decisions_differing_inside_the_margin": 2,
+     "decisions_differing_outside_the_margin": 0,
+     "delta_all_max": 8.812836642135835e-05,
+     "delta_near_max": 2.228182938823764e-05,
+     "empty_syndrome": 0,
+     "in_margin": 34674,
+     "nonzero_residual_screen": 3837617,
+     "pairs": 46750000,
+     "reevaluated": 502375,
+     "sample": 468061
+    },
+    "fraction_evaluated": 0.6605416161493622,
+    "pairs_evaluated": 46750000,
+    "pairs_in_all": 70775253
+   }
+  },
+  "sentence": "the enumeration is incomplete: 117537151 of 141562404 pairs evaluated (fraction 0.830285; X 1.000000, Z 0.660542) and none of them is a failing set in double precision; no claim of exhaustiveness is made"
+ },
+ "worker_exit_codes": [
+  0,
+  0
+ ]
+}

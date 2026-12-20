@@ -1,0 +1,65 @@
+{
+  "by_use": {
+    "nvidia_rows": 5120,
+    "port_check_f64": 200,
+    "port_check_screen": 200,
+    "r43_passes": 512,
+    "rule4_reevaluation": 256,
+    "search_f64": 1957,
+    "search_screen": 39128
+  },
+  "by_use_in_prior": {},
+  "cap": 500000,
+  "created_utc": "2026-11-25T15:55:50Z",
+  "evaluations_started": 47373,
+  "meaning": "passes started in this output folder, counted before each pass; never reset; the program starts no pass that its guards refuse (PLAN_SESION_6.md section 2)",
+  "meaning_by_use": "every forward pass of my copy of the Fast network and every row of NVIDIA's module on the hits (5 per row, basis and p), by use; written with the count, before the pass",
+  "prior_evaluations": 445792,
+  "records": {
+    "r42_first": {
+      "code_sha256": {
+        "confirm_hits.py": "0a1b0fa2c7944d921bdb46a641d1d2f2d34f0d358aabeea600a31e0fc2b76734",
+        "my_copy": {
+          "_util.py": "ef4b951b24ea23730c0650612410b35677b0049efc1c4b8de9737598d9977ae7",
+          "circuit.py": "323500578fd9c5cbc632aec328e2c898239b8f2a4431b38714e85ec8fb4581cc",
+          "encode.py": "1431a21a663d809f48299caffade43b31f02124f687081dd2439766f53b0819a",
+          "model.py": "cea492bf3a6ebf7ff68e69a1bb3f77487af6547980968297fe91cf287a3e6543",
+          "pipeline.py": "8f392081baf5cfd7f0b0bf4bcac74b33253772edd1058d13667b4120abd920cd",
+          "st_reader.py": "3b475e4a4766341ba339cc668114085a98a8d7015a88befa8777e4dc77d48682"
+        },
+        "reference_dump.py": "3348ee8cc01fe8df32c58c8bea684e13d334e6d8d1855fb382a706751ad782b0"
+      },
+      "file_sha256": "3ccb033bbc3b627ec47c2fe5fe88e601b362f55314d7e8154b2845ac5920c829",
+      "list_digest": "ccba1c536ce408bf74a348c43daeadd1c709f39fd0885f4356127caf28fa8bad",
+      "rows": 5120,
+      "utc": "2026-11-25T16:16:42Z"
+    },
+    "r42_outcome_first": {
+      "comparison_exit_code": 30,
+      "dump_exit_code": 0,
+      "outcome": "ran",
+      "reasons": [],
+      "rows_reserved": 5120,
+      "utc": "2026-11-25T16:21:18Z"
+    }
+  },
+  "session6_runs_in_prior": 0,
+  "table": {
+    "cap": 500000,
+    "f64_allowance": 5500,
+    "guard_ordinary": 50916,
+    "guard_repeat_r42": 54208,
+    "prior_base": 445792,
+    "reserve_1": 2692,
+    "reserve_2": 600,
+    "row_caps": {
+      "nvidia_rows": 5120,
+      "r43_passes": 512,
+      "rule4_reevaluation": 256
+    },
+    "search_side": 45028
+  },
+  "updated_utc": "2026-11-25T16:40:56Z",
+  "weights_sha256": "22db7ad25b584d7588493d6ef815381c8d1263cfb29f212391a591b285ad0a05",
+  "writes": 1093
+}

@@ -1,0 +1,185 @@
+IDEA A -- SESSION 5, PART A -- SUMMARY (no graphics card; no new fault set evaluated by either network)
+status       : THE STEPS ENDED
+reason       : all steps of PLAN_SESION_5.md section 1 ran
+exit code    : 0  (0 every analysis ran to its end; 14 something is incomplete; 13 a defect)
+plan SHA-256 : e14322188dc3b240d02d4ab6e4281ec1c5b5d9943489a821776fc43c3a6a9bb5  (pinned in src/s5a_inputs.py: e14322188dc3b240d02d4ab6e4281ec1c5b5d9943489a821776fc43c3a6a9bb5)
+rules SHA-256: e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a
+code hash    : 73ca8b345bbd8ab7f2dd05c22df5fa02b420afe77233864c225573b858368eed;  minutes: 262 of 550;  earlier runs of part A declared: 0
+
+STEPS (name, exit code, seconds):
+  00_gmpy2                         0        3
+  00_python_flint                  0        3
+  00_python_sat                    0        3
+  00_weights_fast                  0        0
+  00_model_fast                    0        1
+  00_weights_accurate              0        0
+  00_model_accurate                0        0
+  01_selfcheck_sessions_1_3        0       58
+  01_selfcheck_5a                  0       29
+  02_a1                            0    13469
+  03_a2_a3                         0      102
+  04_a4                            0      765
+  05_a5                            0     1242
+
+INPUTS (plan section 0): 16 files of sessions 2-4 pinned; the deposit's copy 484 files, manifest 9e079995f3cbb7b95a37a8f31bc738211a08b2a31b42a7b8dd521bac5615c8ac
+  certified sets: Fast d=9 490 (8 three-fault, 480 at both p), d=11 11, d=13 1; Accurate d=13 584; two proofs only: 25 translations at d=9, 1337 Accurate sets (8 more at one p only)
+
+A1. FAULT DISTANCE OF THE CIRCUITS (p = 0.006, T = d; each call in its own process, 12 GB and its time limit)
+  d basis  matcher's edges  graph-like (plain) heuristic    exact minimum  exact = d
+  9 X      9                9                  None         not decided    not decided
+  9 Z      9                9                  None         not decided    not decided
+  11 X     11               11                 None         not decided    not decided
+  11 Z     11               11                 None         not decided    not decided
+  13 X     13               13                 None         not decided    not decided
+  13 Z     13               13                 None         not decided    not decided
+  17 X     17               (only the matcher's model at this distance)
+  17 Z     17               (only the matcher's model at this distance)
+  21 X     21               (only the matcher's model at this distance)
+  21 Z     21               (only the matcher's model at this distance)
+  not decided: item2_d11_X: stopped at its memory limit of 12884901888 bytes (MemoryError)
+  not decided: item2_d11_Z: stopped at its memory limit of 12884901888 bytes (MemoryError)
+  not decided: item2_d13_X: stopped at its memory limit of 12884901888 bytes (MemoryError)
+  not decided: item2_d13_Z: stopped at its memory limit of 12884901888 bytes (MemoryError)
+  not decided: item2_d9_X: killed at its limit of 8.0 min
+  not decided: item2_d9_Z: killed at its limit of 8.0 min
+  not decided: item3_d11_X: killed at its limit of 25.0 min
+  not decided: item3_d11_Z: killed at its limit of 25.0 min
+  not decided: item3_d13_X: killed at its limit of 25.0 min
+  not decided: item3_d13_Z: killed at its limit of 25.0 min
+  not decided: item3_d9_X: killed at its limit of 40.0 min
+  not decided: item3_d9_Z: killed at its limit of 40.0 min
+
+A2. THE MATCHER'S GUARANTEE (exact W_min(p); verdict of the RIGHT class on the observable-carrying part)
+  d basis  p       W_min          boundary path  edges  cross-type  W_min attained by
+  9 X      0.006   33.069228      33.069228      9      0           the boundary-to-boundary path
+  9 X      0.003   39.314847      39.314847      9      0           the boundary-to-boundary path
+  9 Z      0.006   33.594854      33.594854      9      0           the boundary-to-boundary path
+  9 Z      0.003   39.840645      39.840645      9      0           the boundary-to-boundary path
+  11 X     0.006   40.811293      40.811293      11     0           the boundary-to-boundary path
+  11 X     0.003   48.444907      48.444907      11     0           the boundary-to-boundary path
+  11 Z     0.006   41.336919      41.336919      11     0           the boundary-to-boundary path
+  11 Z     0.003   48.970705      48.970705      11     0           the boundary-to-boundary path
+  13 X     0.006   48.553358      48.553358      13     0           the boundary-to-boundary path
+  13 X     0.003   57.574967      57.574967      13     0           the boundary-to-boundary path
+  13 Z     0.006   49.078984      49.078984      13     0           the boundary-to-boundary path
+  13 Z     0.003   58.100765      58.100765      13     0           the boundary-to-boundary path
+  checks: {'not_additive': 0, 'sets_whose_stored_syndrome_was_reproduced': 2456, 'sizes_not_as_stored': [], 'stored_w_min_compared': {'d13_X': True, 'd13_Z': True, 'd9_X': True, 'd9_Z': True}}
+  model     d   class             p          n   below   equal   above undecid.   ratio W(right)/W_min: min / median / max
+  accurate  13  certified         0.003    584     584       0       0        0   0.3172 / 0.3906 / 0.4110
+  accurate  13  certified         0.006    584     584       0       0        0   0.3189 / 0.3944 / 0.4300
+  accurate  13  two_proofs        0.003   1337    1335       0       2        0   0.3702 / 0.3964 / 0.5265
+  accurate  13  two_proofs        0.006   1337    1331       0       6        0   0.3754 / 0.3986 / 0.5530
+  accurate  13  two_proofs_one_p  0.006      8       7       0       1        0   0.3986 / 0.4416 / 0.5144
+  fast      11  certified         0.003     11      11       0       0        0   0.3587 / 0.3769 / 0.3769
+  fast      11  certified         0.006     11      11       0       0        0   0.3577 / 0.3794 / 0.3794
+  fast      13  certified         0.003      1       1       0       0        0   0.3172 / 0.3172 / 0.3172
+  fast      13  certified         0.006      1       1       0       0        0   0.3189 / 0.3189 / 0.3189
+  fast      9   certified         0.003    488     292       0     196        0   0.3437 / 0.4879 / 0.6289
+  fast      9   certified         0.006    482     263       0     219        0   0.3457 / 0.4960 / 0.6633
+  fast      9   two_proofs        0.003     25      19       0       6        0   0.3483 / 0.4739 / 0.5053
+  fast      9   two_proofs        0.006     25      14       0      11        0   0.3512 / 0.4923 / 0.5167
+  (per number of faults and family: the 'table' of session5a_summary.json; every set: a23/a2_results.json)
+  three faults: fast_d9:X:1847     p=0.006  W(right) 11.613098  ratio 0.3512  below
+  three faults: fast_d9:X:1847     p=0.003  W(right) 13.695090  ratio 0.3483  below
+  three faults: fast_d9:X:2032     p=0.006  W(right) 13.486042  ratio 0.4078  below
+  three faults: fast_d9:X:2032     p=0.003  W(right) 15.567497  ratio 0.3960  below
+  three faults: fast_d9:X:3111     p=0.006  W(right) 12.792635  ratio 0.3868  below
+  three faults: fast_d9:X:3111     p=0.003  W(right) 14.874218  ratio 0.3783  below
+  three faults: fast_d9:X:10072    p=0.006  W(right) 11.613098  ratio 0.3512  below
+  three faults: fast_d9:X:10072    p=0.003  W(right) 13.695090  ratio 0.3483  below
+  three faults: fast_d9:X:10985    p=0.006  W(right) 11.613098  ratio 0.3512  below
+  three faults: fast_d9:X:10985    p=0.003  W(right) 13.695090  ratio 0.3483  below
+  three faults: fast_d9:Z:11602    p=0.006  W(right) 15.359417  ratio 0.4572  below
+  three faults: fast_d9:Z:11602    p=0.003  W(right) 17.440120  ratio 0.4377  below
+  three faults: fast_d9:Z:16744    p=0.006  W(right) 13.486242  ratio 0.4014  below
+  three faults: fast_d9:Z:16744    p=0.003  W(right) 15.567597  ratio 0.3907  below
+  three faults: fast_d9:Z:19028    p=0.006  W(right) 16.539286  ratio 0.4923  below
+  three faults: fast_d9:Z:19028    p=0.003  W(right) 18.619413  ratio 0.4673  below
+
+A3. THE RECORDED FAILURES OF PYMATCHING ALONE (no network evaluated)
+  35 of 35 pairs (set, p); grid: 61 values done, 0 not reached, 1037 rows
+  pm_s2:X:2850     p=0.006  whole W(right) 23.7192 W(wrong) 23.2834 | carrier W(right) 17.9750 (ratio 0.5436) W(wrong) 17.5392 (ratio 0.5304) | PyMatching predicts 1 (fails: True) | PyMatching alone surely fails | subset of a stored path: False
+  pm_s2:X:5031     p=0.006  whole W(right) 34.1087 W(wrong) 33.0512 | carrier W(right) 19.2303 (ratio 0.5815) W(wrong) 18.1727 (ratio 0.5495) | PyMatching predicts 1 (fails: True) | PyMatching alone surely fails | subset of a stored path: False
+  pm_s2:X:5031     p=0.003  whole W(right) 38.9649 W(wrong) 38.6024 | carrier W(right) 22.0051 (ratio 0.5597) W(wrong) 21.6426 (ratio 0.5505) | PyMatching predicts 1 (fails: True) | PyMatching alone surely fails | subset of a stored path: False
+  pm_s2:X:12806    p=0.006  whole W(right) 31.8985 W(wrong) 29.5138 | carrier W(right) 21.1035 (ratio 0.6382) W(wrong) 18.7187 (ratio 0.5660) | PyMatching predicts 1 (fails: True) | PyMatching alone surely fails | subset of a stored path: False
+  pm_s2:X:12806    p=0.003  whole W(right) 36.0594 W(wrong) 34.3695 | carrier W(right) 23.8776 (ratio 0.6073) W(wrong) 22.1876 (ratio 0.5644) | PyMatching predicts 1 (fails: True) | PyMatching alone surely fails | subset of a stored path: False
+  pm_s2:X:13884    p=0.006  whole W(right) 23.2681 W(wrong) 22.2105 | carrier W(right) 19.2303 (ratio 0.5815) W(wrong) 18.1727 (ratio 0.5495) | PyMatching predicts 1 (fails: True) | PyMatching alone surely fails | subset of a stored path: False
+  pm_s2:X:13884    p=0.003  whole W(right) 26.7370 W(wrong) 26.3745 | carrier W(right) 22.0051 (ratio 0.5597) W(wrong) 21.6426 (ratio 0.5505) | PyMatching predicts 1 (fails: True) | PyMatching alone surely fails | subset of a stored path: False
+  pm_s2:X:14670    p=0.006  whole W(right) 19.2303 W(wrong) 18.1727 | carrier W(right) 19.2303 (ratio 0.5815) W(wrong) 18.1727 (ratio 0.5495) | PyMatching predicts 1 (fails: True) | PyMatching alone surely fails | subset of a stored path: False
+  pm_s2:X:14670    p=0.003  whole W(right) 22.0051 W(wrong) 21.6426 | carrier W(right) 22.0051 (ratio 0.5597) W(wrong) 21.6426 (ratio 0.5505) | PyMatching predicts 1 (fails: True) | PyMatching alone surely fails | subset of a stored path: False
+  pm_s2:X:15686    p=0.006  whole W(right) 30.0254 W(wrong) 27.6406 | carrier W(right) 21.1035 (ratio 0.6382) W(wrong) 18.7187 (ratio 0.5660) | PyMatching predicts 1 (fails: True) | PyMatching alone surely fails | subset of a stored path: False
+  pm_s2:X:15686    p=0.003  whole W(right) 34.1869 W(wrong) 32.4970 | carrier W(right) 23.8776 (ratio 0.6073) W(wrong) 22.1876 (ratio 0.5644) | PyMatching predicts 1 (fails: True) | PyMatching alone surely fails | subset of a stored path: False
+  pm_s2:X:16790    p=0.006  whole W(right) 31.4535 W(wrong) 30.3959 | carrier W(right) 19.2303 (ratio 0.5815) W(wrong) 18.1727 (ratio 0.5495) | PyMatching predicts 1 (fails: True) | PyMatching alone surely fails | subset of a stored path: False
+  pm_s2:X:16790    p=0.003  whole W(right) 36.3092 W(wrong) 35.9467 | carrier W(right) 22.0051 (ratio 0.5597) W(wrong) 21.6426 (ratio 0.5505) | PyMatching predicts 1 (fails: True) | PyMatching alone surely fails | subset of a stored path: False
+  pm_s2:X:17180    p=0.006  whole W(right) 32.0232 W(wrong) 31.5117 | carrier W(right) 19.2303 (ratio 0.5815) W(wrong) 18.7187 (ratio 0.5660) | PyMatching predicts 1 (fails: True) | PyMatching alone surely fails | subset of a stored path: False
+  pm_s2:X:19721    p=0.006  whole W(right) 27.0205 W(wrong) 26.5847 | carrier W(right) 17.9751 (ratio 0.5436) W(wrong) 17.5392 (ratio 0.5304) | PyMatching predicts 1 (fails: True) | PyMatching alone surely fails | subset of a stored path: False
+  pm_s2:X:22596    p=0.006  whole W(right) 39.0787 W(wrong) 36.7697 | carrier W(right) 19.8482 (ratio 0.6002) W(wrong) 17.5392 (ratio 0.5304) | PyMatching predicts 1 (fails: True) | PyMatching alone surely fails | subset of a stored path: False
+  pm_s2:X:22596    p=0.003  whole W(right) 44.6288 W(wrong) 43.0137 | carrier W(right) 22.6236 (ratio 0.5754) W(wrong) 21.0085 (ratio 0.5344) | PyMatching predicts 1 (fails: True) | PyMatching alone surely fails | subset of a stored path: False
+  pm_s2:Z:3848     p=0.006  whole W(right) 25.8757 W(wrong) 25.5247 | carrier W(right) 18.5366 (ratio 0.5518) W(wrong) 18.1857 (ratio 0.5413) | PyMatching predicts 1 (fails: True) | PyMatching alone surely fails | subset of a stored path: False
+  pm_s2:Z:7638     p=0.006  whole W(right) 25.1473 W(wrong) 24.6654 | carrier W(right) 17.9750 (ratio 0.5351) W(wrong) 17.4931 (ratio 0.5207) | PyMatching predicts 1 (fails: True) | PyMatching alone surely fails | subset of a stored path: False
+  pm_s2:Z:9144     p=0.006  whole W(right) 35.7698 W(wrong) 32.8525 | carrier W(right) 20.4103 (ratio 0.6075) W(wrong) 17.4931 (ratio 0.5207) | PyMatching predicts 1 (fails: True) | PyMatching alone surely fails | subset of a stored path: False
+  pm_s2:Z:9144     p=0.003  whole W(right) 40.6246 W(wrong) 38.4023 | carrier W(right) 23.1844 (ratio 0.5819) W(wrong) 20.9622 (ratio 0.5261) | PyMatching predicts 1 (fails: True) | PyMatching alone surely fails | subset of a stored path: False
+  pm_s2:Z:11731    p=0.006  whole W(right) 27.2607 W(wrong) 26.7031 | carrier W(right) 19.2303 (ratio 0.5724) W(wrong) 18.6726 (ratio 0.5558) | PyMatching predicts 1 (fails: True) | PyMatching alone surely fails | subset of a stored path: False
+  pm_s2:Z:21657    p=0.006  whole W(right) 31.8207 W(wrong) 30.7766 | carrier W(right) 18.5371 (ratio 0.5518) W(wrong) 17.4930 (ratio 0.5207) | PyMatching predicts 1 (fails: True) | PyMatching alone surely fails | subset of a stored path: False
+  pm_s2:Z:21657    p=0.003  whole W(right) 36.6767 W(wrong) 36.3269 | carrier W(right) 21.3119 (ratio 0.5349) W(wrong) 20.9621 (ratio 0.5261) | PyMatching predicts 1 (fails: True) | PyMatching alone surely fails | subset of a stored path: False
+  pm_s2:Z:22469    p=0.006  whole W(right) 30.9602 W(wrong) 30.6092 | carrier W(right) 18.5366 (ratio 0.5518) W(wrong) 18.1857 (ratio 0.5413) | PyMatching predicts 1 (fails: True) | PyMatching alone surely fails | subset of a stored path: False
+  pm_s2:Z:22534    p=0.006  whole W(right) 25.3832 W(wrong) 25.0324 | carrier W(right) 17.8438 (ratio 0.5311) W(wrong) 17.4930 (ratio 0.5207) | PyMatching predicts 1 (fails: True) | PyMatching alone surely fails | subset of a stored path: False
+  pm_s4:X:217409   p=0.006  whole W(right) 46.8206 W(wrong) 44.5118 | carrier W(right) 27.5901 (ratio 0.5682) W(wrong) 25.2813 (ratio 0.5207) | PyMatching predicts 1 (fails: True) | PyMatching alone surely fails | subset of a stored path: False
+  pm_s4:X:217409   p=0.003  whole W(right) 53.7587 W(wrong) 52.1437 | carrier W(right) 31.7535 (ratio 0.5515) W(wrong) 30.1386 (ratio 0.5235) | PyMatching predicts 1 (fails: True) | PyMatching alone surely fails | subset of a stored path: False
+  pm_s4:X:219064   p=0.006  whole W(right) 42.2564 W(wrong) 41.8206 | carrier W(right) 25.7171 (ratio 0.5297) W(wrong) 25.2813 (ratio 0.5207) | PyMatching predicts 1 (fails: True) | PyMatching alone surely fails | subset of a stored path: False
+  pm_s4:X:222308   p=0.006  whole W(right) 46.7452 W(wrong) 45.6916 | carrier W(right) 26.3349 (ratio 0.5424) W(wrong) 25.2813 (ratio 0.5207) | PyMatching predicts 1 (fails: True) | PyMatching alone surely fails | subset of a stored path: False
+  pm_s4:X:222308   p=0.003  whole W(right) 53.6840 W(wrong) 53.3230 | carrier W(right) 30.4995 (ratio 0.5297) W(wrong) 30.1386 (ratio 0.5235) | PyMatching predicts 1 (fails: True) | PyMatching alone surely fails | subset of a stored path: False
+  pm_s4:X:234121   p=0.006  whole W(right) 41.6943 W(wrong) 40.5946 | carrier W(right) 26.3349 (ratio 0.5424) W(wrong) 25.2352 (ratio 0.5197) | PyMatching predicts 1 (fails: True) | PyMatching alone surely fails | subset of a stored path: False
+  pm_s4:X:234121   p=0.003  whole W(right) 47.9397 W(wrong) 47.5324 | carrier W(right) 30.4995 (ratio 0.5297) W(wrong) 30.0922 (ratio 0.5227) | PyMatching predicts 1 (fails: True) | PyMatching alone surely fails | subset of a stored path: False
+  pm_s4:X:246893   p=0.006  whole W(right) 42.8185 W(wrong) 42.3627 | carrier W(right) 26.9725 (ratio 0.5555) W(wrong) 26.5168 (ratio 0.5461) | PyMatching predicts 1 (fails: True) | PyMatching alone surely fails | subset of a stored path: False
+  pm_s4:Z:200334   p=0.006  whole W(right) 31.4613 W(wrong) 30.9793 | carrier W(right) 25.7171 (ratio 0.5240) W(wrong) 25.2351 (ratio 0.5142) | PyMatching predicts 1 (fails: True) | PyMatching alone surely fails | subset of a stored path: False
+
+A4. INDEPENDENT RE-EVALUATION IN BALL ARITHMETIC (Arb through python-flint, 128 bits)
+  python-flint 0.9.0; R4.3's interval recomputed with gmpy2 2.2.1
+  sets: holds 32, does not hold 0, DEFECT 0, not reached 0, not done 0, never started 0 (adopted from an earlier run: 0)
+  seven drawn positions among the 580 other certified sets: [366, 450, 557, 210, 467, 569, 524]
+   1 fast_d9:X:1847           holds          decisions 2097; largest radius 1.95e-33; largest |mid - f64| 1.03e-13; smallest |mid| 0.402456
+   2 fast_d9:X:2032           holds          decisions 2097; largest radius 2.08e-33; largest |mid - f64| 1.14e-13; smallest |mid| 0.0214129
+   3 fast_d9:X:3111           holds          decisions 2097; largest radius 1.93e-33; largest |mid - f64| 1.1e-13; smallest |mid| 0.210494
+   4 fast_d9:X:10072          holds          decisions 2097; largest radius 1.97e-33; largest |mid - f64| 1.07e-13; smallest |mid| 0.352833
+   5 fast_d9:X:10985          holds          decisions 2097; largest radius 2.01e-33; largest |mid - f64| 1.1e-13; smallest |mid| 0.0434718
+   6 fast_d9:Z:11602          holds          decisions 2097; largest radius 2.29e-33; largest |mid - f64| 1.31e-13; smallest |mid| 0.566563
+   7 fast_d9:Z:16744          holds          decisions 2097; largest radius 2.05e-33; largest |mid - f64| 1.24e-13; smallest |mid| 0.0211441
+   8 fast_d9:Z:19028          holds          decisions 2097; largest radius 2e-33; largest |mid - f64| 1.24e-13; smallest |mid| 0.433195
+   9 fast_d13:X:95            holds          decisions 6409; largest radius 2.05e-33; largest |mid - f64| 1.28e-13; smallest |mid| 0.388812
+  10 fast_d11:X:61            holds          decisions 3861; largest radius 2.08e-33; largest |mid - f64| 1.28e-13; smallest |mid| 1.38241
+  11 fast_d11:X:71            holds          decisions 3861; largest radius 1.96e-33; largest |mid - f64| 1.21e-13; smallest |mid| 1.30256
+  12 fast_d11:X:91            holds          decisions 3861; largest radius 1.96e-33; largest |mid - f64| 1.28e-13; smallest |mid| 0.804243
+  13 fast_d11:X:92            holds          decisions 3861; largest radius 2.17e-33; largest |mid - f64| 1.24e-13; smallest |mid| 0.792103
+  14 fast_d11:X:95            holds          decisions 3861; largest radius 2.05e-33; largest |mid - f64| 1.21e-13; smallest |mid| 0.388812
+  15 fast_d11:X:112           holds          decisions 3861; largest radius 2.07e-33; largest |mid - f64| 1.24e-13; smallest |mid| 1.31482
+  16 fast_d11:X:113           holds          decisions 3861; largest radius 1.95e-33; largest |mid - f64| 1.24e-13; smallest |mid| 0.524067
+  17 fast_d11:X:114           holds          decisions 3861; largest radius 2.11e-33; largest |mid - f64| 1.24e-13; smallest |mid| 1.7686
+  18 fast_d11:Z:61            holds          decisions 3861; largest radius 1.97e-33; largest |mid - f64| 1.31e-13; smallest |mid| 2.12081
+  19 fast_d11:Z:71            holds          decisions 3861; largest radius 1.98e-33; largest |mid - f64| 1.31e-13; smallest |mid| 1.22277
+  20 fast_d11:Z:91            holds          decisions 3861; largest radius 1.93e-33; largest |mid - f64| 1.31e-13; smallest |mid| 0.0588267
+  21 accurate_d13:X:54412     holds          decisions 6409; largest radius 1.24e-30; largest |mid - f64| 6.39e-14; smallest |mid| 0.00174005
+  22 accurate_d13:Z:110986    holds          decisions 6409; largest radius 1.25e-30; largest |mid - f64| 6.39e-14; smallest |mid| 0.00263674
+  23 accurate_d13:Z:97828     holds          decisions 6409; largest radius 1.26e-30; largest |mid - f64| 5.68e-14; smallest |mid| 0.00311037
+  24 accurate_d13:Z:54298     holds          decisions 6409; largest radius 1.33e-30; largest |mid - f64| 7.46e-14; smallest |mid| 0.00439248
+  25 accurate_d13:X:98108     holds          decisions 6409; largest radius 1.24e-30; largest |mid - f64| 5.68e-14; smallest |mid| 0.001141
+  26 accurate_d13:X:101187    holds          decisions 6409; largest radius 1.29e-30; largest |mid - f64| 6.39e-14; smallest |mid| 0.193769
+  27 accurate_d13:X:109599    holds          decisions 6409; largest radius 1.29e-30; largest |mid - f64| 6.39e-14; smallest |mid| 1.20793
+  28 accurate_d13:Z:110693    holds          decisions 6409; largest radius 1.25e-30; largest |mid - f64| 5.68e-14; smallest |mid| 0.214473
+  29 accurate_d13:Z:53929     holds          decisions 6409; largest radius 1.29e-30; largest |mid - f64| 6.39e-14; smallest |mid| 0.390125
+  30 accurate_d13:X:110138    holds          decisions 6409; largest radius 1.24e-30; largest |mid - f64| 5.68e-14; smallest |mid| 0.250568
+  31 accurate_d13:Z:111010    holds          decisions 6409; largest radius 1.25e-30; largest |mid - f64| 5.68e-14; smallest |mid| 0.569354
+  32 accurate_d13:Z:104010    holds          decisions 6409; largest radius 1.25e-30; largest |mid - f64| 6.04e-14; smallest |mid| 0.0102152
+
+A5. THE DEPOSIT'S VERIFICATION SCRIPT (a test of the script, not a new result)
+  level0           pass      the level passed  [report: PASS; sets compared 0, not reproduced 0, not computed 0]
+  level1           pass      the level passed  [report: PASS; sets compared 1086, not reproduced 0, not computed 0]
+  level2_fast      pass      the level passed  [report: PASS; sets compared 502, not reproduced 0, not computed 0]
+  level2_accurate  pass      the level passed  [report: PASS; sets compared 50, not reproduced 0, not computed 0]
+
+RULE 3, FAST MODEL (part A's own ledger; part B's prior is 132857 whatever part A did)
+  prior 131291 + started in this run 1566 = 132857 of 500000; part A in all its runs: 1566 of its 1566 (A4 60 of 60, A5 1506 of 1506; unattributed 0)
+  counted apart (sets of the Accurate model, in no ledger): A4 36, A5 100
+
+Nothing was shut down or deleted.  No candidate was searched; NVIDIA's code was not downloaded or run.
+

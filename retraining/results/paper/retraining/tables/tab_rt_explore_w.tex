@@ -1,0 +1,18 @@
+% tables/tab_rt_explore_w.tex -- written by paper/retraining/make_explore_tables.py; do not edit by hand.
+% EXPLORATORY (after unblinding, not registered).  Source runs/explore/explore_after_unblinding.json, SHA-256 03f13cf002745929c74ee8e62af3aa64b2f8cd8b3efa35855ed9a5d7332b443b; written 2026-12-19 15:43 UTC
+
+\begin{table*}[tbp]
+\caption{\textbf{Exploratory, after unblinding (not registered): the fallback rule applied to fine-tuned models.} Logical errors at $d=9$ on the registered shot lists of Table~\ref{tab:rt_e2}, pooled over the six seeds. ``+W'': PyMatching alone whenever the model's residual has at most one detection event, read from the bit that the frozen E2 program stores for every model and shot; A0+W is the registered rule on the released model. Ratios are of logical error rates on the same shots, with the two-sided $95\%$ exact conditional interval. No test, no $\alpha$; nothing in the hypotheses or outcome sentences depends on this table.}
+\label{tab:rt_explore_w}
+\footnotesize
+\begin{ruledtabular}
+\begin{tabular}{lrrrrrrrll}
+$p$ & PyMatching alone & A0 & A0+W & A2 & A2+W & A3 & A3+W & A2+W / A0+W & A3+W / A0+W \\
+\hline
+$0.001$ & 959 & $1\,901$ & $1\,408$ & $1\,790$ & $1\,344$ & $2\,034$ & $1\,413$ & 0.955 (0.926--0.984) & 1.004 (0.963--1.046) \\
+$0.0015$ & $4\,181$ & $6\,027$ & $5\,117$ & $5\,683$ & $4\,919$ & $6\,249$ & $5\,206$ & 0.961 (0.947--0.976) & 1.017 (0.997--1.038) \\
+$0.003$ & $16\,226$ & $16\,016$ & $16\,122$ & $15\,488$ & $15\,781$ & $16\,060$ & $16\,205$ & 0.979 (0.971--0.987) & 1.005 (0.994--1.016) \\
+$0.006$ & $23\,180$ & $19\,739$ & $19\,961$ & $19\,601$ & $19\,848$ & $19\,987$ & $20\,193$ & 0.994 (0.987--1.002) & 1.012 (1.002--1.021) \\
+\end{tabular}
+\end{ruledtabular}
+\end{table*}

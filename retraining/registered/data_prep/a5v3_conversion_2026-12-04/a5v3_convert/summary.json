@@ -1,0 +1,155 @@
+{
+ "commit": "2747f529d7056e20ec3d70870a107801fdc7fa3c",
+ "claim": "data preparation only: NVIDIA-format targets of the A5 v3 controls",
+ "status": "DONE",
+ "elapsed_min": 1.55,
+ "versions": "3.13.18 1.16.0 2.4.0 2.1.3 2.11.0+cpu",
+ "repo_head": "2747f529d7056e20ec3d70870a107801fdc7fa3c",
+ "inputs": {
+  "_util.py": "/kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-training-data-prep-inputs-v2/_util.py",
+  "circuit.py": "/kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-training-data-prep-inputs-v2/circuit.py",
+  "encode.py": "/kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-training-data-prep-inputs-v2/encode.py",
+  "model.py": "/kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-training-data-prep-inputs-v2/model.py",
+  "pipeline.py": "/kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-training-data-prep-inputs-v2/pipeline.py",
+  "st_reader.py": "/kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-training-data-prep-inputs-v2/st_reader.py",
+  "kaggle_phase_a2.py": "/kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-training-data-prep-inputs-v2/kaggle_phase_a2.py",
+  "kaggle_phase_b2.py": "/kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-training-data-prep-inputs-v2/kaggle_phase_b2.py",
+  "kaggle_phase_c.py": "/kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-training-data-prep-inputs-v2/kaggle_phase_c.py",
+  "eval_fp16.py": "/kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-training-data-prep-inputs-v2/eval_fp16.py",
+  "a5v3_controls_d9.json": "/kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-eval-programs/data/a5v3_controls_d9.json",
+  "split_d9_v2.json": "/kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-eval-programs/data/split_d9_v2.json",
+  "ising_decoder_surface_code_1_fast_r9_v1.0.77_fp16.safetensors": "/kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-nvidia-ising-weights/ising_decoder_surface_code_1_fast_r9_v1.0.77_fp16.safetensors"
+ },
+ "phase_a3_script_sha256": "7f03f7c1453996e76f7acd71314996d6532f05888375727889e5187b53dbe79e",
+ "phase_a3": {
+  "controls": 397,
+  "members": 1581,
+  "controls_all_fields_equal": 397
+ },
+ "certified_rows_in_this_run": 0,
+ "phase_b2_summary": {
+  "certified": {
+   "converted": 0,
+   "pass": 0,
+   "input_equal_all_channels": 0,
+   "module_input_equal": 0,
+   "obs_equal": 0,
+   "target_residual_zero_nvidia": 0,
+   "target_preL_equal_nvidia": 0,
+   "a0_vs_target_hamming": {
+    "min": null,
+    "median": null,
+    "max": null
+   },
+   "members_on_p0_columns": 0,
+   "a0_fp32_matches_stored_preL_and_residual": 0
+  },
+  "A5_control": {
+   "converted": 397,
+   "pass": 397,
+   "input_equal_all_channels": 397,
+   "module_input_equal": 397,
+   "obs_equal": 397,
+   "target_residual_zero_nvidia": 397,
+   "target_preL_equal_nvidia": 397,
+   "a0_vs_target_hamming": {
+    "min": 0,
+    "median": 2,
+    "max": 15
+   },
+   "members_on_p0_columns": 0
+  }
+ },
+ "phase_b2_A9": {
+  "members": 1581,
+  "members_with_alternatives": 1200,
+  "alternatives_total": 7089,
+  "alternatives_not_found": 0,
+  "members_non_invariant": 231,
+  "members_changed_by_rule": 109,
+  "cases_target_changed": 105
+ },
+ "phase_b2_A7_noise": {
+  "user_max_group": 0.003,
+  "a1_message": "Upscaled training noise: max_group=0.003 -> target=6.0e-03 (scale=2). Evaluation uses user-specified noise model as-is.",
+  "a1_max_group": 0.006,
+  "mix_max_group": {
+   "0.001": 0.001,
+   "0.0015": 0.0015,
+   "0.002": 0.002,
+   "0.003": 0.003,
+   "0.006": 0.006
+  },
+  "X": {
+   "mix_0.006_equals_A1_bitwise": true,
+   "A1_differs_from_skip_upscale_0.003": true,
+   "mix_0.003_equals_skip_upscale": true,
+   "A1_max_column_p": 0.004000000189989805,
+   "skip_upscale_max_column_p": 0.0020000000949949026
+  },
+  "Z": {
+   "mix_0.006_equals_A1_bitwise": true,
+   "A1_differs_from_skip_upscale_0.003": true,
+   "mix_0.003_equals_skip_upscale": true,
+   "A1_max_column_p": 0.004000000189989805,
+   "skip_upscale_max_column_p": 0.0020000000949949026
+  }
+ },
+ "phase_c": {
+  "A4_our_route": {
+   "A5_control_n": 397,
+   "A5_control_residual_zero": 397,
+   "A5_control_preL_equal": 397
+  },
+  "A5": {
+   "A5_control_p0.003_n": 397,
+   "A5_control_p0.003_ok_our_f64": 397,
+   "A5_control_p0.003_ok_nvidia_fp32": 397,
+   "A5_control_p0.006_n": 397,
+   "A5_control_p0.006_ok_our_f64": 397,
+   "A5_control_p0.006_ok_nvidia_fp32": 397,
+   "A5_control_decisions_equal_our_f64_vs_nvidia_fp32": 397,
+   "A5_control_residual_equal": 397
+  },
+  "B7": {
+   "a0_is_fp16_exact": true,
+   "rounded_logits_identical": true
+  }
+ },
+ "phase_c_disagreements": 0,
+ "output": {
+  "file": "nvidia_targets_a5v3_controls_d9.npz",
+  "sha256": "01289f57005b80690e4556e30e166496eee0153b3a09d20d65854dcb69b0ac65",
+  "rows": 397,
+  "trainX": [
+   397,
+   4,
+   9,
+   9,
+   9
+  ],
+  "trainY": [
+   397,
+   4,
+   9,
+   9,
+   9
+  ]
+ },
+ "criteria": {
+  "phase_a3_all_fields_equal": true,
+  "b2_converted_and_pass": true,
+  "b2_input_equal_all_channels": true,
+  "b2_module_input_equal": true,
+  "b2_obs_equal": true,
+  "b2_target_residual_zero_nvidia": true,
+  "b2_target_preL_equal_nvidia": true,
+  "b2_no_p0_columns": true,
+  "c_target_residual_zero_our": true,
+  "c_target_preL_equal_our": true,
+  "c_a0_right_both_p_both_routes": true,
+  "output_rows": true,
+  "no_certified_rows": true
+ },
+ "verdict": "PASS"
+}

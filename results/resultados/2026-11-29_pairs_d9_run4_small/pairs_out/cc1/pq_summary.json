@@ -1,0 +1,73 @@
+{
+ "blocks_recorded": 0,
+ "exit_code": 0,
+ "f64": {
+  "passes": 2579,
+  "seconds": 148.00817966461182,
+  "seconds_per_pass": 0.05738975558922521
+ },
+ "failing_pairs_f64": 0,
+ "ledger": {
+  "interrupted_not_recorded": [],
+  "never_added_to": "the ledgers of rule 3 of the audit (REGLAS_DE_PARADA.md): this study has its own",
+  "this_run": {
+   "f64:crosscheck": 2579,
+   "f64:pairs": 0,
+   "f64:port_check": 256,
+   "f64:rule2": 2,
+   "f64:selfcheck": 0,
+   "interval": 0,
+   "screen:crosscheck": 250000,
+   "screen:pairs": 0,
+   "screen:port_check": 256,
+   "screen:rule2": 2,
+   "screen:selfcheck": 396
+  },
+  "uses": {
+   "f64:crosscheck": 2579,
+   "f64:pairs": 0,
+   "f64:port_check": 256,
+   "f64:rule2": 2,
+   "f64:selfcheck": 0,
+   "interval": 0,
+   "screen:crosscheck": 250000,
+   "screen:pairs": 0,
+   "screen:port_check": 256,
+   "screen:rule2": 2,
+   "screen:selfcheck": 396
+  }
+ },
+ "mode": "crosscheck",
+ "next_block": null,
+ "part": null,
+ "plan_sha256": "e0b713bf2db563de1df56429123fafd0671dee76faea522c712206ab28554788",
+ "seconds_total": 419.78912711143494,
+ "status": "ended normally",
+ "study": "PLAN_ESTUDIO_PAREJAS_D9.md",
+ "throughput": {
+  "blocks": [
+   [
+    "X-0000",
+    220.71735858917236,
+    2579
+   ]
+  ],
+  "pairs": 250000,
+  "pairs_per_second": 1132.670314641325,
+  "seconds_screening": 220.71735858917236
+ },
+ "timing_seconds": {
+  "bookkeeping": 0.08094191551208496,
+  "close": 0.3023641109466553,
+  "encode": 0.0,
+  "launch": 194.10687398910522,
+  "matching": 1.3000872135162354,
+  "postprocess": 21.500457048416138,
+  "sample_hash": 0.45365238189697266,
+  "units": 2.3445849418640137,
+  "wait": 0.9204714298248291
+ },
+ "utc": "2026-11-29T09:24:30Z",
+ "verdict": null,
+ "worker": "cc1"
+}

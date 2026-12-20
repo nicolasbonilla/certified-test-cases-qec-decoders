@@ -1,0 +1,6 @@
+the ledger of rule 3 reached the cap of 500,000 exactly as every family ended on its own (no family was stopped by the guard): rule 3 stops the search in the Accurate model (unless the session stops or the checks after the search did not pass: the summary says so)
+more than 2,000 hits in a basis: only the first 2,000 in evaluation order were sent to NVIDIA's module; the others are 'not decided' for R4.2 (plan section 3)
+NVIDIA's repository was cloned at the pinned commit because the search found hits; NVIDIA's code runs on the hit rows only (no zero-syndrome row, no calibration row), with the machine's own cuBLAS setting (CUBLAS_WORKSPACE_CONFIG not set), as in sessions 1-3
+confirm_hits.py skipped my 16-bit emulation (information only) because of the number of hits
+R4.3 did not complete (exit code 137; /kaggle/temp/ideaA_work/session4/logs/04_r43.log): the hits without R4.3 are 'not decided'
+R4.4 did not reach every (hit, p): less than 0.5 min were left of the step's time limit (18 min); those not reached are 'not decided' (counted)

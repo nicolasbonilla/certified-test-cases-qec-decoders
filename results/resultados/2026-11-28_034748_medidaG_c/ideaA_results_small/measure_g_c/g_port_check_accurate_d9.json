@@ -1,0 +1,106 @@
+{
+ "cases": [
+  {
+   "basis": "X",
+   "decisions_differing_inside_the_margin": 0,
+   "decisions_differing_outside_the_margin": 0,
+   "delta_all": {
+    "largest": 3.296410300634989e-05,
+    "median": 2.2780943600864134e-05,
+    "n": 100,
+    "q999": 3.284396423186919e-05
+   },
+   "delta_near": {
+    "largest": 3.1754386555782332e-06,
+    "median": 0.0,
+    "n": 100,
+    "q999": 3.1675145803942148e-06
+   },
+   "inputs": 100,
+   "inputs_violating_a_limit": 0,
+   "inputs_with_a_screen_decision_inside_the_margin": 0,
+   "non_finite_screen_logits": 0,
+   "order": 4,
+   "p": 0.0015,
+   "seconds_my_copy": 6.240846633911133,
+   "seconds_screen": 0.15083980560302734,
+   "seed": 20890040,
+   "violations": []
+  },
+  {
+   "basis": "Z",
+   "decisions_differing_inside_the_margin": 0,
+   "decisions_differing_outside_the_margin": 0,
+   "delta_all": {
+    "largest": 3.5237331147186524e-05,
+    "median": 2.3998684527626324e-05,
+    "n": 100,
+    "q999": 3.516052040484396e-05
+   },
+   "delta_near": {
+    "largest": 1.0478676318870228e-05,
+    "median": 0.0,
+    "n": 100,
+    "q999": 9.873139088856764e-06
+   },
+   "inputs": 100,
+   "inputs_violating_a_limit": 0,
+   "inputs_with_a_screen_decision_inside_the_margin": 0,
+   "non_finite_screen_logits": 0,
+   "order": 4,
+   "p": 0.0015,
+   "seconds_my_copy": 6.139512777328491,
+   "seconds_screen": 0.20908856391906738,
+   "seed": 20890041,
+   "violations": []
+  }
+ ],
+ "finished_utc": "2026-11-28T00:05:58Z",
+ "inputs_in_all": 200,
+ "limits": {
+  "delta_all": 0.01,
+  "delta_near": 0.001,
+  "margin": 0.014029439426623824,
+  "near": 1.0
+ },
+ "made_by": "f_measure.Measurement.port_check, unchanged; this record is filed under G's name",
+ "passed": true,
+ "plan": "PLAN_MEDIDA_G.md section 2: a port check at each (d, p), 100 sampled shots per basis, the limits of session 6 (for the Accurate model too); model accurate, d = 9",
+ "screen": {
+  "block_shots_fixed": null,
+  "calls": 2,
+  "cols_bytes": 2000000000.0,
+  "cpu_fallback": false,
+  "device": "cuda",
+  "dtype": "float32",
+  "gpu_capability": [
+   7,
+   5
+  ],
+  "gpu_name": "Tesla T4",
+  "layers": 6,
+  "max_block_shots": 64,
+  "on_gpu": true,
+  "seconds_launching_and_waiting": 0.19827032089233398,
+  "settings": {
+   "allow_tf32_cudnn": false,
+   "allow_tf32_matmul": false,
+   "cublas_workspace_config": ":4096:8",
+   "cuda_available": true,
+   "cuda_runtime": "13.0",
+   "cudnn_benchmark": false,
+   "cudnn_deterministic": true,
+   "cudnn_version": 92700,
+   "deterministic_algorithms": true,
+   "errors_while_setting": {},
+   "float32_matmul_precision": "highest",
+   "torch": "2.11.0+cu130"
+  },
+  "shots": 2,
+  "tf32_probe_exact": true,
+  "weights_sha256": "a78bc059543aca37a56ca6c7c4ebb791df7830f274a3bfc773e6605ce07e925b",
+  "what": "PyTorch port of src/model.py (im2col + torch.matmul per block, bias added after, GELU tanh), written from model.py, not from NVIDIA's code; its decisions decide nothing by themselves"
+ },
+ "started_utc": "2026-11-28T00:05:45Z",
+ "statement": "the screen's soundness rests on measured differences, not on a proof"
+}

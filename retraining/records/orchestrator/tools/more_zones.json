@@ -1,0 +1,26 @@
+{
+  "_what": "Extra Google Cloud zones that run_job.sh may try when the registered zones have no free NVIDIA L4 (orchestrator/tools/more_zones.py; osf_registration/DEVIATIONS_LOG.md, 2026-12-09). Same machine type, GPU model, image, code and settings as the registered venue. This file is pinned by SHA-256 in more_zones.py: after any edit run `more_zones.py make` and update the two constants.",
+  "machine": "g2-standard-8",
+  "registered_region": "europe-west4",
+  "registered_zones": ["europe-west4-a", "europe-west4-b", "europe-west4-c"],
+  "extra": [
+    {"region": "us-central1", "zones": ["us-central1-a", "us-central1-b", "us-central1-c"], "standard": 0.8536, "spot": 0.5108},
+    {"region": "us-east1", "zones": ["us-east1-b", "us-east1-c", "us-east1-d"], "standard": 0.8536, "spot": 0.5108},
+    {"region": "us-west1", "zones": ["us-west1-a", "us-west1-b", "us-west1-c"], "standard": 0.8536, "spot": 0.5108},
+    {"region": "us-east4", "zones": ["us-east4-a", "us-east4-c"], "standard": 0.8508, "spot": 0.4741},
+    {"region": "europe-west1", "zones": ["europe-west1-b", "europe-west1-c"], "standard": 0.9399, "spot": 0.5625},
+    {"region": "northamerica-northeast1", "zones": ["northamerica-northeast1-b", "northamerica-northeast1-c"], "standard": 0.9399, "spot": 0.5597},
+    {"region": "northamerica-northeast2", "zones": ["northamerica-northeast2-a", "northamerica-northeast2-b"], "standard": 0.9399, "spot": 0.561},
+    {"region": "us-west4", "zones": ["us-west4-a", "us-west4-c"], "standard": 0.9614, "spot": 0.5755},
+    {"region": "europe-west2", "zones": ["europe-west2-a", "europe-west2-b"], "standard": 0.9719, "spot": 0.5832},
+    {"region": "europe-west3", "zones": ["europe-west3-a", "europe-west3-b"], "standard": 1.006, "spot": 0.6036}
+  ],
+  "prices_read": "2026-12-17",
+  "max_age_days": 14,
+  "prices_source": "https://gcloud-compute.com/g2-standard-8.html, table 'Price per Region', columns Hour (on-demand) and Spot, page line 'Last Update: Sun Dec 13 02:51:21 2026 (GMT)', read 2026-12-17 (the European prices equal those read on 2026-12-09). The page states no currency; USD assumed and counted 1:1 in EUR, as in gcp_kit/prices.json. The europe-west1 and europe-west4 values equal those already in gcp_kit/prices.json.",
+  "zones_source": "gcloud compute machine-types list --filter='name=g2-standard-8 AND zone~^europe' (2026-12-09): europe-west1-b/c, europe-west2-a/b, europe-west3-a/b, europe-west4-a/b/c, europe-west6-b/c. Regional quota NVIDIA_L4_GPUS = 1 and PREEMPTIBLE_NVIDIA_L4_GPUS = 1 in each (gcloud compute regions list, 2026-12-09); the global quota stays one GPU. North America: gcloud compute accelerator-types list and regions describe (2026-12-17), same quotas.",
+  "transfer_eur_per_attempt": 0.30,
+  "transfer_basis": "A VM in an extra region pulls wheels/ (4.69 GB), code/ and data/ (under 0.1 GB) from the bucket in europe-west4 and writes about 0.3 GB of checkpoints and outputs back (gcloud storage du, 2026-12-09): about 5 GB between two European regions per attempt. Google's published rate for data moved between regions of the same continent is USD 0.02 per GB (not re-read on 2026-12-09); EUR 0.15 per attempt allowed for USD 0.03 per GB; since 2026-12-17 EUR 0.30 for every attempt, for USD 0.05 to 0.06 per GB between Europe and North America.",
+  "min_headroom_eur": 6.0,
+  "spot_safety_factor": 1.25
+}

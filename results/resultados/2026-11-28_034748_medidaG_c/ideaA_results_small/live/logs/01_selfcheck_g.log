@@ -1,0 +1,142 @@
+pass  test_measure_g.test_pure_every_branch_of_g01_g02_g03_g07                                    0.00s
+pass  test_measure_g.test_pure_no_ledger_of_rule_3_or_of_f_is_named                               0.00s
+pass  test_measure_g.test_pure_nothing_heavy_is_imported_by_the_pure_modules                      0.00s
+pass  test_measure_g.test_pure_r_of_c_and_the_five_pairs                                          0.00s
+pass  test_measure_g.test_pure_the_added_configuration                                            0.01s
+pass  test_measure_g.test_pure_the_caps_of_the_ledgers_and_the_one_run_rule                       0.03s
+pass  test_measure_g.test_pure_the_counts_of_the_pairs_on_made_up_shots                           0.02s
+INFO power order1_F_ratio               order 1: m = 485, q = 0.6041, exact power 0.9812 (the plan says about 0.97)
+INFO power order1_lower_end_of_F        order 1: m = 438, q = 0.5625, exact power 0.5336 (the plan says about 0.55)
+INFO power order2_F_ratio               order 2: m = 206, q = 0.7031, exact power 0.9997 (the plan says above 0.99)
+INFO power order2_lower_end_of_F        order 2: m = 171, q = 0.6435, exact power 0.8850 (the plan says about 0.9)
+INFO power order3_rate_1e-5_ratio_1.5   order 3: m = 162, q = 0.6232, exact power 0.7141 (the plan says about 0.7)
+INFO power order3_rate_4e-6_ratio_1.5   order 3: m =  65, q = 0.6232, exact power 0.2234 (the plan says about 0.25)
+INFO power order3_rate_7e-6_ratio_1.3   order 3: m = 102, q = 0.5820, exact power 0.1512 (the plan says about 0.2)
+INFO power order3_rate_7e-6_ratio_1.5   order 3: m = 114, q = 0.6232, exact power 0.5451 (the plan says about 0.45)
+INFO power order4_ratio_0.8             order 4: m = 333, q = 0.4248, exact power 0.5912 (the plan says about one half)
+INFO power order4_ratio_1.2             order 4: m = 434, q = 0.5578, exact power 0.4470 (the plan says about one half)
+INFO power order4_ratio_1.3             order 4: m = 459, q = 0.5820, exact power 0.8431 (the plan says about 0.8)
+pass  test_measure_g.test_pure_the_exact_power_of_plan_section_2                                  1.22s
+[g_vendor 2026-11-28T00:03:50Z] AN UNEXPECTED ERROR OF THE VENDOR STEP: vendor-orders failed
+[g_vendor 2026-11-28T00:03:50Z] DEFECT:  M conf/config_public.yaml
+pass  test_measure_g.test_pure_the_exit_code_of_a_run                                             0.02s
+INFO SHA-256 of PLAN_MEDIDA_G.md (the copy next to src/ and vm/): 2f2e7074dc8843084355978d5f2a7900e11001a5f7dcbd7c762207154a208d02
+INFO pinned in src/g_core.py (PLAN_G_SHA256):              2f2e7074dc8843084355978d5f2a7900e11001a5f7dcbd7c762207154a208d02
+INFO the plan of the project is not on this machine: only the copy is checked against the pin
+pass  test_measure_g.test_pure_the_plan_pin_and_its_copy                                          0.00s
+pass  test_measure_g.test_pure_the_rows_of_the_file_handed_to_nvidias_code                        0.01s
+INFO notebook_g_a is not on this machine (the notebooks are not part of the code dataset)
+INFO notebook_g_b is not on this machine (the notebooks are not part of the code dataset)
+INFO notebook_g_c is not on this machine (the notebooks are not part of the code dataset)
+INFO notebook_g_t is not on this machine (the notebooks are not part of the code dataset)
+INFO notebook_g_selfcheck is not on this machine (the notebooks are not part of the code dataset)
+pass  test_measure_g.test_pure_the_run_script_and_the_notebooks                                   0.00s
+pass  test_measure_g.test_pure_the_sample_fixed_by_a_hash                                         0.04s
+pass  test_measure_g.test_pure_the_seeds_and_their_disjointness                                   0.00s
+pass  test_measure_g.test_pure_the_summary_from_made_up_files                                     1.21s
+pass  test_measure_g.test_pure_the_table_the_models_and_the_minutes                               0.00s
+REFUSED: the ledger /tmp/measure_g_test_ry45il2n/g_ledger.json is that of a run G-A that was already made (stopped with exit 15 (the screen disagrees with my copy); 0 screened shots, 0 rows handed to NVIDIA's code)
+ledger /tmp/measure_g_test_ry45il2n/refused/g_ledger.json: an earlier start of run G-A that drew no shot and handed no row to NVIDIA's code: its passes are carried
+the one-run rule: no ledger of a run G-A that was already made was found
+[g_vendor 2026-11-28T00:03:51Z] DEFECT: the file for NVIDIA's code is not the one of its index
+[g_vendor 2026-11-28T00:03:51Z] order 3: DEFECT
+[g_vendor 2026-11-28T00:03:51Z] ERROR: AN UNEXPECTED ERROR OF ONE OF MY OWN PROGRAMS (plan section 7, reading 20; not NVIDIA's code): the record of the added configuration (g_config_k3.json), written by the set-up, is missing or unreadable
+[g_vendor 2026-11-28T00:03:51Z] order 3: an unexpected error
+[g_vendor 2026-11-28T00:03:51Z] ERROR: AN UNEXPECTED ERROR OF ONE OF MY OWN PROGRAMS (plan section 7, reading 20; not NVIDIA's code): g_dump.py's guard ended the dump (exit 3): the driver would have run NVIDIA's code with another configuration than the added file, which g_dump.py add-configs had checked: my two programs disagree
+[g_vendor 2026-11-28T00:03:51Z] order 3: an unexpected error
+[g_vendor 2026-11-28T00:03:51Z] ERROR: AN UNEXPECTED ERROR OF ONE OF MY OWN PROGRAMS (plan section 7, reading 20; not NVIDIA's code): the dump ended by itself (exit code 1) and left no MANIFEST.json in /tmp/measure_g_test_h20plflw/nvidia_k3: it ended in our driver before any of NVIDIA's runs was recorded
+[g_vendor 2026-11-28T00:03:51Z] order 3: an unexpected error
+[g_vendor 2026-11-28T00:03:51Z] ERROR: AN UNEXPECTED ERROR OF ONE OF MY OWN PROGRAMS (plan section 7, reading 20; not NVIDIA's code): the dump ended by itself (exit code 2) and left no MANIFEST.json in /tmp/measure_g_test_h20plflw/nvidia_k3: it ended in our driver before any of NVIDIA's runs was recorded
+[g_vendor 2026-11-28T00:03:51Z] order 3: an unexpected error
+[g_vendor 2026-11-28T00:03:51Z] incomplete: NVIDIA's code left no dump (no MANIFEST.json in /tmp/measure_g_test_h20plflw/nvidia_k3): the dump ran out of its minutes
+[g_vendor 2026-11-28T00:03:51Z] order 3: the order has NO vendor's outcomes (no check failed)
+[g_vendor 2026-11-28T00:03:51Z] incomplete: NVIDIA's code left no dump (no MANIFEST.json in /tmp/measure_g_test_h20plflw/nvidia_k3): the dump ran out of its minutes
+[g_vendor 2026-11-28T00:03:51Z] order 3: the order has NO vendor's outcomes (no check failed)
+[g_vendor 2026-11-28T00:03:51Z] incomplete: NVIDIA's code left no dump (no MANIFEST.json in /tmp/measure_g_test_h20plflw/nvidia_k3): the dump ran out of its minutes
+[g_vendor 2026-11-28T00:03:51Z] order 3: the order has NO vendor's outcomes (no check failed)
+[g_vendor 2026-11-28T00:03:51Z] ERROR: AN UNEXPECTED ERROR OF ONE OF MY OWN PROGRAMS (plan section 7, reading 20; not NVIDIA's code): the dump ended by itself (exit code 137) and left no MANIFEST.json in /tmp/measure_g_test_h20plflw/nvidia_k3: it ended in our driver before any of NVIDIA's runs was recorded
+[g_vendor 2026-11-28T00:03:51Z] order 3: an unexpected error
+[g_vendor 2026-11-28T00:03:51Z] ERROR: AN UNEXPECTED ERROR OF ONE OF MY OWN PROGRAMS (plan section 7, reading 20; not NVIDIA's code): the case fast_d11_T11_p0.0015 left no case.json and the dump did not run out of its minutes (exit code 2; case fast_d11_T11_p0.0015 crashed: ValueError: the shots file is refused): it ended in our driver before any of NVIDIA's runs was recorded
+[g_vendor 2026-11-28T00:03:51Z] order 3: an unexpected error
+[g_vendor 2026-11-28T00:03:51Z] incomplete: NVIDIA's code did not finish the case fast_d11_T11_p0.0015 (no case.json): the dump ran out of its minutes; case fast_d11_T11_p0.0015 crashed: ValueError: the shots file is refused
+[g_vendor 2026-11-28T00:03:51Z] order 3: the order has NO vendor's outcomes (no check failed)
+[g_vendor 2026-11-28T00:03:51Z] ERROR: AN UNEXPECTED ERROR OF ONE OF MY OWN PROGRAMS (plan section 7, reading 20; not NVIDIA's code): the dump was not asked for the 256 rows of the file only (shots 256, no_zero_row False): the arguments of my run script
+[g_vendor 2026-11-28T00:03:51Z] order 3: an unexpected error
+pass  test_measure_g.test_pure_who_failed_and_what_a_run_is                                       0.07s
+[2026-11-28T00:03:53Z +     5.0s] FLAG: THE NETWORK OF PART fast d=9 IS NOT THE RELEASED MODEL: random-network-of-the-self-checks-of-measurement-F-4x12x12x4-seed-20261126-bias--0.6 (a self-check)
+[2026-11-28T00:03:53Z +     5.0s] part fast, d = T = 9: network of 3 convolutions, SHA-256 random-network-of-the-self-checks-of-measurement-F-4x12x12x4-seed-20261126-bias--0.6; margin of rule 1b 0.0143808391484014919
+[2026-11-28T00:03:53Z +     5.0s] double precision: inline
+[2026-11-28T00:03:57Z +     9.0s] screen: cpu, float32, blocks of 64 shots
+[2026-11-28T00:03:57Z +     9.0s] FLAG: the screen runs on the processor (its CPU fallback), not on a graphics card
+[2026-11-28T00:03:58Z +     9.2s] circuits and matchers at d=9 T=9 for 2 order(s) and 2 bases (0.2 s)
+[2026-11-28T00:03:58Z +     9.9s] stop rule 2: no decision equals 1 on the zero syndrome (my copy and the screen; 4 case(s))
+[2026-11-28T00:03:58Z +    10.1s] port check p=0.004 basis X: 12 inputs; largest difference near the threshold 2.8276237362678813e-06, over all decisions 5.5700745984488265e-06; 0 inputs violate a limit; 0 screen logits not finite; my copy 0.004 s per pass
+[2026-11-28T00:03:59Z +    10.3s] port check p=0.004 basis Z: 12 inputs; largest difference near the threshold 3.135954770416838e-06, over all decisions 6.671954155379467e-06; 0 inputs violate a limit; 0 screen logits not finite; my copy 0.003 s per pass
+[2026-11-28T00:03:59Z +    10.6s] port check p=0.003 basis X: 12 inputs; largest difference near the threshold 3.4329035984992373e-06, over all decisions 4.071953248807603e-06; 0 inputs violate a limit; 0 screen logits not finite; my copy 0.003 s per pass
+[2026-11-28T00:03:59Z +    10.8s] port check p=0.003 basis Z: 12 inputs; largest difference near the threshold 2.6035868737617207e-06, over all decisions 4.740589041318799e-06; 0 inputs violate a limit; 0 screen logits not finite; my copy 0.003 s per pass
+[2026-11-28T00:03:59Z +    10.8s] port check passed: 48 inputs
+[2026-11-28T00:03:59Z +    10.8s] ===== p = 0.004 (order 1): up to 2 blocks of 200 shots per basis, time limit 60 min =====
+[2026-11-28T00:04:00Z +    11.5s] order 1 p=0.004 X block 0 (seed 40377000): 200 shots screened in 0.7 s (288 shots/s; 288 over the run); by the screen: both right 101, pipeline wrong only 97, matcher wrong only 1, both wrong 1; inside the margin 200 (both right: 101); to double precision: 98 of D + 1 of W + 14 of S
+[2026-11-28T00:04:01Z +    12.6s] order 1 p=0.004 Z block 0 (seed 40427000): 200 shots screened in 0.7 s (307 shots/s; 297 over the run); by the screen: both right 96, pipeline wrong only 102, matcher wrong only 1, both wrong 1; inside the margin 200 (both right: 96); to double precision: 103 of D + 1 of W + 18 of S
+[2026-11-28T00:04:02Z +    13.7s] order 1 p=0.004 X block 1 (seed 40377001): 200 shots screened in 0.6 s (308 shots/s; 301 over the run); by the screen: both right 81, pipeline wrong only 119, matcher wrong only 0, both wrong 0; inside the margin 200 (both right: 81); to double precision: 119 of D + 0 of W + 7 of S
+[2026-11-28T00:04:03Z +    14.8s] order 1 p=0.004 Z block 1 (seed 40427001): 200 shots screened in 0.6 s (313 shots/s; 304 over the run); by the screen: both right 107, pipeline wrong only 92, matcher wrong only 1, both wrong 0; inside the margin 200 (both right: 107); to double precision: 93 of D + 0 of W + 10 of S
+[2026-11-28T00:04:04Z +    15.2s] p = 0.004: complete; shots made: X 400, Z 400; 0.1 min
+[2026-11-28T00:04:04Z +    15.2s] ===== p = 0.003 (order 2): up to 2 blocks of 200 shots per basis, time limit 60 min =====
+[2026-11-28T00:04:04Z +    15.9s] order 2 p=0.003 X block 0 (seed 40477000): 200 shots screened in 0.6 s (310 shots/s; 305 over the run); by the screen: both right 98, pipeline wrong only 102, matcher wrong only 0, both wrong 0; inside the margin 200 (both right: 98); to double precision: 102 of D + 0 of W + 16 of S
+[2026-11-28T00:04:05Z +    17.0s] order 2 p=0.003 Z block 0 (seed 40527000): 200 shots screened in 0.6 s (311 shots/s; 306 over the run); by the screen: both right 90, pipeline wrong only 110, matcher wrong only 0, both wrong 0; inside the margin 200 (both right: 90); to double precision: 110 of D + 0 of W + 7 of S
+[2026-11-28T00:04:06Z +    18.1s] order 2 p=0.003 X block 1 (seed 40477001): 200 shots screened in 0.7 s (297 shots/s; 305 over the run); by the screen: both right 92, pipeline wrong only 107, matcher wrong only 0, both wrong 1; inside the margin 200 (both right: 92); to double precision: 107 of D + 1 of W + 8 of S
+[2026-11-28T00:04:08Z +    19.2s] order 2 p=0.003 Z block 1 (seed 40527001): 200 shots screened in 0.6 s (311 shots/s; 306 over the run); by the screen: both right 99, pipeline wrong only 101, matcher wrong only 0, both wrong 0; inside the margin 200 (both right: 99); to double precision: 101 of D + 0 of W + 11 of S
+[2026-11-28T00:04:08Z +    19.7s] p = 0.003: complete; shots made: X 400, Z 400; 0.1 min
+[2026-11-28T00:04:08Z +    19.7s] END: exit code 0 (every order of the run ran to its number of shots)
+INFO a run like G-A at d = 9: 927 shots of E stored and checked against pipeline.run_pipeline in double precision; 24 s
+[g_vendor 2026-11-28T00:04:18Z] order 1: 256 rows per basis for NVIDIA's code (shots of E: X 239, Z 225); 2560 passes to reserve and 4 warm-up rows
+[g_vendor 2026-11-28T00:04:18Z] order 1: 2564 passes of NVIDIA's module reserved in g_ledger.json before the dump
+[g_vendor 2026-11-28T00:04:20Z] order 1: the order HAS THE VENDOR'S OUTCOMES
+[g_vendor 2026-11-28T00:04:22Z] HARD: CIRCUIT (rule 1a) order 1 basis X: the circuit that NVIDIA's code built from the added configuration is not my circuit at p = 0.004
+[g_vendor 2026-11-28T00:04:22Z] HARD: CIRCUIT (rule 1a) order 1 basis Z: the circuit that NVIDIA's code built from the added configuration is not my circuit at p = 0.004
+[g_vendor 2026-11-28T00:04:22Z] order 1: A CHECK THAT STOPS FAILED (exit 11)
+[g_vendor 2026-11-28T00:04:24Z] HARD: INPUT (rule 1a) order 1 basis X: NVIDIA's network input differs from mine on 1 rows
+[g_vendor 2026-11-28T00:04:24Z] HARD: INPUT (rule 1a) order 1 basis Z: NVIDIA's network input differs from mine on 1 rows
+[g_vendor 2026-11-28T00:04:24Z] order 1: A CHECK THAT STOPS FAILED (exit 11)
+[g_vendor 2026-11-28T00:04:26Z] HARD: INPUT (rule 1a) order 1 basis X asshipped_nocompile: NVIDIA's network input in this run is not, on every row, the input saved from run fp64, which is compared with mine (the driver records False)
+[g_vendor 2026-11-28T00:04:26Z] HARD: INPUT (rule 1a) order 1 basis Z asshipped_nocompile: NVIDIA's network input in this run is not, on every row, the input saved from run fp64, which is compared with mine (the driver records False)
+[g_vendor 2026-11-28T00:04:26Z] order 1: A CHECK THAT STOPS FAILED (exit 11)
+[g_vendor 2026-11-28T00:04:29Z] HARD: MATCHER (rule 1a) order 1 basis X: PyMatching alone of NVIDIA's code differs from mine on 1 rows
+[g_vendor 2026-11-28T00:04:29Z] HARD: MATCHER (rule 1a) order 1 basis Z: PyMatching alone of NVIDIA's code differs from mine on 1 rows
+[g_vendor 2026-11-28T00:04:29Z] order 1: A CHECK THAT STOPS FAILED (exit 11)
+[g_vendor 2026-11-28T00:04:31Z] HARD: MATCHER (rule 1a) order 1 basis X runner_compile0: PyMatching alone of NVIDIA's unmodified program differs from mine on 1 rows
+[g_vendor 2026-11-28T00:04:31Z] HARD: MATCHER (rule 1a) order 1 basis Z runner_compile0: PyMatching alone of NVIDIA's unmodified program differs from mine on 1 rows
+[g_vendor 2026-11-28T00:04:31Z] order 1: A CHECK THAT STOPS FAILED (exit 11)
+[g_vendor 2026-11-28T00:04:33Z] HARD: REAL DIFFERENCE (rule 1a) order 1 basis X: 1 decisions of NVIDIA's double precision differ from mine
+[g_vendor 2026-11-28T00:04:33Z] order 1: A CHECK THAT STOPS FAILED (exit 11)
+[g_vendor 2026-11-28T00:04:35Z] HARD: REAL DIFFERENCE (rule 1a) order 1 basis X: the residual of NVIDIA's double precision differs from mine on 1 rows
+[g_vendor 2026-11-28T00:04:35Z] HARD: REAL DIFFERENCE (rule 1a) order 1 basis Z: the residual of NVIDIA's double precision differs from mine on 1 rows
+[g_vendor 2026-11-28T00:04:35Z] order 1: A CHECK THAT STOPS FAILED (exit 11)
+[g_vendor 2026-11-28T00:04:37Z] HARD: REAL DIFFERENCE (rule 1a) order 1 basis X: the prediction of NVIDIA's double precision differs from mine on 1 rows
+[g_vendor 2026-11-28T00:04:37Z] HARD: REAL DIFFERENCE (rule 1a) order 1 basis Z: the prediction of NVIDIA's double precision differs from mine on 1 rows
+[g_vendor 2026-11-28T00:04:37Z] order 1: A CHECK THAT STOPS FAILED (exit 11)
+[g_vendor 2026-11-28T00:04:40Z] HARD: REAL DIFFERENCE (rule 1a) order 1 basis X: NVIDIA's double-precision logits differ from mine by more than one millionth on 256 rows (largest difference 1.000e-04)
+[g_vendor 2026-11-28T00:04:40Z] HARD: REAL DIFFERENCE (rule 1a) order 1 basis Z: NVIDIA's double-precision logits differ from mine by more than one millionth on 256 rows (largest difference 1.000e-04)
+[g_vendor 2026-11-28T00:04:40Z] order 1: A CHECK THAT STOPS FAILED (exit 11)
+[g_vendor 2026-11-28T00:04:42Z] HARD: REAL DIFFERENCE (rule 1b) order 1 basis X asshipped: 1 decisions differ from mine while my double-precision logit is outside the margin 0.0143808391484014919
+[g_vendor 2026-11-28T00:04:42Z] order 1: A CHECK THAT STOPS FAILED (exit 11)
+[g_vendor 2026-11-28T00:04:44Z] HARD: STOP RULE 2 order 1 basis X runner_compile1: NVIDIA's unmodified program changes the zero-syndrome row
+[g_vendor 2026-11-28T00:04:44Z] HARD: STOP RULE 2 order 1 basis Z runner_compile1: NVIDIA's unmodified program changes the zero-syndrome row
+[g_vendor 2026-11-28T00:04:44Z] order 1: A CHECK THAT STOPS FAILED (exit 11)
+[g_vendor 2026-11-28T00:04:46Z] incomplete: order 1 basis X: NVIDIA's run asshipped_nocompile returned arrays that are not those of the 256 rows handed in
+[g_vendor 2026-11-28T00:04:46Z] incomplete: order 1 basis Z: NVIDIA's run asshipped_nocompile returned arrays that are not those of the 256 rows handed in
+[g_vendor 2026-11-28T00:04:46Z] order 1: the order has NO vendor's outcomes (no check failed)
+[g_vendor 2026-11-28T00:04:48Z] incomplete: order 1 basis X: NVIDIA's unmodified program (compile1) did not return the 256 rows through its launcher (status ok, method inprocess, 256 rows; None)
+[g_vendor 2026-11-28T00:04:48Z] incomplete: order 1 basis Z: NVIDIA's unmodified program (compile1) did not return the 256 rows through its launcher (status ok, method inprocess, 256 rows; None)
+[g_vendor 2026-11-28T00:04:48Z] order 1: the order has NO vendor's outcomes (no check failed)
+[g_vendor 2026-11-28T00:04:51Z] order 1: the order HAS THE VENDOR'S OUTCOMES
+[g_vendor 2026-11-28T00:04:53Z] DEFECT: the dump was made from another file (SHA-256 0000000000000000000000000000000000000000000000000000000000000000, this order's da80679e76e4d1bbe8dc20f8aa7dbee36596ea87e28f665a5171636c5bf8ec0f)
+[g_vendor 2026-11-28T00:04:53Z] order 1: DEFECT
+[2026-11-28T00:04:53Z +    64.3s] END: exit code 10 (stopped early): REFUSED: the ledger /tmp/measure_g_test_88bfslah/g_ledger.json is that of a run G-A that was already made (a block of the table was drawn; rows were handed to NVIDIA's code; 1600 screened shots, 512 rows handed to NVIDIA's code).  PLAN_MEDIDA_G.md section 2: 'One run of G-A, one of G-B and one of G-C'; section 5: a later start refuses.  Nothing is run
+pass  test_measure_g.test_real_a_small_run_the_file_and_the_comparison_at_d9                     61.66s
+INFO versions: stim 1.16.0, pymatching 2.4.0, numpy 2.1.3, torch 2.11.0+cu130
+INFO the released accurate weight file: 6 convolutions, SHA-256 as pinned; NO forward pass was made with it
+pass  test_measure_g.test_real_the_pins_of_the_earlier_sessions                                   0.07s
+------------------------------------------------------------------------------
+tests passed: 19   failed: 0   total time: 64.4s
+RESULT: OK

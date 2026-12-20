@@ -1,0 +1,17 @@
+% tables/tab_rt_guards.tex -- written by paper/retraining/make_retraining_tables.py; do not edit by hand.
+% inputs file SHA-256 46f84399dd688d279eb2d20095312fb7579e5dbcfa1cb6e3a9ec7ffa110dc7dc; written 2026-12-20 03:47 UTC
+
+\begin{table*}[tbp]
+\caption{\textbf{Guards against ``fixing by correcting less''} (A3 against A0 at $d=9$, counts summed over the six lists of each $p$). SDR: raw over residual detection events; must be $\geq0.95\,\mathrm{SDR}(\mathrm{A0})$. Empty: fraction of shots with an empty pre-decoder output; must be $\leq$ A0's $+1$ percentage point. Load: mean residual detection events; must be $\leq1.05\times$ A0's. All must hold for H1, H2a and H2c to count. The ``corrects less'' index (among shots where A0 outputs something, the fraction where A3 outputs nothing) is reported, not a guard.}
+\label{tab:rt_guards}
+\footnotesize
+\begin{ruledtabular}
+\begin{tabular}{lcccccccccc}
+$p$ & SDR A0 & SDR A3 & ok & Empty A0 & Empty A3 & ok & Load A0 & Load A3 & ok & Corrects less \\
+\hline
+$0.001$ & 60.423 & 59.101 & yes & 0.79\,\% & 0.79\,\% & yes & 0.192 & 0.197 & yes & 0.00\,\% \\
+$0.003$ & 34.425 & 33.184 & yes & 0.00\,\% & 0.00\,\% & yes & 0.979 & 1.015 & yes & 0.00\,\% \\
+$0.006$ & 16.509 & 15.904 & yes & 0.00\,\% & 0.00\,\% & yes & 3.878 & 4.025 & yes & 0.00\,\% \\
+\end{tabular}
+\end{ruledtabular}
+\end{table*}

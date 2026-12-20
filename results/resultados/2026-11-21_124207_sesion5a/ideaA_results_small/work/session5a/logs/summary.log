@@ -1,0 +1,53 @@
+IDEA A -- SESSION 5, PART A -- SUMMARY (no graphics card; no new fault set evaluated by either network)
+status       : STOPPED
+reason       : the self-checks of part A failed (/kaggle/temp/ideaA_work/session5a/logs/01_selfcheck_5a.log): nothing of the plan is run
+exit code    : 14  (0 every analysis ran to its end; 14 something is incomplete; 13 a defect)
+plan SHA-256 : fdc0ebee66aadf5a99e6b78f228a8eafed9c2da8bf541b674c7b247626aaae9e  (pinned in src/s5a_inputs.py: fdc0ebee66aadf5a99e6b78f228a8eafed9c2da8bf541b674c7b247626aaae9e)
+rules SHA-256: e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a
+code hash    : fb465c41fb174f9c9725f27c1138357aefc1224555012e21d0bb6f0bfabead61;  minutes: 4 of 550;  earlier runs of part A declared: 0
+
+INCOMPLETE:
+  - A1 did not run
+  - A2 did not run
+  - A3 did not run
+  - A4 did not run
+  - A5 did not run
+
+STEPS (name, exit code, seconds):
+  00_gmpy2                         0        3
+  00_python_flint                  0        3
+  00_python_sat                    0        3
+  00_weights_fast                  0        0
+  00_model_fast                    0        0
+  00_weights_accurate              0        1
+  00_model_accurate                0        0
+  01_selfcheck_sessions_1_3        0       59
+  01_selfcheck_5a                  1       31
+
+FLAGS:
+  - the probe found something missing or not as expected (python-sat, python-flint or the rigorous library of R4.3): read /kaggle/temp/ideaA_work/session5a/logs/00_probe.log; A1's exact minimum is then 'not decided' and/or A4 'not done'
+  - STOP: the self-checks of part A failed (/kaggle/temp/ideaA_work/session5a/logs/01_selfcheck_5a.log): nothing of the plan is run
+
+INPUTS (plan section 0): 16 files of sessions 2-4 pinned; the deposit's copy 484 files, manifest 7d4a084b9d3632616539172de35346b9937b460781ea53fbbf3be8d93bbbd08e
+  certified sets: Fast d=9 490 (8 three-fault, 480 at both p), d=11 11, d=13 1; Accurate d=13 584; two proofs only: 25 translations at d=9, 1337 Accurate sets (8 more at one p only)
+
+A1. FAULT DISTANCE OF THE CIRCUITS (p = 0.006, T = d; each call in its own process, 12 GB and its time limit)
+  not run
+
+A2. THE MATCHER'S GUARANTEE (exact W_min(p); verdict of the RIGHT class on the observable-carrying part)
+  not run
+
+A3. THE RECORDED FAILURES OF PYMATCHING ALONE (no network evaluated)
+  not run
+
+A4. INDEPENDENT RE-EVALUATION IN BALL ARITHMETIC (Arb through python-flint, 128 bits)
+  not run
+
+A5. THE DEPOSIT'S VERIFICATION SCRIPT (a test of the script, not a new result)
+  not run
+
+RULE 3, FAST MODEL (part A's own ledger; part B's prior is 132857 whatever part A did)
+  no pass of the Fast network was made or counted (no ledger file): prior 131291, part A used 0 of 1566
+
+Nothing was shut down or deleted.  No candidate was searched; NVIDIA's code was not downloaded or run.
+

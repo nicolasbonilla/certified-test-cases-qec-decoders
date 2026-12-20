@@ -1,0 +1,142 @@
+{
+  "bases": [
+    "X",
+    "Z"
+  ],
+  "distance": 11,
+  "file": "nvidia_fast_d11.npz",
+  "file_sha256": "0c82f2fd9aae3d46040eae72cd3b277eddb23664c061c82c914da1e4ab09d4f5",
+  "hits_per_basis": {
+    "X": 8,
+    "Z": 3
+  },
+  "hits_sent_per_basis": {
+    "X": 8,
+    "Z": 3
+  },
+  "ledger_reserved_evaluations": 5120,
+  "model": "fast",
+  "n_rows": 256,
+  "note": "row r of a basis is distinct hit r mod k (k transferred hits); 'record' is the position of the hit in its basis's list; 'case' is the session-2 hit it is the image of",
+  "rounds": 11,
+  "rows": {
+    "X": [
+      {
+        "case": "X:61",
+        "members": [
+          942,
+          1191,
+          1637,
+          1860
+        ],
+        "record": 0
+      },
+      {
+        "case": "X:71",
+        "members": [
+          942,
+          1414,
+          1637,
+          1860
+        ],
+        "record": 1
+      },
+      {
+        "case": "X:91",
+        "members": [
+          1191,
+          1414,
+          1637,
+          1860
+        ],
+        "record": 2
+      },
+      {
+        "case": "X:92",
+        "members": [
+          1191,
+          1414,
+          1637,
+          2083
+        ],
+        "record": 3
+      },
+      {
+        "case": "X:95",
+        "members": [
+          1191,
+          1414,
+          1860,
+          2083
+        ],
+        "record": 4
+      },
+      {
+        "case": "X:112",
+        "members": [
+          1860,
+          2083,
+          2306,
+          2752
+        ],
+        "record": 5
+      },
+      {
+        "case": "X:113",
+        "members": [
+          1860,
+          2083,
+          2306,
+          2940
+        ],
+        "record": 6
+      },
+      {
+        "case": "X:114",
+        "members": [
+          1860,
+          2083,
+          2529,
+          2752
+        ],
+        "record": 7
+      }
+    ],
+    "Z": [
+      {
+        "case": "Z:61",
+        "members": [
+          3252,
+          3311,
+          3434,
+          3498
+        ],
+        "record": 0
+      },
+      {
+        "case": "Z:71",
+        "members": [
+          3252,
+          3311,
+          3375,
+          3498
+        ],
+        "record": 1
+      },
+      {
+        "case": "Z:91",
+        "members": [
+          3252,
+          3311,
+          3375,
+          3434
+        ],
+        "record": 2
+      }
+    ]
+  },
+  "truncated": {
+    "X": false,
+    "Z": false
+  }
+}

@@ -1,0 +1,70 @@
+[2026-11-16T18:31:22Z +     0.0s] scan fast_d9_T9: /kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-nvidia-ising-weights/ising_decoder_surface_code_1_fast_r9_v1.0.77_fp16.safetensors (sha256 22db7ad25b584d7588493d6ef815381c8d1263cfb29f212391a591b285ad0a05), 4 convolutions, receptive field 9
+[2026-11-16T18:31:22Z +     0.0s] fragility margin 0.0143808 (stop rule 1b margin from /kaggle/temp/ideaA_work/session1/compare_fast_d9/compare_summary.json); emulation fp16 with separate bias, scope flagged
+[2026-11-16T18:31:22Z +     0.3s] basis X: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -4.69528
+[2026-11-16T18:31:22Z +     0.4s] basis X: zero syndrome, mode fp16: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -4.69531
+[2026-11-16T18:31:22Z +     0.5s] basis Z: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -4.75443
+[2026-11-16T18:31:22Z +     0.5s] basis Z: zero syndrome, mode fp16: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -4.75391
+[2026-11-16T18:31:23Z +     0.9s] basis X: 720 detectors, 11899 error mechanisms (distinct single-fault symptoms); 133 per forward call
+[2026-11-16T18:31:23Z +     1.1s] basis X: fault injector built in 0.2 s
+[2026-11-16T18:31:31Z +     9.2s] basis X: two-path check passed on 500 mechanisms (sample of 500) in 8.2 s
+[2026-11-16T18:31:56Z +    33.9s] basis X: 665 / 11899 mechanisms, 0.0372 s each, about 7.0 min left
+[2026-11-16T18:32:21Z +    58.9s] basis X: 1330 / 11899 mechanisms, 0.0374 s each, about 6.6 min left
+[2026-11-16T18:32:41Z +    78.9s] basis X: 1862 / 11899 mechanisms, 0.0374 s each, about 6.3 min left
+[2026-11-16T18:33:06Z +   103.9s] basis X: 2527 / 11899 mechanisms, 0.0375 s each, about 5.9 min left
+[2026-11-16T18:33:26Z +   123.9s] basis X: 3059 / 11899 mechanisms, 0.0375 s each, about 5.5 min left
+[2026-11-16T18:33:46Z +   144.0s] basis X: 3591 / 11899 mechanisms, 0.0375 s each, about 5.2 min left
+[2026-11-16T18:34:11Z +   168.8s] basis X: 4256 / 11899 mechanisms, 0.0375 s each, about 4.8 min left
+[2026-11-16T18:34:31Z +   188.9s] basis X: 4788 / 11899 mechanisms, 0.0375 s each, about 4.4 min left
+[2026-11-16T18:34:36Z +   194.0s] basis X: checkpoint written at 4921
+[2026-11-16T18:34:51Z +   209.0s] basis X: 5320 / 11899 mechanisms, 0.0376 s each, about 4.1 min left
+[2026-11-16T18:35:16Z +   234.0s] basis X: 5985 / 11899 mechanisms, 0.0376 s each, about 3.7 min left
+[2026-11-16T18:35:41Z +   258.9s] basis X: 6650 / 11899 mechanisms, 0.0376 s each, about 3.3 min left
+[2026-11-16T18:36:01Z +   279.0s] basis X: 7182 / 11899 mechanisms, 0.0376 s each, about 3.0 min left
+[2026-11-16T18:36:21Z +   299.1s] basis X: 7714 / 11899 mechanisms, 0.0376 s each, about 2.6 min left
+[2026-11-16T18:36:41Z +   319.1s] basis X: 8246 / 11899 mechanisms, 0.0376 s each, about 2.3 min left
+[2026-11-16T18:37:06Z +   344.0s] basis X: 8911 / 11899 mechanisms, 0.0376 s each, about 1.9 min left
+[2026-11-16T18:37:31Z +   369.0s] basis X: 9576 / 11899 mechanisms, 0.0376 s each, about 1.5 min left
+[2026-11-16T18:37:36Z +   374.1s] basis X: checkpoint written at 9709
+[2026-11-16T18:37:51Z +   389.1s] basis X: 10108 / 11899 mechanisms, 0.0376 s each, about 1.1 min left
+[2026-11-16T18:38:16Z +   413.9s] basis X: 10773 / 11899 mechanisms, 0.0376 s each, about 0.7 min left
+[2026-11-16T18:38:41Z +   439.0s] basis X: 11438 / 11899 mechanisms, 0.0376 s each, about 0.3 min left
+[2026-11-16T18:38:58Z +   456.3s] basis X: 11899 / 11899 mechanisms, 0.0376 s each, about 0.0 min left
+[2026-11-16T18:38:58Z +   456.5s] basis X p=0.006: PyMatching alone fails on 0 single faults; pipeline (f64) fails on 0; pipeline fails where PyMatching alone succeeds: 0
+[2026-11-16T18:38:58Z +   456.6s] basis X p=0.003: PyMatching alone fails on 0 single faults; pipeline (f64) fails on 0; pipeline fails where PyMatching alone succeeds: 0
+[2026-11-16T18:38:59Z +   457.2s] basis Z: 720 detectors, 11898 error mechanisms (distinct single-fault symptoms); 133 per forward call
+[2026-11-16T18:38:59Z +   457.3s] basis Z: fault injector built in 0.2 s
+[2026-11-16T18:39:07Z +   465.3s] basis Z: two-path check passed on 500 mechanisms (sample of 500) in 8.2 s
+[2026-11-16T18:39:27Z +   485.5s] basis Z: 532 / 11898 mechanisms, 0.0378 s each, about 7.2 min left
+[2026-11-16T18:39:48Z +   505.6s] basis Z: 1064 / 11898 mechanisms, 0.0379 s each, about 6.8 min left
+[2026-11-16T18:40:08Z +   525.6s] basis Z: 1596 / 11898 mechanisms, 0.0378 s each, about 6.5 min left
+[2026-11-16T18:40:28Z +   545.9s] basis Z: 2128 / 11898 mechanisms, 0.0379 s each, about 6.2 min left
+[2026-11-16T18:40:48Z +   566.1s] basis Z: 2660 / 11898 mechanisms, 0.0379 s each, about 5.8 min left
+[2026-11-16T18:41:13Z +   591.0s] basis Z: 3325 / 11898 mechanisms, 0.0378 s each, about 5.4 min left
+[2026-11-16T18:41:33Z +   611.0s] basis Z: 3857 / 11898 mechanisms, 0.0378 s each, about 5.1 min left
+[2026-11-16T18:41:58Z +   636.0s] basis Z: 4522 / 11898 mechanisms, 0.0378 s each, about 4.6 min left
+[2026-11-16T18:42:08Z +   646.0s] basis Z: checkpoint written at 4788
+[2026-11-16T18:42:23Z +   660.9s] basis Z: 5187 / 11898 mechanisms, 0.0377 s each, about 4.2 min left
+[2026-11-16T18:42:48Z +   686.0s] basis Z: 5852 / 11898 mechanisms, 0.0377 s each, about 3.8 min left
+[2026-11-16T18:43:13Z +   711.0s] basis Z: 6517 / 11898 mechanisms, 0.0377 s each, about 3.4 min left
+[2026-11-16T18:43:38Z +   735.9s] basis Z: 7182 / 11898 mechanisms, 0.0377 s each, about 3.0 min left
+[2026-11-16T18:43:58Z +   756.0s] basis Z: 7714 / 11898 mechanisms, 0.0377 s each, about 2.6 min left
+[2026-11-16T18:44:18Z +   776.1s] basis Z: 8246 / 11898 mechanisms, 0.0377 s each, about 2.3 min left
+[2026-11-16T18:44:38Z +   796.4s] basis Z: 8778 / 11898 mechanisms, 0.0377 s each, about 2.0 min left
+[2026-11-16T18:44:58Z +   816.4s] basis Z: 9310 / 11898 mechanisms, 0.0377 s each, about 1.6 min left
+[2026-11-16T18:45:08Z +   826.4s] basis Z: checkpoint written at 9576
+[2026-11-16T18:45:18Z +   836.4s] basis Z: 9842 / 11898 mechanisms, 0.0377 s each, about 1.3 min left
+[2026-11-16T18:45:43Z +   861.4s] basis Z: 10507 / 11898 mechanisms, 0.0377 s each, about 0.9 min left
+[2026-11-16T18:46:04Z +   881.7s] basis Z: 11039 / 11898 mechanisms, 0.0377 s each, about 0.5 min left
+[2026-11-16T18:46:24Z +   902.0s] basis Z: 11571 / 11898 mechanisms, 0.0377 s each, about 0.2 min left
+[2026-11-16T18:46:36Z +   914.4s] basis Z: 11898 / 11898 mechanisms, 0.0377 s each, about 0.0 min left
+[2026-11-16T18:46:36Z +   914.5s] basis Z p=0.006: PyMatching alone fails on 0 single faults; pipeline (f64) fails on 0; pipeline fails where PyMatching alone succeeds: 0
+[2026-11-16T18:46:36Z +   914.6s] basis Z p=0.003: PyMatching alone fails on 0 single faults; pipeline (f64) fails on 0; pipeline fails where PyMatching alone succeeds: 0
+
+SINGLE-FAULT SCAN fast_d9_T9
+  basis X: zero-syndrome decisions equal to 1 (f64) = 0 (read-only cells equal to 1: 0); 11899 mechanisms; two-path check: sample of 500
+    p=0.003: PyMatching alone fails 0 | pipeline fails 0 | pipeline fails and PyMatching alone succeeds 0
+    p=0.006: PyMatching alone fails 0 | pipeline fails 0 | pipeline fails and PyMatching alone succeeds 0
+  basis Z: zero-syndrome decisions equal to 1 (f64) = 0 (read-only cells equal to 1: 0); 11898 mechanisms; two-path check: sample of 500
+    p=0.003: PyMatching alone fails 0 | pipeline fails 0 | pipeline fails and PyMatching alone succeeds 0
+    p=0.006: PyMatching alone fails 0 | pipeline fails 0 | pipeline fails and PyMatching alone succeeds 0
+RESULT: SCAN COMPLETE; summary in /kaggle/temp/ideaA_work/session1/scan_fast_d9/fast_d9_T9_summary.json

@@ -1,0 +1,97 @@
+{
+ "determinism": {
+  "configured": true,
+  "cublas_workspace_config": ":4096:8",
+  "cudnn_benchmark": false,
+  "cudnn_deterministic": true,
+  "tf32_cudnn": true,
+  "tf32_matmul": true,
+  "use_deterministic_algorithms": true,
+  "warn_only": true
+ },
+ "fingerprint": {
+  "env": {
+   "cuda": "12.8",
+   "cudnn": 91900,
+   "driver": "580.178.04",
+   "gpu": "NVIDIA L4",
+   "python": "3.12.3",
+   "torch": "2.11.0+cu128"
+  },
+  "strict": {
+   "accumulate_steps": 2,
+   "batch_schedule": [
+    2048,
+    2048
+   ],
+   "ckpt_every_updates": 10,
+   "deterministic": true,
+   "enable_fp16": true,
+   "epochs": 1,
+   "lr": 3e-05,
+   "run": {
+    "arm": "A1",
+    "nvidia_commit": "2747f529d7056e20ec3d70870a107801fdc7fa3c",
+    "patch_diff_sha256": "e18116df3ccb58a93c5f2b0cdff36a81e79cfd18715b83e457ee76aa483ae980",
+    "plan_v3_sha256": "bfac924263eeb546f04030fdefdff1756960d9eec3bb2a6738119ec725acdd23",
+    "purpose": "speedtest",
+    "seed": "1100"
+   },
+   "train_num_samples": 122880,
+   "wiring": {
+    "base_seed": 1100,
+    "noise": "NVIDIA training noise, upscaled (6e-3)",
+    "validation": "config noise model (p = 0.003, not upscaled), same for every arm",
+    "world_size": 1
+   },
+   "world_size": 1
+  }
+ },
+ "fixed_metric": {
+  "batch": 2048,
+  "batch_sha256": "24d9d8b08be1873da26f1c77151cef0aa081f351c4e1f83228502f0def3e70e5",
+  "bce": 0.003277871524915099,
+  "bce_hex": "0x1.ada31e0000000p-9",
+  "logits_sha256": "6e461c987098286a193eff1bb3de627b31495f2c5ef67b39aed7882647301a73",
+  "val_step": 999000
+ },
+ "format": "p6-final/1",
+ "g": 60,
+ "global_step": 19,
+ "hashes": {
+  "ema_fp16_rounded_tensors_sha256": "2a0dfb345ffe895f7d91c10c4370c793f4a07f4ae20e648bf1b8989aedb2917f",
+  "ema_tensors_sha256": "a8fc126d284984d46daf460b561b23105caee798457dddc3427e82f388ee9bb3",
+  "files_sha256": {
+   "ema_fp32.pt": "fc4c5605d205ba83e5fb4865d24f3cd60519c8293ac6290811b69d4813413425",
+   "train_fp32.pt": "9c48fd23b549a1e9a1033ce4fbfa9529d4cd7850d589b4a32f53605774f8215d"
+  },
+  "optimizer_sha256": "778571bf5cec4a9ae2a6c3b2c5e34c374b428a2faba093e5441462a3b0e842f7",
+  "train_tensors_sha256": "4ea4dd0f3082aa0daed8574bba16679f607e726867be2bb9177aba39c100f239"
+ },
+ "last_validation_bce_hex": "0x1.b9f0434000000p-9",
+ "ranks": [
+  {
+   "counts": {},
+   "live_counts": {},
+   "nondeterminism": {},
+   "rank": 0
+  }
+ ],
+ "samples_seen_all_ranks": 122880,
+ "scaler": {
+  "_growth_tracker": 19,
+  "backoff_factor": 0.5,
+  "growth_factor": 2.0,
+  "growth_interval": 2000,
+  "scale": 32.0
+ },
+ "scheduler_last_epoch": 19,
+ "time_utc": "2026-12-04T10:08:38Z",
+ "wiring": {
+  "base_seed": 1100,
+  "noise": "NVIDIA training noise, upscaled (6e-3)",
+  "rank": 0,
+  "validation": "config noise model (p = 0.003, not upscaled), same for every arm",
+  "world_size": 1
+ }
+}

@@ -1,0 +1,1190 @@
+{
+  "bases": {
+    "X": {
+      "circuit_sha256": {
+        "0.003": "eb9f10052adff3aa7cd12470b18466c84b48c5cf0cbe8f0cbcfb8314f0963701",
+        "0.006": "da496b30871ffb849554a2a43b76b2f75e76d060135764015cb4436f7570bec6"
+      },
+      "num_detectors": 9240,
+      "num_mechanisms": 185029,
+      "path_1": {
+        "ends (information)": {
+          "position_0": "X check at (2, 2), round 1",
+          "position_20": "X check at (40, 40), round 1"
+        },
+        "joints": [
+          220,
+          232,
+          243,
+          255,
+          266,
+          278,
+          289,
+          301,
+          312,
+          324,
+          335,
+          347,
+          358,
+          370,
+          381,
+          393,
+          404,
+          416,
+          427,
+          439
+        ],
+        "mechanisms": [
+          3811,
+          3782,
+          4271,
+          4694,
+          5117,
+          5540,
+          5963,
+          6386,
+          6809,
+          7232,
+          7655,
+          8078,
+          8501,
+          8924,
+          9347,
+          9770,
+          10193,
+          10616,
+          11039,
+          11462,
+          11810
+        ],
+        "n": 21,
+        "observable_flips": 1,
+        "ok": true,
+        "problems": [],
+        "rounds": [
+          1
+        ],
+        "symptom_xor": {
+          "events": 0,
+          "observable_flip": 1
+        },
+        "where": [
+          {
+            "detectors": [
+              {
+                "detector": 220,
+                "readout": false,
+                "round": 1,
+                "type": "X",
+                "x": 2,
+                "y": 2
+              }
+            ],
+            "flips_the_observable": true,
+            "mechanism": 3811,
+            "probability": 0.020434833621576255
+          },
+          {
+            "detectors": [
+              {
+                "detector": 220,
+                "readout": false,
+                "round": 1,
+                "type": "X",
+                "x": 2,
+                "y": 2
+              },
+              {
+                "detector": 232,
+                "readout": false,
+                "round": 1,
+                "type": "X",
+                "x": 4,
+                "y": 4
+              }
+            ],
+            "flips_the_observable": false,
+            "mechanism": 3782,
+            "probability": 0.0071661577255616275
+          },
+          {
+            "detectors": [
+              {
+                "detector": 232,
+                "readout": false,
+                "round": 1,
+                "type": "X",
+                "x": 4,
+                "y": 4
+              },
+              {
+                "detector": 243,
+                "readout": false,
+                "round": 1,
+                "type": "X",
+                "x": 6,
+                "y": 6
+              }
+            ],
+            "flips_the_observable": false,
+            "mechanism": 4271,
+            "probability": 0.0071661577255616275
+          },
+          {
+            "detectors": [
+              {
+                "detector": 243,
+                "readout": false,
+                "round": 1,
+                "type": "X",
+                "x": 6,
+                "y": 6
+              },
+              {
+                "detector": 255,
+                "readout": false,
+                "round": 1,
+                "type": "X",
+                "x": 8,
+                "y": 8
+              }
+            ],
+            "flips_the_observable": false,
+            "mechanism": 4694,
+            "probability": 0.0071661577255616275
+          },
+          {
+            "detectors": [
+              {
+                "detector": 255,
+                "readout": false,
+                "round": 1,
+                "type": "X",
+                "x": 8,
+                "y": 8
+              },
+              {
+                "detector": 266,
+                "readout": false,
+                "round": 1,
+                "type": "X",
+                "x": 10,
+                "y": 10
+              }
+            ],
+            "flips_the_observable": false,
+            "mechanism": 5117,
+            "probability": 0.0071661577255616275
+          },
+          {
+            "detectors": [
+              {
+                "detector": 266,
+                "readout": false,
+                "round": 1,
+                "type": "X",
+                "x": 10,
+                "y": 10
+              },
+              {
+                "detector": 278,
+                "readout": false,
+                "round": 1,
+                "type": "X",
+                "x": 12,
+                "y": 12
+              }
+            ],
+            "flips_the_observable": false,
+            "mechanism": 5540,
+            "probability": 0.0071661577255616275
+          },
+          {
+            "detectors": [
+              {
+                "detector": 278,
+                "readout": false,
+                "round": 1,
+                "type": "X",
+                "x": 12,
+                "y": 12
+              },
+              {
+                "detector": 289,
+                "readout": false,
+                "round": 1,
+                "type": "X",
+                "x": 14,
+                "y": 14
+              }
+            ],
+            "flips_the_observable": false,
+            "mechanism": 5963,
+            "probability": 0.0071661577255616275
+          },
+          {
+            "detectors": [
+              {
+                "detector": 289,
+                "readout": false,
+                "round": 1,
+                "type": "X",
+                "x": 14,
+                "y": 14
+              },
+              {
+                "detector": 301,
+                "readout": false,
+                "round": 1,
+                "type": "X",
+                "x": 16,
+                "y": 16
+              }
+            ],
+            "flips_the_observable": false,
+            "mechanism": 6386,
+            "probability": 0.0071661577255616275
+          },
+          {
+            "detectors": [
+              {
+                "detector": 301,
+                "readout": false,
+                "round": 1,
+                "type": "X",
+                "x": 16,
+                "y": 16
+              },
+              {
+                "detector": 312,
+                "readout": false,
+                "round": 1,
+                "type": "X",
+                "x": 18,
+                "y": 18
+              }
+            ],
+            "flips_the_observable": false,
+            "mechanism": 6809,
+            "probability": 0.0071661577255616275
+          },
+          {
+            "detectors": [
+              {
+                "detector": 312,
+                "readout": false,
+                "round": 1,
+                "type": "X",
+                "x": 18,
+                "y": 18
+              },
+              {
+                "detector": 324,
+                "readout": false,
+                "round": 1,
+                "type": "X",
+                "x": 20,
+                "y": 20
+              }
+            ],
+            "flips_the_observable": false,
+            "mechanism": 7232,
+            "probability": 0.0071661577255616275
+          },
+          {
+            "detectors": [
+              {
+                "detector": 324,
+                "readout": false,
+                "round": 1,
+                "type": "X",
+                "x": 20,
+                "y": 20
+              },
+              {
+                "detector": 335,
+                "readout": false,
+                "round": 1,
+                "type": "X",
+                "x": 22,
+                "y": 22
+              }
+            ],
+            "flips_the_observable": false,
+            "mechanism": 7655,
+            "probability": 0.0071661577255616275
+          },
+          {
+            "detectors": [
+              {
+                "detector": 335,
+                "readout": false,
+                "round": 1,
+                "type": "X",
+                "x": 22,
+                "y": 22
+              },
+              {
+                "detector": 347,
+                "readout": false,
+                "round": 1,
+                "type": "X",
+                "x": 24,
+                "y": 24
+              }
+            ],
+            "flips_the_observable": false,
+            "mechanism": 8078,
+            "probability": 0.0071661577255616275
+          },
+          {
+            "detectors": [
+              {
+                "detector": 347,
+                "readout": false,
+                "round": 1,
+                "type": "X",
+                "x": 24,
+                "y": 24
+              },
+              {
+                "detector": 358,
+                "readout": false,
+                "round": 1,
+                "type": "X",
+                "x": 26,
+                "y": 26
+              }
+            ],
+            "flips_the_observable": false,
+            "mechanism": 8501,
+            "probability": 0.0071661577255616275
+          },
+          {
+            "detectors": [
+              {
+                "detector": 358,
+                "readout": false,
+                "round": 1,
+                "type": "X",
+                "x": 26,
+                "y": 26
+              },
+              {
+                "detector": 370,
+                "readout": false,
+                "round": 1,
+                "type": "X",
+                "x": 28,
+                "y": 28
+              }
+            ],
+            "flips_the_observable": false,
+            "mechanism": 8924,
+            "probability": 0.0071661577255616275
+          },
+          {
+            "detectors": [
+              {
+                "detector": 370,
+                "readout": false,
+                "round": 1,
+                "type": "X",
+                "x": 28,
+                "y": 28
+              },
+              {
+                "detector": 381,
+                "readout": false,
+                "round": 1,
+                "type": "X",
+                "x": 30,
+                "y": 30
+              }
+            ],
+            "flips_the_observable": false,
+            "mechanism": 9347,
+            "probability": 0.0071661577255616275
+          },
+          {
+            "detectors": [
+              {
+                "detector": 381,
+                "readout": false,
+                "round": 1,
+                "type": "X",
+                "x": 30,
+                "y": 30
+              },
+              {
+                "detector": 393,
+                "readout": false,
+                "round": 1,
+                "type": "X",
+                "x": 32,
+                "y": 32
+              }
+            ],
+            "flips_the_observable": false,
+            "mechanism": 9770,
+            "probability": 0.0071661577255616275
+          },
+          {
+            "detectors": [
+              {
+                "detector": 393,
+                "readout": false,
+                "round": 1,
+                "type": "X",
+                "x": 32,
+                "y": 32
+              },
+              {
+                "detector": 404,
+                "readout": false,
+                "round": 1,
+                "type": "X",
+                "x": 34,
+                "y": 34
+              }
+            ],
+            "flips_the_observable": false,
+            "mechanism": 10193,
+            "probability": 0.0071661577255616275
+          },
+          {
+            "detectors": [
+              {
+                "detector": 404,
+                "readout": false,
+                "round": 1,
+                "type": "X",
+                "x": 34,
+                "y": 34
+              },
+              {
+                "detector": 416,
+                "readout": false,
+                "round": 1,
+                "type": "X",
+                "x": 36,
+                "y": 36
+              }
+            ],
+            "flips_the_observable": false,
+            "mechanism": 10616,
+            "probability": 0.0071661577255616275
+          },
+          {
+            "detectors": [
+              {
+                "detector": 416,
+                "readout": false,
+                "round": 1,
+                "type": "X",
+                "x": 36,
+                "y": 36
+              },
+              {
+                "detector": 427,
+                "readout": false,
+                "round": 1,
+                "type": "X",
+                "x": 38,
+                "y": 38
+              }
+            ],
+            "flips_the_observable": false,
+            "mechanism": 11039,
+            "probability": 0.0071661577255616275
+          },
+          {
+            "detectors": [
+              {
+                "detector": 427,
+                "readout": false,
+                "round": 1,
+                "type": "X",
+                "x": 38,
+                "y": 38
+              },
+              {
+                "detector": 439,
+                "readout": false,
+                "round": 1,
+                "type": "X",
+                "x": 40,
+                "y": 40
+              }
+            ],
+            "flips_the_observable": false,
+            "mechanism": 11462,
+            "probability": 0.0075607404655731875
+          },
+          {
+            "detectors": [
+              {
+                "detector": 439,
+                "readout": false,
+                "round": 1,
+                "type": "X",
+                "x": 40,
+                "y": 40
+              }
+            ],
+            "flips_the_observable": false,
+            "mechanism": 11810,
+            "probability": 0.01850856144303778
+          }
+        ]
+      },
+      "path_1_computed_again (information)": {
+        "comparison": "equal",
+        "meaning": "information only (the candidates are positions on the STORED list)",
+        "mechanisms": [
+          3811,
+          3782,
+          4271,
+          4694,
+          5117,
+          5540,
+          5963,
+          6386,
+          6809,
+          7232,
+          7655,
+          8078,
+          8501,
+          8924,
+          9347,
+          9770,
+          10193,
+          10616,
+          11039,
+          11462,
+          11810
+        ],
+        "seconds": 0.6618795394897461,
+        "weight": 79.52161916051682
+      },
+      "pins_hold": true,
+      "seconds_to_build": 12.246417999267578
+    },
+    "Z": {
+      "circuit_sha256": {
+        "0.003": "4baaa2ea75cf25a21283a3d8e4c6c5ef70f28d5bce9c8634db0a0bb1797bae13",
+        "0.006": "44302019e530f6c769d4030b3fd4ab98f847652a1a5097dd829729fbb427a47b"
+      },
+      "num_detectors": 9240,
+      "num_mechanisms": 185028,
+      "path_1": {
+        "ends (information)": {
+          "position_0": "Z check at (38, 40), round 1",
+          "position_20": "Z check at (4, 2), round 1"
+        },
+        "joints": [
+          658,
+          647,
+          635,
+          624,
+          612,
+          601,
+          589,
+          578,
+          566,
+          555,
+          543,
+          532,
+          520,
+          509,
+          497,
+          486,
+          474,
+          463,
+          451,
+          441
+        ],
+        "mechanisms": [
+          14133,
+          14043,
+          13929,
+          13820,
+          13706,
+          13597,
+          13483,
+          13374,
+          13260,
+          13151,
+          13037,
+          12928,
+          12814,
+          12705,
+          12591,
+          12482,
+          12368,
+          12259,
+          12144,
+          12045,
+          12054
+        ],
+        "n": 21,
+        "observable_flips": 1,
+        "ok": true,
+        "problems": [],
+        "rounds": [
+          1
+        ],
+        "symptom_xor": {
+          "events": 0,
+          "observable_flip": 1
+        },
+        "where": [
+          {
+            "detectors": [
+              {
+                "detector": 658,
+                "readout": false,
+                "round": 1,
+                "type": "Z",
+                "x": 38,
+                "y": 40
+              }
+            ],
+            "flips_the_observable": false,
+            "mechanism": 14133,
+            "probability": 0.018503440884886188
+          },
+          {
+            "detectors": [
+              {
+                "detector": 647,
+                "readout": false,
+                "round": 1,
+                "type": "Z",
+                "x": 36,
+                "y": 38
+              },
+              {
+                "detector": 658,
+                "readout": false,
+                "round": 1,
+                "type": "Z",
+                "x": 38,
+                "y": 40
+              }
+            ],
+            "flips_the_observable": false,
+            "mechanism": 14043,
+            "probability": 0.0071661577255616275
+          },
+          {
+            "detectors": [
+              {
+                "detector": 635,
+                "readout": false,
+                "round": 1,
+                "type": "Z",
+                "x": 34,
+                "y": 36
+              },
+              {
+                "detector": 647,
+                "readout": false,
+                "round": 1,
+                "type": "Z",
+                "x": 36,
+                "y": 38
+              }
+            ],
+            "flips_the_observable": false,
+            "mechanism": 13929,
+            "probability": 0.0071661577255616275
+          },
+          {
+            "detectors": [
+              {
+                "detector": 624,
+                "readout": false,
+                "round": 1,
+                "type": "Z",
+                "x": 32,
+                "y": 34
+              },
+              {
+                "detector": 635,
+                "readout": false,
+                "round": 1,
+                "type": "Z",
+                "x": 34,
+                "y": 36
+              }
+            ],
+            "flips_the_observable": false,
+            "mechanism": 13820,
+            "probability": 0.0071661577255616275
+          },
+          {
+            "detectors": [
+              {
+                "detector": 612,
+                "readout": false,
+                "round": 1,
+                "type": "Z",
+                "x": 30,
+                "y": 32
+              },
+              {
+                "detector": 624,
+                "readout": false,
+                "round": 1,
+                "type": "Z",
+                "x": 32,
+                "y": 34
+              }
+            ],
+            "flips_the_observable": false,
+            "mechanism": 13706,
+            "probability": 0.0071661577255616275
+          },
+          {
+            "detectors": [
+              {
+                "detector": 601,
+                "readout": false,
+                "round": 1,
+                "type": "Z",
+                "x": 28,
+                "y": 30
+              },
+              {
+                "detector": 612,
+                "readout": false,
+                "round": 1,
+                "type": "Z",
+                "x": 30,
+                "y": 32
+              }
+            ],
+            "flips_the_observable": false,
+            "mechanism": 13597,
+            "probability": 0.0071661577255616275
+          },
+          {
+            "detectors": [
+              {
+                "detector": 589,
+                "readout": false,
+                "round": 1,
+                "type": "Z",
+                "x": 26,
+                "y": 28
+              },
+              {
+                "detector": 601,
+                "readout": false,
+                "round": 1,
+                "type": "Z",
+                "x": 28,
+                "y": 30
+              }
+            ],
+            "flips_the_observable": false,
+            "mechanism": 13483,
+            "probability": 0.0071661577255616275
+          },
+          {
+            "detectors": [
+              {
+                "detector": 578,
+                "readout": false,
+                "round": 1,
+                "type": "Z",
+                "x": 24,
+                "y": 26
+              },
+              {
+                "detector": 589,
+                "readout": false,
+                "round": 1,
+                "type": "Z",
+                "x": 26,
+                "y": 28
+              }
+            ],
+            "flips_the_observable": false,
+            "mechanism": 13374,
+            "probability": 0.0071661577255616275
+          },
+          {
+            "detectors": [
+              {
+                "detector": 566,
+                "readout": false,
+                "round": 1,
+                "type": "Z",
+                "x": 22,
+                "y": 24
+              },
+              {
+                "detector": 578,
+                "readout": false,
+                "round": 1,
+                "type": "Z",
+                "x": 24,
+                "y": 26
+              }
+            ],
+            "flips_the_observable": false,
+            "mechanism": 13260,
+            "probability": 0.0071661577255616275
+          },
+          {
+            "detectors": [
+              {
+                "detector": 555,
+                "readout": false,
+                "round": 1,
+                "type": "Z",
+                "x": 20,
+                "y": 22
+              },
+              {
+                "detector": 566,
+                "readout": false,
+                "round": 1,
+                "type": "Z",
+                "x": 22,
+                "y": 24
+              }
+            ],
+            "flips_the_observable": false,
+            "mechanism": 13151,
+            "probability": 0.0071661577255616275
+          },
+          {
+            "detectors": [
+              {
+                "detector": 543,
+                "readout": false,
+                "round": 1,
+                "type": "Z",
+                "x": 18,
+                "y": 20
+              },
+              {
+                "detector": 555,
+                "readout": false,
+                "round": 1,
+                "type": "Z",
+                "x": 20,
+                "y": 22
+              }
+            ],
+            "flips_the_observable": false,
+            "mechanism": 13037,
+            "probability": 0.0071661577255616275
+          },
+          {
+            "detectors": [
+              {
+                "detector": 532,
+                "readout": false,
+                "round": 1,
+                "type": "Z",
+                "x": 16,
+                "y": 18
+              },
+              {
+                "detector": 543,
+                "readout": false,
+                "round": 1,
+                "type": "Z",
+                "x": 18,
+                "y": 20
+              }
+            ],
+            "flips_the_observable": false,
+            "mechanism": 12928,
+            "probability": 0.0071661577255616275
+          },
+          {
+            "detectors": [
+              {
+                "detector": 520,
+                "readout": false,
+                "round": 1,
+                "type": "Z",
+                "x": 14,
+                "y": 16
+              },
+              {
+                "detector": 532,
+                "readout": false,
+                "round": 1,
+                "type": "Z",
+                "x": 16,
+                "y": 18
+              }
+            ],
+            "flips_the_observable": false,
+            "mechanism": 12814,
+            "probability": 0.0071661577255616275
+          },
+          {
+            "detectors": [
+              {
+                "detector": 509,
+                "readout": false,
+                "round": 1,
+                "type": "Z",
+                "x": 12,
+                "y": 14
+              },
+              {
+                "detector": 520,
+                "readout": false,
+                "round": 1,
+                "type": "Z",
+                "x": 14,
+                "y": 16
+              }
+            ],
+            "flips_the_observable": false,
+            "mechanism": 12705,
+            "probability": 0.0071661577255616275
+          },
+          {
+            "detectors": [
+              {
+                "detector": 497,
+                "readout": false,
+                "round": 1,
+                "type": "Z",
+                "x": 10,
+                "y": 12
+              },
+              {
+                "detector": 509,
+                "readout": false,
+                "round": 1,
+                "type": "Z",
+                "x": 12,
+                "y": 14
+              }
+            ],
+            "flips_the_observable": false,
+            "mechanism": 12591,
+            "probability": 0.0071661577255616275
+          },
+          {
+            "detectors": [
+              {
+                "detector": 486,
+                "readout": false,
+                "round": 1,
+                "type": "Z",
+                "x": 8,
+                "y": 10
+              },
+              {
+                "detector": 497,
+                "readout": false,
+                "round": 1,
+                "type": "Z",
+                "x": 10,
+                "y": 12
+              }
+            ],
+            "flips_the_observable": false,
+            "mechanism": 12482,
+            "probability": 0.0071661577255616275
+          },
+          {
+            "detectors": [
+              {
+                "detector": 474,
+                "readout": false,
+                "round": 1,
+                "type": "Z",
+                "x": 6,
+                "y": 8
+              },
+              {
+                "detector": 486,
+                "readout": false,
+                "round": 1,
+                "type": "Z",
+                "x": 8,
+                "y": 10
+              }
+            ],
+            "flips_the_observable": false,
+            "mechanism": 12368,
+            "probability": 0.0071661577255616275
+          },
+          {
+            "detectors": [
+              {
+                "detector": 463,
+                "readout": false,
+                "round": 1,
+                "type": "Z",
+                "x": 4,
+                "y": 6
+              },
+              {
+                "detector": 474,
+                "readout": false,
+                "round": 1,
+                "type": "Z",
+                "x": 6,
+                "y": 8
+              }
+            ],
+            "flips_the_observable": false,
+            "mechanism": 12259,
+            "probability": 0.0071661577255616275
+          },
+          {
+            "detectors": [
+              {
+                "detector": 451,
+                "readout": false,
+                "round": 1,
+                "type": "Z",
+                "x": 2,
+                "y": 4
+              },
+              {
+                "detector": 463,
+                "readout": false,
+                "round": 1,
+                "type": "Z",
+                "x": 4,
+                "y": 6
+              }
+            ],
+            "flips_the_observable": false,
+            "mechanism": 12144,
+            "probability": 0.0075607404655731875
+          },
+          {
+            "detectors": [
+              {
+                "detector": 441,
+                "readout": false,
+                "round": 1,
+                "type": "Z",
+                "x": 4,
+                "y": 2
+              },
+              {
+                "detector": 451,
+                "readout": false,
+                "round": 1,
+                "type": "Z",
+                "x": 2,
+                "y": 4
+              }
+            ],
+            "flips_the_observable": false,
+            "mechanism": 12045,
+            "probability": 0.005585930240000004
+          },
+          {
+            "detectors": [
+              {
+                "detector": 441,
+                "readout": false,
+                "round": 1,
+                "type": "Z",
+                "x": 4,
+                "y": 2
+              }
+            ],
+            "flips_the_observable": true,
+            "mechanism": 12054,
+            "probability": 0.018116697654736162
+          }
+        ]
+      },
+      "path_1_computed_again (information)": {
+        "comparison": "equal",
+        "meaning": "information only (the candidates are positions on the STORED list)",
+        "mechanisms": [
+          14133,
+          14043,
+          13929,
+          13820,
+          13706,
+          13597,
+          13483,
+          13374,
+          13260,
+          13151,
+          13037,
+          12928,
+          12814,
+          12705,
+          12591,
+          12482,
+          12368,
+          12259,
+          12144,
+          12045,
+          12054
+        ],
+        "seconds": 0.7676966190338135,
+        "weight": 80.04724517557679
+      },
+      "pins_hold": true,
+      "seconds_to_build": 12.285582304000854
+    }
+  },
+  "distance": 21,
+  "inputs_sha256": {
+    "compare_fast_d9_summary.json": "cca2a5a4c20ae082ad5f8e79b165b16d475931e0a2128425267d0de9b52c0433",
+    "s5b_fast_d21_X_paths.json": "34fd42a48c7bd24fed55c6d6ef8d428c79d55be3529e4a21bc2434a7c56a86db",
+    "s5b_fast_d21_Z_paths.json": "255371843146dcc37670deec7ba80cec4bc59837443d238a1c5a521c4e1d4bf8",
+    "s5b_fast_d21_summary.json": "784008cf51f505c25128bdc14e9c29f8d56ffacd07102a4d8f752b8e6fa08426",
+    "s6_rule3_ledger_fast.json": "ff5ebf67f4774e784aa43de11f325fb3f5bc34dfb72baf816f0982ee7a77dc6d",
+    "s7_candidates.json": "424a9d40fb9c79a62fb017f2634ba24c6a30ce2dd627dceeb1695b2b3facc6e9"
+  },
+  "passed": true,
+  "plan_sha256": "a295bb3e406f9fc7173ba363591e71b8500560e17c02cc50c369a0080745d1ac",
+  "rounds": 21,
+  "rule2": {
+    "counted": "in the ledger of rule 3 (use rule2_zero_syndrome), before each pass",
+    "decisions_on": {
+      "X": 0,
+      "Z": 0
+    },
+    "fires": false,
+    "my_copy_f64": {
+      "X": {
+        "largest_decision_logit": -4.695283430531981,
+        "largest_logit_any_voxel": -4.695283430531981,
+        "n_decisions_on": 0,
+        "n_never_read_cells_on": 0,
+        "n_read_only_cells_on": 0,
+        "pre_L": 0,
+        "read_voxels_on": [],
+        "residual_weight": 0,
+        "smallest_abs_decision_logit": 4.695283430531981
+      },
+      "Z": {
+        "largest_decision_logit": -4.754427134737131,
+        "largest_logit_any_voxel": -4.754427134737131,
+        "n_decisions_on": 0,
+        "n_never_read_cells_on": 0,
+        "n_read_only_cells_on": 0,
+        "pre_L": 0,
+        "read_voxels_on": [],
+        "residual_weight": 0,
+        "smallest_abs_decision_logit": 4.754427134737131
+      }
+    }
+  },
+  "weights_sha256": "22db7ad25b584d7588493d6ef815381c8d1263cfb29f212391a591b285ad0a05",
+  "written_utc": "2026-11-25T21:44:40Z"
+}

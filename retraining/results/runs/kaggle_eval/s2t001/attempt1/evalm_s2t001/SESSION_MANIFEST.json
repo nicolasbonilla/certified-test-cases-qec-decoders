@@ -1,0 +1,68 @@
+{
+ "accelerated_program_used": false,
+ "cpu_count": 4,
+ "deadline": {
+  "deadline_h": 10.75,
+  "grace_s": 300,
+  "quota_h_at_push": 30.0
+ },
+ "end_utc": "2026-12-12T15:27:53Z",
+ "gpus_nvidia_smi": [],
+ "lists_table": {
+  "file": "e2_lists__182ab10b0ae67b2d.dat",
+  "sha256": "182ab10b0ae67b2db2634b02992fc358579890dc4f20a2b5b18dace4a60d429a"
+ },
+ "mode": "t4",
+ "models_table": {
+  "A2_1104": {
+   "file": "A2_1104__ema_fp16.safetensors",
+   "kind": "finetuned",
+   "sha256": "7f08a97898f006da4eb8876d7455d6ca640570cc68e4b22a2b84fb251c0d6de4"
+  },
+  "A2_1105": {
+   "file": "A2_1105__ema_fp16.safetensors",
+   "kind": "finetuned",
+   "sha256": "4898e0669d06e8171eef70622c096524ab2dbcd281f2d8cb9f1bae884734ba93"
+  }
+ },
+ "python": "3.13.18",
+ "script_path_runtime": "script.py",
+ "script_sha256_runtime": "932ff0e4fd4baab42b1693dce03a6d4e9f2f51f0219e8fdc120886d13e8bdbb6",
+ "session": "s2t001",
+ "start_utc": "2026-12-12T15:27:53Z",
+ "status": "STOPPED: RuntimeError: STOP: mode t4 needs exactly two Tesla T4 GPUs",
+ "task_table": {
+  "p0": [
+   {
+    "id": "e2__A2_1105__s1105_d9_p0.003",
+    "key": "s1105_d9_p0.003",
+    "kind": "e2",
+    "label": "A2_1105"
+   },
+   {
+    "id": "e2__A2_1105__s1105_d9_p0.006",
+    "key": "s1105_d9_p0.006",
+    "kind": "e2",
+    "label": "A2_1105"
+   }
+  ],
+  "p1": [
+   {
+    "id": "e2__A2_1104__s1104_d9_p0.003",
+    "key": "s1104_d9_p0.003",
+    "kind": "e2",
+    "label": "A2_1104"
+   },
+   {
+    "id": "e2__A2_1104__s1104_d9_p0.006",
+    "key": "s1104_d9_p0.006",
+    "kind": "e2",
+    "label": "A2_1104"
+   }
+  ]
+ },
+ "tasks": {},
+ "venue": "kaggle-t4x2",
+ "weight_like_files_removed_from_output": 0,
+ "what": "evaluation of fine-tuned models with the frozen programs (preregistration 2026-12-05)"
+}

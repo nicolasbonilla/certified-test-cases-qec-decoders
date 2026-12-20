@@ -1,0 +1,48 @@
+{
+ "program": "e2_ler.py",
+ "role": "model",
+ "model": "A3L2SP_1103",
+ "model_info": {
+  "file": "A3L2SP_1103__ema_fp16.safetensors",
+  "file_sha256": "621212eb3fd4e8f7d087c872d6322e259b4efa501fd07d66e9fc67f6de61307e",
+  "fp16_rounded_weights_sha256": "553595dfa16e4119c4009fd4d48a8c638eb6e3de48286e6079059280f2f1b649",
+  "was_fp16_exact": true
+ },
+ "points": {
+  "s1103_d9_p0.0015": {
+   "shots": 17170432,
+   "pipeline_errors": 1013,
+   "ler": 5.8996768398139316e-05,
+   "raw_events": 296870317,
+   "res_events": 5832429,
+   "sdr": 50.89994528866104,
+   "seconds": 11934.8
+  }
+ },
+ "agreement_checks": {
+  "d9_X": {
+   "shots": 2048,
+   "differ": 0,
+   "engine": "cudnn",
+   "calibration": {
+    "shots": 2048,
+    "max_abs_delta": 9.770086360560981e-05,
+    "tau": 0.001,
+    "ok": true
+   }
+  },
+  "d9_Z": {
+   "shots": 2048,
+   "differ": 0,
+   "engine": "cudnn",
+   "calibration": {
+    "shots": 2048,
+    "max_abs_delta": 0.0001301421913666445,
+    "tau": 0.001,
+    "ok": true
+   }
+  }
+ },
+ "f64_rechecks": 8308,
+ "shots_evaluated": 17174528
+}

@@ -1,0 +1,120 @@
+{
+ "A_vs_A2": {
+  "checkpoints_compared": 6,
+  "fields_equal": {
+   "ema_tensors_sha256": true,
+   "fixed_metric_batch_sha256": true,
+   "fixed_metric_bce_hex": true,
+   "fixed_metric_logits_sha256": true,
+   "g": true,
+   "global_step": true,
+   "last_validation_bce_hex": true,
+   "optimizer_sha256": true,
+   "scaler": true,
+   "scheduler_last_epoch": true,
+   "train_tensors_sha256": true
+  },
+  "first_checkpoint_weight_divergence_g": null,
+  "first_trace_divergence": null,
+  "identical": true
+ },
+ "A_vs_B": {
+  "checkpoints_compared": 6,
+  "fields_equal": {
+   "ema_tensors_sha256": true,
+   "fixed_metric_batch_sha256": true,
+   "fixed_metric_bce_hex": true,
+   "fixed_metric_logits_sha256": true,
+   "g": true,
+   "global_step": true,
+   "last_validation_bce_hex": true,
+   "optimizer_sha256": true,
+   "scaler": true,
+   "scheduler_last_epoch": true,
+   "train_tensors_sha256": true
+  },
+  "first_checkpoint_weight_divergence_g": null,
+  "first_trace_divergence": null,
+  "identical": true
+ },
+ "B_kills_done": 2,
+ "B_resume_events": [
+  {
+   "attempt": "2",
+   "checkpoint": "p6_g000000014.ckpt",
+   "env_now": {
+    "cuda": "12.8",
+    "cudnn": 91900,
+    "driver": "580.178.04",
+    "gpu": "NVIDIA L4",
+    "python": "3.12.3",
+    "torch": "2.11.0+cu128"
+   },
+   "env_then": {
+    "cuda": "12.8",
+    "cudnn": 91900,
+    "driver": "580.178.04",
+    "gpu": "NVIDIA L4",
+    "python": "3.12.3",
+    "torch": "2.11.0+cu128"
+   },
+   "epoch": 0,
+   "event": "resumed",
+   "g": 14,
+   "global_step": 0,
+   "saved_on_attempt": "1",
+   "step_in_epoch": 14,
+   "time_utc": "2026-12-05T10:14:17Z"
+  },
+  {
+   "attempt": "3",
+   "checkpoint": "p6_g000000042.ckpt",
+   "env_now": {
+    "cuda": "12.8",
+    "cudnn": 91900,
+    "driver": "580.178.04",
+    "gpu": "NVIDIA L4",
+    "python": "3.12.3",
+    "torch": "2.11.0+cu128"
+   },
+   "env_then": {
+    "cuda": "12.8",
+    "cudnn": 91900,
+    "driver": "580.178.04",
+    "gpu": "NVIDIA L4",
+    "python": "3.12.3",
+    "torch": "2.11.0+cu128"
+   },
+   "epoch": 0,
+   "event": "resumed",
+   "g": 42,
+   "global_step": 10,
+   "saved_on_attempt": "2",
+   "step_in_epoch": 42,
+   "time_utc": "2026-12-05T10:15:27Z"
+  }
+ ],
+ "B_steps_recomputed_after_kill_that_differ": [],
+ "backend": "gloo",
+ "code_manifest_sha256": "0ac2c6dbd6ec56202c0b03085307a2e0e3f78d34f60e0e758a8e8a489a153a0d",
+ "complete": {
+  "A": true,
+  "A2": true,
+  "B": true
+ },
+ "driver": "580.178.04",
+ "exit_codes": {
+  "A": 0,
+  "A2": 0,
+  "B_attempt1_killed": 137,
+  "B_attempt2_killed": 137,
+  "B_attempt3_final": 0
+ },
+ "image": "projects/deeplearning-platform-release/global/images/pytorch-2-9-cu129-ubuntu-2404-nvidia-580-v20261125",
+ "mode": "shared",
+ "ops_flagged_nondeterministic_by_pytorch": {},
+ "reason": "B (killed twice, resumed from micro-steps [14, 42], the steps after each checkpoint recomputed) equals A and A2 bit for bit",
+ "time_utc": "2026-12-05T10:16:46Z",
+ "verdict": "PASS",
+ "what": "resume gate: uninterrupted (A, A2) vs killed-and-resumed (B), same arm and seed"
+}

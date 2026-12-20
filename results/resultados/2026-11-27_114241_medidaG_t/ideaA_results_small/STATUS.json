@@ -1,0 +1,61 @@
+{
+  "code_source": "/kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-decoder-audit-code",
+  "collector_exit_code": 0,
+  "gpu_text": "Tesla T4 (CUDA compute capability 7.5)",
+  "last_snapshot_utc": "2026-11-27T10:34:32Z",
+  "machine": {
+    "cuda_available": true,
+    "gpus": [
+      {
+        "capability": [
+          7,
+          5
+        ],
+        "index": 0,
+        "memory_gb": 14.6,
+        "name": "Tesla T4"
+      },
+      {
+        "capability": [
+          7,
+          5
+        ],
+        "index": 1,
+        "memory_gb": 14.6,
+        "name": "Tesla T4"
+      }
+    ],
+    "logical_cpus": 4,
+    "nvidia_smi": [
+      "0, Tesla T4, 15360 MiB, 580.178.04",
+      "1, Tesla T4, 15360 MiB, 580.178.04"
+    ],
+    "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130",
+    "torch_cuda_build": "13.0"
+  },
+  "pins": {
+    "PLAN_G_SHA256": "2f2e7074dc8843084355978d5f2a7900e11001a5f7dcbd7c762207154a208d02",
+    "g_prior": []
+  },
+  "plan_sha256": "2f2e7074dc8843084355978d5f2a7900e11001a5f7dcbd7c762207154a208d02",
+  "python_version": "3.13.16",
+  "reason": null,
+  "rules_acceptance_line": "> **Aceptaci\u00f3n:** ACEPTADO por el autor el 16-11-2026",
+  "rules_accepted": true,
+  "rules_sha256": "e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a",
+  "run": "T",
+  "seconds_total": 580.6166388988495,
+  "session_exit_code": 0,
+  "setup_exit_code": 0,
+  "started_utc": "2026-11-27T10:31:27Z",
+  "status": "THE RUN FINISHED: every order ran to its number of shots (whether each order has the vendor's outcomes, and what its outcome is called, is in G_SUMMARY.txt)",
+  "torch_version": "2.11.0+cu130",
+  "weights": {
+    "accurate": "/kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-nvidia-ising-weights/ising_decoder_surface_code_1_accurate_r13_v1.0.86_fp16.safetensors",
+    "fast": "/kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-nvidia-ising-weights/ising_decoder_surface_code_1_fast_r9_v1.0.77_fp16.safetensors"
+  },
+  "work": "/kaggle/working/ideaA_work",
+  "written_utc": "2026-11-27T10:41:07Z"
+}

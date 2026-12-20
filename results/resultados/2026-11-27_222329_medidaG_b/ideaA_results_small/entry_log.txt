@@ -1,0 +1,163 @@
+[entry 2026-11-27T17:26:08Z +   0.0 min] Idea A, measurement G, run G-B: entry file of the private Kaggle notebook
+[entry 2026-11-27T17:26:08Z +   0.0 min] ===== the machine =====
+[entry 2026-11-27T17:26:08Z +   0.0 min] graphics card (nvidia-smi): 0, Tesla T4, 15360 MiB, 580.178.04
+[entry 2026-11-27T17:26:08Z +   0.0 min] graphics card (nvidia-smi): 1, Tesla T4, 15360 MiB, 580.178.04
+[entry 2026-11-27T17:26:08Z +   0.0 min] Python 3.13.16; Linux-6.18.55+-x86_64-with-glibc2.39; 4 logical CPUs
+[entry 2026-11-27T17:26:18Z +   0.2 min] PyTorch 2.11.0+cu130 (CUDA build 13.0); a graphics card is visible to PyTorch: True
+[entry 2026-11-27T17:26:18Z +   0.2 min] graphics card 0: Tesla T4, capability 7.5, 14.6 GB
+[entry 2026-11-27T17:26:18Z +   0.2 min] graphics card 1: Tesla T4, capability 7.5, 14.6 GB
+[entry 2026-11-27T17:26:18Z +   0.2 min] free disk space in /kaggle/working: 19.5 GB
+[entry 2026-11-27T17:26:18Z +   0.2 min] free disk space in /tmp: 2513.1 GB
+[entry 2026-11-27T17:26:18Z +   0.2 min] ===== the code dataset under /kaggle/input =====
+[entry 2026-11-27T17:26:20Z +   0.2 min] code found in /kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-decoder-audit-code (folders)
+[entry 2026-11-27T17:26:26Z +   0.3 min] code copied to /kaggle/working/ideaA_code (102 files); PLAN_MEDIDA_G.md SHA-256 2f2e7074dc8843084355978d5f2a7900e11001a5f7dcbd7c762207154a208d02 (pinned in src/g_core.py: 2f2e7074dc8843084355978d5f2a7900e11001a5f7dcbd7c762207154a208d02)
+[entry 2026-11-27T17:26:26Z +   0.3 min] ledgers of runs of G already made, in g_prior/: g_ledger_A_2026-11-27_182423.json: SHA-256 a50855c92ad50fa6c222c42d9b0708643384660c2f4585c537f5e7561481b6ad
+[entry 2026-11-27T17:26:26Z +   0.3 min] ===== the author's acceptance of stop rule 1 (REGLAS_DE_PARADA.md of the code dataset) =====
+[entry 2026-11-27T17:26:27Z +   0.3 min] RULES GATE: file /kaggle/working/ideaA_code/REGLAS_DE_PARADA.md
+[entry 2026-11-27T17:26:27Z +   0.3 min] RULES GATE: SHA-256 e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a (11544 bytes)
+[entry 2026-11-27T17:26:27Z +   0.3 min] RULES GATE: text of the 'Segundo cambio' block without its last line (lines 37-109): SHA-256 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d; pinned in rules_gate.py: 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d; identical: yes
+[entry 2026-11-27T17:26:27Z +   0.3 min] RULES GATE: ACCEPTED: line 111 of the rules file is the last line of the 'Segundo cambio' block and reads '> **Aceptación:** ACEPTADO por el autor el 16-11-2026'; the text of the block without that line is the pinned text (SHA-256 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d) (date 2026-11-16)
+[entry 2026-11-27T17:26:27Z +   0.3 min] ===== the weights dataset under /kaggle/input =====
+[entry 2026-11-27T17:26:27Z +   0.3 min] weight file (fast): /kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-nvidia-ising-weights/ising_decoder_surface_code_1_fast_r9_v1.0.77_fp16.safetensors, 1826360 bytes
+[entry 2026-11-27T17:26:27Z +   0.3 min] work folder candidate /kaggle/working/ideaA_work: 19.5 GB free
+[entry 2026-11-27T17:26:27Z +   0.3 min] START vm/setup.sh (Kaggle mode, part base): bash /kaggle/working/ideaA_code/vm/setup.sh  (stopped at the latest 15 min after the start of this file)
+[entry 2026-11-27T17:26:47Z +   0.6 min] END   vm/setup.sh (Kaggle mode, part base): exit code 0
+[entry 2026-11-27T17:26:47Z +   0.6 min] START vm/run_measure_g.sh B: bash /kaggle/working/ideaA_code/vm/run_measure_g.sh B  (stopped at the latest 540 min after the start of this file)
+[entry 2026-11-27T21:16:54Z + 230.8 min] END   vm/run_measure_g.sh B: exit code 0
+[entry 2026-11-27T21:16:57Z + 230.8 min] [collect] collected measure_g_b: 48 small files copied (848770 bytes), 211 other files listed with their SHA-256 (1292424939 bytes)
+[entry 2026-11-27T21:16:57Z + 230.8 min] [collect] collected setup_logs: 5 small files copied (86777 bytes), 0 other files listed with their SHA-256 (0 bytes)
+[entry 2026-11-27T21:16:57Z + 230.8 min] [collect] small results in /kaggle/working/ideaA_results_small: 53 files, 935547 bytes; 211 other files (1292424939 bytes) listed in LARGE_FILES_NOT_COPIED.tsv
+[entry 2026-11-27T21:16:57Z + 230.8 min] ===== G_SUMMARY.txt =====
+[entry 2026-11-27T21:16:57Z + 230.8 min] MEASUREMENT G (PLAN_MEDIDA_G.md) -- SUMMARY OF RUN G-B
+[entry 2026-11-27T21:16:57Z + 230.8 min] status            : THE STEPS OF RUN G-B ENDED
+[entry 2026-11-27T21:16:57Z + 230.8 min] reason            : the outcome of every order is decided mechanically in the summary (PLAN_MEDIDA_G.md sections 4 and 5)
+[entry 2026-11-27T21:16:57Z + 230.8 min] exit code (run)   : 0 (every order of the run ran to its number of shots)
+[entry 2026-11-27T21:16:57Z + 230.8 min] plan              : PLAN_MEDIDA_G.md; SHA-256 of the final text found 2f2e7074dc8843084355978d5f2a7900e11001a5f7dcbd7c762207154a208d02; pinned in src/g_core.py 2f2e7074dc8843084355978d5f2a7900e11001a5f7dcbd7c762207154a208d02; equal: yes
+[entry 2026-11-27T21:16:57Z + 230.8 min]                     SHA-256 of its first text: 140d4ba1d68c3e4a94abf162bc622a6a49ba503033a7faacfa81c4121aad6a73
+[entry 2026-11-27T21:16:57Z + 230.8 min] rules file        : SHA-256 e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a
+[entry 2026-11-27T21:16:57Z + 230.8 min] code              : hash of src/ and vm/ 805f4f90b01425bcbcc544be6eb88aee76f2a6eaf954c071dc75bad8214ed488
+[entry 2026-11-27T21:16:57Z + 230.8 min] versions          : Python 3.13.16; numpy 2.1.3; stim 1.16.0; pymatching 2.4.0; torch 2.11.0+cu130
+[entry 2026-11-27T21:16:57Z + 230.8 min] against session 1 : PyTorch 2.11.0+cu130 then, 2.11.0+cu130 now (the same); card T4 then, Tesla T4 now (the same); CUDA now 13.0
+[entry 2026-11-27T21:16:57Z + 230.8 min] graphics card     : Tesla T4 (CUDA compute capability 7.5)
+[entry 2026-11-27T21:16:57Z + 230.8 min] numbers as planned: yes
+[entry 2026-11-27T21:16:57Z + 230.8 min] minutes           : 230 of 540
+[entry 2026-11-27T21:16:57Z + 230.8 min] 
+[entry 2026-11-27T21:16:57Z + 230.8 min] Measurement G was decided and planned AFTER the results of measurement F were seen, and because of them, by the same author with the same programs; everything was fixed before any of its shots.  F is exploratory; G1 (orders 1 and 2) is a confirmation of its two sentences F.01, G2 (order 3) a prediction at a second distance, G3 (order 4) a pre-specified comparison for the Accurate model without a predicted direction.  Neither F nor G is a stage of the audit or part of the rules written in advance.  G adds no candidate to the searches: its passes, NVIDIA's module included, are counted in ledgers of its own, one per run, given side by side with the others and never added.  Gate: reports/48.
+[entry 2026-11-27T21:16:57Z + 230.8 min] 
+[entry 2026-11-27T21:16:57Z + 230.8 min] PART fast, d = 11 (orders 3; weights 22db7ad25b584d7588493d6ef815381c8d1263cfb29f212391a591b285ad0a05; margin of rule 1b 0.014380839148401492)
+[entry 2026-11-27T21:16:57Z + 230.8 min]   stop rule 2 (my copy and the screen, before the shots): no decision equals 1 (2 cases)
+[entry 2026-11-27T21:16:57Z + 230.8 min]   port check: passed; 200 inputs; largest difference over all decisions 9.121e-05 (limit 0.01), near the threshold 6.683e-06 (limit 0.001); decisions differing outside the margin 0, inside 0
+[entry 2026-11-27T21:16:57Z + 230.8 min] 
+[entry 2026-11-27T21:16:57Z + 230.8 min] NVIDIA'S SET-UP (plan section 2: ONE configuration file added per order; no file of NVIDIA's code changed)
+[entry 2026-11-27T21:16:57Z + 230.8 min]   order 3: conf/config_ideaA_g_order3.yaml, SHA-256 d65248fa70483f2ccef9aeff2e8b6f2b9c812b9ca03f5e6415ef559d68e1d381; commit 12bbeb13c5cfc1a064171ac91b07aea61f2eaae8; checks passed: (i) the rule reproduces both shipped configurations to within 1e-12; (ii) at the order's p the rule agrees with circuit.noise_from_single_p to 10 decimals; (iii) NVIDIA's loader reads back exactly the 25 numbers; (iii) the driver's configuration choice takes the added file (the launcher is used); (iv) NVIDIA's circuit built from the file is my circuit at that p, both bases
+[entry 2026-11-27T21:16:57Z + 230.8 min] 
+[entry 2026-11-27T21:16:57Z + 230.8 min] WHAT EACH OUTCOME IS CALLED (plan section 4; decided mechanically; the exact two-sided sign test rejects when its p-value is strictly below 0.05 / 4 = 0.0125)
+[entry 2026-11-27T21:16:57Z + 230.8 min]   G.03, order 3: MORE (the outcome predicted): at p = 0.0015, d = 11, the Fast pipeline, in our implementation, made 139 logical errors and PyMatching alone 84 on the same 8000000 shots; ratio 1.65 (95 % conditional interval 1.27 to 2.15); sign test: (a) n10 = 127 against n01 = 72, p-value 0.0001179, rejects (more); (b) n10 = 127 against n01 = 72, p-value 0.0001179, rejects (more); (c) n10 = 127 against n01 = 72, p-value 0.0001179, rejects (more); (d) n10 = 127 against n01 = 72, p-value 0.0001179, rejects (more); (e) n10 = 127 against n01 = 72, p-value 0.0001179, rejects (more)
+[entry 2026-11-27T21:16:57Z + 230.8 min]       for the vendor's code: on the 9311 of these shots that were given to it (all those on which our implementation's pipeline and the matcher differed, all those on which the matcher was wrong, and one in ten of the others with a decision inside the margin), NVIDIA's unmodified program was wrong on 127 shots on which PyMatching alone was right and right on 72 of the 84 shots on which PyMatching alone was wrong; it was not run on the other 7990689 shots, so that its count of errors on the 8000000 shots is a lower bound
+[entry 2026-11-27T21:16:57Z + 230.8 min]       the power stated in plan section 2, with the guess it rests on: order3_rate_1e-5_ratio_1.5: the plan says about 0.7, recomputed 0.7141; order3_rate_4e-6_ratio_1.5: the plan says about 0.25, recomputed 0.2234; order3_rate_7e-6_ratio_1.3: the plan says about 0.2, recomputed 0.1512; order3_rate_7e-6_ratio_1.5: the plan says about 0.45, recomputed 0.5451
+[entry 2026-11-27T21:16:57Z + 230.8 min]       with 'more' the vendor's sentence of G.01 is given (below)
+[entry 2026-11-27T21:16:57Z + 230.8 min]       G.04, order 3: on 9311 of the 9311 shots (their first rows) that were handed to it in its own offline file format, NVIDIA's unmodified program, started through its launcher, returned the same logical outcome as our implementation; on 0 it did not (listed in g_vendor_k3.json; copies of a shot are listed apart); decisions of NVIDIA's module that differ from ours, all inside the margin: asshipped 265, asshipped_nocompile 313.  Not 'validated'
+[entry 2026-11-27T21:16:57Z + 230.8 min] 
+[entry 2026-11-27T21:16:57Z + 230.8 min] THE COUNTS (my double precision on every shot of D and W, the screen elsewhere)
+[entry 2026-11-27T21:16:57Z + 230.8 min] 
+[entry 2026-11-27T21:16:57Z + 230.8 min] order 3 (G2; Fast model, d = 11, p = 0.0015): complete; 8000000 shots made of the 8000000 FIXED in advance; 223.1 min of 360; 598.3 shots per second while screening
+[entry 2026-11-27T21:16:57Z + 230.8 min]                                                    two bases together                 basis X                 basis Z
+[entry 2026-11-27T21:16:57Z + 230.8 min]   shots made                                                  8000000                 4000000                 4000000
+[entry 2026-11-27T21:16:57Z + 230.8 min]   both right                                                  7999789                 3999900                 3999889
+[entry 2026-11-27T21:16:57Z + 230.8 min]   pipeline wrong only (n10_64)                                    127                      58                      69
+[entry 2026-11-27T21:16:57Z + 230.8 min]   matcher wrong only (n01_64)                                      72                      35                      37
+[entry 2026-11-27T21:16:57Z + 230.8 min]   both wrong                                                       12                       7                       5
+[entry 2026-11-27T21:16:57Z + 230.8 min]   logical errors, pipeline (our impl.)                            139                      65                      74
+[entry 2026-11-27T21:16:57Z + 230.8 min]     rate                                                    1.737e-05               1.625e-05                1.85e-05
+[entry 2026-11-27T21:16:57Z + 230.8 min]     exact 95 % interval                        1.461e-05 to 2.052e-05  1.254e-05 to 2.071e-05  1.453e-05 to 2.323e-05
+[entry 2026-11-27T21:16:57Z + 230.8 min]   logical errors, PyMatching alone                                 84                      42                      42
+[entry 2026-11-27T21:16:57Z + 230.8 min]     rate                                                     1.05e-05                1.05e-05                1.05e-05
+[entry 2026-11-27T21:16:57Z + 230.8 min]     exact 95 % interval                          8.375e-06 to 1.3e-05  7.567e-06 to 1.419e-05  7.567e-06 to 1.419e-05
+[entry 2026-11-27T21:16:57Z + 230.8 min]   sign test n10 against n01, p-value                        0.0001179                 0.02202                 0.00244
+[entry 2026-11-27T21:16:57Z + 230.8 min]   ratio of the two rates                                        1.655                   1.548                   1.762
+[entry 2026-11-27T21:16:57Z + 230.8 min]     its 95 % CONDITIONAL interval                      1.273 to 2.154          1.061 to 2.257          1.211 to 2.574
+[entry 2026-11-27T21:16:57Z + 230.8 min]   by the screen alone: n10 / n01                             127 / 72                 58 / 35                 69 / 37
+[entry 2026-11-27T21:16:57Z + 230.8 min]   shots of D / of W / of S re-evaluated               199 / 12 / 9100           93 / 7 / 4461          106 / 5 / 4639
+[entry 2026-11-27T21:16:57Z + 230.8 min]   N_in (both right, decision in margin)                         90778                   44548                   46230
+[entry 2026-11-27T21:16:57Z + 230.8 min]   c_64 (shots of S with P64 wrong)                                  0                       0                       0
+[entry 2026-11-27T21:16:57Z + 230.8 min]   (the columns per basis, their sign tests included, are descriptive, not a sentence; the ratio's interval is conditional on the number of discordant shots and on the number of shots on which both are wrong (their own sampling variation is not in it))
+[entry 2026-11-27T21:16:57Z + 230.8 min]   the five pairs (two bases together; N_in = 90778, s = 9100, r(c_64) = 0, r(c_V) = 0):
+[entry 2026-11-27T21:16:57Z + 230.8 min]     (a) n10 = 127 against n01 = 72, p-value 0.0001179, rejects (more)
+[entry 2026-11-27T21:16:57Z + 230.8 min]     (b) n10 = 127 against n01 = 72, p-value 0.0001179, rejects (more)
+[entry 2026-11-27T21:16:57Z + 230.8 min]     (c) n10 = 127 against n01 = 72, p-value 0.0001179, rejects (more)
+[entry 2026-11-27T21:16:57Z + 230.8 min]     (d) n10 = 127 against n01 = 72, p-value 0.0001179, rejects (more)
+[entry 2026-11-27T21:16:57Z + 230.8 min]     (e) n10 = 127 against n01 = 72, p-value 0.0001179, rejects (more)
+[entry 2026-11-27T21:16:57Z + 230.8 min]   basis X alone (descriptive, not a sentence; N_in = 44548, s = 4461): (a) n10 = 58 against n01 = 35, p-value 0.02202, does not reject; (b) n10 = 58 against n01 = 35, p-value 0.02202, does not reject; (c) n10 = 58 against n01 = 35, p-value 0.02202, does not reject; (d) n10 = 58 against n01 = 35, p-value 0.02202, does not reject; (e) n10 = 58 against n01 = 35, p-value 0.02202, does not reject
+[entry 2026-11-27T21:16:57Z + 230.8 min]   basis Z alone (descriptive, not a sentence; N_in = 46230, s = 4639): (a) n10 = 69 against n01 = 37, p-value 0.00244, rejects (more); (b) n10 = 69 against n01 = 37, p-value 0.00244, rejects (more); (c) n10 = 69 against n01 = 37, p-value 0.00244, rejects (more); (d) n10 = 69 against n01 = 37, p-value 0.00244, rejects (more); (e) n10 = 69 against n01 = 37, p-value 0.00244, rejects (more)
+[entry 2026-11-27T21:16:57Z + 230.8 min]     with asshipped in place of the vendor's outcome (a description): (c) n10 = 127 against n01 = 72, p-value 0.0001179, rejects (more); (d) n10 = 127 against n01 = 72, p-value 0.0001179, rejects (more)
+[entry 2026-11-27T21:16:57Z + 230.8 min]     with asshipped_nocompile in place of the vendor's outcome (a description): (c) n10 = 127 against n01 = 72, p-value 0.0001179, rejects (more); (d) n10 = 127 against n01 = 72, p-value 0.0001179, rejects (more)
+[entry 2026-11-27T21:16:57Z + 230.8 min]     with runner_compile0 in place of the vendor's outcome (a description): (c) n10 = 127 against n01 = 72, p-value 0.0001179, rejects (more); (d) n10 = 127 against n01 = 72, p-value 0.0001179, rejects (more)
+[entry 2026-11-27T21:16:57Z + 230.8 min]   NVIDIA's code: THE ORDER HAS THE VENDOR'S OUTCOMES; shots given to it: 9311 of the 8000000
+[entry 2026-11-27T21:16:57Z + 230.8 min]     shots on which the four as-shipped runs do not agree: 0 listed; copies of a shot that disagree inside a run (the first row decides): 0 listed
+[entry 2026-11-27T21:16:57Z + 230.8 min]   the screen against my double precision on the 9311 shots re-evaluated: largest difference over all decisions 9.963e-05, near the threshold 1.404e-05; decisions that differ inside the margin 0, outside 0
+[entry 2026-11-27T21:16:57Z + 230.8 min]   basis X: 40 blocks closed; seeds 21200000 to 21200039
+[entry 2026-11-27T21:16:57Z + 230.8 min]   basis Z: 40 blocks closed; seeds 21250000 to 21250039
+[entry 2026-11-27T21:16:57Z + 230.8 min] 
+[entry 2026-11-27T21:16:57Z + 230.8 min] THE LEDGER OF THIS RUN (g_ledger.json; given side by side with those of rule 3, of F and of the other runs of G, never added)
+[entry 2026-11-27T21:16:57Z + 230.8 min]   screened shots: 8000000 of the cap 8000000; screen passes apart (stop rule 2 and the port checks): 202; double-precision passes: 9513 of the cap 100000 (of which the shots of E: 9311)
+[entry 2026-11-27T21:16:57Z + 230.8 min]   passes of NVIDIA's module: 47514 of the cap 1010000 (reserved before the dumps, 5 per row and basis and the warm-up rows: 47514; counted AFTER they were made, rows that the driver repeated by itself: 0)
+[entry 2026-11-27T21:16:57Z + 230.8 min]   spent (a later start of this run refuses): yes -- a block of the table was drawn; rows were handed to NVIDIA's code
+[entry 2026-11-27T21:16:57Z + 230.8 min] 
+[entry 2026-11-27T21:16:57Z + 230.8 min] EVERY START KNOWN TO THIS LEDGER (the result's report lists every start of the notebook)
+[entry 2026-11-27T21:16:57Z + 230.8 min]   code_hash: 805f4f90b01425bcbcc544be6eb88aee76f2a6eaf954c071dc75bad8214ed488; pid: 436; run: B; utc: 2026-11-27T17:29:15Z   <- THIS START
+[entry 2026-11-27T21:16:57Z + 230.8 min] 
+[entry 2026-11-27T21:16:57Z + 230.8 min] SAID WITH THE RESULT (plan sections 2 and 4)
+[entry 2026-11-27T21:16:57Z + 230.8 min]   - n01 is exact for each arithmetic over all N shots (every shot on which the matcher is wrong is re-evaluated); n10 is a lower bound (a shot on which only that arithmetic errs and the screen does not is seen only through the 1-in-10 sample): a rejection with n10 > n01 in (a) or (c) cannot be produced by the shots that were not re-evaluated; a rejection with n10 < n01 can, and rests on the sample through (b) and (d)
+[entry 2026-11-27T21:16:57Z + 230.8 min]   - NVIDIA's unmodified program was run only on the shots given to it; its count of errors on the N shots is a lower bound; whether it really compiled cannot be checked from outside
+[entry 2026-11-27T21:16:57Z + 230.8 min]   - the configuration with which NVIDIA's program ran is its shipped configuration of p = 0.003 with the 25 noise parameters set by the vendor's own single-strength rule at the measured p (it ships none below p = 0.003)
+[entry 2026-11-27T21:16:57Z + 230.8 min]   - the interval of the ratio is conditional on the number of discordant shots and on the number of shots on which both are wrong, per order, not adjusted for the four tests; the tests per basis are descriptive
+[entry 2026-11-27T21:16:57Z + 230.8 min]   - the margin of rule 1b used at d = 11 is that of d = 9, and for the Accurate model at d = 9 that measured at d = 13; a cut depends on the clock and on the number of passes waiting, never on which decoder erred
+[entry 2026-11-27T21:16:57Z + 230.8 min]   - one run of each of G-A, G-B and G-C: nothing is resumed, repeated or extended; no further sampled measurement is added to the paper after G
+[entry 2026-11-27T21:16:57Z + 230.8 min] 
+[entry 2026-11-27T21:16:57Z + 230.8 min] NOT SAID, WHATEVER THE OUTCOME (plan section 4)
+[entry 2026-11-27T21:16:57Z + 230.8 min]   - anything about the Accurate model beyond order 4, other noise models, other distances than those measured for each model, or values of p other than those measured
+[entry 2026-11-27T21:16:57Z + 230.8 min]   - that the certified failing sets cause the excess
+[entry 2026-11-27T21:16:57Z + 230.8 min]   - any extrapolation or fitted law in p or d, or that the excess grows or persists with the distance
+[entry 2026-11-27T21:16:57Z + 230.8 min]   - that a number published by the vendor is contradicted (its tables stop at p = 0.003)
+[entry 2026-11-27T21:16:57Z + 230.8 min]   - that G meets, decides or redefines criterion (b) of rule 5; that G or F is a stage of the audit; that every forward pass of the Fast network was counted against the cap
+[entry 2026-11-27T21:16:57Z + 230.8 min]   - 'the vendor's deployed arithmetic' beyond what was run (its code as shipped, its released 16-bit runner, one type of graphics card, the rows passed); 'the shots that decide' without saying who chose them; 'the vendor's pipeline made ... errors in N shots' as an equality
+[entry 2026-11-27T21:16:57Z + 230.8 min]   - NO SHOT BECOMES A CASE: the detection events kept for the shots re-evaluated exist only as the input of NVIDIA's code and for the deposit; no certificate is computed on any of them, none is turned into a fault set, no statistic of their syndromes is reported
+[entry 2026-11-27T21:16:57Z + 230.8 min] 
+[entry 2026-11-27T21:16:57Z + 230.8 min] FLAGS
+[entry 2026-11-27T21:16:57Z + 230.8 min]   - none
+[entry 2026-11-27T21:16:57Z + 230.8 min] 
+[entry 2026-11-27T21:16:57Z + 230.8 min] STEPS (name, exit code, seconds)
+[entry 2026-11-27T21:16:57Z + 230.8 min]   00_weights_fast  0  0
+[entry 2026-11-27T21:16:57Z + 230.8 min]   00_model_fast  0  0
+[entry 2026-11-27T21:16:57Z + 230.8 min]   01_selfcheck_base  0  26
+[entry 2026-11-27T21:16:57Z + 230.8 min]   01_selfcheck_g  0  74
+[entry 2026-11-27T21:16:57Z + 230.8 min]   02a_setup_nvidia  0  41
+[entry 2026-11-27T21:16:57Z + 230.8 min]   02b_add_configs  0  4
+[entry 2026-11-27T21:16:57Z + 230.8 min]   03_measure  0  13407
+[entry 2026-11-27T21:16:57Z + 230.8 min]   04a_file_k3  0  2
+[entry 2026-11-27T21:16:57Z + 230.8 min]   04b_reserve_k3  0  0
+[entry 2026-11-27T21:16:57Z + 230.8 min]   04c_dump_k3  0  237
+[entry 2026-11-27T21:16:57Z + 230.8 min]   04d_compare_k3  0  8
+[entry 2026-11-27T21:16:57Z + 230.8 min] 
+[entry 2026-11-27T21:16:57Z + 230.8 min] Per block (seed, SHA-256 of its shots, the counts by the screen and after the re-evaluation, what was stored for its shots of E): g_results.json, 'orders' -> order -> 'blocks'.
+[entry 2026-11-27T21:16:57Z + 230.8 min] ===== STATUS =====
+[entry 2026-11-27T21:16:57Z + 230.8 min] IDEA A, MEASUREMENT G, RUN G-B ON KAGGLE -- STATUS
+[entry 2026-11-27T21:16:57Z + 230.8 min] status            : THE RUN FINISHED: every order ran to its number of shots (whether each order has the vendor's outcomes, and what its outcome is called, is in G_SUMMARY.txt)
+[entry 2026-11-27T21:16:57Z + 230.8 min] reason            : -
+[entry 2026-11-27T21:16:57Z + 230.8 min] run exit code     : 0   (0 = THE RUN FINISHED: every order ran to its number of shots (whether each order has the vendor's outcomes, and what its outcome is called, is in G_SUMMARY.txt); 10 = THE RUN STOPPED EARLY: a refused start, a failed set-up or self-check (not a run: may be sent again), a cap, a signal, a kill, a defect or an unexpected error (G_SUMMARY.txt says which, and what each order gets); 11 = THE RUN WAS STOPPED BY RULE 1 OR BY STOP RULE 2: a check on NVIDIA's rows failed, or the zero syndrome gives a correction; 'no result' for every order of this run; it is a run and is not sent again; 14 = THE RUN FINISHED; AT LEAST ONE ORDER WAS CUT BY THE CLOCK (it is given with the shots made, the cut said); 15 = THE RUN STOPPED: THE 32-BIT SCREEN DISAGREES WITH MY COPY: 'no result' for every order of this run; None = the run script did not run)
+[entry 2026-11-27T21:16:57Z + 230.8 min] set-up exit code  : 0
+[entry 2026-11-27T21:16:57Z + 230.8 min] started (UTC)     : 2026-11-27T17:26:08Z
+[entry 2026-11-27T21:16:57Z + 230.8 min] minutes           : 230.8
+[entry 2026-11-27T21:16:57Z + 230.8 min] graphics card     : Tesla T4 (CUDA compute capability 7.5)
+[entry 2026-11-27T21:16:57Z + 230.8 min] Python / PyTorch  : 3.13.16 / 2.11.0+cu130
+[entry 2026-11-27T21:16:57Z + 230.8 min] rules file SHA-256: e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a
+[entry 2026-11-27T21:16:57Z + 230.8 min] rules accepted    : yes   (> **Aceptación:** ACEPTADO por el autor el 16-11-2026)
+[entry 2026-11-27T21:16:57Z + 230.8 min] plan file SHA-256 : 2f2e7074dc8843084355978d5f2a7900e11001a5f7dcbd7c762207154a208d02   (PLAN_MEDIDA_G.md of the code dataset; pinned in src/g_core.py: 2f2e7074dc8843084355978d5f2a7900e11001a5f7dcbd7c762207154a208d02; equal: yes)
+[entry 2026-11-27T21:16:57Z + 230.8 min] ledgers of runs already made (g_prior/ of the code dataset): g_ledger_A_2026-11-27_182423.json: SHA-256 a50855c92ad50fa6c222c42d9b0708643384660c2f4585c537f5e7561481b6ad
+[entry 2026-11-27T21:16:57Z + 230.8 min] the ledger of THIS run, to copy into g_prior/ of the code dataset (kaggle/PASOS_KAGGLE_G.md, step 8): g_ledger.json in this folder (the same file as g_ledger_B.json; in live/ if the notebook was killed)
+[entry 2026-11-27T21:16:57Z + 230.8 min] work folder       : /kaggle/working/ideaA_work
+[entry 2026-11-27T21:16:57Z + 230.8 min] last copy made while running: 2026-11-27T21:09:44Z
+[entry 2026-11-27T21:16:57Z + 230.8 min] 
+[entry 2026-11-27T21:16:57Z + 230.8 min] Kaggle's own status 'complete' only says that the notebook ended.  What the run found is in
+[entry 2026-11-27T21:16:57Z + 230.8 min] G_SUMMARY.txt and g_results.json (in this folder, when the run script ran).  Nothing is resumed or repeated.
+[entry 2026-11-27T21:16:57Z + 230.8 min] Nothing was shut down or deleted.

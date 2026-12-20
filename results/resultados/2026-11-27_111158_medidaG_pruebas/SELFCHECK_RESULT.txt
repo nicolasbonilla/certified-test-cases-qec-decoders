@@ -1,0 +1,67 @@
+SELF-CHECKS OF MEASUREMENT G ON A MACHINE WITHOUT A GRAPHICS CARD
+result : PASSED
+reason : exit codes: run_all.py 0, test_measure_f.py 0, test_measure_g.py --all 0, --quick 0; the plan is the pinned one: yes; shell syntax of the run script: OK
+minutes: 10.9
+Nothing of the plan was run: no port check with the released weights, no shot of the table, nothing counted in any ledger of G; NVIDIA's code was not downloaded and not run; the networks of the tests are seeded random ones and every seed is the self-checks' own.
+
+2f2e7074dc8843084355978d5f2a7900e11001a5f7dcbd7c762207154a208d02  PLAN_MEDIDA_G.md
+e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a  REGLAS_DE_PARADA.md
+6f6922ab9da6f93b6c8299293e94829db9dea3a95fd3dfe595f2a262036308e6  vm/run_measure_g.sh
+c218b5081dda624df1bff67e33ee5b1b6e7bb0b2b7a59b3f98efbb70866e7b4c  vm/setup.sh
+7dcc767a12b3ffed37171caba07fd5ff73d1ca1b28cdef3ae27530bd1bee5ec5  src/g_core.py
+1eb181894a4d2bec3cab0182b7ae635b25e8b60c19c7605f25aa83c88b50f4f8  src/g_stats.py
+b640efbb9a2de4207532f149e7fdff127cccd04087c34bca6952302fbfd9fd90  src/g_ledger.py
+e53e5e2798e342a093e02281b5ad9156529e86e3fab9550e36b144592477751f  src/g_measure.py
+e56be32ce08dd2b8df3f29351d3603f9f0e90ece8c8fdbb3b9220ae931a6ac77  src/g_vendor.py
+4573f6527b988a8f8bf413f8b05891cc06744f100a5552cc4b89faac28154891  src/g_dump.py
+700ecce7c358ba2bf3cc89d2e4b871023d97265c16f7c022e12ab2b9e354f853  src/g_summary.py
+c1665e769dec0ede6d9280ea971c3be56fd4b33abf20a3539919085fc4ea3ceb  src/tests/test_measure_g.py
+dbd84c9ed74b0b3779e2f6f38a3dae7c3ea2bff71f3c754e1d996aae4ebf968d  src/f_core.py
+3ac06391c0b26ebe2894e5af2845e917e27f5409ce989724b263dcb3fd012efd  src/f_stats.py
+5e6bdb521b999b764a940fee6704f60012cfe2ec26f4ff81356f54336f57798d  src/f_ledger.py
+b5735d9b196c877c7a01b11d97c8a3dc0530e606269c8552e32651d0bac00b1e  src/f_reeval.py
+385766ef59ca30abf82f54c6d7696ead0a06619fe7c844738ed096aa7e4f2433  src/f_measure.py
+9a9eb36073f12fb5e7e56bfea4ae1aae3988b89e364ae63636f263407ad56d46  src/tests/test_measure_f.py
+3348ee8cc01fe8df32c58c8bea684e13d334e6d8d1855fb382a706751ad782b0  src/reference_dump.py
+7346476cc0da77a226d268b0270477af53f1999b6a6f256fe20cc7bf1119dffa  src/screen_torch.py
+8f392081baf5cfd7f0b0bf4bcac74b33253772edd1058d13667b4120abd920cd  src/pipeline.py
+1431a21a663d809f48299caffade43b31f02124f687081dd2439766f53b0819a  src/encode.py
+cea492bf3a6ebf7ff68e69a1bb3f77487af6547980968297fe91cf287a3e6543  src/model.py
+323500578fd9c5cbc632aec328e2c898239b8f2a4431b38714e85ec8fb4581cc  src/circuit.py
+3b475e4a4766341ba339cc668114085a98a8d7015a88befa8777e4dc77d48682  src/st_reader.py
+ef4b951b24ea23730c0650612410b35677b0049efc1c4b8de9737598d9977ae7  src/_util.py
+f560dfd1710a7d1f84dc9aa7b0bd6221bf2f9d9a7e756eac9f4f55957277ea38  src/tests/run_all.py
+hash of src/ and vm/ as vm/run_measure_g.sh computes it: 805f4f90b01425bcbcc544be6eb88aee76f2a6eaf954c071dc75bad8214ed488
+PLAN_MEDIDA_G.md: SHA-256 2f2e7074dc8843084355978d5f2a7900e11001a5f7dcbd7c762207154a208d02; pinned in src/g_core.py: 2f2e7074dc8843084355978d5f2a7900e11001a5f7dcbd7c762207154a208d02; equal: yes
+vm/run_measure_g.sh, shell syntax (bash -n): OK
+versions: python 3.13.18; logical CPUs 4; torch 2.11.0+cpu; numpy 2.1.3; stim 1.16.0; pymatching 2.4.0
+src/tests/run_all.py (test_st_reader, test_model, test_encode, test_circuit, test_pipeline, test_integration, test_screen_torch): exit code 0 in 0.5 min (a run gives it 6 min)
+src/tests/test_measure_f.py: exit code 0 in 5.5 min
+src/tests/test_measure_g.py --all: exit code 0 in 2.2 min
+src/tests/test_measure_g.py --quick: exit code 0 in 1.7 min (a run gives it 8 min; the tests put the screen on the processor there too)
+
+The INFO lines of src/tests/test_measure_g.py (the SHA-256 of the plan and the exact power of plan section 2 among them):
+  INFO power order1_F_ratio               order 1: m = 485, q = 0.6041, exact power 0.9812 (the plan says about 0.97)
+  INFO power order1_lower_end_of_F        order 1: m = 438, q = 0.5625, exact power 0.5336 (the plan says about 0.55)
+  INFO power order2_F_ratio               order 2: m = 206, q = 0.7031, exact power 0.9997 (the plan says above 0.99)
+  INFO power order2_lower_end_of_F        order 2: m = 171, q = 0.6435, exact power 0.8850 (the plan says about 0.9)
+  INFO power order3_rate_1e-5_ratio_1.5   order 3: m = 162, q = 0.6232, exact power 0.7141 (the plan says about 0.7)
+  INFO power order3_rate_4e-6_ratio_1.5   order 3: m =  65, q = 0.6232, exact power 0.2234 (the plan says about 0.25)
+  INFO power order3_rate_7e-6_ratio_1.3   order 3: m = 102, q = 0.5820, exact power 0.1512 (the plan says about 0.2)
+  INFO power order3_rate_7e-6_ratio_1.5   order 3: m = 114, q = 0.6232, exact power 0.5451 (the plan says about 0.45)
+  INFO power order4_ratio_0.8             order 4: m = 333, q = 0.4248, exact power 0.5912 (the plan says about one half)
+  INFO power order4_ratio_1.2             order 4: m = 434, q = 0.5578, exact power 0.4470 (the plan says about one half)
+  INFO power order4_ratio_1.3             order 4: m = 459, q = 0.5820, exact power 0.8431 (the plan says about 0.8)
+  INFO SHA-256 of PLAN_MEDIDA_G.md (the copy next to src/ and vm/): 2f2e7074dc8843084355978d5f2a7900e11001a5f7dcbd7c762207154a208d02
+  INFO pinned in src/g_core.py (PLAN_G_SHA256):              2f2e7074dc8843084355978d5f2a7900e11001a5f7dcbd7c762207154a208d02
+  INFO the plan of the project is not on this machine: only the copy is checked against the pin
+  INFO notebook_g_a is not on this machine (the notebooks are not part of the code dataset)
+  INFO notebook_g_b is not on this machine (the notebooks are not part of the code dataset)
+  INFO notebook_g_c is not on this machine (the notebooks are not part of the code dataset)
+  INFO notebook_g_t is not on this machine (the notebooks are not part of the code dataset)
+  INFO notebook_g_selfcheck is not on this machine (the notebooks are not part of the code dataset)
+  INFO a run like G-A at d = 9: 927 shots of E stored and checked against pipeline.run_pipeline in double precision; 37 s
+  INFO d = 11 (Fast-like network) and d = 9 (six convolutions): 128 shots through the whole chain with the stand-in dump
+  INFO versions: stim 1.16.0, pymatching 2.4.0, numpy 2.1.3, torch 2.11.0+cpu
+  INFO the released fast weight file: 4 convolutions, SHA-256 as pinned; NO forward pass was made with it
+  INFO the released accurate weight file: 6 convolutions, SHA-256 as pinned; NO forward pass was made with it

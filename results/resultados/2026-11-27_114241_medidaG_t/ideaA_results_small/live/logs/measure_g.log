@@ -1,0 +1,143 @@
+[measure G-T 2026-11-27T10:32:17Z] Measurement G, run G-T (PLAN_MEDIDA_G.md).  Output: /kaggle/working/ideaA_work/measure_g_t
+[measure G-T 2026-11-27T10:32:17Z] machine: 4 logical CPUs; Linux 6.18.55+; Kaggle: 1; session cap: 540 min, of which 0 already used
+               total        used        free      shared  buff/cache   available
+Mem:              31           1          25           0           5          30
+Swap:              0           0           0
+        | RULES GATE: file /kaggle/working/ideaA_code/REGLAS_DE_PARADA.md
+        | RULES GATE: SHA-256 e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a (11544 bytes)
+        | RULES GATE: text of the 'Segundo cambio' block without its last line (lines 37-109): SHA-256 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d; pinned in rules_gate.py: 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d; identical: yes
+        | RULES GATE: ACCEPTED: line 111 of the rules file is the last line of the 'Segundo cambio' block and reads '> **Aceptación:** ACEPTADO por el autor el 16-11-2026'; the text of the block without that line is the pinned text (SHA-256 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d) (date 2026-11-16)
+[measure G-T 2026-11-27T10:32:17Z] stop rules file: /kaggle/working/ideaA_code/REGLAS_DE_PARADA.md; SHA-256 e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a; rules_gate.py found the author's acceptance
+[measure G-T 2026-11-27T10:32:17Z] plan of the measurement: /kaggle/working/ideaA_code/PLAN_MEDIDA_G.md; SHA-256 of its final text 2f2e7074dc8843084355978d5f2a7900e11001a5f7dcbd7c762207154a208d02; pinned in src/g_core.py: 2f2e7074dc8843084355978d5f2a7900e11001a5f7dcbd7c762207154a208d02
+        | the one-run rule: no ledger of a run G-T that was already made was found
+[measure G-T 2026-11-27T10:32:19Z] python: /usr/bin/python3; code hash: 805f4f90b01425bcbcc544be6eb88aee76f2a6eaf954c071dc75bad8214ed488; graphics card: Tesla T4 (CUDA compute capability 7.5); REQUIRE_GPU=1
+[measure G-T 2026-11-27T10:32:19Z] free disk space in the output folder: 19 GB
+[measure G-T 2026-11-27T10:32:19Z] START 00_weights_fast (time limit 3 min); log: /kaggle/working/ideaA_work/measure_g_t/logs/00_weights_fast.log
+[measure G-T 2026-11-27T10:32:20Z] END   00_weights_fast: exit code 0 after 0 min 1 s (limit 3 min; ran out of it: 0)
+        |     receptive_field    = 9
+        | tensors     : 8, 912772 elements in total
+        |     key                    dtype shape                    elements          min          max       max|v|
+        |     net.0.bias             F16   (128,)                        128   [three statistics of the weight file removed in the public deposit]
+        |     net.0.weight           F16   (128, 4, 3, 3, 3)           13824   [three statistics of the weight file removed in the public deposit]
+        |     net.3.bias             F16   (128,)                        128   [three statistics of the weight file removed in the public deposit]
+        |     net.3.weight           F16   (128, 128, 3, 3, 3)        442368   [three statistics of the weight file removed in the public deposit]
+        |     net.6.bias             F16   (128,)                        128   [three statistics of the weight file removed in the public deposit]
+        |     net.6.weight           F16   (128, 128, 3, 3, 3)        442368   [three statistics of the weight file removed in the public deposit]
+        |     net.9.bias             F16   (4,)                            4   [three statistics of the weight file removed in the public deposit]
+        |     net.9.weight           F16   (4, 128, 3, 3, 3)           13824   [three statistics of the weight file removed in the public deposit]
+        | RESULT: OK
+[measure G-T 2026-11-27T10:32:20Z] START 00_model_fast (time limit 3 min); log: /kaggle/working/ideaA_work/measure_g_t/logs/00_model_fast.log
+[measure G-T 2026-11-27T10:32:20Z] END   00_model_fast: exit code 0 after 0 min 0 s (limit 3 min; ran out of it: 0)
+        | parameters       : 912772
+        | all values fp16  : True
+        |     layer         in   out       max|w|       max|b|     max_o sum|w|
+        |     net.0          4   128   [three statistics of the weight file removed in the public deposit]
+        |     net.3        128   128   [three statistics of the weight file removed in the public deposit]
+        |     net.6        128   128   [three statistics of the weight file removed in the public deposit]
+        |     net.9        128     4   [three statistics of the weight file removed in the public deposit]
+        | weights-only bound on |fp16 logit - exact logit| (the margin of the ORIGINAL stop rule 1,
+        | most favourable rounding model)           : 7.14148e+07
+        | weights-only bound on |logit|              : 1.76875e+10
+        | (compare_reference.py reports how many decisions such a margin would swallow)
+        | RESULT: OK
+[measure G-T 2026-11-27T10:32:20Z] START 00_weights_accurate (time limit 3 min); log: /kaggle/working/ideaA_work/measure_g_t/logs/00_weights_accurate.log
+[measure G-T 2026-11-27T10:32:20Z] END   00_weights_accurate: exit code 0 after 0 min 0 s (limit 3 min; ran out of it: 0)
+        |     net.0.weight           F16   (128, 4, 3, 3, 3)           13824   [three statistics of the weight file removed in the public deposit]
+        |     net.12.bias            F16   (128,)                        128   [three statistics of the weight file removed in the public deposit]
+        |     net.12.weight          F16   (128, 128, 3, 3, 3)        442368   [three statistics of the weight file removed in the public deposit]
+        |     net.15.bias            F16   (4,)                            4   [three statistics of the weight file removed in the public deposit]
+        |     net.15.weight          F16   (4, 128, 3, 3, 3)           13824   [three statistics of the weight file removed in the public deposit]
+        |     net.3.bias             F16   (128,)                        128   [three statistics of the weight file removed in the public deposit]
+        |     net.3.weight           F16   (128, 128, 3, 3, 3)        442368   [three statistics of the weight file removed in the public deposit]
+        |     net.6.bias             F16   (128,)                        128   [three statistics of the weight file removed in the public deposit]
+        |     net.6.weight           F16   (128, 128, 3, 3, 3)        442368   [three statistics of the weight file removed in the public deposit]
+        |     net.9.bias             F16   (128,)                        128   [three statistics of the weight file removed in the public deposit]
+        |     net.9.weight           F16   (128, 128, 3, 3, 3)        442368   [three statistics of the weight file removed in the public deposit]
+        | RESULT: OK
+[measure G-T 2026-11-27T10:32:20Z] START 00_model_accurate (time limit 3 min); log: /kaggle/working/ideaA_work/measure_g_t/logs/00_model_accurate.log
+[measure G-T 2026-11-27T10:32:20Z] END   00_model_accurate: exit code 0 after 0 min 0 s (limit 3 min; ran out of it: 0)
+        |     layer         in   out       max|w|       max|b|     max_o sum|w|
+        |     net.0          4   128   [three statistics of the weight file removed in the public deposit]
+        |     net.3        128   128   [three statistics of the weight file removed in the public deposit]
+        |     net.6        128   128   [three statistics of the weight file removed in the public deposit]
+        |     net.9        128   128   [three statistics of the weight file removed in the public deposit]
+        |     net.12       128   128   [three statistics of the weight file removed in the public deposit]
+        |     net.15       128     4   [three statistics of the weight file removed in the public deposit]
+        | weights-only bound on |fp16 logit - exact logit| (the margin of the ORIGINAL stop rule 1,
+        | most favourable rounding model)           : 1.74798e+13
+        | weights-only bound on |logit|              : 2.4121e+15
+        | (compare_reference.py reports how many decisions such a margin would swallow)
+        | RESULT: OK
+[measure G-T 2026-11-27T10:32:20Z] START 01_selfcheck_base (time limit 6 min); log: /kaggle/working/ideaA_work/measure_g_t/logs/01_selfcheck_base.log
+[measure G-T 2026-11-27T10:32:45Z] END   01_selfcheck_base: exit code 0 after 0 min 25 s (limit 6 min; ran out of it: 0)
+        | INFO block of shots at d = T = 13 with 128 channels: 8 on the processor, 64 with the card's budget
+        | pass  test_screen_torch.test_stop_rule_2_on_the_port_and_the_block_size   0.03s
+        | INFO cpu: float32 port against double precision, 6 layers of 16 channels at d = T = 5: largest |difference| 1.54e-07 (logits up to 0.383)
+        | INFO cuda: float32 port against double precision, 6 layers of 16 channels at d = T = 5: largest |difference| 2.16e-07 (logits up to 0.383)
+        | pass  test_screen_torch.test_the_32_bit_port_against_my_copy    0.20s
+        | pass  test_screen_torch.test_the_port_in_double_precision_is_my_copy   0.09s
+        | INFO torch 2.11.0+cu130, cuda 13.0, cudnn 92700; devices ['cpu', 'cuda']; settings {'torch': '2.11.0+cu130', 'cuda_runtime': '13.0', 'cublas_workspace_config': ':4096:8', 'allow_tf32_matmul': False, 'allow_tf32_cudnn': False, 'float32_matmul_precision': 'highest', 'deterministic_algorithms': True, 'cudnn_benchmark': False, 'cudnn_deterministic': True, 'cudnn_version': 92700, 'cuda_available': True, 'errors_while_setting': {}}
+        | pass  test_screen_torch.test_the_switches_of_the_plan           0.00s
+        | pass  test_screen_torch.test_weights_must_convert_exactly_and_other_refusals   0.00s
+        | ------------------------------------------------------------------------------
+        | tests passed: 49   failed: 0   total time: 23.2s
+        | RESULT: OK
+[measure G-T 2026-11-27T10:32:45Z] START 01_selfcheck_g (time limit 8 min); log: /kaggle/working/ideaA_work/measure_g_t/logs/01_selfcheck_g.log
+[measure G-T 2026-11-27T10:33:46Z] END   01_selfcheck_g: exit code 0 after 1 min 1 s (limit 8 min; ran out of it: 0)
+        | [g_vendor 2026-11-27T10:33:43Z] order 1: the order HAS THE VENDOR'S OUTCOMES
+        | [g_vendor 2026-11-27T10:33:45Z] DEFECT: the dump was made from another file (SHA-256 0000000000000000000000000000000000000000000000000000000000000000, this order's da80679e76e4d1bbe8dc20f8aa7dbee36596ea87e28f665a5171636c5bf8ec0f)
+        | [g_vendor 2026-11-27T10:33:45Z] order 1: DEFECT
+        | [2026-11-27T10:33:45Z +    60.6s] END: exit code 10 (stopped early): REFUSED: the ledger /tmp/measure_g_test_4drjrrai/g_ledger.json is that of a run G-A that was already made (a block of the table was drawn; rows were handed to NVIDIA's code; 1600 screened shots, 512 rows handed to NVIDIA's code).  PLAN_MEDIDA_G.md section 2: 'One run of G-A, one of G-B and one of G-C'; section 5: a later start refuses.  Nothing is run
+        | pass  test_measure_g.test_real_a_small_run_the_file_and_the_comparison_at_d9                     58.01s
+        | INFO versions: stim 1.16.0, pymatching 2.4.0, numpy 2.1.3, torch 2.11.0+cu130
+        | INFO the released fast weight file: 4 convolutions, SHA-256 as pinned; NO forward pass was made with it
+        | INFO the released accurate weight file: 6 convolutions, SHA-256 as pinned; NO forward pass was made with it
+        | pass  test_measure_g.test_real_the_pins_of_the_earlier_sessions                                   0.09s
+        | ------------------------------------------------------------------------------
+        | tests passed: 19   failed: 0   total time: 60.7s
+        | RESULT: OK
+        | INFO power order1_F_ratio               order 1: m = 485, q = 0.6041, exact power 0.9812 (the plan says about 0.97)
+        | INFO power order1_lower_end_of_F        order 1: m = 438, q = 0.5625, exact power 0.5336 (the plan says about 0.55)
+        | INFO power order2_F_ratio               order 2: m = 206, q = 0.7031, exact power 0.9997 (the plan says above 0.99)
+        | INFO power order2_lower_end_of_F        order 2: m = 171, q = 0.6435, exact power 0.8850 (the plan says about 0.9)
+        | INFO power order3_rate_1e-5_ratio_1.5   order 3: m = 162, q = 0.6232, exact power 0.7141 (the plan says about 0.7)
+        | INFO power order3_rate_4e-6_ratio_1.5   order 3: m =  65, q = 0.6232, exact power 0.2234 (the plan says about 0.25)
+        | INFO power order3_rate_7e-6_ratio_1.3   order 3: m = 102, q = 0.5820, exact power 0.1512 (the plan says about 0.2)
+        | INFO power order3_rate_7e-6_ratio_1.5   order 3: m = 114, q = 0.6232, exact power 0.5451 (the plan says about 0.45)
+        | INFO power order4_ratio_0.8             order 4: m = 333, q = 0.4248, exact power 0.5912 (the plan says about one half)
+        | INFO power order4_ratio_1.2             order 4: m = 434, q = 0.5578, exact power 0.4470 (the plan says about one half)
+        | INFO power order4_ratio_1.3             order 4: m = 459, q = 0.5820, exact power 0.8431 (the plan says about 0.8)
+        | INFO SHA-256 of PLAN_MEDIDA_G.md (the copy next to src/ and vm/): 2f2e7074dc8843084355978d5f2a7900e11001a5f7dcbd7c762207154a208d02
+        | INFO pinned in src/g_core.py (PLAN_G_SHA256):              2f2e7074dc8843084355978d5f2a7900e11001a5f7dcbd7c762207154a208d02
+        | INFO the plan of the project is not on this machine: only the copy is checked against the pin
+        | INFO notebook_g_a is not on this machine (the notebooks are not part of the code dataset)
+        | INFO notebook_g_b is not on this machine (the notebooks are not part of the code dataset)
+        | INFO notebook_g_c is not on this machine (the notebooks are not part of the code dataset)
+        | INFO notebook_g_t is not on this machine (the notebooks are not part of the code dataset)
+        | INFO notebook_g_selfcheck is not on this machine (the notebooks are not part of the code dataset)
+        | INFO a run like G-A at d = 9: 927 shots of E stored and checked against pipeline.run_pipeline in double precision; 23 s
+        | INFO versions: stim 1.16.0, pymatching 2.4.0, numpy 2.1.3, torch 2.11.0+cu130
+        | INFO the released fast weight file: 4 convolutions, SHA-256 as pinned; NO forward pass was made with it
+        | INFO the released accurate weight file: 6 convolutions, SHA-256 as pinned; NO forward pass was made with it
+[measure G-T 2026-11-27T10:33:46Z] START 02a_setup_nvidia (time limit 10 min); log: /kaggle/working/ideaA_work/measure_g_t/logs/02a_setup_nvidia.log
+[measure G-T 2026-11-27T10:34:27Z] END   02a_setup_nvidia: exit code 0 after 0 min 41 s (limit 10 min; ran out of it: 0)
+        | weight files (nothing is downloaded):
+        |   /kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-nvidia-ising-weights/ising_decoder_surface_code_1_fast_r9_v1.0.77_fp16.safetensors: present, sha256 matches the published value
+        |   /kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-nvidia-ising-weights/ising_decoder_surface_code_1_accurate_r13_v1.0.86_fp16.safetensors: present, sha256 matches the published value
+        | wrote /kaggle/working/ideaA_work/setup_env.sh:
+        | # written by vm/setup.sh (mode hosted); read by vm/run_session1.sh.
+        | # Values already set in the environment win over these.
+        | : "${IDEA_A_PYTHON:=/usr/bin/python3}"
+        | : "${IDEA_A_NVIDIA_DIR:=/tmp/ideaA_nvidia/Ising-Decoding}"
+        | export IDEA_A_PYTHON IDEA_A_NVIDIA_DIR
+        | 
+        | ===== [setup 2026-11-27T10:34:27Z] done =====
+        | SETUP OK (part: nvidia)
+[measure G-T 2026-11-27T10:34:27Z] START 02b_add_configs (time limit 14 min); log: /kaggle/working/ideaA_work/measure_g_t/logs/02b_add_configs.log
+[measure G-T 2026-11-27T10:34:30Z] END   02b_add_configs: exit code 0 after 0 min 3 s (limit 14 min; ran out of it: 0)
+        | [g_dump 2026-11-27T10:34:30Z] order 1 (fast, d = 9, p = 0.0015): conf/config_ideaA_gt_order1.yaml added; SHA-256 d65248fa70483f2ccef9aeff2e8b6f2b9c812b9ca03f5e6415ef559d68e1d381; every check passed
+        | [g_dump 2026-11-27T10:34:30Z] order 2 (fast, d = 9, p = 0.001): conf/config_ideaA_gt_order2.yaml added; SHA-256 8e00bbfdf18e9a31b4fef73748379ff5949242055c94f7cd2f4b831e89e74f8b; every check passed
+        | [g_dump 2026-11-27T10:34:30Z] order 3 (fast, d = 11, p = 0.0015): conf/config_ideaA_gt_order3.yaml added; SHA-256 d65248fa70483f2ccef9aeff2e8b6f2b9c812b9ca03f5e6415ef559d68e1d381; every check passed
+        | [g_dump 2026-11-27T10:34:30Z] order 4 (accurate, d = 9, p = 0.0015): conf/config_ideaA_gt_order4.yaml added; SHA-256 b0e869dc99dd29a2247a156e7f2119e44a16ed8bbcc8789c5e042b38ae96a9b4; every check passed
+[measure G-T 2026-11-27T10:34:30Z] NVIDIA's repository is at the pinned commit; one configuration file was added per order, every check passed; git status: ?? conf/config_ideaA_gt_order1.yaml ?? conf/config_ideaA_gt_order2.yaml ?? conf/config_ideaA_gt_order3.yaml ?? conf/config_ideaA_gt_order4.yaml 
+[measure G-T 2026-11-27T10:34:30Z] START 03_measure (time limit 50 min); log: /kaggle/working/ideaA_work/measure_g_t/logs/03_measure.log

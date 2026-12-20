@@ -1,0 +1,93 @@
+{
+  "driver_exit_code": 0,
+  "machine": {
+    "cuda": true,
+    "gpus": [
+      {
+        "cap": [
+          7,
+          5
+        ],
+        "name": "Tesla T4"
+      },
+      {
+        "cap": [
+          7,
+          5
+        ],
+        "name": "Tesla T4"
+      }
+    ],
+    "logical_cpus": 4,
+    "nvidia_smi": [
+      "0, Tesla T4, 15360 MiB, 580.178.04",
+      "1, Tesla T4, 15360 MiB, 580.178.04"
+    ],
+    "torch": "2.11.0+cu130"
+  },
+  "mode": "dual",
+  "model": {
+    "eval_shim_sha256": "975f8812ef83a4678d3fae73b8366673950f1de05af549d515b73e4534bdc0e6",
+    "label": "A3_1101",
+    "pin_line_after": "WEIGHTS_SHA256 = \"072637dd203fe520befcfba4865cd5dab1f14434ff34868c28ba301bb3cd956c\"",
+    "pin_line_before": "WEIGHTS_SHA256 = \"22db7ad25b584d7588493d6ef815381c8d1263cfb29f212391a591b285ad0a05\"",
+    "pq_core_sha256_after": "e04e6640c9bbc9424cd9f863cd73376588860b3ece2d9de4d1251a183249bc23",
+    "pq_core_sha256_before": "b86b9ccc51ebac910846cee0e5597ae2414ac4bbf5c22eb0d043829833649eac",
+    "weights_sha256_expected": "072637dd203fe520befcfba4865cd5dab1f14434ff34868c28ba301bb3cd956c",
+    "weights_sha256_found": "072637dd203fe520befcfba4865cd5dab1f14434ff34868c28ba301bb3cd956c"
+  },
+  "notebook": "ideaa-pairs-d9-a3s1101-k3run3",
+  "priors_checked": [
+    {
+      "marker": {
+        "label": "A3_1101",
+        "notebook": "ideaa-pairs-d9-a3s1101-k3run2",
+        "weights_sha256": "072637dd203fe520befcfba4865cd5dab1f14434ff34868c28ba301bb3cd956c"
+      },
+      "prior": "/kaggle/input/notebooks/OTHER_KAGGLE_ACCOUNT/ideaa-pairs-d9-a3s1101-k3run2/pairs_out"
+    },
+    {
+      "marker": {
+        "label": "A3_1101",
+        "notebook": "ideaa-pairs-d9-a3s1101-k3run2",
+        "weights_sha256": "072637dd203fe520befcfba4865cd5dab1f14434ff34868c28ba301bb3cd956c"
+      },
+      "prior": "/kaggle/input/notebooks/OTHER_KAGGLE_ACCOUNT/ideaa-pairs-d9-a3s1101-k3run2/pairs_out/cc0"
+    },
+    {
+      "marker": {
+        "label": "A3_1101",
+        "notebook": "ideaa-pairs-d9-a3s1101-k3run2",
+        "weights_sha256": "072637dd203fe520befcfba4865cd5dab1f14434ff34868c28ba301bb3cd956c"
+      },
+      "prior": "/kaggle/input/notebooks/OTHER_KAGGLE_ACCOUNT/ideaa-pairs-d9-a3s1101-k3run2/pairs_out/cc1"
+    },
+    {
+      "marker": {
+        "label": "A3_1101",
+        "notebook": "ideaa-pairs-d9-a3s1101-k3run2",
+        "weights_sha256": "072637dd203fe520befcfba4865cd5dab1f14434ff34868c28ba301bb3cd956c"
+      },
+      "prior": "/kaggle/input/notebooks/OTHER_KAGGLE_ACCOUNT/ideaa-pairs-d9-a3s1101-k3run2/pairs_out/prior_merged"
+    },
+    {
+      "marker": {
+        "label": "A3_1101",
+        "notebook": "ideaa-pairs-d9-a3s1101-k3run2",
+        "weights_sha256": "072637dd203fe520befcfba4865cd5dab1f14434ff34868c28ba301bb3cd956c"
+      },
+      "prior": "/kaggle/input/notebooks/OTHER_KAGGLE_ACCOUNT/ideaa-pairs-d9-a3s1101-k3run2/pairs_out/w0"
+    },
+    {
+      "marker": {
+        "label": "A3_1101",
+        "notebook": "ideaa-pairs-d9-a3s1101-k3run2",
+        "weights_sha256": "072637dd203fe520befcfba4865cd5dab1f14434ff34868c28ba301bb3cd956c"
+      },
+      "prior": "/kaggle/input/notebooks/OTHER_KAGGLE_ACCOUNT/ideaa-pairs-d9-a3s1101-k3run2/pairs_out/w1"
+    }
+  ],
+  "seconds_total": 3220.079854488373,
+  "setup_exit_code": 0,
+  "status": "the driver ended normally"
+}

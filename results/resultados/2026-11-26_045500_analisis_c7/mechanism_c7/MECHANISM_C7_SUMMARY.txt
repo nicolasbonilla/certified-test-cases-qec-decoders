@@ -1,0 +1,95 @@
+ANALYSIS C ON SESSION 7, PART A: what the Fast pre-decoder did on the 148 sets evaluated at d = T = 21
+Decided after the result of part A was seen.  No network is evaluated: no weight file read, no forward pass, nothing counted in rule 3.
+versions: python 3.13.18; numpy 2.1.3; stim 1.16.0; pymatching 2.4.0
+stored results of part A: file /kaggle/input/notebooks/KAGGLE_ACCOUNT/ideaa-session-7a/ideaA_results_small/work/session7a/candidates/s7_candidates_results.json
+stored results: 148 candidates; complete True; precision double precision (pipeline.run_network, mode f64); one pass per candidate; no single-precision screen; plan SHA-256 a295bb3e406f9fc7173ba363591e71b8500560e17c02cc50c369a0080745d1ac; candidates file SHA-256 424a9d40fb9c79a62fb017f2634ba24c6a30ce2dd627dceeb1695b2b3facc6e9; SHA-256 of the results file 6a53cd4744aa391b6b2db7997dd223599cdc04ca16cb7fc801369cb8810a3bce
+
+BASIS X: path 1 has 21 edges; observable on edge(s) [0]; weight 79.521619 (p=0.006), 94.095208 (p=0.003)
+   edge weights at p=0.006: 2.986 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 2.986
+
+BASIS Z: path 1 has 21 edges; observable on edge(s) [20]; weight 80.047245 (p=0.006), 94.621006 (p=0.003)
+   edge weights at p=0.006: 2.940 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 4.489 2.940
+
+TOTALS over the 148 candidates (bookkeeping):
+     148  candidates
+       0  lemma fails (p=0.003)
+       0  lemma fails (p=0.006)
+     148  lemma holds (p=0.003)
+     148  lemma holds (p=0.006)
+     148  only corrections of path edges, residual = ends of F xor C
+     148  stored events and frame equal to those computed again from the stored bits
+
+FAMILY P21-CTRL
+       0  PyMatching alone wrong at some p
+      41  candidates
+      41  corrections: 3 filling, 0 undoing a fault
+       0  decisions accepted outside the mask
+      41  only corrections of path edges
+      41  p=0.003: string lighter than half, pipeline right
+      41  p=0.006: string lighter than half, pipeline right
+      41  stored record reproduced
+      41  string left:  9 edges, one run from a boundary
+       0  with another accepted proposal
+
+FAMILY P21-E1
+       0  PyMatching alone wrong at some p
+      41  candidates
+      41  corrections: 4 filling, 1 undoing a fault
+       0  decisions accepted outside the mask
+      41  only corrections of path edges
+      41  p=0.003: string lighter than half, pipeline right
+      41  p=0.006: string lighter than half, pipeline right
+      41  stored record reproduced
+      41  string left: 10 edges, one run from a boundary
+       0  with another accepted proposal
+
+FAMILY P21-E2
+       0  PyMatching alone wrong at some p
+      41  candidates
+      41  corrections: 3 filling, 0 undoing a fault
+       0  decisions accepted outside the mask
+      41  only corrections of path edges
+      41  p=0.003: string heavier than half, pipeline wrong
+      41  p=0.006: string heavier than half, pipeline wrong
+      41  stored record reproduced
+      41  string left: 11 edges, one run from a boundary
+       0  with another accepted proposal
+
+FAMILY P21-T
+       0  PyMatching alone wrong at some p
+      25  candidates
+       1  corrections: 3 filling, 0 undoing a fault
+       7  corrections: 4 filling, 0 undoing a fault
+      14  corrections: 4 filling, 1 undoing a fault
+       1  corrections: 5 filling, 0 undoing a fault
+       1  corrections: 5 filling, 1 undoing a fault
+       1  corrections: 5 filling, 2 undoing a fault
+       0  decisions accepted outside the mask
+      25  only corrections of path edges
+      25  p=0.003: string heavier than half, pipeline wrong
+      25  p=0.006: string heavier than half, pipeline wrong
+      25  stored record reproduced
+      22  string left: 11 edges, one run from a boundary
+       2  string left: 12 edges, one run from a boundary
+       1  string left: 13 edges, one run from a boundary
+       0  with another accepted proposal
+
+WEIGHT OF THE STRING LEFT over the weight of the path (candidates with corrections of path edges only):
+   P21-CTRL  p=0.006: 0.4236 to 0.4313 (41 candidates)
+   P21-CTRL  p=0.003: 0.4244 to 0.4309 (41 candidates)
+   P21-E1    p=0.006: 0.4720 to 0.4797 (41 candidates)
+   P21-E1    p=0.003: 0.4726 to 0.4791 (41 candidates)
+   P21-E2    p=0.006: 0.5203 to 0.5280 (41 candidates)
+   P21-E2    p=0.003: 0.5209 to 0.5274 (41 candidates)
+   P21-T     p=0.006: 0.5203 to 0.6217 (25 candidates)
+   P21-T     p=0.003: 0.5209 to 0.6213 (25 candidates)
+
+EXAMPLES (first candidate of each family and basis): faults | filling | undoing | string left
+   s7:P21-CTRL:X:7848     F: 0 1 4 5 7 8                fill: 2 3 6        undo:        left: 0 1 2 3 4 5 6 7 8 (9 edges)
+   s7:P21-E1:X:7848       F: 0 1 4 5 7 8 10             fill: 2 3 6 9      undo: 10     left: 0 1 2 3 4 5 6 7 8 9 (10 edges)
+   s7:P21-E2:X:7848       F: 0 1 4 5 7 8 9 10           fill: 2 3 6        undo:        left: 0 1 2 3 4 5 6 7 8 9 10 (11 edges)
+   s7:P21-T:X:189         F: 10 11 12 15 16 17 19       fill: 13 14 18 20  undo:        left: 10 11 12 13 14 15 16 17 18 19 20 (11 edges)
+   s7:P21-CTRL:Z:7848     F: 0 1 4 5 7 8                fill: 2 3 6        undo:        left: 0 1 2 3 4 5 6 7 8 (9 edges)
+   s7:P21-E1:Z:7848       F: 0 1 4 5 7 8 10             fill: 2 3 6 9      undo: 10     left: 0 1 2 3 4 5 6 7 8 9 (10 edges)
+   s7:P21-E2:Z:7848       F: 0 1 4 5 7 8 9 10           fill: 2 3 6        undo:        left: 0 1 2 3 4 5 6 7 8 9 10 (11 edges)
+   s7:P21-T:Z:110         F: 0 2 3 6 8 9 10             fill: 1 4 5 7      undo:        left: 0 1 2 3 4 5 6 7 8 9 10 (11 edges)

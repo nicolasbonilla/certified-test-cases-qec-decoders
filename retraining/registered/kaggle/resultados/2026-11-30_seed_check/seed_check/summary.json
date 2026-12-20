@@ -1,0 +1,43 @@
+{
+ "commit": "2747f529d7056e20ec3d70870a107801fdc7fa3c",
+ "status": "DONE",
+ "elapsed_min": 7.21,
+ "gpus": [
+  "Tesla T4, 15360 MiB",
+  "Tesla T4, 15360 MiB"
+ ],
+ "pip_rc": 0,
+ "patch_diff_sha256": "5e784ae8b173a61262193d353a8ee01a144cfaa7e769b8b83362f75d87ee711f",
+ "inputs": {
+  "cert": "/kaggle/input/notebooks/KAGGLE_ACCOUNT/ideaa-training-data-prep-v2/prep_v2/nvidia_targets_certified_d9_v2.npz",
+  "a5": "/kaggle/input/notebooks/KAGGLE_ACCOUNT/ideaa-training-data-prep-v2/prep_v2/nvidia_targets_a5v2_controls_d9.npz",
+  "targets_json": "/kaggle/input/notebooks/KAGGLE_ACCOUNT/ideaa-training-data-prep-v2/prep_v2/nvidia_targets_d9_v2.json",
+  "split": "/kaggle/input/notebooks/KAGGLE_ACCOUNT/ideaa-training-data-prep-v2/prep_v2/split_d9_v2.json",
+  "weights": "/kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-nvidia-ising-weights/ising_decoder_surface_code_1_fast_r9_v1.0.77_fp16.safetensors",
+  "prep": "/kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-training-data-prep-inputs-v2"
+ },
+ "A2_a1": {
+  "same_seed_identical": true,
+  "other_seed_differs": true,
+  "n_steps": 20
+ },
+ "A2_mix": {
+  "same_seed_identical": true,
+  "other_seed_differs": true,
+  "n_steps": 12
+ },
+ "A2_wrap": {
+  "same_seed_identical": true,
+  "other_seed_differs": true,
+  "n_steps": 12
+ },
+ "A3_ranks_disjoint_first6": true,
+ "A5_fp16": {
+  "n": 979,
+  "decisions_equal_fp16_vs_fp32": 979,
+  "preL_residual_equal_fp16_vs_fp32_gpu": 979,
+  "fp32_gpu_equal_fp32_cpu_phaseB2": 979,
+  "fp16_equal_fp32_cpu_phaseB2": 979,
+  "diff": []
+ }
+}

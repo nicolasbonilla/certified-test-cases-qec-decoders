@@ -1,0 +1,13 @@
+[2026-11-21T16:08:29Z +     1.3s] A5 level0: start (limit 5.0 min): /usr/bin/python3 -I -B verify/verify.py --level 0 --report /kaggle/temp/ideaA_work/session5a/a5/level0_report.json
+[2026-11-21T16:08:42Z +    13.8s] A5 level0: pass -- the level passed (12.5 s)
+[2026-11-21T16:08:42Z +    13.8s] A5 level1: start (limit 23.8 min): /usr/bin/python3 -B verify/verify.py --level 1 --report /kaggle/temp/ideaA_work/session5a/a5/level1_report.json
+[2026-11-21T16:09:07Z +    39.0s] A5 level1: pass -- the level passed (25.2 s)
+[2026-11-21T16:09:07Z +    39.3s] A5 level2_fast: start (limit 44.4 min): /usr/bin/python3 -B verify/verify.py --level 2 --only-model fast --weights-fast /kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-nvidia-ising-weights/ising_decoder_surface_code_1_fast_r9_v1.0.77_fp16.safetensors --report /kaggle/temp/ideaA_work/session5a/a5/level2_fast_report.json
+[2026-11-21T16:23:31Z +   902.8s] A5 level2_fast: pass -- the level passed (863.5 s)
+[2026-11-21T16:23:31Z +   902.8s] A5 level2_accurate: start (limit 42.0 min): /usr/bin/python3 -B verify/verify.py --level 2 --only-model accurate --weights-accurate /kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-nvidia-ising-weights/ising_decoder_surface_code_1_accurate_r13_v1.0.86_fp16.safetensors --sample-accurate 50 --seed 20261122 --report /kaggle/temp/ideaA_work/session5a/a5/level2_accurate_report.json
+[2026-11-21T16:29:10Z +  1241.5s] A5 level2_accurate: pass -- the level passed (338.6 s)
+A5 level0: pass -- the level passed
+A5 level1: pass -- the level passed
+A5 level2_fast: pass -- the level passed
+A5 level2_accurate: pass -- the level passed
+RESULT: A5 ended; passes: Fast 1506 in the ledger, Accurate 100 apart

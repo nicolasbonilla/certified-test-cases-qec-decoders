@@ -1,0 +1,21 @@
+[pq 2026-11-28T10:02:59Z +    0.1s] double precision: 2 separate process(es), 1 linear-algebra thread(s) each
+[pq 2026-11-28T10:03:06Z +    6.5s] screen: Tesla T4 cuda, blocks of 64 shots, TF32 probe exact: True
+[pq 2026-11-28T10:03:06Z +    7.1s] basis X: 11899 mechanisms, 720 detectors, circuits as pinned (0.6 s)
+[pq 2026-11-28T10:03:07Z +    7.6s] basis Z: 11898 mechanisms, 720 detectors, circuits as pinned (0.5 s)
+[2026-11-28T10:03:07Z +     7.7s] basis X: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -4.69528
+[2026-11-28T10:03:07Z +     7.9s] basis Z: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -4.75443
+[pq 2026-11-28T10:03:08Z +    8.7s] self-check basis X: 67 pairs, symptoms equal by two routes; two-path check on 14 pairs passed; screen change with the batch 0
+[pq 2026-11-28T10:03:09Z +    9.3s] self-check basis Z: 67 pairs, symptoms equal by two routes; two-path check on 14 pairs passed; screen change with the batch 0
+[pq 2026-11-28T10:03:13Z +   13.9s] port check basis X: 128 pairs; largest difference 4.19e-05 (near the threshold 3.84e-06); 0 violations; double precision 0.035 s per pass
+[pq 2026-11-28T10:03:18Z +   18.5s] port check basis Z: 128 pairs; largest difference 4.87e-05 (near the threshold 3.3e-06); 0 violations; double precision 0.035 s per pass
+[pq 2026-11-28T10:07:20Z +  260.9s] block X-0000: 250000 pairs screened in 242.4 s (1031 pairs/s); screen failing 0.006:0/0.003:0; inside the margin 110; sample 2470; to double precision 2579
+[pq 2026-11-28T10:11:37Z +  517.4s] block Z-0000: 250000 pairs screened in 256.5 s (975 pairs/s); screen failing 0.006:0/0.003:0; inside the margin 172; sample 2591; to double precision 2763
+[pq 2026-11-28T10:11:39Z +  519.9s] block X-0000 closed: 2579 re-evaluated (largest logit difference 4.43e-05; decisions differing inside the margin 0); failing in double precision 0.006:0/0.003:0; outcomes changed 0.006:0/0.003:0; 1 blocks recorded
+[pq 2026-11-28T10:12:56Z +  596.5s] block Z-0000 closed: 2763 re-evaluated (largest logit difference 5.26e-05; decisions differing inside the margin 0); failing in double precision 0.006:0/0.003:0; outcomes changed 0.006:0/0.003:0; 2 blocks recorded
+[pq 2026-11-28T10:12:56Z +  596.5s] PAIRS AT d = 9 (PLAN_ESTUDIO_PAREJAS_D9.md) -- timing run
+[pq 2026-11-28T10:12:56Z +  596.5s] status: ended normally (exit 0)
+[pq 2026-11-28T10:12:56Z +  596.5s] NOT part of the enumeration (mode timing)
+[pq 2026-11-28T10:12:56Z +  596.5s] throughput: {"pairs": 500000, "seconds_screening": 498.8447630405426, "pairs_per_second": 1002.3158245711872, "blocks": [["X-0000", 242.379900932312, 2579], ["Z-0000", 256.4648621082306, 2763]]}
+[pq 2026-11-28T10:12:56Z +  596.5s] double precision: 5342 passes, 0.0645 s per pass per worker
+[pq 2026-11-28T10:12:56Z +  596.5s] ledger (own; never added to rule 3's): {"f64:pairs": 5342, "f64:port_check": 256, "f64:rule2": 2, "f64:selfcheck": 0, "interval": 0, "screen:pairs": 500000, "screen:port_check": 256, "screen:rule2": 2, "screen:selfcheck": 396}
+[pq 2026-11-28T10:12:56Z +  596.5s] timing (s): {"units": 4.9, "encode": 0.0, "launch": 443.9, "wait": 2.0, "postprocess": 44.1, "matching": 2.7, "sample_hash": 1.0, "bookkeeping": 0.2, "close": 0.7}

@@ -1,0 +1,332 @@
+[entry 2026-11-27T10:31:27Z +   0.0 min] Idea A, measurement G, run G-T: entry file of the private Kaggle notebook
+[entry 2026-11-27T10:31:27Z +   0.0 min] ===== the machine =====
+[entry 2026-11-27T10:31:27Z +   0.0 min] graphics card (nvidia-smi): 0, Tesla T4, 15360 MiB, 580.178.04
+[entry 2026-11-27T10:31:27Z +   0.0 min] graphics card (nvidia-smi): 1, Tesla T4, 15360 MiB, 580.178.04
+[entry 2026-11-27T10:31:27Z +   0.0 min] Python 3.13.16; Linux-6.18.55+-x86_64-with-glibc2.39; 4 logical CPUs
+[entry 2026-11-27T10:31:37Z +   0.2 min] PyTorch 2.11.0+cu130 (CUDA build 13.0); a graphics card is visible to PyTorch: True
+[entry 2026-11-27T10:31:37Z +   0.2 min] graphics card 0: Tesla T4, capability 7.5, 14.6 GB
+[entry 2026-11-27T10:31:37Z +   0.2 min] graphics card 1: Tesla T4, capability 7.5, 14.6 GB
+[entry 2026-11-27T10:31:37Z +   0.2 min] free disk space in /kaggle/working: 19.5 GB
+[entry 2026-11-27T10:31:37Z +   0.2 min] free disk space in /tmp: 2513.1 GB
+[entry 2026-11-27T10:31:37Z +   0.2 min] ===== the code dataset under /kaggle/input =====
+[entry 2026-11-27T10:31:42Z +   0.2 min] code found in /kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-decoder-audit-code (folders)
+[entry 2026-11-27T10:31:51Z +   0.4 min] code copied to /kaggle/working/ideaA_code (101 files); PLAN_MEDIDA_G.md SHA-256 2f2e7074dc8843084355978d5f2a7900e11001a5f7dcbd7c762207154a208d02 (pinned in src/g_core.py: 2f2e7074dc8843084355978d5f2a7900e11001a5f7dcbd7c762207154a208d02)
+[entry 2026-11-27T10:31:51Z +   0.4 min] ledgers of runs of G already made, in g_prior/: none
+[entry 2026-11-27T10:31:51Z +   0.4 min] ===== the author's acceptance of stop rule 1 (REGLAS_DE_PARADA.md of the code dataset) =====
+[entry 2026-11-27T10:31:52Z +   0.4 min] RULES GATE: file /kaggle/working/ideaA_code/REGLAS_DE_PARADA.md
+[entry 2026-11-27T10:31:52Z +   0.4 min] RULES GATE: SHA-256 e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a (11544 bytes)
+[entry 2026-11-27T10:31:52Z +   0.4 min] RULES GATE: text of the 'Segundo cambio' block without its last line (lines 37-109): SHA-256 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d; pinned in rules_gate.py: 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d; identical: yes
+[entry 2026-11-27T10:31:52Z +   0.4 min] RULES GATE: ACCEPTED: line 111 of the rules file is the last line of the 'Segundo cambio' block and reads '> **Aceptación:** ACEPTADO por el autor el 16-11-2026'; the text of the block without that line is the pinned text (SHA-256 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d) (date 2026-11-16)
+[entry 2026-11-27T10:31:52Z +   0.4 min] ===== the weights dataset under /kaggle/input =====
+[entry 2026-11-27T10:31:52Z +   0.4 min] weight file (fast): /kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-nvidia-ising-weights/ising_decoder_surface_code_1_fast_r9_v1.0.77_fp16.safetensors, 1826360 bytes
+[entry 2026-11-27T10:31:52Z +   0.4 min] weight file (accurate): /kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-nvidia-ising-weights/ising_decoder_surface_code_1_accurate_r13_v1.0.86_fp16.safetensors, 3596688 bytes
+[entry 2026-11-27T10:31:52Z +   0.4 min] work folder candidate /kaggle/working/ideaA_work: 19.5 GB free
+[entry 2026-11-27T10:31:52Z +   0.4 min] START vm/setup.sh (Kaggle mode, part base): bash /kaggle/working/ideaA_code/vm/setup.sh  (stopped at the latest 15 min after the start of this file)
+[entry 2026-11-27T10:32:17Z +   0.8 min] END   vm/setup.sh (Kaggle mode, part base): exit code 0
+[entry 2026-11-27T10:32:17Z +   0.8 min] START vm/run_measure_g.sh T: bash /kaggle/working/ideaA_code/vm/run_measure_g.sh T  (stopped at the latest 540 min after the start of this file)
+[entry 2026-11-27T10:41:07Z +   9.7 min] END   vm/run_measure_g.sh T: exit code 0
+[entry 2026-11-27T10:41:07Z +   9.7 min] [collect] collected measure_g_t: 54 small files copied (513822 bytes), 593 other files listed with their SHA-256 (155828117 bytes)
+[entry 2026-11-27T10:41:07Z +   9.7 min] [collect] collected setup_logs: 5 small files copied (86775 bytes), 0 other files listed with their SHA-256 (0 bytes)
+[entry 2026-11-27T10:41:07Z +   9.7 min] [collect] small results in /kaggle/working/ideaA_results_small: 59 files, 600597 bytes; 593 other files (155828117 bytes) listed in LARGE_FILES_NOT_COPIED.tsv
+[entry 2026-11-27T10:41:07Z +   9.7 min] ===== G_SUMMARY.txt =====
+[entry 2026-11-27T10:41:07Z +   9.7 min] MEASUREMENT G (PLAN_MEDIDA_G.md) -- THE TECHNICAL TEST G-T (plan section 5)
+[entry 2026-11-27T10:41:07Z +   9.7 min] status            : THE STEPS OF RUN G-T ENDED
+[entry 2026-11-27T10:41:07Z +   9.7 min] reason            : the outcome of every order is decided mechanically in the summary (PLAN_MEDIDA_G.md sections 4 and 5)
+[entry 2026-11-27T10:41:07Z +   9.7 min] exit code (run)   : 0 (every order of the run ran to its number of shots)
+[entry 2026-11-27T10:41:07Z +   9.7 min] plan              : PLAN_MEDIDA_G.md; SHA-256 of the final text found 2f2e7074dc8843084355978d5f2a7900e11001a5f7dcbd7c762207154a208d02; pinned in src/g_core.py 2f2e7074dc8843084355978d5f2a7900e11001a5f7dcbd7c762207154a208d02; equal: yes
+[entry 2026-11-27T10:41:07Z +   9.7 min]                     SHA-256 of its first text: 140d4ba1d68c3e4a94abf162bc622a6a49ba503033a7faacfa81c4121aad6a73
+[entry 2026-11-27T10:41:07Z +   9.7 min] rules file        : SHA-256 e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a
+[entry 2026-11-27T10:41:07Z +   9.7 min] code              : hash of src/ and vm/ 805f4f90b01425bcbcc544be6eb88aee76f2a6eaf954c071dc75bad8214ed488
+[entry 2026-11-27T10:41:07Z +   9.7 min] versions          : Python 3.13.16; numpy 2.1.3; stim 1.16.0; pymatching 2.4.0; torch 2.11.0+cu130
+[entry 2026-11-27T10:41:07Z +   9.7 min] against session 1 : PyTorch 2.11.0+cu130 then, 2.11.0+cu130 now (the same); card T4 then, Tesla T4, Tesla T4, Tesla T4 now (the same); CUDA now 13.0, 13.0, 13.0
+[entry 2026-11-27T10:41:07Z +   9.7 min] graphics card     : Tesla T4 (CUDA compute capability 7.5)
+[entry 2026-11-27T10:41:07Z +   9.7 min] numbers as planned: yes
+[entry 2026-11-27T10:41:07Z +   9.7 min] minutes           : 9 of 540
+[entry 2026-11-27T10:41:07Z +   9.7 min] 
+[entry 2026-11-27T10:41:07Z +   9.7 min] Measurement G was decided and planned AFTER the results of measurement F were seen, and because of them, by the same author with the same programs; everything was fixed before any of its shots.  F is exploratory; G1 (orders 1 and 2) is a confirmation of its two sentences F.01, G2 (order 3) a prediction at a second distance, G3 (order 4) a pre-specified comparison for the Accurate model without a predicted direction.  Neither F nor G is a stage of the audit or part of the rules written in advance.  G adds no candidate to the searches: its passes, NVIDIA's module included, are counted in ledgers of its own, one per run, given side by side with the others and never added.  Gate: reports/48.
+[entry 2026-11-27T10:41:07Z +   9.7 min] 
+[entry 2026-11-27T10:41:07Z +   9.7 min] PART fast, d = 9 (orders 1, 2; weights 22db7ad25b584d7588493d6ef815381c8d1263cfb29f212391a591b285ad0a05; margin of rule 1b 0.014380839148401492)
+[entry 2026-11-27T10:41:07Z +   9.7 min]   stop rule 2 (my copy and the screen, before the shots): no decision equals 1 (4 cases)
+[entry 2026-11-27T10:41:07Z +   9.7 min]   port check: passed; 400 inputs; largest difference over all decisions 4.588e-05 (limit 0.01), near the threshold 7.58e-06 (limit 0.001); decisions differing outside the margin 0, inside 0
+[entry 2026-11-27T10:41:07Z +   9.7 min] PART fast, d = 11 (orders 3; weights 22db7ad25b584d7588493d6ef815381c8d1263cfb29f212391a591b285ad0a05; margin of rule 1b 0.014380839148401492)
+[entry 2026-11-27T10:41:07Z +   9.7 min]   stop rule 2 (my copy and the screen, before the shots): no decision equals 1 (2 cases)
+[entry 2026-11-27T10:41:07Z +   9.7 min]   port check: passed; 200 inputs; largest difference over all decisions 8.816e-05 (limit 0.01), near the threshold 9.113e-06 (limit 0.001); decisions differing outside the margin 0, inside 0
+[entry 2026-11-27T10:41:07Z +   9.7 min] PART accurate, d = 9 (orders 4; weights a78bc059543aca37a56ca6c7c4ebb791df7830f274a3bfc773e6605ce07e925b; margin of rule 1b 0.014029439426623824)
+[entry 2026-11-27T10:41:07Z +   9.7 min]   stop rule 2 (my copy and the screen, before the shots): no decision equals 1 (2 cases)
+[entry 2026-11-27T10:41:07Z +   9.7 min]   port check: passed; 200 inputs; largest difference over all decisions 3.787e-05 (limit 0.01), near the threshold 6.773e-06 (limit 0.001); decisions differing outside the margin 0, inside 0
+[entry 2026-11-27T10:41:07Z +   9.7 min] 
+[entry 2026-11-27T10:41:07Z +   9.7 min] NVIDIA'S SET-UP (plan section 2: ONE configuration file added per order; no file of NVIDIA's code changed)
+[entry 2026-11-27T10:41:07Z +   9.7 min]   order 1: conf/config_ideaA_gt_order1.yaml, SHA-256 d65248fa70483f2ccef9aeff2e8b6f2b9c812b9ca03f5e6415ef559d68e1d381; commit 12bbeb13c5cfc1a064171ac91b07aea61f2eaae8; checks passed: (i) the rule reproduces both shipped configurations to within 1e-12; (ii) at the order's p the rule agrees with circuit.noise_from_single_p to 10 decimals; (iii) NVIDIA's loader reads back exactly the 25 numbers; (iii) the driver's configuration choice takes the added file (the launcher is used); (iv) NVIDIA's circuit built from the file is my circuit at that p, both bases
+[entry 2026-11-27T10:41:07Z +   9.7 min]   order 2: conf/config_ideaA_gt_order2.yaml, SHA-256 8e00bbfdf18e9a31b4fef73748379ff5949242055c94f7cd2f4b831e89e74f8b; commit 12bbeb13c5cfc1a064171ac91b07aea61f2eaae8; checks passed: (i) the rule reproduces both shipped configurations to within 1e-12; (ii) at the order's p the rule agrees with circuit.noise_from_single_p to 10 decimals; (iii) NVIDIA's loader reads back exactly the 25 numbers; (iii) the driver's configuration choice takes the added file (the launcher is used); (iv) NVIDIA's circuit built from the file is my circuit at that p, both bases
+[entry 2026-11-27T10:41:07Z +   9.7 min]   order 3: conf/config_ideaA_gt_order3.yaml, SHA-256 d65248fa70483f2ccef9aeff2e8b6f2b9c812b9ca03f5e6415ef559d68e1d381; commit 12bbeb13c5cfc1a064171ac91b07aea61f2eaae8; checks passed: (i) the rule reproduces both shipped configurations to within 1e-12; (ii) at the order's p the rule agrees with circuit.noise_from_single_p to 10 decimals; (iii) NVIDIA's loader reads back exactly the 25 numbers; (iii) the driver's configuration choice takes the added file (the launcher is used); (iv) NVIDIA's circuit built from the file is my circuit at that p, both bases
+[entry 2026-11-27T10:41:07Z +   9.7 min]   order 4: conf/config_ideaA_gt_order4.yaml, SHA-256 b0e869dc99dd29a2247a156e7f2119e44a16ed8bbcc8789c5e042b38ae96a9b4; commit 12bbeb13c5cfc1a064171ac91b07aea61f2eaae8; checks passed: (i) the rule reproduces both shipped configurations to within 1e-12; (ii) at the order's p the rule agrees with circuit.noise_from_single_p to 10 decimals; (iii) NVIDIA's loader reads back exactly the 25 numbers; (iii) the driver's configuration choice takes the added file (the launcher is used); (iv) NVIDIA's circuit built from the file is my circuit at that p, both bases
+[entry 2026-11-27T10:41:07Z +   9.7 min] 
+[entry 2026-11-27T10:41:07Z +   9.7 min] RESULT OF THE TECHNICAL TEST: the chain ran and every stopping check passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]   (it shows only that the chain runs and that the checks pass; the decoders' outcomes on its shots are not reported and are not part of G: NO COUNT OF LOGICAL ERRORS BY DECODER is given here)
+[entry 2026-11-27T10:41:07Z +   9.7 min] 
+[entry 2026-11-27T10:41:07Z +   9.7 min] order 1 (fast, d = 9, p = 0.0015): measurement complete; 128 shots through the chain (128 double-precision passes); NVIDIA's rows: the five runs returned every row and every check was made
+[entry 2026-11-27T10:41:07Z +   9.7 min]   the result of every stopping check:
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 1a: NVIDIA's circuit is mine                                                   passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 1a: its network input is mine on every row                                     passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 1a: PyMatching alone (driver) is mine on every row                             passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 1a: fp64, its network input is, on every row, the one compared with mine       passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 1a: asshipped, its network input is, on every row, the one compared with mine  passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 1a: asshipped_nocompile, its network input is, on every row, the one compared with mine passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 1a: double precision, every decision                                           passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 1a: double precision, the residual                                             passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 1a: double precision, the prediction                                           passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 1a: double precision, the logits to one millionth                              passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 1b: asshipped, no decision differs outside the margin                          passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 1b: asshipped_nocompile, no decision differs outside the margin                passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 2: fp64, no correction on the zero-syndrome row                                passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 2: asshipped, no correction on the zero-syndrome row                           passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 2: asshipped_nocompile, no correction on the zero-syndrome row                 passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 1a: PyMatching alone of the unmodified program (compile1) is mine              passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 2: the unmodified program (compile1) leaves the zero-syndrome row alone        passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 1a: PyMatching alone of the unmodified program (compile0) is mine              passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 2: the unmodified program (compile0) leaves the zero-syndrome row alone        passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 1b: the vendor's outcome is mine on every shot with no decision inside the margin passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 1a: NVIDIA's circuit is mine                                                   passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 1a: its network input is mine on every row                                     passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 1a: PyMatching alone (driver) is mine on every row                             passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 1a: fp64, its network input is, on every row, the one compared with mine       passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 1a: asshipped, its network input is, on every row, the one compared with mine  passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 1a: asshipped_nocompile, its network input is, on every row, the one compared with mine passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 1a: double precision, every decision                                           passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 1a: double precision, the residual                                             passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 1a: double precision, the prediction                                           passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 1a: double precision, the logits to one millionth                              passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 1b: asshipped, no decision differs outside the margin                          passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 1b: asshipped_nocompile, no decision differs outside the margin                passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 2: fp64, no correction on the zero-syndrome row                                passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 2: asshipped, no correction on the zero-syndrome row                           passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 2: asshipped_nocompile, no correction on the zero-syndrome row                 passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 1a: PyMatching alone of the unmodified program (compile1) is mine              passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 2: the unmodified program (compile1) leaves the zero-syndrome row alone        passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 1a: PyMatching alone of the unmodified program (compile0) is mine              passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 2: the unmodified program (compile0) leaves the zero-syndrome row alone        passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 1b: the vendor's outcome is mine on every shot with no decision inside the margin passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]   rows per second of each of NVIDIA's five runs (256 rows per basis):
+[entry 2026-11-27T10:41:07Z +   9.7 min]     asshipped/X                                                            189.35
+[entry 2026-11-27T10:41:07Z +   9.7 min]     asshipped/Z                                                            8266.3
+[entry 2026-11-27T10:41:07Z +   9.7 min]     asshipped_nocompile/X                                                  5782.4
+[entry 2026-11-27T10:41:07Z +   9.7 min]     asshipped_nocompile/Z                                                  6925.8
+[entry 2026-11-27T10:41:07Z +   9.7 min]     fp64/X                                                                 52.767
+[entry 2026-11-27T10:41:07Z +   9.7 min]     fp64/Z                                                                 120.53
+[entry 2026-11-27T10:41:07Z +   9.7 min]     runner_compile0 (both bases; its start-up and compilation included)    23.501
+[entry 2026-11-27T10:41:07Z +   9.7 min]     runner_compile1 (both bases; its start-up and compilation included)    15.647
+[entry 2026-11-27T10:41:07Z +   9.7 min] 
+[entry 2026-11-27T10:41:07Z +   9.7 min] order 2 (fast, d = 9, p = 0.001): measurement complete; 128 shots through the chain (128 double-precision passes); NVIDIA's rows: the five runs returned every row and every check was made
+[entry 2026-11-27T10:41:07Z +   9.7 min]   the result of every stopping check:
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 1a: NVIDIA's circuit is mine                                                   passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 1a: its network input is mine on every row                                     passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 1a: PyMatching alone (driver) is mine on every row                             passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 1a: fp64, its network input is, on every row, the one compared with mine       passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 1a: asshipped, its network input is, on every row, the one compared with mine  passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 1a: asshipped_nocompile, its network input is, on every row, the one compared with mine passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 1a: double precision, every decision                                           passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 1a: double precision, the residual                                             passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 1a: double precision, the prediction                                           passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 1a: double precision, the logits to one millionth                              passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 1b: asshipped, no decision differs outside the margin                          passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 1b: asshipped_nocompile, no decision differs outside the margin                passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 2: fp64, no correction on the zero-syndrome row                                passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 2: asshipped, no correction on the zero-syndrome row                           passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 2: asshipped_nocompile, no correction on the zero-syndrome row                 passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 1a: PyMatching alone of the unmodified program (compile1) is mine              passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 2: the unmodified program (compile1) leaves the zero-syndrome row alone        passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 1a: PyMatching alone of the unmodified program (compile0) is mine              passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 2: the unmodified program (compile0) leaves the zero-syndrome row alone        passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 1b: the vendor's outcome is mine on every shot with no decision inside the margin passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 1a: NVIDIA's circuit is mine                                                   passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 1a: its network input is mine on every row                                     passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 1a: PyMatching alone (driver) is mine on every row                             passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 1a: fp64, its network input is, on every row, the one compared with mine       passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 1a: asshipped, its network input is, on every row, the one compared with mine  passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 1a: asshipped_nocompile, its network input is, on every row, the one compared with mine passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 1a: double precision, every decision                                           passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 1a: double precision, the residual                                             passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 1a: double precision, the prediction                                           passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 1a: double precision, the logits to one millionth                              passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 1b: asshipped, no decision differs outside the margin                          passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 1b: asshipped_nocompile, no decision differs outside the margin                passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 2: fp64, no correction on the zero-syndrome row                                passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 2: asshipped, no correction on the zero-syndrome row                           passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 2: asshipped_nocompile, no correction on the zero-syndrome row                 passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 1a: PyMatching alone of the unmodified program (compile1) is mine              passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 2: the unmodified program (compile1) leaves the zero-syndrome row alone        passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 1a: PyMatching alone of the unmodified program (compile0) is mine              passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 2: the unmodified program (compile0) leaves the zero-syndrome row alone        passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 1b: the vendor's outcome is mine on every shot with no decision inside the margin passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]   rows per second of each of NVIDIA's five runs (256 rows per basis):
+[entry 2026-11-27T10:41:07Z +   9.7 min]     asshipped/X                                                            617.02
+[entry 2026-11-27T10:41:07Z +   9.7 min]     asshipped/Z                                                            7604.6
+[entry 2026-11-27T10:41:07Z +   9.7 min]     asshipped_nocompile/X                                                  5255.8
+[entry 2026-11-27T10:41:07Z +   9.7 min]     asshipped_nocompile/Z                                                  7343.3
+[entry 2026-11-27T10:41:07Z +   9.7 min]     fp64/X                                                                 98.629
+[entry 2026-11-27T10:41:07Z +   9.7 min]     fp64/Z                                                                 116.34
+[entry 2026-11-27T10:41:07Z +   9.7 min]     runner_compile0 (both bases; its start-up and compilation included)    23.613
+[entry 2026-11-27T10:41:07Z +   9.7 min]     runner_compile1 (both bases; its start-up and compilation included)    16.432
+[entry 2026-11-27T10:41:07Z +   9.7 min] 
+[entry 2026-11-27T10:41:07Z +   9.7 min] order 3 (fast, d = 11, p = 0.0015): measurement complete; 128 shots through the chain (128 double-precision passes); NVIDIA's rows: the five runs returned every row and every check was made
+[entry 2026-11-27T10:41:07Z +   9.7 min]   the result of every stopping check:
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 1a: NVIDIA's circuit is mine                                                   passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 1a: its network input is mine on every row                                     passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 1a: PyMatching alone (driver) is mine on every row                             passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 1a: fp64, its network input is, on every row, the one compared with mine       passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 1a: asshipped, its network input is, on every row, the one compared with mine  passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 1a: asshipped_nocompile, its network input is, on every row, the one compared with mine passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 1a: double precision, every decision                                           passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 1a: double precision, the residual                                             passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 1a: double precision, the prediction                                           passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 1a: double precision, the logits to one millionth                              passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 1b: asshipped, no decision differs outside the margin                          passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 1b: asshipped_nocompile, no decision differs outside the margin                passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 2: fp64, no correction on the zero-syndrome row                                passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 2: asshipped, no correction on the zero-syndrome row                           passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 2: asshipped_nocompile, no correction on the zero-syndrome row                 passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 1a: PyMatching alone of the unmodified program (compile1) is mine              passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 2: the unmodified program (compile1) leaves the zero-syndrome row alone        passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 1a: PyMatching alone of the unmodified program (compile0) is mine              passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 2: the unmodified program (compile0) leaves the zero-syndrome row alone        passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 1b: the vendor's outcome is mine on every shot with no decision inside the margin passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 1a: NVIDIA's circuit is mine                                                   passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 1a: its network input is mine on every row                                     passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 1a: PyMatching alone (driver) is mine on every row                             passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 1a: fp64, its network input is, on every row, the one compared with mine       passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 1a: asshipped, its network input is, on every row, the one compared with mine  passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 1a: asshipped_nocompile, its network input is, on every row, the one compared with mine passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 1a: double precision, every decision                                           passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 1a: double precision, the residual                                             passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 1a: double precision, the prediction                                           passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 1a: double precision, the logits to one millionth                              passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 1b: asshipped, no decision differs outside the margin                          passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 1b: asshipped_nocompile, no decision differs outside the margin                passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 2: fp64, no correction on the zero-syndrome row                                passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 2: asshipped, no correction on the zero-syndrome row                           passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 2: asshipped_nocompile, no correction on the zero-syndrome row                 passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 1a: PyMatching alone of the unmodified program (compile1) is mine              passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 2: the unmodified program (compile1) leaves the zero-syndrome row alone        passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 1a: PyMatching alone of the unmodified program (compile0) is mine              passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 2: the unmodified program (compile0) leaves the zero-syndrome row alone        passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 1b: the vendor's outcome is mine on every shot with no decision inside the margin passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]   rows per second of each of NVIDIA's five runs (256 rows per basis):
+[entry 2026-11-27T10:41:07Z +   9.7 min]     asshipped/X                                                            257.19
+[entry 2026-11-27T10:41:07Z +   9.7 min]     asshipped/Z                                                            4687
+[entry 2026-11-27T10:41:07Z +   9.7 min]     asshipped_nocompile/X                                                  3320
+[entry 2026-11-27T10:41:07Z +   9.7 min]     asshipped_nocompile/Z                                                  4034.6
+[entry 2026-11-27T10:41:07Z +   9.7 min]     fp64/X                                                                 59.617
+[entry 2026-11-27T10:41:07Z +   9.7 min]     fp64/Z                                                                 68.165
+[entry 2026-11-27T10:41:07Z +   9.7 min]     runner_compile0 (both bases; its start-up and compilation included)    23.451
+[entry 2026-11-27T10:41:07Z +   9.7 min]     runner_compile1 (both bases; its start-up and compilation included)    16.457
+[entry 2026-11-27T10:41:07Z +   9.7 min] 
+[entry 2026-11-27T10:41:07Z +   9.7 min] order 4 (accurate, d = 9, p = 0.0015): measurement complete; 128 shots through the chain (128 double-precision passes); NVIDIA's rows: the five runs returned every row and every check was made
+[entry 2026-11-27T10:41:07Z +   9.7 min]   the result of every stopping check:
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 1a: NVIDIA's circuit is mine                                                   passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 1a: its network input is mine on every row                                     passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 1a: PyMatching alone (driver) is mine on every row                             passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 1a: fp64, its network input is, on every row, the one compared with mine       passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 1a: asshipped, its network input is, on every row, the one compared with mine  passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 1a: asshipped_nocompile, its network input is, on every row, the one compared with mine passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 1a: double precision, every decision                                           passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 1a: double precision, the residual                                             passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 1a: double precision, the prediction                                           passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 1a: double precision, the logits to one millionth                              passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 1b: asshipped, no decision differs outside the margin                          passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 1b: asshipped_nocompile, no decision differs outside the margin                passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 2: fp64, no correction on the zero-syndrome row                                passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 2: asshipped, no correction on the zero-syndrome row                           passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 2: asshipped_nocompile, no correction on the zero-syndrome row                 passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 1a: PyMatching alone of the unmodified program (compile1) is mine              passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 2: the unmodified program (compile1) leaves the zero-syndrome row alone        passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 1a: PyMatching alone of the unmodified program (compile0) is mine              passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 2: the unmodified program (compile0) leaves the zero-syndrome row alone        passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis X, rule 1b: the vendor's outcome is mine on every shot with no decision inside the margin passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 1a: NVIDIA's circuit is mine                                                   passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 1a: its network input is mine on every row                                     passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 1a: PyMatching alone (driver) is mine on every row                             passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 1a: fp64, its network input is, on every row, the one compared with mine       passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 1a: asshipped, its network input is, on every row, the one compared with mine  passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 1a: asshipped_nocompile, its network input is, on every row, the one compared with mine passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 1a: double precision, every decision                                           passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 1a: double precision, the residual                                             passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 1a: double precision, the prediction                                           passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 1a: double precision, the logits to one millionth                              passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 1b: asshipped, no decision differs outside the margin                          passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 1b: asshipped_nocompile, no decision differs outside the margin                passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 2: fp64, no correction on the zero-syndrome row                                passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 2: asshipped, no correction on the zero-syndrome row                           passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 2: asshipped_nocompile, no correction on the zero-syndrome row                 passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 1a: PyMatching alone of the unmodified program (compile1) is mine              passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 2: the unmodified program (compile1) leaves the zero-syndrome row alone        passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 1a: PyMatching alone of the unmodified program (compile0) is mine              passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 2: the unmodified program (compile0) leaves the zero-syndrome row alone        passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]     basis Z, rule 1b: the vendor's outcome is mine on every shot with no decision inside the margin passed
+[entry 2026-11-27T10:41:07Z +   9.7 min]   rows per second of each of NVIDIA's five runs (256 rows per basis):
+[entry 2026-11-27T10:41:07Z +   9.7 min]     asshipped/X                                                            247.66
+[entry 2026-11-27T10:41:07Z +   9.7 min]     asshipped/Z                                                            6666.9
+[entry 2026-11-27T10:41:07Z +   9.7 min]     asshipped_nocompile/X                                                  3688.9
+[entry 2026-11-27T10:41:07Z +   9.7 min]     asshipped_nocompile/Z                                                  5589.7
+[entry 2026-11-27T10:41:07Z +   9.7 min]     fp64/X                                                                 65.221
+[entry 2026-11-27T10:41:07Z +   9.7 min]     fp64/Z                                                                 72.549
+[entry 2026-11-27T10:41:07Z +   9.7 min]     runner_compile0 (both bases; its start-up and compilation included)    23.722
+[entry 2026-11-27T10:41:07Z +   9.7 min]     runner_compile1 (both bases; its start-up and compilation included)    16.379
+[entry 2026-11-27T10:41:07Z +   9.7 min] 
+[entry 2026-11-27T10:41:07Z +   9.7 min] THE LEDGER OF THIS RUN (g_ledger.json; given side by side with those of rule 3, of F and of the other runs of G, never added)
+[entry 2026-11-27T10:41:07Z +   9.7 min]   screened shots: 512 of the cap 512; screen passes apart (stop rule 2 and the port checks): 808; double-precision passes: 1320 of the cap 2000 (of which the shots of E: 512)
+[entry 2026-11-27T10:41:07Z +   9.7 min]   passes of NVIDIA's module: 10256 of the cap 12000 (reserved before the dumps, 5 per row and basis and the warm-up rows: 10256; counted AFTER they were made, rows that the driver repeated by itself: 0)
+[entry 2026-11-27T10:41:07Z +   9.7 min]   spent (a later start of this run refuses): no
+[entry 2026-11-27T10:41:07Z +   9.7 min] 
+[entry 2026-11-27T10:41:07Z +   9.7 min] EVERY START KNOWN TO THIS LEDGER (the result's report lists every start of the notebook)
+[entry 2026-11-27T10:41:07Z +   9.7 min]   code_hash: 805f4f90b01425bcbcc544be6eb88aee76f2a6eaf954c071dc75bad8214ed488; pid: 473; run: T; utc: 2026-11-27T10:34:31Z   <- THIS START
+[entry 2026-11-27T10:41:07Z +   9.7 min] 
+[entry 2026-11-27T10:41:07Z +   9.7 min] FLAGS
+[entry 2026-11-27T10:41:07Z +   9.7 min]   - none
+[entry 2026-11-27T10:41:07Z +   9.7 min] 
+[entry 2026-11-27T10:41:07Z +   9.7 min] STEPS (name, exit code, seconds)
+[entry 2026-11-27T10:41:07Z +   9.7 min]   00_weights_fast  0  1
+[entry 2026-11-27T10:41:07Z +   9.7 min]   00_model_fast  0  0
+[entry 2026-11-27T10:41:07Z +   9.7 min]   00_weights_accurate  0  0
+[entry 2026-11-27T10:41:07Z +   9.7 min]   00_model_accurate  0  0
+[entry 2026-11-27T10:41:07Z +   9.7 min]   01_selfcheck_base  0  25
+[entry 2026-11-27T10:41:07Z +   9.7 min]   01_selfcheck_g  0  61
+[entry 2026-11-27T10:41:07Z +   9.7 min]   02a_setup_nvidia  0  41
+[entry 2026-11-27T10:41:07Z +   9.7 min]   02b_add_configs  0  3
+[entry 2026-11-27T10:41:07Z +   9.7 min]   03_measure  0  76
+[entry 2026-11-27T10:41:07Z +   9.7 min]   04a_file_k1  0  1
+[entry 2026-11-27T10:41:07Z +   9.7 min]   04b_reserve_k1  0  0
+[entry 2026-11-27T10:41:07Z +   9.7 min]   04c_dump_k1  0  83
+[entry 2026-11-27T10:41:07Z +   9.7 min]   04a_file_k2  0  0
+[entry 2026-11-27T10:41:07Z +   9.7 min]   04b_reserve_k2  0  0
+[entry 2026-11-27T10:41:07Z +   9.7 min]   04c_dump_k2  0  72
+[entry 2026-11-27T10:41:07Z +   9.7 min]   04a_file_k3  0  1
+[entry 2026-11-27T10:41:07Z +   9.7 min]   04b_reserve_k3  0  0
+[entry 2026-11-27T10:41:07Z +   9.7 min]   04c_dump_k3  0  78
+[entry 2026-11-27T10:41:07Z +   9.7 min]   04a_file_k4  0  0
+[entry 2026-11-27T10:41:07Z +   9.7 min]   04b_reserve_k4  0  0
+[entry 2026-11-27T10:41:07Z +   9.7 min]   04c_dump_k4  0  77
+[entry 2026-11-27T10:41:07Z +   9.7 min]   04d_compare_k1  0  0
+[entry 2026-11-27T10:41:07Z +   9.7 min]   04d_compare_k2  0  0
+[entry 2026-11-27T10:41:07Z +   9.7 min]   04d_compare_k3  0  1
+[entry 2026-11-27T10:41:07Z +   9.7 min]   04d_compare_k4  0  1
+[entry 2026-11-27T10:41:07Z +   9.7 min] ===== STATUS =====
+[entry 2026-11-27T10:41:07Z +   9.7 min] IDEA A, MEASUREMENT G, RUN G-T ON KAGGLE -- STATUS
+[entry 2026-11-27T10:41:07Z +   9.7 min] status            : THE RUN FINISHED: every order ran to its number of shots (whether each order has the vendor's outcomes, and what its outcome is called, is in G_SUMMARY.txt)
+[entry 2026-11-27T10:41:07Z +   9.7 min] reason            : -
+[entry 2026-11-27T10:41:07Z +   9.7 min] run exit code     : 0   (0 = THE RUN FINISHED: every order ran to its number of shots (whether each order has the vendor's outcomes, and what its outcome is called, is in G_SUMMARY.txt); 10 = THE RUN STOPPED EARLY: a refused start, a failed set-up or self-check (not a run: may be sent again), a cap, a signal, a kill, a defect or an unexpected error (G_SUMMARY.txt says which, and what each order gets); 11 = THE RUN WAS STOPPED BY RULE 1 OR BY STOP RULE 2: a check on NVIDIA's rows failed, or the zero syndrome gives a correction; 'no result' for every order of this run; it is a run and is not sent again; 14 = THE RUN FINISHED; AT LEAST ONE ORDER WAS CUT BY THE CLOCK (it is given with the shots made, the cut said); 15 = THE RUN STOPPED: THE 32-BIT SCREEN DISAGREES WITH MY COPY: 'no result' for every order of this run; None = the run script did not run)
+[entry 2026-11-27T10:41:07Z +   9.7 min] set-up exit code  : 0
+[entry 2026-11-27T10:41:07Z +   9.7 min] started (UTC)     : 2026-11-27T10:31:27Z
+[entry 2026-11-27T10:41:07Z +   9.7 min] minutes           : 9.7
+[entry 2026-11-27T10:41:07Z +   9.7 min] graphics card     : Tesla T4 (CUDA compute capability 7.5)
+[entry 2026-11-27T10:41:07Z +   9.7 min] Python / PyTorch  : 3.13.16 / 2.11.0+cu130
+[entry 2026-11-27T10:41:07Z +   9.7 min] rules file SHA-256: e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a
+[entry 2026-11-27T10:41:07Z +   9.7 min] rules accepted    : yes   (> **Aceptación:** ACEPTADO por el autor el 16-11-2026)
+[entry 2026-11-27T10:41:07Z +   9.7 min] plan file SHA-256 : 2f2e7074dc8843084355978d5f2a7900e11001a5f7dcbd7c762207154a208d02   (PLAN_MEDIDA_G.md of the code dataset; pinned in src/g_core.py: 2f2e7074dc8843084355978d5f2a7900e11001a5f7dcbd7c762207154a208d02; equal: yes)
+[entry 2026-11-27T10:41:07Z +   9.7 min] ledgers of runs already made (g_prior/ of the code dataset): none
+[entry 2026-11-27T10:41:07Z +   9.7 min] the ledger of THIS run, to copy into g_prior/ of the code dataset (kaggle/PASOS_KAGGLE_G.md, step 8): g_ledger.json in this folder (the same file as g_ledger_T.json; in live/ if the notebook was killed)
+[entry 2026-11-27T10:41:07Z +   9.7 min] work folder       : /kaggle/working/ideaA_work
+[entry 2026-11-27T10:41:07Z +   9.7 min] last copy made while running: 2026-11-27T10:34:32Z
+[entry 2026-11-27T10:41:07Z +   9.7 min] 
+[entry 2026-11-27T10:41:07Z +   9.7 min] Kaggle's own status 'complete' only says that the notebook ended.  What the run found is in
+[entry 2026-11-27T10:41:07Z +   9.7 min] G_SUMMARY.txt and g_results.json (in this folder, when the run script ran).  Nothing is resumed or repeated.
+[entry 2026-11-27T10:41:07Z +   9.7 min] Nothing was shut down or deleted.

@@ -1,0 +1,11 @@
+[2026-11-20T21:29:28Z +     2.8s] R4.4: up to 24 events (memory available (MemAvailable of /proc/meminfo) >= 4 x the subset table's peak at 24 events (about 0.7 GB, PLAN_SESION_4.md section 3); else 20 events)
+[2026-11-20T21:29:30Z +     4.9s] d=13 basis X: 2184 detectors, 40073 mechanisms (2.2 s)
+[2026-11-20T21:29:33Z +     7.0s] d=13 basis Z: 2184 detectors, 40072 mechanisms (2.1 s)
+[2026-11-20T21:29:33Z +     7.6s] R4.4: the earlier run's r44_checkpoint.json (SHA-256 f9a4c5ad2af2ebcfe5435c0f4b8415c8d42167c89ebc985658afdd38669e1fc5) is used: its items are not made again
+[2026-11-20T21:29:33Z +     7.9s] resumed from /kaggle/temp/ideaA_work/session4/rule4/r44_checkpoint.json: 10028 items stored
+[2026-11-20T21:29:35Z +     9.5s] R4.4 oracle d=13 basis X p=0.006: 10872 edges, rebuild check True, derived from PyMatching 2.4.0's source, rho 7.51e-08, max events 24 (1.1 s)
+/kaggle/working/ideaA_code/src/exact_matching.py:520: RuntimeWarning: invalid value encountered in subtract
+  num = np.abs(D - Dt)[both]
+[2026-11-20T21:29:36Z +    10.4s] R4.4 oracle d=13 basis X p=0.003: 10872 edges, rebuild check True, derived from PyMatching 2.4.0's source, rho 6.54e-08, max events 24 (0.9 s)
+[2026-11-20T21:47:09Z +  1063.9s] R4.4: 44050 (hit, p): holds 19824, does not hold 12, not decided 24214 (more than 24 events 0, not reached 24214); CUT: less than 0.5 min were left of the step's time limit (18 min)
+RESULT: R4.4 ended: holds 19824, does not hold 12, not decided 24214 (cut: less than 0.5 min were left of the step's time limit (18 min))

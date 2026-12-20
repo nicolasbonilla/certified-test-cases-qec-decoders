@@ -1,0 +1,1 @@
+Copies made WHILE the run was going on (the last one at 2026-11-27T16:37:28Z, 353 min after the start).  If STATUS.txt next to this folder does not say how the run ended, the notebook was killed from outside and these files are what it left: src/g_measure.py summarize --out <a folder holding them> writes the summary from them (standard library only).  The run is not sent again.

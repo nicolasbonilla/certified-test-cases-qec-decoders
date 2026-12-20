@@ -1,0 +1,129 @@
+{
+  "bases": {
+    "X": {
+      "circuit_sha256": {
+        "0.003": "4f03e697284c60746bba2b27d7f1d02bc06a9704f98e6837fd97a9dc31f6b451",
+        "0.006": "e778f3e05345f9d5f951f877eda23667ca32b3246788bfaa6a069321af5f479a"
+      },
+      "decisions_differing_inside_the_margin": 0,
+      "decisions_differing_outside_the_margin": 0,
+      "delta_all": {
+        "largest": 9.347005894255744e-05,
+        "median": 6.907097457897748e-05,
+        "n": 300,
+        "q999": 9.33825493414915e-05
+      },
+      "delta_near": {
+        "largest": 1.3906538900210208e-05,
+        "median": 4.9189431940988015e-06,
+        "n": 300,
+        "q999": 1.368561184607599e-05
+      },
+      "inputs": 300,
+      "inputs_violating_a_limit": 0,
+      "inputs_with_a_screen_decision_inside_the_margin": 80,
+      "kinds": {
+        "set": 99,
+        "shot p=0.003": 100,
+        "shot p=0.006": 100,
+        "zero syndrome": 1
+      },
+      "non_finite_screen_logits": 0,
+      "num_mechanisms": 94839,
+      "seconds_my_copy": 77.07875752449036,
+      "seconds_screen": 1.9198877811431885,
+      "seed": 20262871,
+      "violations": [],
+      "zero_syndrome_decisions_on": {
+        "my_copy_f64": 0,
+        "screen": 0
+      }
+    },
+    "Z": {
+      "circuit_sha256": {
+        "0.003": "aae2f9c252a42cbda7b09e2d4100f320f737a1a5d0dca508bc123ced2bbe2929",
+        "0.006": "ac7334d422179022d90024c00edfbfb33054b29afcbb9d8802606edf7696915e"
+      },
+      "decisions_differing_inside_the_margin": 0,
+      "decisions_differing_outside_the_margin": 0,
+      "delta_all": {
+        "largest": 9.876635908057096e-05,
+        "median": 7.174099039808368e-05,
+        "n": 300,
+        "q999": 9.696805465004501e-05
+      },
+      "delta_near": {
+        "largest": 1.4711620031082617e-05,
+        "median": 4.855761424060745e-06,
+        "n": 300,
+        "q999": 1.3739914289735716e-05
+      },
+      "inputs": 300,
+      "inputs_violating_a_limit": 0,
+      "inputs_with_a_screen_decision_inside_the_margin": 72,
+      "kinds": {
+        "set": 99,
+        "shot p=0.003": 100,
+        "shot p=0.006": 100,
+        "zero syndrome": 1
+      },
+      "non_finite_screen_logits": 0,
+      "num_mechanisms": 94838,
+      "seconds_my_copy": 77.40473437309265,
+      "seconds_screen": 1.9996976852416992,
+      "seed": 20262872,
+      "violations": [],
+      "zero_syndrome_decisions_on": {
+        "my_copy_f64": 0,
+        "screen": 0
+      }
+    }
+  },
+  "distance": 17,
+  "finished_utc": "2026-11-21T19:49:13Z",
+  "limits": {
+    "delta_all": 0.01,
+    "delta_near": 0.001,
+    "near": 1.0
+  },
+  "margin": 0.014380839148401492,
+  "passed": true,
+  "plan": "PLAN_SESION_5.md section 3, the port check at d' = 17",
+  "screen": {
+    "block_shots_fixed": null,
+    "calls": 0,
+    "cols_bytes": 2000000000.0,
+    "cpu_fallback": false,
+    "device": "cuda",
+    "dtype": "float32",
+    "gpu_capability": [
+      7,
+      5
+    ],
+    "gpu_name": "Tesla T4",
+    "layers": 4,
+    "max_block_shots": 64,
+    "on_gpu": true,
+    "seconds_launching_and_waiting": 0.0,
+    "settings": {
+      "allow_tf32_cudnn": false,
+      "allow_tf32_matmul": false,
+      "cublas_workspace_config": ":4096:8",
+      "cuda_available": true,
+      "cuda_runtime": "13.0",
+      "cudnn_benchmark": false,
+      "cudnn_deterministic": true,
+      "cudnn_version": 92700,
+      "deterministic_algorithms": true,
+      "errors_while_setting": {},
+      "float32_matmul_precision": "highest",
+      "torch": "2.11.0+cu130"
+    },
+    "shots": 0,
+    "tf32_probe_exact": true,
+    "weights_sha256": "22db7ad25b584d7588493d6ef815381c8d1263cfb29f212391a591b285ad0a05",
+    "what": "PyTorch port of src/model.py (im2col + torch.matmul per block, bias added after, GELU tanh), written from model.py, not from NVIDIA's code; its decisions decide nothing by themselves"
+  },
+  "started_utc": "2026-11-21T19:46:35Z",
+  "statement": "the screen's soundness rests on measured differences, not on a proof"
+}

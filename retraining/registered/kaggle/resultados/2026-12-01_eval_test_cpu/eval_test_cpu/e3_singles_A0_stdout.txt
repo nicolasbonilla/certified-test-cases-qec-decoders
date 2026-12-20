@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-eval-programs/eval_programs/e3_search.py", line 154, in <module>
+    rc = {"e3a": cmd_e3a, "singles": cmd_singles, "e3b": cmd_e3b, "pairs": cmd_pairs}[cmd]()
+  File "/kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-eval-programs/eval_programs/e3_search.py", line 105, in cmd_singles
+    import circuit as C
+ModuleNotFoundError: No module named 'circuit'

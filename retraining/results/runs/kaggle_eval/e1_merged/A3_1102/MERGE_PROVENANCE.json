@@ -1,0 +1,72 @@
+{
+ "checks": {
+  "collections_cover_full_run": "PASS",
+  "collections_disjoint": "PASS",
+  "files_sha256_verified": "PASS",
+  "full_e1_not_done_or_merged": "PASS",
+  "items_exactly_full_run": "PASS",
+  "labels_and_program": "PASS",
+  "model_info_identical": "PASS",
+  "output_written": "PASS",
+  "part_collections_as_built": "PASS",
+  "part_items_match": "PASS",
+  "part_order_is_registered_order": "PASS",
+  "part_output_recorded": "PASS",
+  "parts_present": "PASS",
+  "registered_item_ids_unique": "PASS",
+  "registered_items_are_the_full_collections": "PASS",
+  "registered_program_and_package": "PASS",
+  "session_manifest_ok": "PASS",
+  "summary_consistent_with_parts": "PASS",
+  "weights_hash": "PASS"
+ },
+ "code_manifest_sha256": "0ac2c6dbd6ec56202c0b03085307a2e0e3f78d34f60e0e758a8e8a489a153a0d",
+ "code_package": "orchestrator/work/inputs_20261205_102850/code",
+ "e1_certified_sha256": "4d5e104be5851aa2a64bc87a15e466be683d4fd45edfd6432f4a1a6b3ee31431",
+ "label": "A3_1102",
+ "output_file": "SEALED_DO_NOT_OPEN/e1__A3_1102/e1_A3_1102.json",
+ "output_sha256": "a66cec94ce80528e5f80624392f319bc2db5555dcf519b6ae7acc033704f73fa",
+ "parts": [
+  {
+   "collections": [
+    "h1",
+    "d9_train",
+    "d9_val",
+    "d9_test"
+   ],
+   "file": "runs/kaggle_eval/c013/attempt1/evalm_c013/SEALED_DO_NOT_OPEN/e1__A3_1102__p1/e1_A3_1102.json",
+   "part": "p1",
+   "session": "c013",
+   "sha256": "0b76703b793ca7cf42ed3787be555d0dce7a84773aea655b31cbcdee561eb28a",
+   "task": "e1__A3_1102__p1"
+  },
+  {
+   "collections": [
+    "d11",
+    "d13_c",
+    "d13_heldout",
+    "d13_seen",
+    "d21"
+   ],
+   "file": "runs/kaggle_eval/c014/attempt1/evalm_c014/SEALED_DO_NOT_OPEN/e1__A3_1102__p2/e1_A3_1102.json",
+   "part": "p2",
+   "session": "c014",
+   "sha256": "5a52e18fb539a564f30851a8f883e8a7016ca772aed783c3d7f306b5bebeb1ce",
+   "task": "e1__A3_1102__p2"
+  },
+  {
+   "collections": [
+    "d17"
+   ],
+   "file": "runs/kaggle_eval/c015/attempt1/evalm_c015/SEALED_DO_NOT_OPEN/e1__A3_1102__p3/e1_A3_1102.json",
+   "part": "p3",
+   "session": "c015",
+   "sha256": "2c013c8dfeaac3e83cbf1e75618b15379be5fc3bfd152e6db645f962c81cfc7e",
+   "task": "e1__A3_1102__p3"
+  }
+ ],
+ "rule": "results = the full run's order: sorted(build_items(collections of the full E1), key=(d, basis)), Python's stable sort, as e1_certified.main(); each item's result from the part that ran its collection",
+ "task": "e1__A3_1102",
+ "weights_sha256": "94deb7a8cde7765c531ee8dde3d1722338650fd7deb97eadc30d039816d77b75",
+ "what": "E1 of A3_1102 merged from its parts (frozen e1_certified.py, one Kaggle CPU session per part)"
+}

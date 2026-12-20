@@ -1,0 +1,37 @@
+[PASS] environment        numpy 2.1.3
+[PASS] environment        stim 1.16.0
+[PASS] environment        pymatching 2.4.0
+[PASS] circuit            fast_d9, basis X: 720 detectors, 11899 mechanisms -- paper: 720 and 11899
+[PASS] exact weights      fast_d9, basis X, p = 0.003: the bound of the weight discretisation comes from PyMatching's source -- derived from PyMatching 2.4.0's source
+/kaggle/working/ideaA_code/release_candidate/src/exact_matching.py:520: RuntimeWarning: invalid value encountered in subtract
+  num = np.abs(D - Dt)[both]
+[PASS] exact weights      fast_d9, basis X, p = 0.006: the bound of the weight discretisation comes from PyMatching's source -- derived from PyMatching 2.4.0's source
+[PASS] sets               fast_d9, basis X: syndrome, logical flip and exact-weight certificate of 283 sets equal the stored ones
+[PASS] circuit            fast_d9, basis Z: 720 detectors, 11898 mechanisms -- paper: 720 and 11898
+[PASS] exact weights      fast_d9, basis Z, p = 0.003: the bound of the weight discretisation comes from PyMatching's source -- derived from PyMatching 2.4.0's source
+[PASS] exact weights      fast_d9, basis Z, p = 0.006: the bound of the weight discretisation comes from PyMatching's source -- derived from PyMatching 2.4.0's source
+[PASS] sets               fast_d9, basis Z: syndrome, logical flip and exact-weight certificate of 207 sets equal the stored ones
+[PASS] circuit            fast_d11, basis X: 1320 detectors, 23214 mechanisms -- paper: 1320 and 23214
+[PASS] exact weights      fast_d11, basis X, p = 0.003: the bound of the weight discretisation comes from PyMatching's source -- derived from PyMatching 2.4.0's source
+[PASS] exact weights      fast_d11, basis X, p = 0.006: the bound of the weight discretisation comes from PyMatching's source -- derived from PyMatching 2.4.0's source
+[PASS] sets               fast_d11, basis X: syndrome, logical flip and exact-weight certificate of 8 sets equal the stored ones
+[PASS] circuit            fast_d11, basis Z: 1320 detectors, 23213 mechanisms -- paper: 1320 and 23213
+[PASS] exact weights      fast_d11, basis Z, p = 0.003: the bound of the weight discretisation comes from PyMatching's source -- derived from PyMatching 2.4.0's source
+[PASS] exact weights      fast_d11, basis Z, p = 0.006: the bound of the weight discretisation comes from PyMatching's source -- derived from PyMatching 2.4.0's source
+[PASS] sets               fast_d11, basis Z: syndrome, logical flip and exact-weight certificate of 3 sets equal the stored ones
+[PASS] circuit            fast_d13, basis X: 2184 detectors, 40073 mechanisms -- paper: 2184 and 40073
+[PASS] exact weights      fast_d13, basis X, p = 0.003: the bound of the weight discretisation comes from PyMatching's source -- derived from PyMatching 2.4.0's source
+[PASS] exact weights      fast_d13, basis X, p = 0.006: the bound of the weight discretisation comes from PyMatching's source -- derived from PyMatching 2.4.0's source
+[PASS] sets               fast_d13, basis X: syndrome, logical flip and exact-weight certificate of 1 sets equal the stored ones
+[PASS] circuit            accurate_d13, basis X: 2184 detectors, 40073 mechanisms -- paper: 2184 and 40073
+[PASS] exact weights      accurate_d13, basis X, p = 0.003: the bound of the weight discretisation comes from PyMatching's source -- derived from PyMatching 2.4.0's source
+[PASS] exact weights      accurate_d13, basis X, p = 0.006: the bound of the weight discretisation comes from PyMatching's source -- derived from PyMatching 2.4.0's source
+[PASS] sets               accurate_d13, basis X: syndrome, logical flip and exact-weight certificate of 300 sets equal the stored ones
+[PASS] circuit            accurate_d13, basis Z: 2184 detectors, 40072 mechanisms -- paper: 2184 and 40072
+[PASS] exact weights      accurate_d13, basis Z, p = 0.003: the bound of the weight discretisation comes from PyMatching's source -- derived from PyMatching 2.4.0's source
+[PASS] exact weights      accurate_d13, basis Z, p = 0.006: the bound of the weight discretisation comes from PyMatching's source -- derived from PyMatching 2.4.0's source
+[PASS] sets               accurate_d13, basis Z: syndrome, logical flip and exact-weight certificate of 284 sets equal the stored ones
+[INFO] exact weights      largest relative difference of a class weight -- 0 (tolerance 1e-09)
+
+LEVEL 1: PASS  (31 checks passed, 0 failed, 1 informative, 0 skipped; 1086 sets compared, 0 failed; 24.8 s)
+report: /kaggle/temp/ideaA_work/session5a/a5/level1_report.json

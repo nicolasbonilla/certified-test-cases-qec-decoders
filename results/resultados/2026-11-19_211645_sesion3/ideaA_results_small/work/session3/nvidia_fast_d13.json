@@ -1,0 +1,36 @@
+{
+  "bases": [
+    "X"
+  ],
+  "distance": 13,
+  "file": "nvidia_fast_d13.npz",
+  "file_sha256": "b49e5b8f2aa7d19b34d378c7c2bf6ea76f341b1a5cfd37bab09bd29528b52740",
+  "hits_per_basis": {
+    "X": 1
+  },
+  "hits_sent_per_basis": {
+    "X": 1
+  },
+  "ledger_reserved_evaluations": 2560,
+  "model": "fast",
+  "n_rows": 256,
+  "note": "row r of a basis is distinct hit r mod k (k transferred hits); 'record' is the position of the hit in its basis's list; 'case' is the session-2 hit it is the image of",
+  "rounds": 13,
+  "rows": {
+    "X": [
+      {
+        "case": "X:95",
+        "members": [
+          1655,
+          1918,
+          2444,
+          2707
+        ],
+        "record": 0
+      }
+    ]
+  },
+  "truncated": {
+    "X": false
+  }
+}

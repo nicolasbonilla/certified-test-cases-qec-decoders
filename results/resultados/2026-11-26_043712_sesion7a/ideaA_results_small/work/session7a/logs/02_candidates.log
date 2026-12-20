@@ -1,0 +1,14 @@
+[2026-11-25T21:44:27Z +    14.2s] d=21 basis X: 9240 detectors, 185029 mechanisms (12.2 s)
+[2026-11-25T21:44:27Z +    14.8s] basis X: path 1 is a chain of 21 mechanisms from boundary to boundary, empty syndrome, flips the observable; rounds of its detectors [1]; it starts and ends at {'position_0': 'X check at (2, 2), round 1', 'position_20': 'X check at (40, 40), round 1'}; computed again: equal
+[2026-11-25T21:44:40Z +    27.1s] d=21 basis Z: 9240 detectors, 185028 mechanisms (12.3 s)
+[2026-11-25T21:44:40Z +    27.9s] basis Z: path 1 is a chain of 21 mechanisms from boundary to boundary, empty syndrome, flips the observable; rounds of its detectors [1]; it starts and ends at {'position_0': 'Z check at (38, 40), round 1', 'position_20': 'Z check at (4, 2), round 1'}; computed again: equal
+[2026-11-25T21:44:41Z +    28.9s] basis X: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -4.69528
+[2026-11-25T21:44:42Z +    29.9s] basis Z: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -4.75443
+[2026-11-25T21:45:53Z +   100.9s] basis X: 73 candidates evaluated in this start (71 s since the start of the step)
+[2026-11-25T21:47:06Z +   173.7s] basis Z: 75 candidates evaluated in this start (144 s since the start of the step)
+family P21-CTRL : 41 of 41 evaluated; hits 0 (p = 0.006: 0; p = 0.003: 0); PyMatching alone wrong on 0; predicted: does not fail
+family P21-E1   : 41 of 41 evaluated; hits 0 (p = 0.006: 0; p = 0.003: 0); PyMatching alone wrong on 0; predicted: fails
+family P21-E2   : 41 of 41 evaluated; hits 41 (p = 0.006: 41; p = 0.003: 41); PyMatching alone wrong on 0; predicted: fails
+family P21-T    : 25 of 25 evaluated; hits 25 (p = 0.006: 25; p = 0.003: 25); PyMatching alone wrong on 0; predicted: fails
+rule 3: 148 candidates counted in this folder; ledger total 493315 (never above 496708)
+RESULT: THE 148 CANDIDATES WERE EVALUATED ONCE EACH: 66 hit(s)

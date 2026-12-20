@@ -1,0 +1,47 @@
+{
+ "T": 9,
+ "bases": {
+  "X": {
+   "blocks": [
+    [
+     0,
+     "6b626132742bd336aedfdc44a715384c5a3594e4ee442f7ee3e023bd2bf3da52",
+     64
+    ]
+   ],
+   "copies": 191,
+   "n_shots": 64,
+   "zero_rows": 1
+  },
+  "Z": {
+   "blocks": [
+    [
+     0,
+     "900114eed8c9f09749c8c956daad00b65b8b5130834ca3f299a08c69ad84e5f4",
+     64
+    ]
+   ],
+   "copies": 191,
+   "n_shots": 64,
+   "zero_rows": 1
+  }
+ },
+ "case": "accurate_d9_T9_p0.0015",
+ "config_name": "config_ideaA_gt_order4",
+ "d": 9,
+ "file": "g_k4_rows_for_nvidia.npz",
+ "file_sha256": "73c0842ee5e427a6234b7a185259bd7180b67f93ad866106b613c3fe8c87bc42",
+ "model": "accurate",
+ "model_id": 4,
+ "n_rows": 256,
+ "note": "row 0 of each basis is the zero syndrome; rows 1 .. n_shots are the shots of E of that basis in the order (block, index in the block), shot s first carried by row s + 1; the rows after them are copies, row r carrying shot (r - 1) mod n_shots (PLAN_MEDIDA_G.md section 2).  They are sampled shots, the input of NVIDIA's code: none is a candidate, a hit or a case",
+ "order": 4,
+ "p": 0.0015,
+ "passes_to_reserve": {
+  "rows": 2560,
+  "warmup_rows": 4
+ },
+ "run": "T",
+ "technical_test": true,
+ "written_utc": "2026-11-27T10:39:43Z"
+}

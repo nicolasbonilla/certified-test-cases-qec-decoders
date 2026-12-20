@@ -1,0 +1,13 @@
+[2026-11-19T19:47:58Z +     0.4s] R4.3: rigorous library gmpy2 2.2.1 (MPFR MPFR 4.2.1)
+[2026-11-19T19:47:58Z +     0.4s] basis X: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -4.69528
+[2026-11-19T19:47:58Z +     0.5s] basis Z: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -4.75443
+[2026-11-19T19:47:58Z +     1.0s] d=9 basis X: 720 detectors, 11899 mechanisms; circuits {"0.003": "0fa86bd7b534da215f58cb4611236db52d60ddc588da819b0d547a91026195e2", "0.006": "2f0e9b8d357fd57b289185ce23ecf4550e66f399354cc35ea26865df8cf939fe"} (0.5 s)
+[2026-11-19T19:47:59Z +     1.5s] d=9 basis Z: 720 detectors, 11898 mechanisms; circuits {"0.003": "08fadb55e9b763334da2373c9e09baa95f5f1ce0d2f9558e9f72970387bc8bc6", "0.006": "31630d37b979a95bf322970d5bb05975b5248c649269d42683a07d8965b77fda"} (0.5 s)
+[2026-11-19T19:48:17Z +    19.5s] oracle d=9 basis X p=0.006: 3296 edges; rebuild from the model equals matcher.edges(): True; derived from PyMatching 2.4.0's source; rho 7.51e-08
+/kaggle/working/ideaA_code/src/exact_matching.py:502: RuntimeWarning: invalid value encountered in subtract
+  num = np.abs(D - Dt)[both]
+[2026-11-19T19:48:17Z +    19.8s] oracle d=9 basis X p=0.003: 3296 edges; rebuild from the model equals matcher.edges(): True; derived from PyMatching 2.4.0's source; rho 6.54e-08
+[2026-11-19T19:48:17Z +    20.1s] oracle d=9 basis Z p=0.006: 3296 edges; rebuild from the model equals matcher.edges(): True; derived from PyMatching 2.4.0's source; rho 7.48e-08
+[2026-11-19T19:48:18Z +    20.3s] oracle d=9 basis Z p=0.003: 3296 edges; rebuild from the model equals matcher.edges(): True; derived from PyMatching 2.4.0's source; rho 6.52e-08
+[2026-11-19T19:48:22Z +    24.4s] section 1: R4.4 done for 490 hits at both p
+[2026-11-19T20:00:56Z +   778.3s] section 1: demonstrated at some p 490 (3 faults 8, 4 faults 482); R4.3 certified 490, failed 0, not reached 0

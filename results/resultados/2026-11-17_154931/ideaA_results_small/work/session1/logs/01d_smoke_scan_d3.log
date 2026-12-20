@@ -1,0 +1,28 @@
+[2026-11-16T18:31:19Z +     0.0s] scan fast_d3_T3: /kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-nvidia-ising-weights/ising_decoder_surface_code_1_fast_r9_v1.0.77_fp16.safetensors (sha256 22db7ad25b584d7588493d6ef815381c8d1263cfb29f212391a591b285ad0a05), 4 convolutions, receptive field 9
+[2026-11-16T18:31:19Z +     0.0s] fragility margin 0.00344597 (stop rule 1b margin from /kaggle/temp/ideaA_work/session1/smoke_compare_d3/compare_summary.json); emulation fp16 with separate bias, scope flagged
+[2026-11-16T18:31:19Z +     0.0s] NOTE: d=3 is below the receptive field 9 of this model: the model card makes no claim there
+[2026-11-16T18:31:19Z +     0.3s] basis X: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -4.49779
+[2026-11-16T18:31:19Z +     0.3s] basis X: zero syndrome, mode fp16: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -4.5
+[2026-11-16T18:31:19Z +     0.3s] basis Z: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -4.70454
+[2026-11-16T18:31:19Z +     0.3s] basis Z: zero syndrome, mode fp16: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -4.70312
+[2026-11-16T18:31:19Z +     0.4s] basis X: 24 detectors, 178 error mechanisms (distinct single-fault symptoms); 256 per forward call
+[2026-11-16T18:31:19Z +     0.4s] basis X: fault injector built in 0.0 s
+[2026-11-16T18:31:20Z +     0.7s] basis X: two-path check passed on 178 mechanisms (all) in 0.3 s
+[2026-11-16T18:31:20Z +     1.0s] basis X: 178 / 178 mechanisms, 0.0017 s each, about 0.0 min left
+[2026-11-16T18:31:20Z +     1.0s] basis X p=0.006: PyMatching alone fails on 0 single faults; pipeline (f64) fails on 0; pipeline fails where PyMatching alone succeeds: 0
+[2026-11-16T18:31:20Z +     1.0s] basis X p=0.003: PyMatching alone fails on 0 single faults; pipeline (f64) fails on 0; pipeline fails where PyMatching alone succeeds: 0
+[2026-11-16T18:31:20Z +     1.0s] basis Z: 24 detectors, 177 error mechanisms (distinct single-fault symptoms); 256 per forward call
+[2026-11-16T18:31:20Z +     1.0s] basis Z: fault injector built in 0.0 s
+[2026-11-16T18:31:20Z +     1.3s] basis Z: two-path check passed on 177 mechanisms (all) in 0.3 s
+[2026-11-16T18:31:21Z +     1.6s] basis Z: 177 / 177 mechanisms, 0.0017 s each, about 0.0 min left
+[2026-11-16T18:31:21Z +     1.6s] basis Z p=0.006: PyMatching alone fails on 0 single faults; pipeline (f64) fails on 0; pipeline fails where PyMatching alone succeeds: 0
+[2026-11-16T18:31:21Z +     1.6s] basis Z p=0.003: PyMatching alone fails on 0 single faults; pipeline (f64) fails on 0; pipeline fails where PyMatching alone succeeds: 0
+
+SINGLE-FAULT SCAN fast_d3_T3
+  basis X: zero-syndrome decisions equal to 1 (f64) = 0 (read-only cells equal to 1: 0); 178 mechanisms; two-path check: all
+    p=0.003: PyMatching alone fails 0 | pipeline fails 0 | pipeline fails and PyMatching alone succeeds 0
+    p=0.006: PyMatching alone fails 0 | pipeline fails 0 | pipeline fails and PyMatching alone succeeds 0
+  basis Z: zero-syndrome decisions equal to 1 (f64) = 0 (read-only cells equal to 1: 0); 177 mechanisms; two-path check: all
+    p=0.003: PyMatching alone fails 0 | pipeline fails 0 | pipeline fails and PyMatching alone succeeds 0
+    p=0.006: PyMatching alone fails 0 | pipeline fails 0 | pipeline fails and PyMatching alone succeeds 0
+RESULT: SCAN COMPLETE; summary in /kaggle/temp/ideaA_work/session1/smoke_scan_d3/fast_d3_T3_summary.json

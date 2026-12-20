@@ -1,0 +1,74 @@
+{
+  "by_use": {
+    "confirm_hits_my_copy": 66,
+    "nvidia_rows": 2560,
+    "nvidia_warmup_rows": 4
+  },
+  "by_use_in_prior": {
+    "candidates_f64": 148,
+    "r43_passes": 132,
+    "rule2_zero_syndrome": 2,
+    "rule4_reevaluation": 66
+  },
+  "cap": 500000,
+  "created_utc": "2026-11-26T14:21:29Z",
+  "evaluations_started": 2630,
+  "meaning": "passes started in this output folder, counted before each pass; never reset; the program starts no pass that would take the ledger above 496708 (PLAN_SESION_7.md section 3)",
+  "meaning_by_use": "every forward pass of my copy of the Fast network (candidates, re-evaluations, R4.3) and every row of NVIDIA's module on the hits (5 per row and basis, p = 0.006), by use; written with the count, before the pass",
+  "prior_evaluations": 493513,
+  "records": {
+    "part_b": {
+      "code_sha256": {
+        "confirm_hits.py": "0a1b0fa2c7944d921bdb46a641d1d2f2d34f0d358aabeea600a31e0fc2b76734",
+        "my_copy": {
+          "_util.py": "ef4b951b24ea23730c0650612410b35677b0049efc1c4b8de9737598d9977ae7",
+          "circuit.py": "323500578fd9c5cbc632aec328e2c898239b8f2a4431b38714e85ec8fb4581cc",
+          "encode.py": "1431a21a663d809f48299caffade43b31f02124f687081dd2439766f53b0819a",
+          "model.py": "cea492bf3a6ebf7ff68e69a1bb3f77487af6547980968297fe91cf287a3e6543",
+          "pipeline.py": "8f392081baf5cfd7f0b0bf4bcac74b33253772edd1058d13667b4120abd920cd",
+          "st_reader.py": "3b475e4a4766341ba339cc668114085a98a8d7015a88befa8777e4dc77d48682"
+        },
+        "reference_dump.py": "3348ee8cc01fe8df32c58c8bea684e13d334e6d8d1855fb382a706751ad782b0"
+      },
+      "confirm_hits_my_copy": 66,
+      "file_sha256": "727c29eb03ad634fc61e1fbb7ae1e9af39dba419b2fb4c726c4db48f27da3cbd",
+      "list_digest": "eb810b37a6410525663c658e4e41c78bfda751c15678d56d53da3497685cb3a3",
+      "meaning": "part B reserved NVIDIA's rows: it is THE one further run of session 7 (S7.08); a run whose earlier ledger holds this record is refused",
+      "nvidia_warmup_rows": 4,
+      "p": 0.006,
+      "rows": 2560,
+      "utc": "2026-11-26T14:23:51Z"
+    },
+    "r42_outcome": {
+      "comparison_exit_code": 30,
+      "dump_exit_code": 0,
+      "outcome": "ran",
+      "reasons": [],
+      "rows_reserved": 2560,
+      "utc": "2026-11-26T14:26:52Z"
+    }
+  },
+  "session7_runs_in_prior": 1,
+  "table": {
+    "after_bound": 2050,
+    "cap": 500000,
+    "guard_total": 496708,
+    "prior_base": 493165,
+    "reserve_1": 2692,
+    "reserve_2": 600,
+    "row_caps": {
+      "candidates_f64": 148,
+      "confirm_hits_my_copy": 148,
+      "nvidia_rows": 2560,
+      "r43_passes": 296,
+      "rule2_zero_syndrome": 2,
+      "rule4_reevaluation": 148
+    },
+    "session_max": 3543,
+    "unplanned": 241,
+    "warmup_kept": 4
+  },
+  "updated_utc": "2026-11-26T14:26:52Z",
+  "weights_sha256": "22db7ad25b584d7588493d6ef815381c8d1263cfb29f212391a591b285ad0a05",
+  "writes": 1
+}

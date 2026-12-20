@@ -1,0 +1,48 @@
+\makeatletter
+\ifx\documentclass\@twoclasseserror\def\PsixAlone{0}\else\def\PsixAlone{1}\fi
+\makeatother
+\ifnum\PsixAlone=1
+\documentclass[10pt,border=1pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{amsmath,amssymb}\usepackage{xcolor}
+\usepackage{tikz}\usepackage{pgfplots}\pgfplotsset{compat=1.17}
+\input{figstyle}
+\begin{document}
+\fi
+\ifdefined\PsixStyleLoaded\else\errmessage{fig_sizes.tex: put \string\input{figs/figstyle} in the preamble}\fi
+\begin{tikzpicture}
+\begin{axis}[p6axis,
+    scale only axis, width=7.55cm, height=5.4cm,
+    xlabel={code distance $d$}, ylabel={faults in the set},
+    xmin=8, xmax=22, ymin=0, ymax=12.4,
+    xtick={9,11,13,17,21}, ytick={0,2,4,6,8,10,12},
+    xmajorgrids=false,
+  ]
+  \fill[black, opacity=0.04] (axis cs:8,0) -- (axis cs:8,4) -- (axis cs:22,11) -- (axis cs:22,0) -- cycle;
+  \addplot[p6ink, dash pattern=on 3pt off 2pt, line width=0.6pt, mark=none]
+      coordinates {(8,4) (22,11)}
+      node[pos=0.735, sloped, above, p6/M, inner sep=2pt] {half the distance};
+  \pgfplotsinvokeforeach{17,21}{%
+    \draw[p6net, line width=1.1pt, dash pattern=on 0.01pt off 2.6pt, line cap=round]
+      (axis cs:#1,2) -- (axis cs:#1,4);}
+  \node[p6/M, text=p6net, anchor=south, align=center, inner sep=0pt] at (axis cs:17.3,0.22)
+    {Fast pipeline, \PsixPow{5} sets sampled per distance:\\[0.5pt]none fails (not an exclusion)};
+  \addplot[p6fast] coordinates {(9,3) (11,4) (12.78,4)};
+  \addplot[only marks, mark=*, mark size=2.3pt, mark options={fill=white, draw=p6net, line width=0.9pt}]
+      coordinates {(17,6) (21,7)};
+  \node[p6/M, text=p6net, anchor=west, align=left, inner sep=0pt] at (axis cs:17.45,5.45)
+    {upper bound: subsets\\[0.5pt]of one logical path\\[0.5pt]per basis only};
+  \node[p6/M, text=p6net, anchor=south east, inner sep=0pt] at (axis cs:22.0,7.45)
+    {certified at $p=0.006$};
+  \addplot[p6accurate] coordinates {(13.22,4)};
+  \addplot[p6pm] coordinates {(9,4) (13,6)};
+  \node[p6/M, anchor=north west, align=left, inner sep=0pt] at (axis cs:8.25,12.25)
+    {{\fboxsep=0.6pt\colorbox{white}{\color{p6mute}smallest failing set found}}\\[1.5pt]
+     \makebox[1.1em][c]{\PsixMarkFast}Fast pipeline, certified\\[0.5pt]
+     \makebox[1.1em][c]{\tikz[baseline=-0.6ex]\draw plot[only marks, mark=*, mark size=2.3pt,
+       mark options={fill=white, draw=p6net, line width=0.9pt}] coordinates {(0,0)};}Fast, certified, sets on one logical path\\[0.5pt]
+     \makebox[1.1em][c]{\PsixMarkAccurate}Accurate pipeline, certified\\[0.5pt]
+     \makebox[1.1em][c]{\PsixMarkPM}PyMatching alone, recorded};
+\end{axis}
+\end{tikzpicture}%
+\ifnum\PsixAlone=1 \def\PsixEnd{\end{document}}\else\let\PsixEnd\relax\fi
+\PsixEnd

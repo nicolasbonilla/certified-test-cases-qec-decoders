@@ -1,0 +1,106 @@
+{
+ "program": "e2_ler.py",
+ "role": "model",
+ "model": "A0copy",
+ "model_info": {
+  "file": "ising_decoder_surface_code_1_fast_r9_v1.0.77_fp16.safetensors",
+  "file_sha256": "22db7ad25b584d7588493d6ef815381c8d1263cfb29f212391a591b285ad0a05",
+  "fp16_rounded_weights_sha256": "a6ad0d8df87adf6301b1ffde99c51db48b4e55bd4623b4fe6eec7dfced6046a7",
+  "was_fp16_exact": true
+ },
+ "points": {
+  "s1101_d9_p0.006": {
+   "shots": 8192,
+   "pipeline_errors": 185,
+   "ler": 0.0225830078125,
+   "raw_events": 524287,
+   "res_events": 31768,
+   "sdr": 16.503619994963486,
+   "seconds": 298.3
+  },
+  "s1101_d9_p0.003": {
+   "shots": 8192,
+   "pipeline_errors": 10,
+   "ler": 0.001220703125,
+   "raw_events": 277035,
+   "res_events": 8096,
+   "sdr": 34.21875,
+   "seconds": 304.5
+  },
+  "s1101_d9_p0.0015": {
+   "shots": 24576,
+   "pipeline_errors": 3,
+   "ler": 0.0001220703125,
+   "raw_events": 424624,
+   "res_events": 8229,
+   "sdr": 51.60092356300887,
+   "seconds": 320.7
+  },
+  "s1101_d9_p0.001": {
+   "shots": 65536,
+   "pipeline_errors": 1,
+   "ler": 1.52587890625e-05,
+   "raw_events": 762394,
+   "res_events": 12586,
+   "sdr": 60.57476561258541,
+   "seconds": 364.7
+  },
+  "s1101_d13_p0.003": {
+   "shots": 8192,
+   "pipeline_errors": 3,
+   "ler": 0.0003662109375,
+   "raw_events": 883870,
+   "res_events": 21930,
+   "sdr": 40.30414956680347,
+   "seconds": 1311.5
+  }
+ },
+ "agreement_checks": {
+  "d9_X": {
+   "shots": 2048,
+   "differ": 0,
+   "engine": "cudnn",
+   "calibration": {
+    "shots": 2048,
+    "max_abs_delta": 8.501065263288865e-05,
+    "tau": 0.001,
+    "ok": true
+   }
+  },
+  "d9_Z": {
+   "shots": 2048,
+   "differ": 0,
+   "engine": "cudnn",
+   "calibration": {
+    "shots": 2048,
+    "max_abs_delta": 0.00013427725389192346,
+    "tau": 0.001,
+    "ok": true
+   }
+  },
+  "d13_X": {
+   "shots": 2048,
+   "differ": 0,
+   "engine": "cudnn",
+   "calibration": {
+    "shots": 2048,
+    "max_abs_delta": 9.947446749691835e-05,
+    "tau": 0.001,
+    "ok": true
+   }
+  },
+  "d13_Z": {
+   "shots": 2048,
+   "differ": 0,
+   "engine": "cudnn",
+   "calibration": {
+    "shots": 2048,
+    "max_abs_delta": 0.00011974441156326066,
+    "tau": 0.001,
+    "ok": true
+   }
+  }
+ },
+ "f64_rechecks": 256,
+ "shots_evaluated": 122880
+}

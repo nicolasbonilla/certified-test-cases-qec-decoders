@@ -1,0 +1,58 @@
+% tables/tab_rt_runs.tex -- written by paper/retraining/make_retraining_tables.py; do not edit by hand.
+% inputs file SHA-256 46f84399dd688d279eb2d20095312fb7579e5dbcfa1cb6e3a9ec7ffa110dc7dc; written 2026-12-20 03:48 UTC
+
+\begin{table*}[tbp]
+\caption{\textbf{Training runs.} Every training job of the study (pilot, main, variants, cross-venue), with its attempts (every push), failed attempts, Spot preemptions resumed, whether its final record verified (only verified runs are evaluated), NVIDIA's final validation BCE at $p=0.003$ (logged, never used to select), and the mean number of times each fixed row was shown ($X$ / $Z$), recomputed from the run's sampling functions.}
+\label{tab:rt_runs}
+\footnotesize
+\begin{ruledtabular}
+\begin{tabular}{llrrrrlll}
+Arm & Seed & $f$ & Attempts & Failed & Preempted & Verified & Val.\ BCE & Uses per row \\
+\hline
+A1 & 1100 (pilot) & -- & 11 & 8 & 0 & yes & 0.00339 & -- \\
+A2 & 1100 (pilot) & -- & 9 & 5 & 0 & yes & 0.00334 & -- \\
+A3 & 1100 (pilot) & 1\,\% & 16 & 11 & 0 & yes & 0.00336 & 588.1 / 806.3 \\
+A3 & 1100 (pilot) & 5\,\% & 23 & 17 & 0 & yes & 0.00339 & 2940.7 / 4031.6 \\
+A1 & 1101 & -- & 33 & 25 & 2 & yes & 0.00337 & -- \\
+A2 & 1101 & -- & 6 & 2 & 1 & yes & 0.00331 & -- \\
+A2 & 1101 rep & -- & 1 & 0 & 0 & yes & 0.00331 & -- \\
+A3 & 1101 & 5\,\% & 12 & 8 & 0 & yes & 0.00335 & 2940.7 / 4031.6 \\
+A3 & 1101 rep & 5\,\% & 1 & 0 & 0 & yes & 0.00335 & 2940.7 / 4031.6 \\
+A3-L2SP & 1101 & 5\,\% & 1 & 0 & 0 & yes & 0.00336 & 2940.7 / 4031.6 \\
+A3-PCT & 1101 & 5\,\% & 1 & 0 & 0 & yes & 0.00336 & 2940.7 / 4031.6 \\
+A4 & 1101 & 5\,\% & 22 & 20 & 0 & yes & 0.00337 & 2940.7 / 4031.6 \\
+A5 & 1101 & 5\,\% & 1 & 0 & 0 & yes & 0.00333 & 4544.7 / 5153.8 \\
+A1 & 1102 & -- & 1 & 0 & 0 & yes & 0.00337 & -- \\
+A2 & 1102 & -- & 31 & 30 & 0 & yes & 0.00332 & -- \\
+A2 & 1102 rep & -- & 1 & 0 & 0 & yes & 0.00332 & -- \\
+A3 & 1102 & 5\,\% & 3 & 2 & 0 & yes & 0.00337 & 2940.7 / 4031.6 \\
+A3 & 1102 rep & 5\,\% & 1 & 1 & 0 & yes & 0.00337 & 2940.7 / 4031.6 \\
+A3-L2SP & 1102 & 5\,\% & 1 & 0 & 0 & yes & 0.00338 & 2940.7 / 4031.6 \\
+A3-PCT & 1102 & 5\,\% & 2 & 1 & 0 & yes & 0.00336 & 2940.7 / 4031.6 \\
+A4 & 1102 & 5\,\% & 1 & 0 & 0 & yes & 0.00337 & 2940.7 / 4031.6 \\
+A5 & 1102 & 5\,\% & 18 & 16 & 0 & yes & 0.00335 & 4544.7 / 5153.8 \\
+A1 & 1103 & -- & 54 & 47 & 0 & yes & 0.00338 & -- \\
+A2 & 1103 & -- & 27 & 24 & 0 & yes & 0.00333 & -- \\
+A3 & 1103 & 5\,\% & 6 & 4 & 1 & yes & 0.00338 & 2940.7 / 4031.6 \\
+A3-L2SP & 1103 & 5\,\% & 1 & 0 & 0 & yes & 0.00338 & 2940.7 / 4031.6 \\
+A3-PCT & 1103 & 5\,\% & 1 & 0 & 0 & yes & 0.00337 & 2940.7 / 4031.6 \\
+A4 & 1103 & 5\,\% & 1 & 0 & 0 & yes & 0.00338 & 2940.7 / 4031.6 \\
+A5 & 1103 & 5\,\% & 2 & 0 & 1 & yes & 0.00335 & 4544.7 / 5153.8 \\
+A1 & 1104 & -- & 4 & 0 & 3 & yes & 0.00339 & -- \\
+A2 & 1104 & -- & 1 & 0 & 0 & yes & 0.00335 & -- \\
+A3 & 1104 & 5\,\% & 1 & 0 & 0 & yes & 0.00339 & 2940.7 / 4031.6 \\
+A4 & 1104 & 5\,\% & 1 & 0 & 0 & yes & 0.00339 & 2940.7 / 4031.6 \\
+A5 & 1104 & 5\,\% & 1 & 0 & 0 & yes & 0.00337 & 4544.7 / 5153.8 \\
+A1 & 1105 & -- & 1 & 0 & 0 & yes & 0.00337 & -- \\
+A2 & 1105 & -- & 1 & 0 & 0 & yes & 0.00332 & -- \\
+A3 & 1105 & 5\,\% & 1 & 0 & 0 & yes & 0.00337 & 2940.7 / 4031.6 \\
+A4 & 1105 & 5\,\% & 1 & 0 & 0 & yes & 0.00337 & 2940.7 / 4031.6 \\
+A5 & 1105 & 5\,\% & 1 & 0 & 0 & yes & 0.00335 & 4544.7 / 5153.8 \\
+A1 & 1106 & -- & 1 & 0 & 0 & yes & 0.00338 & -- \\
+A2 & 1106 & -- & 2 & 1 & 0 & yes & 0.00334 & -- \\
+A3 & 1106 & 5\,\% & 1 & 0 & 0 & yes & 0.00338 & 2940.7 / 4031.6 \\
+A4 & 1106 & 5\,\% & 1 & 0 & 0 & yes & 0.00338 & 2940.7 / 4031.6 \\
+A5 & 1106 & 5\,\% & 1 & 0 & 0 & yes & 0.00336 & 4544.7 / 5153.8 \\
+\end{tabular}
+\end{ruledtabular}
+\end{table*}

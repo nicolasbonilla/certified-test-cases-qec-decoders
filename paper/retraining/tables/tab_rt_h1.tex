@@ -1,0 +1,24 @@
+
+\begin{table}[tbp]
+\caption{\textbf{Primary test H1: fixes in new families} (failing sets that share at most one fault with any training case). $\Delta_g$: mean over the six seeds of $\mathrm{fixed}(\mathrm{A3})-\mathrm{fixed}(\mathrm{A2})$ for group $g$ (E1 definition). The robustness rows do not change the verdict.}
+\label{tab:rt_h1}
+\footnotesize
+\begin{ruledtabular}
+\begin{tabular}{lr}
+Quantity & Value \\
+\hline
+Groups (non-tied) & 600 (277) \\
+Testable ($\geq10$ non-tied groups) & yes \\
+Mean $\Delta_g$, all groups & 0.2031 \\
+Mean $\Delta_g$, non-tied groups (statistic) & 0.4398 \\
+Bootstrap $95\%$ interval (all groups) & 0.1658--0.2389 \\
+Sign-flip $p$, one-sided ($10^5$ perm.) & $1.0\times10^{-5}$ \\
+Verdict at $\alpha=0.025$ & rejected \\
+\hline
+Fixed fraction, A3 (mean over seeds and groups) & 47.4\,\% \\
+Fixed fraction, A2 (mean over seeds and groups) & 27.1\,\% \\
+Without 30 overlap sets: groups, mean $\Delta_g$ & 570, 0.1901 \\
+Seed sign test (ties against): W/L/T, $p$ & 6/0/0, 0.016 \\
+\end{tabular}
+\end{ruledtabular}
+\end{table}

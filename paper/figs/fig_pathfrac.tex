@@ -1,0 +1,56 @@
+\makeatletter
+\ifx\documentclass\@twoclasseserror\def\PsixAlone{0}\else\def\PsixAlone{1}\fi
+\makeatother
+\ifnum\PsixAlone=1
+\documentclass[10pt,border=1pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{amsmath,amssymb}\usepackage{xcolor}
+\usepackage{tikz}\usepackage{pgfplots}\pgfplotsset{compat=1.17}
+\input{figstyle}
+\begin{document}
+\fi
+\ifdefined\PsixStyleLoaded\else\errmessage{fig_pathfrac.tex: put \string\input{figs/figstyle} in the preamble}\fi
+\begin{tikzpicture}
+\def\PfFastFour{20.6349}%
+\def\PfAccFive{2.53619}%
+\def\PfAccFiveCert{0.438589}%
+\def\PfAccSix{24.0886}%
+\pgfplotsset{
+  pfaxis/.style={p6axis, scale only axis, height=3.45cm, ymin=0, ymax=34, ytick={0,10,20,30},
+    xmajorgrids=false, enlarge x limits=false, xlabel={faults in the subset},
+    every axis plot/.append style={ybar, bar width=0.50cm}},
+}
+\tikzset{pfcount/.style={p6/S, anchor=south, align=center, inner sep=1.5pt}}
+\begin{axis}[pfaxis, name=fast, width=2.50cm, xmin=1.50, xmax=4.90, xtick={2,3,4},
+    ylabel={path subsets that fail (\%)}]
+  \draw[p6ink, dash pattern=on 3pt off 2pt, line width=0.6pt] (axis cs:4.5,0) -- (axis cs:4.5,34);
+  \node[p6/M, anchor=north east, inner sep=1.5pt] at (axis cs:4.5,34) {$d/2$};
+  \addplot[fill=p6net, draw=none] coordinates {(4,\PfFastFour)};
+  \draw[p6net, line width=1.2pt] (axis cs:1.66,0) -- (axis cs:2.34,0) (axis cs:2.66,0) -- (axis cs:3.34,0);
+  \node[pfcount] at (axis cs:2,0) {0\\of 72};
+  \node[pfcount] at (axis cs:3,0) {0\\of 168};
+  \node[pfcount] at (axis cs:4,\PfFastFour) {52\\of 252};
+  \node[p6/L, anchor=south west, inner sep=0pt] at (rel axis cs:0,1.06) {\textbf{Fast}, $d=9$};
+\end{axis}
+\begin{axis}[pfaxis, at={($(fast.south east)+(0.50cm,0)$)}, anchor=south west, width=4.40cm,
+    xmin=2.50, xmax=6.90, xtick={3,4,5,6}, yticklabels={}]
+  \draw[p6ink, dash pattern=on 3pt off 2pt, line width=0.6pt] (axis cs:6.5,0) -- (axis cs:6.5,34);
+  \node[p6/M, anchor=north east, inner sep=1.5pt] at (axis cs:6.5,34) {$d/2$};
+  \addplot[fill=p6accurate!32, draw=none] coordinates {(5,\PfAccFive) (6,\PfAccSix)};
+  \addplot[fill=p6accurate, draw=none] coordinates {(5,\PfAccFiveCert)};
+  \draw[p6accurate, line width=1.2pt] (axis cs:2.75,0) -- (axis cs:3.25,0) (axis cs:3.75,0) -- (axis cs:4.25,0);
+  \node[pfcount] at (axis cs:3,0) {0\\of 11\,640};
+  \node[pfcount] at (axis cs:4,0) {0\\of 28\,956};
+  \node[pfcount] at (axis cs:5,\PfAccFive) {1\,463\\of 57\,685};
+  \node[pfcount] at (axis cs:6,\PfAccSix) {19\,685\\of 81\,719};
+  \node[p6/L, anchor=south west, inner sep=0pt] at (rel axis cs:0,1.06) {\textbf{Accurate}, $d=13$};
+  \node[fill=p6accurate, minimum width=2.3mm, minimum height=1.8mm, inner sep=0pt, anchor=west]
+       at (rel axis cs:0.04,0.80) {};
+  \node[p6/S, anchor=west, inner sep=0pt, xshift=3.5mm] at (rel axis cs:0.04,0.80) {certified};
+  \node[fill=p6accurate!32, minimum width=2.3mm, minimum height=1.8mm, inner sep=0pt, anchor=west]
+       at (rel axis cs:0.04,0.70) {};
+  \node[p6/S, anchor=north west, align=left, inner sep=0pt, xshift=3.5mm, yshift=1.3mm] at (rel axis cs:0.04,0.70)
+       {fails;\\not certified};
+\end{axis}
+\end{tikzpicture}%
+\ifnum\PsixAlone=1 \def\PsixEnd{\end{document}}\else\let\PsixEnd\relax\fi
+\PsixEnd

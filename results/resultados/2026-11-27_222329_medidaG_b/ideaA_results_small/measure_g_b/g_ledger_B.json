@@ -1,0 +1,112 @@
+{
+ "apart": {
+  "port_check_f64": 200,
+  "port_check_screen": 200,
+  "rule2_f64": 2,
+  "rule2_screen": 2
+ },
+ "caps": {
+  "double_precision_passes": 100000,
+  "passes_of_nvidias_module": 1010000,
+  "screen_passes_apart_foreseen": 202,
+  "screened_shots": 8000000,
+  "screened_shots_per_order_and_basis": {
+   "3": 4000000
+  }
+ },
+ "created_utc": "2026-11-27T17:29:15Z",
+ "f64": {
+  "3": {
+   "X": {
+    "both_wrong": 7,
+    "discordant": 93,
+    "sample": 4461,
+    "technical": 0
+   },
+   "Z": {
+    "both_wrong": 5,
+    "discordant": 106,
+    "sample": 4639,
+    "technical": 0
+   }
+  }
+ },
+ "nvidia": {
+  "3": {
+   "X": {
+    "passes": 23755,
+    "rows": 4751,
+    "warmup_rows": 2
+   },
+   "Z": {
+    "passes": 23755,
+    "rows": 4751,
+    "warmup_rows": 2
+   }
+  }
+ },
+ "nvidia_counted_after": [],
+ "orders": {
+  "3": {
+   "d": 11,
+   "model": "fast",
+   "p": 0.0015
+  }
+ },
+ "plan": "PLAN_MEDIDA_G.md",
+ "plan_sha256": "2f2e7074dc8843084355978d5f2a7900e11001a5f7dcbd7c762207154a208d02",
+ "prior": {
+  "apart": {
+   "port_check_f64": 0,
+   "port_check_screen": 0,
+   "rule2_f64": 0,
+   "rule2_screen": 0
+  },
+  "carried_sha256": [],
+  "f64": 0,
+  "ledgers_of_other_runs_ignored": [
+   {
+    "file": "/kaggle/working/ideaA_code/g_prior/g_ledger_A_2026-11-27_182423.json",
+    "run": "A"
+   }
+  ],
+  "source": []
+ },
+ "run": "B",
+ "screened": {
+  "3": {
+   "X": 4000000,
+   "Z": 4000000
+  }
+ },
+ "spent": true,
+ "spent_why": [
+  "a block of the table was drawn",
+  "rows were handed to NVIDIA's code"
+ ],
+ "starts": [
+  {
+   "code_hash": "805f4f90b01425bcbcc544be6eb88aee76f2a6eaf954c071dc75bad8214ed488",
+   "pid": 436,
+   "run": "B",
+   "this_start": true,
+   "utc": "2026-11-27T17:29:15Z"
+  }
+ ],
+ "technical_test": false,
+ "totals": {
+  "double_precision_passes": 9513,
+  "double_precision_passes_left": 90487,
+  "double_precision_passes_of_the_measurement": 9311,
+  "passes_of_nvidias_module": 47514,
+  "passes_of_nvidias_module_counted_after_they_were_made": 0,
+  "passes_of_nvidias_module_left": 962486,
+  "passes_of_nvidias_module_reserved_before_the_dumps": 47514,
+  "screen_passes_apart_not_in_the_cap": 202,
+  "screened_shots": 8000000,
+  "screened_shots_left": 0
+ },
+ "updated_utc": "2026-11-27T21:12:45Z",
+ "what": "the ledger of run G-B of measurement G (PLAN_MEDIDA_G.md section 3); NOT the ledger of rule 3 and NOT the ledger of measurement F, which no program of G reads or writes; the ledgers are given side by side and never added",
+ "writes": 170
+}

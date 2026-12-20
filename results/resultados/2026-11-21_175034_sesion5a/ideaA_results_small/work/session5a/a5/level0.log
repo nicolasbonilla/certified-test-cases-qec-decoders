@@ -1,0 +1,144 @@
+[PASS] manifest           every listed file is present (477 listed)
+[PASS] manifest           no file outside the list
+[PASS] manifest           SHA-256 of every listed file
+[PASS] manifest           results/LARGE_FILES.zip holds the 6 large result files of results/LARGE_FILES.tsv, each with its listed SHA-256, and nothing else
+[PASS] manifest           large result files unpacked: 6 of 6, each with its listed SHA-256
+[PASS] manifest           .gitignore keeps the large result files out of the Git repository
+[PASS] manifest           data/MANIFEST.sha256: 11 data files
+[PASS] exclusions         no weight file, archive, array or configuration dump
+[PASS] exclusions         no folder of vendor reference dumps (ref_*)
+[PASS] exclusions         no file named like a credential
+[INFO] exclusions         placeholders of identifiers that do not exist yet (DOI, arXiv, dates) -- 4 files: .zenodo.json, CITATION.cff, README.md, RELEASE_CHECKLIST.md
+[PASS] exclusions         no absolute path of a personal machine
+[PASS] exclusions         no e-mail address other than the author's public one
+[PASS] exclusions         no string shaped like an access token
+[PASS] exclusions         no table of per-tensor statistics of the weight files
+[INFO] exclusions         account name inside the paths of the Kaggle datasets -- 103 occurrences, 1 distinct name(s): an open decision of RELEASE_CHECKLIST.md
+[PASS] rules and code     rules/SHA256SUMS lists the 5 files of rules/ with their SHA-256
+[PASS] rules and code     rules/PLAN_SESION_2.md has the digest recorded on Kaggle by the run 2026-11-18_144215_sesion2 -- 7fafe3edc345f7c3
+[PASS] rules and code     rules/PLAN_SESION_3.md has the digest recorded on Kaggle by the run 2026-11-19_211645_sesion3 -- 26a42827b37f1e2b
+[PASS] rules and code     rules/PLAN_SESION_3.md has the digest recorded on Kaggle by the run 2026-11-19_204218_sesion3 -- 26a42827b37f1e2b
+[PASS] rules and code     rules/PLAN_SESION_4.md has the digest recorded on Kaggle by the run 2026-11-20_225137_sesion4 -- 0ef808920f5d2e30
+[PASS] rules and code     rules/PLAN_SESION_4.md has the digest recorded on Kaggle by the run 2026-11-20_182753_sesion4 -- 0ef808920f5d2e30
+[PASS] rules and code     rules/REGLAS_DE_PARADA.md has the digest recorded on Kaggle by every run -- 6 session folders
+[INFO] rules and code     rules/PLAN_SESION_5.md: its session has not run, no session has recorded its digest yet -- SHA-256 e14322188dc3b240d02d4ab6e4281ec1c5b5d9943489a821776fc43c3a6a9bb5
+[PASS] rules and code     the digest pinned in src/session4.py is that of rules/PLAN_SESION_4.md
+[PASS] rules and code     the 4 digests printed in docs/RULES_AND_PLANS.md are those of the files
+[PASS] rules and code     the accepted block of rule 1 is the text pinned in src/rules_gate.py -- accepted 2026-11-16
+[PASS] rules and code     src/ and vm/ are the 47 files that ran in the last session
+[PASS] stored results     2026-11-17_154931: 53 files as stored, 1 filtered, 136 excluded, 0 deduplicated
+[PASS] stored results     2026-11-18_144215_sesion2: 35 files as stored, 1 filtered, 46 excluded, 0 deduplicated
+[PASS] stored results     2026-11-19_211645_sesion3: 53 files as stored, 1 filtered, 88 excluded, 0 deduplicated
+[PASS] stored results     2026-11-19_204218_sesion3: 20 files as stored, 1 filtered, 4 excluded, 0 deduplicated
+[PASS] stored results     2026-11-20_225137_sesion4: 64 files as stored, 1 filtered, 46 excluded, 0 deduplicated
+[PASS] stored results     2026-11-20_182753_sesion4: 49 files as stored, 1 filtered, 46 excluded, 4 deduplicated
+[INFO] stored results     files left out, by rule (results/EXCLUDED_FILES.tsv) -- S1: 1, V1: 348, V2: 18, V3: 7, Z0: 6
+[PASS] stored results     the 16 input files carried by later sessions are in results/
+[PASS] stored results     the ledgers of rule 3 chain from session to session and stay within the cap -- Fast 131291, Accurate 500000 of 500000
+[PASS] data from results  data/certified_accurate_d13.json is what tools/build_data.py writes
+[PASS] data from results  data/certified_fast_d11.json is what tools/build_data.py writes
+[PASS] data from results  data/certified_fast_d13.json is what tools/build_data.py writes
+[PASS] data from results  data/certified_fast_d9.json is what tools/build_data.py writes
+[PASS] data from results  data/floor_fast_d9.csv is what tools/build_data.py writes
+[PASS] data from results  data/ledgers.json is what tools/build_data.py writes
+[PASS] data from results  data/sessions.json is what tools/build_data.py writes
+[PASS] data from results  data/transferred_images.csv is what tools/build_data.py writes
+[PASS] data from results  data/two_proofs_only_fast_d9_time_translations.json is what tools/build_data.py writes
+[PASS] data from results  data/uncertified_accurate_d13.csv is what tools/build_data.py writes
+[PASS] data consistency   certified_fast_d9.json: 490 sets (434 with the detectors of every member)
+[PASS] data consistency   certified_fast_d11.json: 11 sets (0 with the detectors of every member)
+[PASS] data consistency   certified_fast_d13.json: 1 sets (0 with the detectors of every member)
+[PASS] data consistency   certified_accurate_d13.json: 584 sets (0 with the detectors of every member)
+[PASS] data consistency   uncertified_accurate_d13.csv: 21441 sets, none of them certified
+[PASS] data consistency   no uncertified set carries the verdict 'demonstrated' at both p
+[INFO] paper              paper/main.tex -- SHA-256 132c92788466d7863c8a2ad72235f5dbb1080dbada8b21f35671b3147fcc1ab2; with 5 figure and table files
+[PASS] paper              abstract: sets certified for the Accurate model
+[PASS] paper              abstract: sets inside the matcher's guarantee
+[PASS] paper              introduction: the search at d = 9
+[PASS] paper              introduction: larger distances
+[PASS] paper              introduction: the search at d = 13
+[PASS] paper              introduction: certified by weight
+[PASS] paper              Sec. III.B: shots compared
+[PASS] paper              Sec. III.B: margins
+[PASS] paper              Sec. III.B: decisions inside the margin
+[PASS] paper              Sec. III.B: the empty syndrome
+[PASS] paper              Sec. III.C: single mechanisms at d = 9
+[PASS] paper              Sec. III.C: candidates by weight at d = 9
+[PASS] paper              Sec. III.C: single mechanisms at d = 13
+[PASS] paper              Sec. III.C: re-evaluated in double precision
+[PASS] paper              Sec. V.A: failing sets by weight and basis
+[PASS] paper              Sec. V.A: path subsets
+[PASS] paper              Sec. V.A: certified at both p
+[PASS] paper              Sec. V.A: interval certificate
+[PASS] paper              Sec. V.A: smallest gap
+[PASS] paper              Sec. V.A: margins
+[PASS] paper              Sec. V.A: smallest margin
+[PASS] paper              Sec. V.A: smallest weight of a logical path
+[PASS] paper              Sec. V.B: weights of the raw syndrome of the example
+[PASS] paper              Sec. V.B: weights of the residual of the example
+[PASS] paper              Sec. V.B: margin of the example
+[PASS] paper              Sec. V.B: decisions of the example
+[PASS] paper              Sec. V.C: images
+[PASS] paper              Sec. V.D: failing sets by weight
+[PASS] paper              Sec. V.D: two or three faults
+[PASS] paper              Sec. V.D: interval certificate examined
+[PASS] paper              Sec. V.D: exact weights decided
+[PASS] paper              Sec. V.D: submitted to the vendor's code
+[PASS] paper              Sec. V.D: certified sets
+[PASS] paper              Sec. V.D: patterns
+[PASS] paper              Sec. V.D: number of patterns
+[PASS] paper              Sec. V.D: interval certificate and smallest gap
+[PASS] paper              Sec. V.D: margins
+[PASS] paper              Sec. V.D: smallest margin
+[PASS] paper              Sec. V.D: residual of one event
+[PASS] paper              Sec. V.D: decisions inside the margin
+[PASS] paper              Sec. V.D: smallest weight of a logical path
+[PASS] paper              Sec. V.D: inside the matcher's guarantee
+[PASS] paper              Sec. V.D: both proofs at both p
+[PASS] paper              Sec. V.D: not reached
+[PASS] paper              Sec. V.D: passed the interval certificate
+[PASS] paper              Sec. V.D: six-fault path subsets
+[PASS] paper              Sec. V.E: the matcher alone at d = 9
+[PASS] paper              Sec. V.E: the matcher alone at d = 13
+[PASS] paper              Sec. V.F: the floor at p = 1e-4
+[PASS] paper              Sec. V.F: leading coefficient
+[PASS] paper              fig:floor: leading term as plotted
+[PASS] paper              Appendix A: budget of the Fast model
+[PASS] paper              Appendix A: evaluations by stage
+[PASS] paper              Appendix A: budget of the Accurate model
+[PASS] paper              tab:summary (Table I), row 1
+[PASS] paper              tab:summary (Table I), row 2
+[PASS] paper              tab:summary (Table I), row 3
+[PASS] paper              tab:summary (Table I), row 4
+[PASS] paper              tab:summary (Table I), row 5
+[PASS] paper              tab:summary (Table I), row 6
+[PASS] paper              tab:summary: the certified images have four faults and are certified at both p
+[PASS] paper              tab:byweight (Table II), weight 1
+[PASS] paper              tab:byweight (Table II), weight 2
+[PASS] paper              tab:byweight (Table II), weight 3
+[PASS] paper              tab:byweight (Table II), weight 4
+[PASS] paper              tab:byweight (Table II), weight 5
+[PASS] paper              tab:byweight (Table II), weight 6
+[PASS] paper              tab:byweight: the weights add up to the candidates and to the failing sets
+[PASS] paper              fig:sizes: smallest certified sets of the Fast pipeline
+[PASS] paper              fig:sizes: smallest certified set of the Accurate pipeline
+[PASS] paper              fig:sizes: smallest recorded failure of PyMatching alone
+[PASS] paper              fig:floor: the 10 plotted points of the floor are grid values of data/floor_fast_d9.csv, to 1 % -- largest difference 0.54 %
+[PASS] paper              fig:floor: sampled rates of PyMatching alone (X and Z added)
+[PASS] paper              tab:three (Table III) lists the 8 three-fault sets of the data -- X:10072, X:10985, X:1847, X:2032, X:3111, Z:11602, Z:16744, Z:19028
+[PASS] paper scripts      paper/data/make_numbers.py ran
+[PASS] paper scripts      paper/data/numbers_for_text.md is regenerated byte for byte
+[PASS] paper scripts      paper/data/floor.csv is regenerated byte for byte
+[PASS] paper scripts      paper/data/pm_sampled.csv is regenerated byte for byte
+[PASS] paper scripts      paper/data/radius_ratios.csv is regenerated byte for byte
+[PASS] paper scripts      paper/data/pm_alone_failures.csv is regenerated byte for byte
+[PASS] paper scripts      paper/data/make_tab_three.py ran
+[PASS] paper scripts      paper/data/tab_three.csv is regenerated byte for byte
+[PASS] paper scripts      paper/tables/tab_three.tex is regenerated byte for byte
+[PASS] paper scripts      paper/figs/make_fig_case_data.py ran
+[PASS] paper scripts      paper/figs/fig_case_data.csv is regenerated byte for byte
+[PASS] paper scripts      paper/figs/fig_case_params.tex is regenerated byte for byte
+[PASS] paper scripts      paper/figs/fig_case_source.json is regenerated byte for byte
+
+LEVEL 0: PASS  (136 checks passed, 0 failed, 5 informative, 0 skipped; 0 sets compared, 0 failed; 12.3 s)
+report: /kaggle/temp/ideaA_work/session5a/a5/level0_report.json

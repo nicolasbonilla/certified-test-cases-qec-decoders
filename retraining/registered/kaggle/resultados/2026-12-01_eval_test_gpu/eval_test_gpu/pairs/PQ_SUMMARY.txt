@@ -1,0 +1,7 @@
+PAIRS AT d = 9 (PLAN_ESTUDIO_PAREJAS_D9.md) -- timing run
+status: ended normally (exit 0)
+NOT part of the enumeration (mode timing)
+throughput: {"pairs": 250000, "seconds_screening": 224.89932107925415, "pairs_per_second": 1111.608513535265, "blocks": [["X-0000", 224.89932107925415, 2579]]}
+double precision: 2579 passes, 0.0565 s per pass per worker
+ledger (own; never added to rule 3's): {"f64:crosscheck": 0, "f64:pairs": 2579, "f64:port_check": 256, "f64:rule2": 2, "f64:selfcheck": 0, "interval": 0, "screen:crosscheck": 0, "screen:pairs": 250000, "screen:port_check": 256, "screen:rule2": 2, "screen:selfcheck": 396}
+timing (s): {"units": 2.2, "encode": 0.0, "launch": 200.4, "wait": 0.9, "postprocess": 19.7, "matching": 1.2, "sample_hash": 0.4, "bookkeeping": 0.1, "close": 0.3}

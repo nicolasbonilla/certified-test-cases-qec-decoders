@@ -1,0 +1,2783 @@
+{
+ "calls": {
+  "item1_d11_X": {
+   "circuit": {
+    "T": 11,
+    "basis": "X",
+    "d": 11,
+    "detectors": 1320,
+    "p": 0.006
+   },
+   "limit_cut_by_the_step": false,
+   "limit_min_of_the_plan": null,
+   "limit_min_used": 3.0,
+   "memory_limit_bytes": 12884901888,
+   "name": "item1_d11_X",
+   "parts": {
+    "matcher_model": {
+     "call": "circuit.dem_for_matching(c).shortest_graphlike_error(ignore_ungraphlike_errors=False)",
+     "check": {
+      "detectors_left": [],
+      "elements": 11,
+      "n_detectors_left": 0,
+      "observable_flipped": true,
+      "observables_left": [
+       0
+      ],
+      "ok": true,
+      "zero_syndrome": true
+     },
+     "error_instructions_returned": 11,
+     "seconds": 0.044429779052734375,
+     "solution": [
+      {
+       "detectors": [
+        0,
+        6
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        0
+       ],
+       "observables": [
+        0
+       ]
+      },
+      {
+       "detectors": [
+        6,
+        12
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        12,
+        18
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        18,
+        24
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        24,
+        30
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        30,
+        36
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        36,
+        42
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        42,
+        48
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        48,
+        54
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        54
+       ],
+       "observables": []
+      }
+     ],
+     "status": "decided",
+     "value": 11,
+     "value_before_the_check": 11
+    },
+    "plain_model": {
+     "call": "circuit.dem_plain(c).shortest_graphlike_error(ignore_ungraphlike_errors=True)",
+     "check": {
+      "detectors_left": [],
+      "elements": 11,
+      "n_detectors_left": 0,
+      "observable_flipped": true,
+      "observables_left": [
+       0
+      ],
+      "ok": true,
+      "zero_syndrome": true
+     },
+     "seconds": 0.6078643798828125,
+     "solution": [
+      {
+       "detectors": [
+        0,
+        6
+       ],
+       "mechanism": 0,
+       "observables": []
+      },
+      {
+       "detectors": [
+        0
+       ],
+       "mechanism": 8,
+       "observables": [
+        0
+       ]
+      },
+      {
+       "detectors": [
+        6,
+        12
+       ],
+       "mechanism": 94,
+       "observables": []
+      },
+      {
+       "detectors": [
+        12,
+        18
+       ],
+       "mechanism": 191,
+       "observables": []
+      },
+      {
+       "detectors": [
+        18,
+        24
+       ],
+       "mechanism": 285,
+       "observables": []
+      },
+      {
+       "detectors": [
+        24,
+        30
+       ],
+       "mechanism": 382,
+       "observables": []
+      },
+      {
+       "detectors": [
+        30,
+        36
+       ],
+       "mechanism": 476,
+       "observables": []
+      },
+      {
+       "detectors": [
+        36,
+        42
+       ],
+       "mechanism": 573,
+       "observables": []
+      },
+      {
+       "detectors": [
+        42,
+        48
+       ],
+       "mechanism": 667,
+       "observables": []
+      },
+      {
+       "detectors": [
+        48,
+        54
+       ],
+       "mechanism": 764,
+       "observables": []
+      },
+      {
+       "detectors": [
+        54
+       ],
+       "mechanism": 858,
+       "observables": []
+      }
+     ],
+     "status": "decided",
+     "value": 11,
+     "value_before_the_check": 11
+    }
+   },
+   "pid": 472,
+   "process": {
+    "max_rss_kb_of_children": 67280,
+    "returncode": 0,
+    "seconds": 0.9174332618713379,
+    "signal": null,
+    "stopped_by": null,
+    "timed_out": false,
+    "wall_limit_s": 180.0
+   },
+   "seconds_of_the_process": 0.7445499897003174,
+   "started_utc": "2026-11-21T12:09:34Z",
+   "status": "decided",
+   "task": {
+    "basis": "X",
+    "d": 11,
+    "kind": "graphlike",
+    "with_plain": true
+   },
+   "versions": {
+    "python": "3.13.18",
+    "stim": "1.16.0"
+   }
+  },
+  "item1_d11_Z": {
+   "circuit": {
+    "T": 11,
+    "basis": "Z",
+    "d": 11,
+    "detectors": 1320,
+    "p": 0.006
+   },
+   "limit_cut_by_the_step": false,
+   "limit_min_of_the_plan": null,
+   "limit_min_used": 3.0,
+   "memory_limit_bytes": 12884901888,
+   "name": "item1_d11_Z",
+   "parts": {
+    "matcher_model": {
+     "call": "circuit.dem_for_matching(c).shortest_graphlike_error(ignore_ungraphlike_errors=False)",
+     "check": {
+      "detectors_left": [],
+      "elements": 11,
+      "n_detectors_left": 0,
+      "observable_flipped": true,
+      "observables_left": [
+       0
+      ],
+      "ok": true,
+      "zero_syndrome": true
+     },
+     "error_instructions_returned": 11,
+     "seconds": 0.04449272155761719,
+     "solution": [
+      {
+       "detectors": [
+        0,
+        6
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        0
+       ],
+       "observables": [
+        0
+       ]
+      },
+      {
+       "detectors": [
+        6,
+        12
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        12,
+        18
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        18,
+        24
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        24,
+        30
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        30,
+        36
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        36,
+        42
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        42,
+        48
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        48,
+        54
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        54
+       ],
+       "observables": []
+      }
+     ],
+     "status": "decided",
+     "value": 11,
+     "value_before_the_check": 11
+    },
+    "plain_model": {
+     "call": "circuit.dem_plain(c).shortest_graphlike_error(ignore_ungraphlike_errors=True)",
+     "check": {
+      "detectors_left": [],
+      "elements": 11,
+      "n_detectors_left": 0,
+      "observable_flipped": true,
+      "observables_left": [
+       0
+      ],
+      "ok": true,
+      "zero_syndrome": true
+     },
+     "seconds": 0.6218492984771729,
+     "solution": [
+      {
+       "detectors": [
+        0,
+        6
+       ],
+       "mechanism": 0,
+       "observables": []
+      },
+      {
+       "detectors": [
+        0
+       ],
+       "mechanism": 9,
+       "observables": [
+        0
+       ]
+      },
+      {
+       "detectors": [
+        6,
+        12
+       ],
+       "mechanism": 94,
+       "observables": []
+      },
+      {
+       "detectors": [
+        12,
+        18
+       ],
+       "mechanism": 191,
+       "observables": []
+      },
+      {
+       "detectors": [
+        18,
+        24
+       ],
+       "mechanism": 285,
+       "observables": []
+      },
+      {
+       "detectors": [
+        24,
+        30
+       ],
+       "mechanism": 382,
+       "observables": []
+      },
+      {
+       "detectors": [
+        30,
+        36
+       ],
+       "mechanism": 476,
+       "observables": []
+      },
+      {
+       "detectors": [
+        36,
+        42
+       ],
+       "mechanism": 573,
+       "observables": []
+      },
+      {
+       "detectors": [
+        42,
+        48
+       ],
+       "mechanism": 667,
+       "observables": []
+      },
+      {
+       "detectors": [
+        48,
+        54
+       ],
+       "mechanism": 764,
+       "observables": []
+      },
+      {
+       "detectors": [
+        54
+       ],
+       "mechanism": 858,
+       "observables": []
+      }
+     ],
+     "status": "decided",
+     "value": 11,
+     "value_before_the_check": 11
+    }
+   },
+   "pid": 473,
+   "process": {
+    "max_rss_kb_of_children": 67280,
+    "returncode": 0,
+    "seconds": 0.9676814079284668,
+    "signal": null,
+    "stopped_by": null,
+    "timed_out": false,
+    "wall_limit_s": 180.0
+   },
+   "seconds_of_the_process": 0.7580482959747314,
+   "started_utc": "2026-11-21T12:09:35Z",
+   "status": "decided",
+   "task": {
+    "basis": "Z",
+    "d": 11,
+    "kind": "graphlike",
+    "with_plain": true
+   },
+   "versions": {
+    "python": "3.13.18",
+    "stim": "1.16.0"
+   }
+  },
+  "item1_d13_X": {
+   "circuit": {
+    "T": 13,
+    "basis": "X",
+    "d": 13,
+    "detectors": 2184,
+    "p": 0.006
+   },
+   "limit_cut_by_the_step": false,
+   "limit_min_of_the_plan": null,
+   "limit_min_used": 3.0,
+   "memory_limit_bytes": 12884901888,
+   "name": "item1_d13_X",
+   "parts": {
+    "matcher_model": {
+     "call": "circuit.dem_for_matching(c).shortest_graphlike_error(ignore_ungraphlike_errors=False)",
+     "check": {
+      "detectors_left": [],
+      "elements": 13,
+      "n_detectors_left": 0,
+      "observable_flipped": true,
+      "observables_left": [
+       0
+      ],
+      "ok": true,
+      "zero_syndrome": true
+     },
+     "error_instructions_returned": 13,
+     "seconds": 0.06667327880859375,
+     "solution": [
+      {
+       "detectors": [
+        0,
+        7
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        0
+       ],
+       "observables": [
+        0
+       ]
+      },
+      {
+       "detectors": [
+        7,
+        14
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        14,
+        21
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        21,
+        28
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        28,
+        35
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        35,
+        42
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        42,
+        49
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        49,
+        56
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        56,
+        63
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        63,
+        70
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        70,
+        77
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        77
+       ],
+       "observables": []
+      }
+     ],
+     "status": "decided",
+     "value": 13,
+     "value_before_the_check": 13
+    },
+    "plain_model": {
+     "call": "circuit.dem_plain(c).shortest_graphlike_error(ignore_ungraphlike_errors=True)",
+     "check": {
+      "detectors_left": [],
+      "elements": 13,
+      "n_detectors_left": 0,
+      "observable_flipped": true,
+      "observables_left": [
+       0
+      ],
+      "ok": true,
+      "zero_syndrome": true
+     },
+     "seconds": 1.2188010215759277,
+     "solution": [
+      {
+       "detectors": [
+        0,
+        7
+       ],
+       "mechanism": 0,
+       "observables": []
+      },
+      {
+       "detectors": [
+        0
+       ],
+       "mechanism": 8,
+       "observables": [
+        0
+       ]
+      },
+      {
+       "detectors": [
+        7,
+        14
+       ],
+       "mechanism": 113,
+       "observables": []
+      },
+      {
+       "detectors": [
+        14,
+        21
+       ],
+       "mechanism": 229,
+       "observables": []
+      },
+      {
+       "detectors": [
+        21,
+        28
+       ],
+       "mechanism": 342,
+       "observables": []
+      },
+      {
+       "detectors": [
+        28,
+        35
+       ],
+       "mechanism": 458,
+       "observables": []
+      },
+      {
+       "detectors": [
+        35,
+        42
+       ],
+       "mechanism": 571,
+       "observables": []
+      },
+      {
+       "detectors": [
+        42,
+        49
+       ],
+       "mechanism": 687,
+       "observables": []
+      },
+      {
+       "detectors": [
+        49,
+        56
+       ],
+       "mechanism": 800,
+       "observables": []
+      },
+      {
+       "detectors": [
+        56,
+        63
+       ],
+       "mechanism": 916,
+       "observables": []
+      },
+      {
+       "detectors": [
+        63,
+        70
+       ],
+       "mechanism": 1029,
+       "observables": []
+      },
+      {
+       "detectors": [
+        70,
+        77
+       ],
+       "mechanism": 1145,
+       "observables": []
+      },
+      {
+       "detectors": [
+        77
+       ],
+       "mechanism": 1258,
+       "observables": []
+      }
+     ],
+     "status": "decided",
+     "value": 13,
+     "value_before_the_check": 13
+    }
+   },
+   "pid": 474,
+   "process": {
+    "max_rss_kb_of_children": 83988,
+    "returncode": 0,
+    "seconds": 1.569586992263794,
+    "signal": null,
+    "stopped_by": null,
+    "timed_out": false,
+    "wall_limit_s": 180.0
+   },
+   "seconds_of_the_process": 1.3863639831542969,
+   "started_utc": "2026-11-21T12:09:36Z",
+   "status": "decided",
+   "task": {
+    "basis": "X",
+    "d": 13,
+    "kind": "graphlike",
+    "with_plain": true
+   },
+   "versions": {
+    "python": "3.13.18",
+    "stim": "1.16.0"
+   }
+  },
+  "item1_d13_Z": {
+   "circuit": {
+    "T": 13,
+    "basis": "Z",
+    "d": 13,
+    "detectors": 2184,
+    "p": 0.006
+   },
+   "limit_cut_by_the_step": false,
+   "limit_min_of_the_plan": null,
+   "limit_min_used": 3.0,
+   "memory_limit_bytes": 12884901888,
+   "name": "item1_d13_Z",
+   "parts": {
+    "matcher_model": {
+     "call": "circuit.dem_for_matching(c).shortest_graphlike_error(ignore_ungraphlike_errors=False)",
+     "check": {
+      "detectors_left": [],
+      "elements": 13,
+      "n_detectors_left": 0,
+      "observable_flipped": true,
+      "observables_left": [
+       0
+      ],
+      "ok": true,
+      "zero_syndrome": true
+     },
+     "error_instructions_returned": 13,
+     "seconds": 0.06624507904052734,
+     "solution": [
+      {
+       "detectors": [
+        0,
+        7
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        0
+       ],
+       "observables": [
+        0
+       ]
+      },
+      {
+       "detectors": [
+        7,
+        14
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        14,
+        21
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        21,
+        28
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        28,
+        35
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        35,
+        42
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        42,
+        49
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        49,
+        56
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        56,
+        63
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        63,
+        70
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        70,
+        77
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        77
+       ],
+       "observables": []
+      }
+     ],
+     "status": "decided",
+     "value": 13,
+     "value_before_the_check": 13
+    },
+    "plain_model": {
+     "call": "circuit.dem_plain(c).shortest_graphlike_error(ignore_ungraphlike_errors=True)",
+     "check": {
+      "detectors_left": [],
+      "elements": 13,
+      "n_detectors_left": 0,
+      "observable_flipped": true,
+      "observables_left": [
+       0
+      ],
+      "ok": true,
+      "zero_syndrome": true
+     },
+     "seconds": 1.248054027557373,
+     "solution": [
+      {
+       "detectors": [
+        0,
+        7
+       ],
+       "mechanism": 0,
+       "observables": []
+      },
+      {
+       "detectors": [
+        0
+       ],
+       "mechanism": 9,
+       "observables": [
+        0
+       ]
+      },
+      {
+       "detectors": [
+        7,
+        14
+       ],
+       "mechanism": 113,
+       "observables": []
+      },
+      {
+       "detectors": [
+        14,
+        21
+       ],
+       "mechanism": 229,
+       "observables": []
+      },
+      {
+       "detectors": [
+        21,
+        28
+       ],
+       "mechanism": 342,
+       "observables": []
+      },
+      {
+       "detectors": [
+        28,
+        35
+       ],
+       "mechanism": 458,
+       "observables": []
+      },
+      {
+       "detectors": [
+        35,
+        42
+       ],
+       "mechanism": 571,
+       "observables": []
+      },
+      {
+       "detectors": [
+        42,
+        49
+       ],
+       "mechanism": 687,
+       "observables": []
+      },
+      {
+       "detectors": [
+        49,
+        56
+       ],
+       "mechanism": 800,
+       "observables": []
+      },
+      {
+       "detectors": [
+        56,
+        63
+       ],
+       "mechanism": 916,
+       "observables": []
+      },
+      {
+       "detectors": [
+        63,
+        70
+       ],
+       "mechanism": 1029,
+       "observables": []
+      },
+      {
+       "detectors": [
+        70,
+        77
+       ],
+       "mechanism": 1145,
+       "observables": []
+      },
+      {
+       "detectors": [
+        77
+       ],
+       "mechanism": 1258,
+       "observables": []
+      }
+     ],
+     "status": "decided",
+     "value": 13,
+     "value_before_the_check": 13
+    }
+   },
+   "pid": 475,
+   "process": {
+    "max_rss_kb_of_children": 85596,
+    "returncode": 0,
+    "seconds": 1.6198770999908447,
+    "signal": null,
+    "stopped_by": null,
+    "timed_out": false,
+    "wall_limit_s": 180.0
+   },
+   "seconds_of_the_process": 1.4124698638916016,
+   "started_utc": "2026-11-21T12:09:37Z",
+   "status": "decided",
+   "task": {
+    "basis": "Z",
+    "d": 13,
+    "kind": "graphlike",
+    "with_plain": true
+   },
+   "versions": {
+    "python": "3.13.18",
+    "stim": "1.16.0"
+   }
+  },
+  "item1_d17_X": {
+   "circuit": {
+    "T": 17,
+    "basis": "X",
+    "d": 17,
+    "detectors": 4896,
+    "p": 0.006
+   },
+   "limit_cut_by_the_step": false,
+   "limit_min_of_the_plan": null,
+   "limit_min_used": 14.065751961867015,
+   "memory_limit_bytes": 12884901888,
+   "name": "item1_d17_X",
+   "parts": {
+    "matcher_model": {
+     "call": "circuit.dem_for_matching(c).shortest_graphlike_error(ignore_ungraphlike_errors=False)",
+     "check": {
+      "detectors_left": [],
+      "elements": 17,
+      "n_detectors_left": 0,
+      "observable_flipped": true,
+      "observables_left": [
+       0
+      ],
+      "ok": true,
+      "zero_syndrome": true
+     },
+     "error_instructions_returned": 17,
+     "seconds": 0.1298542022705078,
+     "solution": [
+      {
+       "detectors": [
+        0,
+        9
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        0
+       ],
+       "observables": [
+        0
+       ]
+      },
+      {
+       "detectors": [
+        9,
+        18
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        18,
+        27
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        27,
+        36
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        36,
+        45
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        45,
+        54
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        54,
+        63
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        63,
+        72
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        72,
+        81
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        81,
+        90
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        90,
+        99
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        99,
+        108
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        108,
+        117
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        117,
+        126
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        126,
+        135
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        135
+       ],
+       "observables": []
+      }
+     ],
+     "status": "decided",
+     "value": 17,
+     "value_before_the_check": 17
+    }
+   },
+   "pid": 488,
+   "process": {
+    "max_rss_kb_of_children": 12514412,
+    "returncode": 0,
+    "seconds": 0.41576361656188965,
+    "signal": null,
+    "stopped_by": null,
+    "timed_out": false,
+    "wall_limit_s": 843.9451177120209
+   },
+   "seconds_of_the_process": 0.2347877025604248,
+   "started_utc": "2026-11-21T15:53:59Z",
+   "status": "decided",
+   "task": {
+    "basis": "X",
+    "d": 17,
+    "kind": "graphlike",
+    "with_plain": false
+   },
+   "versions": {
+    "python": "3.13.18",
+    "stim": "1.16.0"
+   }
+  },
+  "item1_d17_Z": {
+   "circuit": {
+    "T": 17,
+    "basis": "Z",
+    "d": 17,
+    "detectors": 4896,
+    "p": 0.006
+   },
+   "limit_cut_by_the_step": false,
+   "limit_min_of_the_plan": null,
+   "limit_min_used": 14.058754193782807,
+   "memory_limit_bytes": 12884901888,
+   "name": "item1_d17_Z",
+   "parts": {
+    "matcher_model": {
+     "call": "circuit.dem_for_matching(c).shortest_graphlike_error(ignore_ungraphlike_errors=False)",
+     "check": {
+      "detectors_left": [],
+      "elements": 17,
+      "n_detectors_left": 0,
+      "observable_flipped": true,
+      "observables_left": [
+       0
+      ],
+      "ok": true,
+      "zero_syndrome": true
+     },
+     "error_instructions_returned": 17,
+     "seconds": 0.13186359405517578,
+     "solution": [
+      {
+       "detectors": [
+        0,
+        9
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        0
+       ],
+       "observables": [
+        0
+       ]
+      },
+      {
+       "detectors": [
+        9,
+        18
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        18,
+        27
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        27,
+        36
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        36,
+        45
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        45,
+        54
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        54,
+        63
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        63,
+        72
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        72,
+        81
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        81,
+        90
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        90,
+        99
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        99,
+        108
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        108,
+        117
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        117,
+        126
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        126,
+        135
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        135
+       ],
+       "observables": []
+      }
+     ],
+     "status": "decided",
+     "value": 17,
+     "value_before_the_check": 17
+    }
+   },
+   "pid": 489,
+   "process": {
+    "max_rss_kb_of_children": 12514412,
+    "returncode": 0,
+    "seconds": 0.4158656597137451,
+    "signal": null,
+    "stopped_by": null,
+    "timed_out": false,
+    "wall_limit_s": 843.5252516269684
+   },
+   "seconds_of_the_process": 0.23371481895446777,
+   "started_utc": "2026-11-21T15:53:59Z",
+   "status": "decided",
+   "task": {
+    "basis": "Z",
+    "d": 17,
+    "kind": "graphlike",
+    "with_plain": false
+   },
+   "versions": {
+    "python": "3.13.18",
+    "stim": "1.16.0"
+   }
+  },
+  "item1_d21_X": {
+   "circuit": {
+    "T": 21,
+    "basis": "X",
+    "d": 21,
+    "detectors": 9240,
+    "p": 0.006
+   },
+   "limit_cut_by_the_step": false,
+   "limit_min_of_the_plan": null,
+   "limit_min_used": 14.051749583085378,
+   "memory_limit_bytes": 12884901888,
+   "name": "item1_d21_X",
+   "parts": {
+    "matcher_model": {
+     "call": "circuit.dem_for_matching(c).shortest_graphlike_error(ignore_ungraphlike_errors=False)",
+     "check": {
+      "detectors_left": [],
+      "elements": 21,
+      "n_detectors_left": 0,
+      "observable_flipped": true,
+      "observables_left": [
+       0
+      ],
+      "ok": true,
+      "zero_syndrome": true
+     },
+     "error_instructions_returned": 21,
+     "seconds": 0.23246145248413086,
+     "solution": [
+      {
+       "detectors": [
+        0,
+        11
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        0
+       ],
+       "observables": [
+        0
+       ]
+      },
+      {
+       "detectors": [
+        11,
+        22
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        22,
+        33
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        33,
+        44
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        44,
+        55
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        55,
+        66
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        66,
+        77
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        77,
+        88
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        88,
+        99
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        99,
+        110
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        110,
+        121
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        121,
+        132
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        132,
+        143
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        143,
+        154
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        154,
+        165
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        165,
+        176
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        176,
+        187
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        187,
+        198
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        198,
+        209
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        209
+       ],
+       "observables": []
+      }
+     ],
+     "status": "decided",
+     "value": 21,
+     "value_before_the_check": 21
+    }
+   },
+   "pid": 490,
+   "process": {
+    "max_rss_kb_of_children": 12514412,
+    "returncode": 0,
+    "seconds": 0.5661287307739258,
+    "signal": null,
+    "stopped_by": null,
+    "timed_out": false,
+    "wall_limit_s": 843.1049749851227
+   },
+   "seconds_of_the_process": 0.36513662338256836,
+   "started_utc": "2026-11-21T15:53:59Z",
+   "status": "decided",
+   "task": {
+    "basis": "X",
+    "d": 21,
+    "kind": "graphlike",
+    "with_plain": false
+   },
+   "versions": {
+    "python": "3.13.18",
+    "stim": "1.16.0"
+   }
+  },
+  "item1_d21_Z": {
+   "circuit": {
+    "T": 21,
+    "basis": "Z",
+    "d": 21,
+    "detectors": 9240,
+    "p": 0.006
+   },
+   "limit_cut_by_the_step": false,
+   "limit_min_of_the_plan": null,
+   "limit_min_used": 14.04223712682724,
+   "memory_limit_bytes": 12884901888,
+   "name": "item1_d21_Z",
+   "parts": {
+    "matcher_model": {
+     "call": "circuit.dem_for_matching(c).shortest_graphlike_error(ignore_ungraphlike_errors=False)",
+     "check": {
+      "detectors_left": [],
+      "elements": 21,
+      "n_detectors_left": 0,
+      "observable_flipped": true,
+      "observables_left": [
+       0
+      ],
+      "ok": true,
+      "zero_syndrome": true
+     },
+     "error_instructions_returned": 21,
+     "seconds": 0.23386669158935547,
+     "solution": [
+      {
+       "detectors": [
+        0,
+        11
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        0
+       ],
+       "observables": [
+        0
+       ]
+      },
+      {
+       "detectors": [
+        11,
+        22
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        22,
+        33
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        33,
+        44
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        44,
+        55
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        55,
+        66
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        66,
+        77
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        77,
+        88
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        88,
+        99
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        99,
+        110
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        110,
+        121
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        121,
+        132
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        132,
+        143
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        143,
+        154
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        154,
+        165
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        165,
+        176
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        176,
+        187
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        187,
+        198
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        198,
+        209
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        209
+       ],
+       "observables": []
+      }
+     ],
+     "status": "decided",
+     "value": 21,
+     "value_before_the_check": 21
+    }
+   },
+   "pid": 491,
+   "process": {
+    "max_rss_kb_of_children": 12514412,
+    "returncode": 0,
+    "seconds": 0.5660884380340576,
+    "signal": null,
+    "stopped_by": null,
+    "timed_out": false,
+    "wall_limit_s": 842.5342276096344
+   },
+   "seconds_of_the_process": 0.3658943176269531,
+   "started_utc": "2026-11-21T15:54:00Z",
+   "status": "decided",
+   "task": {
+    "basis": "Z",
+    "d": 21,
+    "kind": "graphlike",
+    "with_plain": false
+   },
+   "versions": {
+    "python": "3.13.18",
+    "stim": "1.16.0"
+   }
+  },
+  "item1_d9_X": {
+   "circuit": {
+    "T": 9,
+    "basis": "X",
+    "d": 9,
+    "detectors": 720,
+    "p": 0.006
+   },
+   "limit_cut_by_the_step": false,
+   "limit_min_of_the_plan": null,
+   "limit_min_used": 3.0,
+   "memory_limit_bytes": 12884901888,
+   "name": "item1_d9_X",
+   "parts": {
+    "matcher_model": {
+     "call": "circuit.dem_for_matching(c).shortest_graphlike_error(ignore_ungraphlike_errors=False)",
+     "check": {
+      "detectors_left": [],
+      "elements": 9,
+      "n_detectors_left": 0,
+      "observable_flipped": true,
+      "observables_left": [
+       0
+      ],
+      "ok": true,
+      "zero_syndrome": true
+     },
+     "error_instructions_returned": 9,
+     "seconds": 0.027212858200073242,
+     "solution": [
+      {
+       "detectors": [
+        0,
+        5
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        0
+       ],
+       "observables": [
+        0
+       ]
+      },
+      {
+       "detectors": [
+        5,
+        10
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        10,
+        15
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        15,
+        20
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        20,
+        25
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        25,
+        30
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        30,
+        35
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        35
+       ],
+       "observables": []
+      }
+     ],
+     "status": "decided",
+     "value": 9,
+     "value_before_the_check": 9
+    },
+    "plain_model": {
+     "call": "circuit.dem_plain(c).shortest_graphlike_error(ignore_ungraphlike_errors=True)",
+     "check": {
+      "detectors_left": [],
+      "elements": 9,
+      "n_detectors_left": 0,
+      "observable_flipped": true,
+      "observables_left": [
+       0
+      ],
+      "ok": true,
+      "zero_syndrome": true
+     },
+     "seconds": 0.29067564010620117,
+     "solution": [
+      {
+       "detectors": [
+        0,
+        5
+       ],
+       "mechanism": 0,
+       "observables": []
+      },
+      {
+       "detectors": [
+        0
+       ],
+       "mechanism": 8,
+       "observables": [
+        0
+       ]
+      },
+      {
+       "detectors": [
+        5,
+        10
+       ],
+       "mechanism": 75,
+       "observables": []
+      },
+      {
+       "detectors": [
+        10,
+        15
+       ],
+       "mechanism": 153,
+       "observables": []
+      },
+      {
+       "detectors": [
+        15,
+        20
+       ],
+       "mechanism": 228,
+       "observables": []
+      },
+      {
+       "detectors": [
+        20,
+        25
+       ],
+       "mechanism": 306,
+       "observables": []
+      },
+      {
+       "detectors": [
+        25,
+        30
+       ],
+       "mechanism": 381,
+       "observables": []
+      },
+      {
+       "detectors": [
+        30,
+        35
+       ],
+       "mechanism": 459,
+       "observables": []
+      },
+      {
+       "detectors": [
+        35
+       ],
+       "mechanism": 534,
+       "observables": []
+      }
+     ],
+     "status": "decided",
+     "value": 9,
+     "value_before_the_check": 9
+    }
+   },
+   "pid": 470,
+   "process": {
+    "max_rss_kb_of_children": 55392,
+    "returncode": 0,
+    "seconds": 0.61641526222229,
+    "signal": null,
+    "stopped_by": null,
+    "timed_out": false,
+    "wall_limit_s": 180.0
+   },
+   "seconds_of_the_process": 0.40906620025634766,
+   "started_utc": "2026-11-21T12:09:33Z",
+   "status": "decided",
+   "task": {
+    "basis": "X",
+    "d": 9,
+    "kind": "graphlike",
+    "with_plain": true
+   },
+   "versions": {
+    "python": "3.13.18",
+    "stim": "1.16.0"
+   }
+  },
+  "item1_d9_Z": {
+   "circuit": {
+    "T": 9,
+    "basis": "Z",
+    "d": 9,
+    "detectors": 720,
+    "p": 0.006
+   },
+   "limit_cut_by_the_step": false,
+   "limit_min_of_the_plan": null,
+   "limit_min_used": 3.0,
+   "memory_limit_bytes": 12884901888,
+   "name": "item1_d9_Z",
+   "parts": {
+    "matcher_model": {
+     "call": "circuit.dem_for_matching(c).shortest_graphlike_error(ignore_ungraphlike_errors=False)",
+     "check": {
+      "detectors_left": [],
+      "elements": 9,
+      "n_detectors_left": 0,
+      "observable_flipped": true,
+      "observables_left": [
+       0
+      ],
+      "ok": true,
+      "zero_syndrome": true
+     },
+     "error_instructions_returned": 9,
+     "seconds": 0.02802872657775879,
+     "solution": [
+      {
+       "detectors": [
+        0,
+        5
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        0
+       ],
+       "observables": [
+        0
+       ]
+      },
+      {
+       "detectors": [
+        5,
+        10
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        10,
+        15
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        15,
+        20
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        20,
+        25
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        25,
+        30
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        30,
+        35
+       ],
+       "observables": []
+      },
+      {
+       "detectors": [
+        35
+       ],
+       "observables": []
+      }
+     ],
+     "status": "decided",
+     "value": 9,
+     "value_before_the_check": 9
+    },
+    "plain_model": {
+     "call": "circuit.dem_plain(c).shortest_graphlike_error(ignore_ungraphlike_errors=True)",
+     "check": {
+      "detectors_left": [],
+      "elements": 9,
+      "n_detectors_left": 0,
+      "observable_flipped": true,
+      "observables_left": [
+       0
+      ],
+      "ok": true,
+      "zero_syndrome": true
+     },
+     "seconds": 0.27562665939331055,
+     "solution": [
+      {
+       "detectors": [
+        0,
+        5
+       ],
+       "mechanism": 0,
+       "observables": []
+      },
+      {
+       "detectors": [
+        0
+       ],
+       "mechanism": 9,
+       "observables": [
+        0
+       ]
+      },
+      {
+       "detectors": [
+        5,
+        10
+       ],
+       "mechanism": 75,
+       "observables": []
+      },
+      {
+       "detectors": [
+        10,
+        15
+       ],
+       "mechanism": 153,
+       "observables": []
+      },
+      {
+       "detectors": [
+        15,
+        20
+       ],
+       "mechanism": 228,
+       "observables": []
+      },
+      {
+       "detectors": [
+        20,
+        25
+       ],
+       "mechanism": 306,
+       "observables": []
+      },
+      {
+       "detectors": [
+        25,
+        30
+       ],
+       "mechanism": 381,
+       "observables": []
+      },
+      {
+       "detectors": [
+        30,
+        35
+       ],
+       "mechanism": 459,
+       "observables": []
+      },
+      {
+       "detectors": [
+        35
+       ],
+       "mechanism": 534,
+       "observables": []
+      }
+     ],
+     "status": "decided",
+     "value": 9,
+     "value_before_the_check": 9
+    }
+   },
+   "pid": 471,
+   "process": {
+    "max_rss_kb_of_children": 55392,
+    "returncode": 0,
+    "seconds": 0.6164922714233398,
+    "signal": null,
+    "stopped_by": null,
+    "timed_out": false,
+    "wall_limit_s": 180.0
+   },
+   "seconds_of_the_process": 0.3940589427947998,
+   "started_utc": "2026-11-21T12:09:33Z",
+   "status": "decided",
+   "task": {
+    "basis": "Z",
+    "d": 9,
+    "kind": "graphlike",
+    "with_plain": true
+   },
+   "versions": {
+    "python": "3.13.18",
+    "stim": "1.16.0"
+   }
+  },
+  "item2_d11_X": {
+   "circuit": {
+    "T": 11,
+    "basis": "X",
+    "d": 11,
+    "detectors": 1320,
+    "mechanisms": 23214,
+    "p": 0.006
+   },
+   "limit_cut_by_the_step": false,
+   "limit_min_of_the_plan": 8,
+   "limit_min_used": 8.0,
+   "memory_limit_bytes": 12884901888,
+   "name": "item2_d11_X",
+   "pid": 478,
+   "process": {
+    "max_rss_kb_of_children": 12514412,
+    "returncode": 98,
+    "seconds": 451.7805666923523,
+    "signal": null,
+    "stopped_by": null,
+    "timed_out": false,
+    "wall_limit_s": 480.0
+   },
+   "reason": "stopped at its memory limit of 12884901888 bytes (MemoryError)",
+   "seconds_of_the_process": 450.92246556282043,
+   "started_utc": "2026-11-21T12:25:40Z",
+   "status": "not decided",
+   "task": {
+    "basis": "X",
+    "d": 11,
+    "kind": "heuristic"
+   },
+   "value": null,
+   "versions": {
+    "python": "3.13.18",
+    "stim": "1.16.0"
+   }
+  },
+  "item2_d11_Z": {
+   "circuit": {
+    "T": 11,
+    "basis": "Z",
+    "d": 11,
+    "detectors": 1320,
+    "mechanisms": 23213,
+    "p": 0.006
+   },
+   "limit_cut_by_the_step": false,
+   "limit_min_of_the_plan": 8,
+   "limit_min_used": 8.0,
+   "memory_limit_bytes": 12884901888,
+   "name": "item2_d11_Z",
+   "pid": 479,
+   "process": {
+    "max_rss_kb_of_children": 12514412,
+    "returncode": 98,
+    "seconds": 441.27135038375854,
+    "signal": null,
+    "stopped_by": null,
+    "timed_out": false,
+    "wall_limit_s": 480.0
+   },
+   "reason": "stopped at its memory limit of 12884901888 bytes (MemoryError)",
+   "seconds_of_the_process": 439.98137974739075,
+   "started_utc": "2026-11-21T12:33:12Z",
+   "status": "not decided",
+   "task": {
+    "basis": "Z",
+    "d": 11,
+    "kind": "heuristic"
+   },
+   "value": null,
+   "versions": {
+    "python": "3.13.18",
+    "stim": "1.16.0"
+   }
+  },
+  "item2_d13_X": {
+   "circuit": {
+    "T": 13,
+    "basis": "X",
+    "d": 13,
+    "detectors": 2184,
+    "mechanisms": 40073,
+    "p": 0.006
+   },
+   "limit_cut_by_the_step": false,
+   "limit_min_of_the_plan": 8,
+   "limit_min_used": 8.0,
+   "memory_limit_bytes": 12884901888,
+   "name": "item2_d13_X",
+   "pid": 480,
+   "process": {
+    "max_rss_kb_of_children": 12514412,
+    "returncode": 98,
+    "seconds": 401.56378507614136,
+    "signal": null,
+    "stopped_by": null,
+    "timed_out": false,
+    "wall_limit_s": 480.0
+   },
+   "reason": "stopped at its memory limit of 12884901888 bytes (MemoryError)",
+   "seconds_of_the_process": 400.71099066734314,
+   "started_utc": "2026-11-21T12:40:33Z",
+   "status": "not decided",
+   "task": {
+    "basis": "X",
+    "d": 13,
+    "kind": "heuristic"
+   },
+   "value": null,
+   "versions": {
+    "python": "3.13.18",
+    "stim": "1.16.0"
+   }
+  },
+  "item2_d13_Z": {
+   "circuit": {
+    "T": 13,
+    "basis": "Z",
+    "d": 13,
+    "detectors": 2184,
+    "mechanisms": 40072,
+    "p": 0.006
+   },
+   "limit_cut_by_the_step": false,
+   "limit_min_of_the_plan": 8,
+   "limit_min_used": 8.0,
+   "memory_limit_bytes": 12884901888,
+   "name": "item2_d13_Z",
+   "pid": 481,
+   "process": {
+    "max_rss_kb_of_children": 12514412,
+    "returncode": 98,
+    "seconds": 403.62651348114014,
+    "signal": null,
+    "stopped_by": null,
+    "timed_out": false,
+    "wall_limit_s": 480.0
+   },
+   "reason": "stopped at its memory limit of 12884901888 bytes (MemoryError)",
+   "seconds_of_the_process": 402.74926948547363,
+   "started_utc": "2026-11-21T12:47:15Z",
+   "status": "not decided",
+   "task": {
+    "basis": "Z",
+    "d": 13,
+    "kind": "heuristic"
+   },
+   "value": null,
+   "versions": {
+    "python": "3.13.18",
+    "stim": "1.16.0"
+   }
+  },
+  "item2_d9_X": {
+   "limit_cut_by_the_step": false,
+   "limit_min_of_the_plan": 8,
+   "limit_min_used": 8.0,
+   "name": "item2_d9_X",
+   "process": {
+    "max_rss_kb_of_children": 12513560,
+    "returncode": -9,
+    "seconds": 480.63933277130127,
+    "signal": 9,
+    "stopped_by": null,
+    "timed_out": true,
+    "wall_limit_s": 480.0
+   },
+   "reason": "killed at its limit of 8.0 min",
+   "status": "not decided",
+   "task": {
+    "basis": "X",
+    "d": 9,
+    "kind": "heuristic"
+   },
+   "value": null
+  },
+  "item2_d9_Z": {
+   "limit_cut_by_the_step": false,
+   "limit_min_of_the_plan": 8,
+   "limit_min_used": 8.0,
+   "name": "item2_d9_Z",
+   "process": {
+    "max_rss_kb_of_children": 12513688,
+    "returncode": -9,
+    "seconds": 480.63857316970825,
+    "signal": 9,
+    "stopped_by": null,
+    "timed_out": true,
+    "wall_limit_s": 480.0
+   },
+   "reason": "killed at its limit of 8.0 min",
+   "status": "not decided",
+   "task": {
+    "basis": "Z",
+    "d": 9,
+    "kind": "heuristic"
+   },
+   "value": null
+  },
+  "item3_d11_X": {
+   "limit_cut_by_the_step": false,
+   "limit_min_of_the_plan": 25,
+   "limit_min_used": 25.0,
+   "name": "item3_d11_X",
+   "process": {
+    "max_rss_kb_of_children": 12514412,
+    "returncode": -9,
+    "seconds": 1500.0258746147156,
+    "signal": 9,
+    "stopped_by": null,
+    "timed_out": true,
+    "wall_limit_s": 1500.0
+   },
+   "reason": "killed at its limit of 25.0 min",
+   "status": "not decided",
+   "task": {
+    "basis": "X",
+    "d": 11,
+    "kind": "sat"
+   },
+   "value": null
+  },
+  "item3_d11_Z": {
+   "limit_cut_by_the_step": false,
+   "limit_min_of_the_plan": 25,
+   "limit_min_used": 25.0,
+   "name": "item3_d11_Z",
+   "process": {
+    "max_rss_kb_of_children": 12514412,
+    "returncode": -9,
+    "seconds": 1500.0308668613434,
+    "signal": 9,
+    "stopped_by": null,
+    "timed_out": true,
+    "wall_limit_s": 1500.0
+   },
+   "reason": "killed at its limit of 25.0 min",
+   "status": "not decided",
+   "task": {
+    "basis": "Z",
+    "d": 11,
+    "kind": "sat"
+   },
+   "value": null
+  },
+  "item3_d13_X": {
+   "limit_cut_by_the_step": false,
+   "limit_min_of_the_plan": 25,
+   "limit_min_used": 25.0,
+   "name": "item3_d13_X",
+   "process": {
+    "max_rss_kb_of_children": 12514412,
+    "returncode": -9,
+    "seconds": 1500.0332462787628,
+    "signal": 9,
+    "stopped_by": null,
+    "timed_out": true,
+    "wall_limit_s": 1500.0
+   },
+   "reason": "killed at its limit of 25.0 min",
+   "status": "not decided",
+   "task": {
+    "basis": "X",
+    "d": 13,
+    "kind": "sat"
+   },
+   "value": null
+  },
+  "item3_d13_Z": {
+   "limit_cut_by_the_step": false,
+   "limit_min_of_the_plan": 25,
+   "limit_min_used": 25.0,
+   "name": "item3_d13_Z",
+   "process": {
+    "max_rss_kb_of_children": 12514412,
+    "returncode": -9,
+    "seconds": 1500.0336480140686,
+    "signal": 9,
+    "stopped_by": null,
+    "timed_out": true,
+    "wall_limit_s": 1500.0
+   },
+   "reason": "killed at its limit of 25.0 min",
+   "status": "not decided",
+   "task": {
+    "basis": "Z",
+    "d": 13,
+    "kind": "sat"
+   },
+   "value": null
+  },
+  "item3_d9_X": {
+   "limit_cut_by_the_step": false,
+   "limit_min_of_the_plan": 40,
+   "limit_min_used": 40.0,
+   "name": "item3_d9_X",
+   "process": {
+    "max_rss_kb_of_children": 12514412,
+    "returncode": -9,
+    "seconds": 2400.0207657814026,
+    "signal": 9,
+    "stopped_by": null,
+    "timed_out": true,
+    "wall_limit_s": 2400.0
+   },
+   "reason": "killed at its limit of 40.0 min",
+   "status": "not decided",
+   "task": {
+    "basis": "X",
+    "d": 9,
+    "kind": "sat"
+   },
+   "value": null
+  },
+  "item3_d9_Z": {
+   "limit_cut_by_the_step": false,
+   "limit_min_of_the_plan": 40,
+   "limit_min_used": 40.0,
+   "name": "item3_d9_Z",
+   "process": {
+    "max_rss_kb_of_children": 12514412,
+    "returncode": -9,
+    "seconds": 2400.021997690201,
+    "signal": 9,
+    "stopped_by": null,
+    "timed_out": true,
+    "wall_limit_s": 2400.0
+   },
+   "reason": "killed at its limit of 40.0 min",
+   "status": "not decided",
+   "task": {
+    "basis": "Z",
+    "d": 9,
+    "kind": "sat"
+   },
+   "value": null
+  }
+ },
+ "calls_kept_from_an_earlier_start": [],
+ "complete": true,
+ "limits_min": {
+  "item1_all_calls": 8,
+  "item1_one_call": 3,
+  "item2": 8,
+  "item3": {
+   "d11": 25,
+   "d13": 25,
+   "d9": 40
+  }
+ },
+ "memory_limit_bytes": 12884901888,
+ "minutes": 224.467281293869,
+ "not_started": [],
+ "p": 0.006,
+ "plan": "PLAN_SESION_5.md section 1, A1",
+ "planned_minutes_at_most": 236,
+ "rc2_options": {
+  "adapt": false,
+  "exhaust": false,
+  "incr": false,
+  "minz": false,
+  "solver": "g3",
+  "trim": 0,
+  "verbose": 0
+ },
+ "search_kwargs": {
+  "dont_explore_detection_event_sets_with_size_above": 4,
+  "dont_explore_edges_increasing_symptom_degree": false,
+  "dont_explore_edges_with_degree_above": 4
+ },
+ "stopped": null,
+ "summary": {
+  "d11_X": {
+   "basis": "X",
+   "consistent": null,
+   "d": 11,
+   "exact_equals_d": null,
+   "exact_minimum": null,
+   "exact_problem": null,
+   "exact_reason": "killed at its limit of 25.0 min",
+   "exact_seconds": null,
+   "exact_status": "not decided",
+   "heuristic_reason": "stopped at its memory limit of 12884901888 bytes (MemoryError)",
+   "heuristic_status": "not decided",
+   "heuristic_upper_bound": null,
+   "matcher_model_edges": 11,
+   "matcher_model_reason": null,
+   "matcher_model_status": "decided",
+   "one_minimum_logical_error": null,
+   "plain_model_graphlike_mechanisms": 11,
+   "plain_model_graphlike_reason": null,
+   "plain_model_graphlike_status": "decided",
+   "smallest_upper_bound": 11
+  },
+  "d11_Z": {
+   "basis": "Z",
+   "consistent": null,
+   "d": 11,
+   "exact_equals_d": null,
+   "exact_minimum": null,
+   "exact_problem": null,
+   "exact_reason": "killed at its limit of 25.0 min",
+   "exact_seconds": null,
+   "exact_status": "not decided",
+   "heuristic_reason": "stopped at its memory limit of 12884901888 bytes (MemoryError)",
+   "heuristic_status": "not decided",
+   "heuristic_upper_bound": null,
+   "matcher_model_edges": 11,
+   "matcher_model_reason": null,
+   "matcher_model_status": "decided",
+   "one_minimum_logical_error": null,
+   "plain_model_graphlike_mechanisms": 11,
+   "plain_model_graphlike_reason": null,
+   "plain_model_graphlike_status": "decided",
+   "smallest_upper_bound": 11
+  },
+  "d13_X": {
+   "basis": "X",
+   "consistent": null,
+   "d": 13,
+   "exact_equals_d": null,
+   "exact_minimum": null,
+   "exact_problem": null,
+   "exact_reason": "killed at its limit of 25.0 min",
+   "exact_seconds": null,
+   "exact_status": "not decided",
+   "heuristic_reason": "stopped at its memory limit of 12884901888 bytes (MemoryError)",
+   "heuristic_status": "not decided",
+   "heuristic_upper_bound": null,
+   "matcher_model_edges": 13,
+   "matcher_model_reason": null,
+   "matcher_model_status": "decided",
+   "one_minimum_logical_error": null,
+   "plain_model_graphlike_mechanisms": 13,
+   "plain_model_graphlike_reason": null,
+   "plain_model_graphlike_status": "decided",
+   "smallest_upper_bound": 13
+  },
+  "d13_Z": {
+   "basis": "Z",
+   "consistent": null,
+   "d": 13,
+   "exact_equals_d": null,
+   "exact_minimum": null,
+   "exact_problem": null,
+   "exact_reason": "killed at its limit of 25.0 min",
+   "exact_seconds": null,
+   "exact_status": "not decided",
+   "heuristic_reason": "stopped at its memory limit of 12884901888 bytes (MemoryError)",
+   "heuristic_status": "not decided",
+   "heuristic_upper_bound": null,
+   "matcher_model_edges": 13,
+   "matcher_model_reason": null,
+   "matcher_model_status": "decided",
+   "one_minimum_logical_error": null,
+   "plain_model_graphlike_mechanisms": 13,
+   "plain_model_graphlike_reason": null,
+   "plain_model_graphlike_status": "decided",
+   "smallest_upper_bound": 13
+  },
+  "d17_X": {
+   "basis": "X",
+   "d": 17,
+   "matcher_model_edges": 17,
+   "matcher_model_reason": null,
+   "matcher_model_status": "decided"
+  },
+  "d17_Z": {
+   "basis": "Z",
+   "d": 17,
+   "matcher_model_edges": 17,
+   "matcher_model_reason": null,
+   "matcher_model_status": "decided"
+  },
+  "d21_X": {
+   "basis": "X",
+   "d": 21,
+   "matcher_model_edges": 21,
+   "matcher_model_reason": null,
+   "matcher_model_status": "decided"
+  },
+  "d21_Z": {
+   "basis": "Z",
+   "d": 21,
+   "matcher_model_edges": 21,
+   "matcher_model_reason": null,
+   "matcher_model_status": "decided"
+  },
+  "d9_X": {
+   "basis": "X",
+   "consistent": null,
+   "d": 9,
+   "exact_equals_d": null,
+   "exact_minimum": null,
+   "exact_problem": null,
+   "exact_reason": "killed at its limit of 40.0 min",
+   "exact_seconds": null,
+   "exact_status": "not decided",
+   "heuristic_reason": "killed at its limit of 8.0 min",
+   "heuristic_status": "not decided",
+   "heuristic_upper_bound": null,
+   "matcher_model_edges": 9,
+   "matcher_model_reason": null,
+   "matcher_model_status": "decided",
+   "one_minimum_logical_error": null,
+   "plain_model_graphlike_mechanisms": 9,
+   "plain_model_graphlike_reason": null,
+   "plain_model_graphlike_status": "decided",
+   "smallest_upper_bound": 9
+  },
+  "d9_Z": {
+   "basis": "Z",
+   "consistent": null,
+   "d": 9,
+   "exact_equals_d": null,
+   "exact_minimum": null,
+   "exact_problem": null,
+   "exact_reason": "killed at its limit of 40.0 min",
+   "exact_seconds": null,
+   "exact_status": "not decided",
+   "heuristic_reason": "killed at its limit of 8.0 min",
+   "heuristic_status": "not decided",
+   "heuristic_upper_bound": null,
+   "matcher_model_edges": 9,
+   "matcher_model_reason": null,
+   "matcher_model_status": "decided",
+   "one_minimum_logical_error": null,
+   "plain_model_graphlike_mechanisms": 9,
+   "plain_model_graphlike_reason": null,
+   "plain_model_graphlike_status": "decided",
+   "smallest_upper_bound": 9
+  }
+ },
+ "time_limit_min": 239.0,
+ "written_utc": "2026-11-21T15:54:01Z"
+}

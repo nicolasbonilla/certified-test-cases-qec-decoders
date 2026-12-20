@@ -1,0 +1,78 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Reports written by verify/verify.py (they carry the date and the machine; the report of the run that is
+# quoted in the README is kept under verify/reference_reports/)
+verify/reports/
+
+# LaTeX build by-products (a PDF of the paper, when there is one, is kept)
+*.aux
+*.out
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.bbl
+*.blg
+paper/*.log
+paper/*Notes.bib
+
+# Edit backups: never publish these
+*.bak
+*.orig
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# NEVER in this repository: the vendor's weight files, its code, and anything shaped like a credential.
+# (verify/verify.py --level 0 fails if one of these is found in the tree.)
+*.safetensors
+*.onnx
+*.pt
+*.pth
+*.npz
+*.npy
+*.tar
+*.tar.gz
+*.zip
+kaggle.json
+*token*
+*api-key*
+
+# The one archive that IS in the repository: the audit's own large result files, compressed (5 MB).
+!/results/LARGE_FILES.zip
+
+# The same files as plain JSON (179 MB) are NOT tracked: they are listed, with their SHA-256, in
+# results/LARGE_FILES.tsv and written by "python -I -B tools/large_results.py unpack" (docs/REPRODUCE.md).
+# Level 0 of verify/verify.py checks that every file of that list is ignored here.
+/results/dataset_code/session4_prior/r44_checkpoint.json
+/results/resultados/2026-11-20_182753_sesion4/ideaA_results_small/work/session4/rule4/r44_results.json
+/results/resultados/2026-11-20_182753_sesion4/ideaA_results_small/work/session4/session4_summary.json
+/results/resultados/2026-11-20_225137_sesion4/ideaA_results_small/work/session4/rule4/r43_results.json
+/results/resultados/2026-11-20_225137_sesion4/ideaA_results_small/work/session4/search/s4_accurate_d13_hits.json
+/results/resultados/2026-11-20_225137_sesion4/ideaA_results_small/work/session4/session4_summary.json
+
+# ---- the fine-tuning study and the compiled bibliographies of the paper ARE in the repository
+# (they are listed in MANIFEST.sha256; verify/verify.py and verify/verify_study.py check them).  The rules above were
+# written for the audit: without the next two lines Git would leave out the arrays and records of retraining/ and the
+# .bbl files that let the paper compile without BibTeX.
+!/retraining/**
+!/paper/*.bbl
+
+# ---- never in the repository, wherever they are (repeated here because the two lines above come after the first copy)
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.safetensors
+*.onnx
+*.pt
+*.pth
+kaggle.json
+*token*
+*api-key*

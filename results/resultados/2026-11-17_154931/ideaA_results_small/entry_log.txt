@@ -1,0 +1,220 @@
+[entry 2026-11-16T16:44:44Z +   0.0 min] Idea A, session 1: entry file of the private Kaggle notebook
+[entry 2026-11-16T16:44:44Z +   0.0 min] ===== the machine =====
+[entry 2026-11-16T16:44:44Z +   0.0 min] graphics card (nvidia-smi: index, name, memory, driver): 0, Tesla T4, 15360 MiB, 580.178.04
+[entry 2026-11-16T16:44:44Z +   0.0 min] graphics card (nvidia-smi: index, name, memory, driver): 1, Tesla T4, 15360 MiB, 580.178.04
+[entry 2026-11-16T16:44:44Z +   0.0 min] Python 3.13.16 (/usr/bin/python3); Linux-6.18.55+-x86_64-with-glibc2.39; 4 logical CPUs
+[entry 2026-11-16T16:44:57Z +   0.2 min] PyTorch 2.11.0+cu130 (built for CUDA 13.0; cuDNN 92700); a graphics card is visible to PyTorch: True
+[entry 2026-11-16T16:44:57Z +   0.2 min] graphics card 0 seen by PyTorch: Tesla T4, CUDA compute capability 7.5, 14.6 GB
+[entry 2026-11-16T16:44:57Z +   0.2 min] graphics card 1 seen by PyTorch: Tesla T4, CUDA compute capability 7.5, 14.6 GB
+[entry 2026-11-16T16:44:57Z +   0.2 min] free disk space in /kaggle/working: 19.5 GB
+[entry 2026-11-16T16:44:57Z +   0.2 min] free disk space in /kaggle/temp: the folder does not exist
+[entry 2026-11-16T16:44:57Z +   0.2 min] free disk space in /tmp: 966.9 GB
+[entry 2026-11-16T16:44:57Z +   0.2 min] free disk space in /kaggle/input: 19.5 GB
+[entry 2026-11-16T16:44:57Z +   0.2 min] memory: 31.3 GB
+[entry 2026-11-16T16:44:57Z +   0.2 min] 2 graphics cards are present; the session uses the first one only (CUDA_VISIBLE_DEVICES=0), as NVIDIA's program is run with GPUS=1
+[entry 2026-11-16T16:44:57Z +   0.2 min] ===== the code dataset under /kaggle/input =====
+[entry 2026-11-16T16:44:58Z +   0.2 min] code found in /kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-decoder-audit-code (folders)
+[entry 2026-11-16T16:45:00Z +   0.3 min] code copied to /kaggle/working/ideaA_code (23 files; their SHA-256 are in code_files_sha256.txt)
+[entry 2026-11-16T16:45:00Z +   0.3 min] ===== the author's acceptance of stop rule 1 (REGLAS_DE_PARADA.md of the code dataset) =====
+[entry 2026-11-16T16:45:01Z +   0.3 min] RULES GATE: file /kaggle/working/ideaA_code/REGLAS_DE_PARADA.md
+[entry 2026-11-16T16:45:01Z +   0.3 min] RULES GATE: SHA-256 e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a (11544 bytes)
+[entry 2026-11-16T16:45:01Z +   0.3 min] RULES GATE: text of the 'Segundo cambio' block without its last line (lines 37-109): SHA-256 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d; pinned in rules_gate.py: 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d; identical: yes
+[entry 2026-11-16T16:45:01Z +   0.3 min] RULES GATE: ACCEPTED: line 111 of the rules file is the last line of the 'Segundo cambio' block and reads '> **Aceptación:** ACEPTADO por el autor el 16-11-2026'; the text of the block without that line is the pinned text (SHA-256 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d) (date 2026-11-16)
+[entry 2026-11-16T16:45:01Z +   0.3 min] ===== the weights dataset under /kaggle/input =====
+[entry 2026-11-16T16:45:01Z +   0.3 min] weight file (fast): /kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-nvidia-ising-weights/ising_decoder_surface_code_1_fast_r9_v1.0.77_fp16.safetensors, 1826360 bytes
+[entry 2026-11-16T16:45:01Z +   0.3 min] weight file (accurate): /kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-nvidia-ising-weights/ising_decoder_surface_code_1_accurate_r13_v1.0.86_fp16.safetensors, 3596688 bytes
+[entry 2026-11-16T16:45:01Z +   0.3 min] work folder candidate /kaggle/temp/ideaA_work: 966.9 GB free
+[entry 2026-11-16T16:45:01Z +   0.3 min] large outputs go to /kaggle/temp/ideaA_work; small results to /kaggle/working/ideaA_results_small
+[entry 2026-11-16T16:45:01Z +   0.3 min] START vm/setup.sh (Kaggle mode): bash /kaggle/working/ideaA_code/vm/setup.sh  (stopped at the latest 45 min after the start of this file)
+[entry 2026-11-16T16:45:51Z +   1.1 min] END   vm/setup.sh (Kaggle mode): exit code 0
+[entry 2026-11-16T16:45:51Z +   1.1 min] START vm/run_session1.sh: bash /kaggle/working/ideaA_code/vm/run_session1.sh  (stopped at the latest 540 min after the start of this file)
+[entry 2026-11-16T18:46:41Z + 122.0 min] END   vm/run_session1.sh: exit code 3
+[entry 2026-11-16T18:47:03Z + 122.3 min] [collect] collected work: 190 small files copied (1925508 bytes), 900 other files listed with their SHA-256 (7589631188 bytes)
+[entry 2026-11-16T18:47:03Z + 122.3 min] [collect] small results in /kaggle/working/ideaA_results_small: 190 files, 1925508 bytes; 900 other files (7589631188 bytes) listed in LARGE_FILES_NOT_COPIED.tsv
+[entry 2026-11-16T18:47:03Z + 122.3 min] ===== SESSION1_SUMMARY.txt =====
+[entry 2026-11-16T18:47:03Z + 122.3 min] IDEA A -- SESSION 1 SUMMARY
+[entry 2026-11-16T18:47:03Z + 122.3 min] written (UTC): 2026-11-16 18:46:37
+[entry 2026-11-16T18:47:03Z + 122.3 min] status       : FINISHED WITH FLAGS
+[entry 2026-11-16T18:47:03Z + 122.3 min] minutes used : 121 of the 540 allowed
+[entry 2026-11-16T18:47:03Z + 122.3 min] graphics card: Tesla T4 (CUDA compute capability 7.5)
+[entry 2026-11-16T18:47:03Z + 122.3 min] code hash    : ec601eaec5bdbc90a34f938c6bc8db13321a0666bc2d0f80731042fef13fe141
+[entry 2026-11-16T18:47:03Z + 122.3 min] 
+[entry 2026-11-16T18:47:03Z + 122.3 min] STOP RULES FILE (the session starts only when it records the author's acceptance)
+[entry 2026-11-16T18:47:03Z + 122.3 min]   file    : /kaggle/working/ideaA_code/REGLAS_DE_PARADA.md
+[entry 2026-11-16T18:47:03Z + 122.3 min]   SHA-256 : e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a
+[entry 2026-11-16T18:47:03Z + 122.3 min]   accepted: True
+[entry 2026-11-16T18:47:03Z + 122.3 min]   line 111 of the file, last line of the 'Segundo cambio' block: > **Aceptación:** ACEPTADO por el autor el 16-11-2026
+[entry 2026-11-16T18:47:03Z + 122.3 min]   date in that line: 2026-11-16
+[entry 2026-11-16T18:47:03Z + 122.3 min]   text of the block without that line: SHA-256 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d; pinned in the code: 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d; identical: yes
+[entry 2026-11-16T18:47:03Z + 122.3 min] 
+[entry 2026-11-16T18:47:03Z + 122.3 min] STEPS (name, exit code, seconds; 124 = time limit, 125 = not started, session cap)
+[entry 2026-11-16T18:47:03Z + 122.3 min]   00_weights_fast    0    0
+[entry 2026-11-16T18:47:03Z + 122.3 min]   00_model_fast    0    1
+[entry 2026-11-16T18:47:03Z + 122.3 min]   00_weights_accurate    0    0
+[entry 2026-11-16T18:47:03Z + 122.3 min]   00_model_accurate    0    0
+[entry 2026-11-16T18:47:03Z + 122.3 min]   01_selfcheck    0    17
+[entry 2026-11-16T18:47:03Z + 122.3 min]   01b_smoke_dump_d3    0    145
+[entry 2026-11-16T18:47:03Z + 122.3 min]   01c_smoke_compare_d3    3    8
+[entry 2026-11-16T18:47:03Z + 122.3 min]   02_dump_fast_d9    0    547
+[entry 2026-11-16T18:47:03Z + 122.3 min]   03_compare_fast_d9    3    1780
+[entry 2026-11-16T18:47:03Z + 122.3 min]   04_dump_accurate_d13    0    766
+[entry 2026-11-16T18:47:03Z + 122.3 min]   05_compare_accurate_d13    3    3061
+[entry 2026-11-16T18:47:03Z + 122.3 min]   01d_smoke_scan_d3    0    3
+[entry 2026-11-16T18:47:03Z + 122.3 min]   06_scan_fast_d9    0    916
+[entry 2026-11-16T18:47:03Z + 122.3 min] 
+[entry 2026-11-16T18:47:03Z + 122.3 min] REFERENCE DUMPS (NVIDIA's code)
+[entry 2026-11-16T18:47:03Z + 122.3 min]   ref_accurate_d13: device cuda; cases accurate_d13_T13_p0.0060, accurate_d13_T13_p0.0030
+[entry 2026-11-16T18:47:03Z + 122.3 min]       exact tier (double precision) complete: True; deployed 16-bit tier: complete
+[entry 2026-11-16T18:47:03Z + 122.3 min]   ref_fast_d9: device cuda; cases fast_d9_T9_p0.0060, fast_d9_T9_p0.0030
+[entry 2026-11-16T18:47:03Z + 122.3 min]       exact tier (double precision) complete: True; deployed 16-bit tier: complete
+[entry 2026-11-16T18:47:03Z + 122.3 min]   smoke_ref_d3: device cuda; cases fast_d3_T3_p0.0060, fast_d3_T3_p0.0030
+[entry 2026-11-16T18:47:03Z + 122.3 min]       exact tier (double precision) complete: True; deployed 16-bit tier: complete
+[entry 2026-11-16T18:47:03Z + 122.3 min] 
+[entry 2026-11-16T18:47:03Z + 122.3 min] COMPARISON WITH NVIDIA'S CODE (stop rules 1a, 1b and 2)
+[entry 2026-11-16T18:47:03Z + 122.3 min]   a decision = an output cell that changes the result of NVIDIA's program;
+[entry 2026-11-16T18:47:03Z + 122.3 min]   rule 1 is passed for a model only when 1a = PASS, 1b = PASS and the cap is RESPECTED
+[entry 2026-11-16T18:47:03Z + 122.3 min]   stop rule 1 in this session, Fast at d = 9     : PASS
+[entry 2026-11-16T18:47:03Z + 122.3 min]   stop rule 1 in this session, Accurate at d = 13: PASS
+[entry 2026-11-16T18:47:03Z + 122.3 min]   compare_accurate_d13: RULE 1a AND RULE 1b PASSED, WITH FLAGS (information) (exit code 3)
+[entry 2026-11-16T18:47:03Z + 122.3 min]       RULE 1: PASS
+[entry 2026-11-16T18:47:03Z + 122.3 min]       rule 1a (exact): PASS | rule 1b (deployed 16-bit): PASS | cap of rule 1b: RESPECTED | rule 2: PASS
+[entry 2026-11-16T18:47:03Z + 122.3 min]       compiled mode, accurate_d13_T13_p0.0030 unmodified program (compile0): inside_nvidia_process: NOT CHECKED (the program runs unmodified; its log line is printed when torch.compile is called, not when a graph is compiled); nvidia_log_line_says_on: no; torch_compile_expected: off
+[entry 2026-11-16T18:47:03Z + 122.3 min]       compiled mode, accurate_d13_T13_p0.0030 unmodified program (compile1): inside_nvidia_process: NOT CHECKED (the program runs unmodified; its log line is printed when torch.compile is called, not when a graph is compiled); nvidia_log_line_says_on: yes; torch_compile_expected: on
+[entry 2026-11-16T18:47:03Z + 122.3 min]       compiled mode, accurate_d13_T13_p0.0030/X hooked run 'asshipped': class_after_the_warm_up: torch._dynamo.eval_frame.OptimizedModule; graphs_compiled_during_the_warm_up (information): 0; module_wrapped_after_the_warm_up: CONFIRMED; torch_compile_called: True
+[entry 2026-11-16T18:47:03Z + 122.3 min]       compiled mode, accurate_d13_T13_p0.0030/Z hooked run 'asshipped': class_after_the_warm_up: torch._dynamo.eval_frame.OptimizedModule; graphs_compiled_during_the_warm_up (information): 0; module_wrapped_after_the_warm_up: CONFIRMED; torch_compile_called: True
+[entry 2026-11-16T18:47:03Z + 122.3 min]       compiled mode, accurate_d13_T13_p0.0060 unmodified program (compile0): inside_nvidia_process: NOT CHECKED (the program runs unmodified; its log line is printed when torch.compile is called, not when a graph is compiled); nvidia_log_line_says_on: no; torch_compile_expected: off
+[entry 2026-11-16T18:47:03Z + 122.3 min]       compiled mode, accurate_d13_T13_p0.0060 unmodified program (compile1): inside_nvidia_process: NOT CHECKED (the program runs unmodified; its log line is printed when torch.compile is called, not when a graph is compiled); nvidia_log_line_says_on: yes; torch_compile_expected: on
+[entry 2026-11-16T18:47:03Z + 122.3 min]       compiled mode, accurate_d13_T13_p0.0060/X hooked run 'asshipped': class_after_the_warm_up: torch._dynamo.eval_frame.OptimizedModule; graphs_compiled_during_the_warm_up (information): 1; module_wrapped_after_the_warm_up: CONFIRMED; torch_compile_called: True
+[entry 2026-11-16T18:47:03Z + 122.3 min]       compiled mode, accurate_d13_T13_p0.0060/Z hooked run 'asshipped': class_after_the_warm_up: torch._dynamo.eval_frame.OptimizedModule; graphs_compiled_during_the_warm_up (information): 0; module_wrapped_after_the_warm_up: CONFIRMED; torch_compile_called: True
+[entry 2026-11-16T18:47:03Z + 122.3 min]       accurate_d13_T13_p0.0030/X: 6409 decisions per shot (169 more cells read without effect; declared in the rules: 6409)
+[entry 2026-11-16T18:47:03Z + 122.3 min]       accurate_d13_T13_p0.0030/Z: 6409 decisions per shot (169 more cells read without effect; declared in the rules: 6409)
+[entry 2026-11-16T18:47:03Z + 122.3 min]       accurate_d13_T13_p0.0060/X: 6409 decisions per shot (169 more cells read without effect; declared in the rules: 6409)
+[entry 2026-11-16T18:47:03Z + 122.3 min]       accurate_d13_T13_p0.0060/Z: 6409 decisions per shot (169 more cells read without effect; declared in the rules: 6409)
+[entry 2026-11-16T18:47:03Z + 122.3 min]       margin of rule 1b for accurate_d13_T13: 0.014029439426623824 (largest calibration difference over all decisions: 0.03209313692289584; limit 0.5)
+[entry 2026-11-16T18:47:03Z + 122.3 min]       model accurate: 10200 shots identical in the exact tier (required 10000); test shots 10200; logical errors: my pipeline 84, PyMatching alone 108
+[entry 2026-11-16T18:47:03Z + 122.3 min]       model accurate: decisions inside the margin: 1947 of 65371800 (cap: 6537); shots with at least one: 1665 of 10200
+[entry 2026-11-16T18:47:03Z + 122.3 min]       model accurate: shots covered by NVIDIA's four runs: asshipped=10200, asshipped_nocompile=10200, runner_compile0=10200, runner_compile1=10200
+[entry 2026-11-16T18:47:03Z + 122.3 min]       model accurate: differences at cells read without effect: 6 (reported; they neither count nor stop)
+[entry 2026-11-16T18:47:03Z + 122.3 min]       model accurate: for the record, the weights-only margin of the original rule is 17479839164975.596; fraction of decisions inside it: 1.0
+[entry 2026-11-16T18:47:03Z + 122.3 min]       flag: accurate_d13_T13_p0.0060/X asshipped_nocompile: 1 thresholded outputs differ from mine on cells NVIDIA's code reads without effect (in 1 shots); reported, they neither count towards the cap nor stop
+[entry 2026-11-16T18:47:03Z + 122.3 min]       flag: accurate_d13_T13_p0.0060/Z asshipped: PyTorch's own counters show no frame and no graph compiled during the warm-up call, although the module is wrapped by torch.compile (information)
+[entry 2026-11-16T18:47:03Z + 122.3 min]       flag: accurate_d13_T13_p0.0030/X asshipped: PyTorch's own counters show no frame and no graph compiled during the warm-up call, although the module is wrapped by torch.compile (information)
+[entry 2026-11-16T18:47:03Z + 122.3 min]       flag: accurate_d13_T13_p0.0030/Z asshipped: PyTorch's own counters show no frame and no graph compiled during the warm-up call, although the module is wrapped by torch.compile (information)
+[entry 2026-11-16T18:47:03Z + 122.3 min]       flag: accurate_d13_T13_p0.0030/Z asshipped: 4 thresholded outputs differ from mine on cells NVIDIA's code reads without effect (in 4 shots); reported, they neither count towards the cap nor stop
+[entry 2026-11-16T18:47:03Z + 122.3 min]       flag: accurate_d13_T13_p0.0030/Z asshipped_nocompile: 1 thresholded outputs differ from mine on cells NVIDIA's code reads without effect (in 1 shots); reported, they neither count towards the cap nor stop
+[entry 2026-11-16T18:47:03Z + 122.3 min]       my forward pass: 0.20399232596031996 s per shot; whole comparison: 3059.3967967033386 s
+[entry 2026-11-16T18:47:03Z + 122.3 min]   compare_fast_d9: RULE 1a AND RULE 1b PASSED, WITH FLAGS (information) (exit code 3)
+[entry 2026-11-16T18:47:03Z + 122.3 min]       RULE 1: PASS
+[entry 2026-11-16T18:47:03Z + 122.3 min]       rule 1a (exact): PASS | rule 1b (deployed 16-bit): PASS | cap of rule 1b: RESPECTED | rule 2: PASS
+[entry 2026-11-16T18:47:03Z + 122.3 min]       compiled mode, fast_d9_T9_p0.0030 unmodified program (compile0): inside_nvidia_process: NOT CHECKED (the program runs unmodified; its log line is printed when torch.compile is called, not when a graph is compiled); nvidia_log_line_says_on: no; torch_compile_expected: off
+[entry 2026-11-16T18:47:03Z + 122.3 min]       compiled mode, fast_d9_T9_p0.0030 unmodified program (compile1): inside_nvidia_process: NOT CHECKED (the program runs unmodified; its log line is printed when torch.compile is called, not when a graph is compiled); nvidia_log_line_says_on: yes; torch_compile_expected: on
+[entry 2026-11-16T18:47:03Z + 122.3 min]       compiled mode, fast_d9_T9_p0.0030/X hooked run 'asshipped': class_after_the_warm_up: torch._dynamo.eval_frame.OptimizedModule; graphs_compiled_during_the_warm_up (information): 0; module_wrapped_after_the_warm_up: CONFIRMED; torch_compile_called: True
+[entry 2026-11-16T18:47:03Z + 122.3 min]       compiled mode, fast_d9_T9_p0.0030/Z hooked run 'asshipped': class_after_the_warm_up: torch._dynamo.eval_frame.OptimizedModule; graphs_compiled_during_the_warm_up (information): 0; module_wrapped_after_the_warm_up: CONFIRMED; torch_compile_called: True
+[entry 2026-11-16T18:47:03Z + 122.3 min]       compiled mode, fast_d9_T9_p0.0060 unmodified program (compile0): inside_nvidia_process: NOT CHECKED (the program runs unmodified; its log line is printed when torch.compile is called, not when a graph is compiled); nvidia_log_line_says_on: no; torch_compile_expected: off
+[entry 2026-11-16T18:47:03Z + 122.3 min]       compiled mode, fast_d9_T9_p0.0060 unmodified program (compile1): inside_nvidia_process: NOT CHECKED (the program runs unmodified; its log line is printed when torch.compile is called, not when a graph is compiled); nvidia_log_line_says_on: yes; torch_compile_expected: on
+[entry 2026-11-16T18:47:03Z + 122.3 min]       compiled mode, fast_d9_T9_p0.0060/X hooked run 'asshipped': class_after_the_warm_up: torch._dynamo.eval_frame.OptimizedModule; graphs_compiled_during_the_warm_up (information): 1; module_wrapped_after_the_warm_up: CONFIRMED; torch_compile_called: True
+[entry 2026-11-16T18:47:03Z + 122.3 min]       compiled mode, fast_d9_T9_p0.0060/Z hooked run 'asshipped': class_after_the_warm_up: torch._dynamo.eval_frame.OptimizedModule; graphs_compiled_during_the_warm_up (information): 0; module_wrapped_after_the_warm_up: CONFIRMED; torch_compile_called: True
+[entry 2026-11-16T18:47:03Z + 122.3 min]       fast_d9_T9_p0.0030/X: 2097 decisions per shot (81 more cells read without effect; declared in the rules: 2097)
+[entry 2026-11-16T18:47:03Z + 122.3 min]       fast_d9_T9_p0.0030/Z: 2097 decisions per shot (81 more cells read without effect; declared in the rules: 2097)
+[entry 2026-11-16T18:47:03Z + 122.3 min]       fast_d9_T9_p0.0060/X: 2097 decisions per shot (81 more cells read without effect; declared in the rules: 2097)
+[entry 2026-11-16T18:47:03Z + 122.3 min]       fast_d9_T9_p0.0060/Z: 2097 decisions per shot (81 more cells read without effect; declared in the rules: 2097)
+[entry 2026-11-16T18:47:03Z + 122.3 min]       margin of rule 1b for fast_d9_T9: 0.014380839148401492 (largest calibration difference over all decisions: 0.04160736598686299; limit 0.5)
+[entry 2026-11-16T18:47:03Z + 122.3 min]       model fast: 40000 shots identical in the exact tier (required 10000); test shots 40000; logical errors: my pipeline 556, PyMatching alone 632
+[entry 2026-11-16T18:47:03Z + 122.3 min]       model fast: decisions inside the margin: 3494 of 83880000 (cap: 8388); shots with at least one: 3190 of 40000
+[entry 2026-11-16T18:47:03Z + 122.3 min]       model fast: shots covered by NVIDIA's four runs: asshipped=40000, asshipped_nocompile=40000, runner_compile0=40000, runner_compile1=40000
+[entry 2026-11-16T18:47:03Z + 122.3 min]       model fast: differences at cells read without effect: 18 (reported; they neither count nor stop)
+[entry 2026-11-16T18:47:03Z + 122.3 min]       model fast: for the record, the weights-only margin of the original rule is 71414783.68039043; fraction of decisions inside it: 1.0
+[entry 2026-11-16T18:47:03Z + 122.3 min]       flag: fast_d9_T9_p0.0060/X asshipped: 2 thresholded outputs differ from mine on cells NVIDIA's code reads without effect (in 2 shots); reported, they neither count towards the cap nor stop
+[entry 2026-11-16T18:47:03Z + 122.3 min]       flag: fast_d9_T9_p0.0060/X asshipped_nocompile: 2 thresholded outputs differ from mine on cells NVIDIA's code reads without effect (in 2 shots); reported, they neither count towards the cap nor stop
+[entry 2026-11-16T18:47:03Z + 122.3 min]       flag: fast_d9_T9_p0.0060/Z asshipped: PyTorch's own counters show no frame and no graph compiled during the warm-up call, although the module is wrapped by torch.compile (information)
+[entry 2026-11-16T18:47:03Z + 122.3 min]       flag: fast_d9_T9_p0.0060/Z asshipped: 4 thresholded outputs differ from mine on cells NVIDIA's code reads without effect (in 4 shots); reported, they neither count towards the cap nor stop
+[entry 2026-11-16T18:47:03Z + 122.3 min]       flag: fast_d9_T9_p0.0060/Z asshipped_nocompile: 5 thresholded outputs differ from mine on cells NVIDIA's code reads without effect (in 5 shots); reported, they neither count towards the cap nor stop
+[entry 2026-11-16T18:47:03Z + 122.3 min]       flag: fast_d9_T9_p0.0030/X asshipped: PyTorch's own counters show no frame and no graph compiled during the warm-up call, although the module is wrapped by torch.compile (information)
+[entry 2026-11-16T18:47:03Z + 122.3 min]       flag: fast_d9_T9_p0.0030/X asshipped: 4 thresholded outputs differ from mine on cells NVIDIA's code reads without effect (in 4 shots); reported, they neither count towards the cap nor stop
+[entry 2026-11-16T18:47:03Z + 122.3 min]       flag: fast_d9_T9_p0.0030/X asshipped_nocompile: 1 thresholded outputs differ from mine on cells NVIDIA's code reads without effect (in 1 shots); reported, they neither count towards the cap nor stop
+[entry 2026-11-16T18:47:03Z + 122.3 min]       flag: fast_d9_T9_p0.0030/Z asshipped: PyTorch's own counters show no frame and no graph compiled during the warm-up call, although the module is wrapped by torch.compile (information)
+[entry 2026-11-16T18:47:03Z + 122.3 min]       my forward pass: 0.03736474120977759 s per shot; whole comparison: 1778.2586252689362 s
+[entry 2026-11-16T18:47:03Z + 122.3 min]   smoke_compare_d3 [smoke run at d = 3: a code exercise, no stop rule is evaluated]: SMOKE RUN FINISHED WITH FLAGS (exit code 3)
+[entry 2026-11-16T18:47:03Z + 122.3 min]       RULE 1: NOT APPLICABLE (smoke run: a code exercise at a small distance; the stop rules are evaluated only by the full comparison)
+[entry 2026-11-16T18:47:03Z + 122.3 min]       what the same checks saw on the smoke shots: exact tier: no difference on the smoke shots | deployed tier: no difference outside the margin on the smoke shots | cap: not exceeded on the smoke shots | zero syndrome: no correction on the zero syndrome
+[entry 2026-11-16T18:47:03Z + 122.3 min]       compiled mode, fast_d3_T3_p0.0030 unmodified program (compile0): inside_nvidia_process: NOT CHECKED (the program runs unmodified; its log line is printed when torch.compile is called, not when a graph is compiled); nvidia_log_line_says_on: no; torch_compile_expected: off
+[entry 2026-11-16T18:47:03Z + 122.3 min]       compiled mode, fast_d3_T3_p0.0030 unmodified program (compile1): inside_nvidia_process: NOT CHECKED (the program runs unmodified; its log line is printed when torch.compile is called, not when a graph is compiled); nvidia_log_line_says_on: yes; torch_compile_expected: on
+[entry 2026-11-16T18:47:03Z + 122.3 min]       compiled mode, fast_d3_T3_p0.0030/X hooked run 'asshipped': class_after_the_warm_up: torch._dynamo.eval_frame.OptimizedModule; graphs_compiled_during_the_warm_up (information): 0; module_wrapped_after_the_warm_up: CONFIRMED; torch_compile_called: True
+[entry 2026-11-16T18:47:03Z + 122.3 min]       compiled mode, fast_d3_T3_p0.0030/Z hooked run 'asshipped': class_after_the_warm_up: torch._dynamo.eval_frame.OptimizedModule; graphs_compiled_during_the_warm_up (information): 0; module_wrapped_after_the_warm_up: CONFIRMED; torch_compile_called: True
+[entry 2026-11-16T18:47:03Z + 122.3 min]       compiled mode, fast_d3_T3_p0.0060 unmodified program (compile0): inside_nvidia_process: NOT CHECKED (the program runs unmodified; its log line is printed when torch.compile is called, not when a graph is compiled); nvidia_log_line_says_on: no; torch_compile_expected: off
+[entry 2026-11-16T18:47:03Z + 122.3 min]       compiled mode, fast_d3_T3_p0.0060 unmodified program (compile1): inside_nvidia_process: NOT CHECKED (the program runs unmodified; its log line is printed when torch.compile is called, not when a graph is compiled); nvidia_log_line_says_on: yes; torch_compile_expected: on
+[entry 2026-11-16T18:47:03Z + 122.3 min]       compiled mode, fast_d3_T3_p0.0060/X hooked run 'asshipped': class_after_the_warm_up: torch._dynamo.eval_frame.OptimizedModule; graphs_compiled_during_the_warm_up (information): 1; module_wrapped_after_the_warm_up: CONFIRMED; torch_compile_called: True
+[entry 2026-11-16T18:47:03Z + 122.3 min]       compiled mode, fast_d3_T3_p0.0060/Z hooked run 'asshipped': class_after_the_warm_up: torch._dynamo.eval_frame.OptimizedModule; graphs_compiled_during_the_warm_up (information): 0; module_wrapped_after_the_warm_up: CONFIRMED; torch_compile_called: True
+[entry 2026-11-16T18:47:03Z + 122.3 min]       fast_d3_T3_p0.0030/X: 69 decisions per shot (9 more cells read without effect; declared in the rules: None)
+[entry 2026-11-16T18:47:03Z + 122.3 min]       fast_d3_T3_p0.0030/Z: 69 decisions per shot (9 more cells read without effect; declared in the rules: None)
+[entry 2026-11-16T18:47:03Z + 122.3 min]       fast_d3_T3_p0.0060/X: 69 decisions per shot (9 more cells read without effect; declared in the rules: None)
+[entry 2026-11-16T18:47:03Z + 122.3 min]       fast_d3_T3_p0.0060/Z: 69 decisions per shot (9 more cells read without effect; declared in the rules: None)
+[entry 2026-11-16T18:47:03Z + 122.3 min]       margin of rule 1b for fast_d3_T3: 0.003445972939016606 (largest calibration difference over all decisions: 0.033162555263025695; limit 0.5)
+[entry 2026-11-16T18:47:03Z + 122.3 min]       model fast: 1024 shots identical in the exact tier (required 0); test shots 1024; logical errors: my pipeline 17, PyMatching alone 16
+[entry 2026-11-16T18:47:03Z + 122.3 min]       model fast: decisions inside the margin: 1 of 70656 (cap: 7); shots with at least one: 1 of 1024
+[entry 2026-11-16T18:47:03Z + 122.3 min]       model fast: shots covered by NVIDIA's four runs: asshipped=1024, asshipped_nocompile=1024, runner_compile0=1024, runner_compile1=1024
+[entry 2026-11-16T18:47:03Z + 122.3 min]       model fast: differences at cells read without effect: 0 (reported; they neither count nor stop)
+[entry 2026-11-16T18:47:03Z + 122.3 min]       model fast: for the record, the weights-only margin of the original rule is 71414783.68039043; fraction of decisions inside it: 1.0
+[entry 2026-11-16T18:47:03Z + 122.3 min]       flag: fast_d3_T3_p0.0060/Z asshipped: PyTorch's own counters show no frame and no graph compiled during the warm-up call, although the module is wrapped by torch.compile (information)
+[entry 2026-11-16T18:47:03Z + 122.3 min]       flag: fast_d3_T3_p0.0030/X asshipped: PyTorch's own counters show no frame and no graph compiled during the warm-up call, although the module is wrapped by torch.compile (information)
+[entry 2026-11-16T18:47:03Z + 122.3 min]       flag: fast_d3_T3_p0.0030/Z asshipped: PyTorch's own counters show no frame and no graph compiled during the warm-up call, although the module is wrapped by torch.compile (information)
+[entry 2026-11-16T18:47:03Z + 122.3 min]       my forward pass: 0.0017284576395218988 s per shot; whole comparison: 6.8440399169921875 s
+[entry 2026-11-16T18:47:03Z + 122.3 min] 
+[entry 2026-11-16T18:47:03Z + 122.3 min] SINGLE-FAULT SCAN (stop rule 2 and the weight-1 result)
+[entry 2026-11-16T18:47:03Z + 122.3 min]   the rule: a model is searched only if THAT model has stop rule 1 passed (parts 1a and 1b);
+[entry 2026-11-16T18:47:03Z + 122.3 min]             the other model incomplete or not evaluated does not prevent it and is reported;
+[entry 2026-11-16T18:47:03Z + 122.3 min]             a real difference in either model stops everything
+[entry 2026-11-16T18:47:03Z + 122.3 min]   this session searches the Fast model only (step 06 at d = 9; the d = 3 smoke scan uses the same weights)
+[entry 2026-11-16T18:47:03Z + 122.3 min]   step 06 (Fast, d = 9) in this session: RUN: finished with exit code 0, in this call of the script or in an earlier one with the same code and arguments (results below)
+[entry 2026-11-16T18:47:03Z + 122.3 min]   the Accurate model (d = 13) is not searched in this session; its stop rule 1 in this session: PASS
+[entry 2026-11-16T18:47:03Z + 122.3 min]   fast_d9_T9 (scan_fast_d9, started 2026-11-16T18:31:22Z): finished=True, stop rule 2 fired=False, margin used for flagging=0.014380839148401492
+[entry 2026-11-16T18:47:03Z + 122.3 min]       basis X: zero syndrome: decisions equal to 1 = 0 (cells read without effect equal to 1 = 0), largest decision logit = -4.6952834305319815
+[entry 2026-11-16T18:47:03Z + 122.3 min]       basis Z: zero syndrome: decisions equal to 1 = 0 (cells read without effect equal to 1 = 0), largest decision logit = -4.7544271347371305
+[entry 2026-11-16T18:47:03Z + 122.3 min]       basis X: 11899 mechanisms, 0.03758172249932261 s each; two-path check: sample of 500; with a decision inside the margin: 2
+[entry 2026-11-16T18:47:03Z + 122.3 min]           p=0.003: PyMatching alone fails on 0; pipeline fails on 0; pipeline fails where PyMatching alone succeeds: 0
+[entry 2026-11-16T18:47:03Z + 122.3 min]           p=0.006: PyMatching alone fails on 0; pipeline fails on 0; pipeline fails where PyMatching alone succeeds: 0
+[entry 2026-11-16T18:47:03Z + 122.3 min]       basis Z: 11898 mechanisms, 0.03774327583765058 s each; two-path check: sample of 500; with a decision inside the margin: 4
+[entry 2026-11-16T18:47:03Z + 122.3 min]           p=0.003: PyMatching alone fails on 0; pipeline fails on 0; pipeline fails where PyMatching alone succeeds: 0
+[entry 2026-11-16T18:47:03Z + 122.3 min]           p=0.006: PyMatching alone fails on 0; pipeline fails on 0; pipeline fails where PyMatching alone succeeds: 0
+[entry 2026-11-16T18:47:03Z + 122.3 min]   fast_d3_T3 (smoke_scan_d3, started 2026-11-16T18:31:19Z) [smoke run at d = 3: a code exercise below the receptive field of the model, not a result]: finished=True, stop rule 2 fired=False, margin used for flagging=0.003445972939016606
+[entry 2026-11-16T18:47:03Z + 122.3 min]       basis X: zero syndrome: decisions equal to 1 = 0 (cells read without effect equal to 1 = 0), largest decision logit = -4.497791817842834
+[entry 2026-11-16T18:47:03Z + 122.3 min]       basis Z: zero syndrome: decisions equal to 1 = 0 (cells read without effect equal to 1 = 0), largest decision logit = -4.704538527841315
+[entry 2026-11-16T18:47:03Z + 122.3 min]       basis X: 178 mechanisms, 0.001721419645159432 s each; two-path check: all; with a decision inside the margin: 0
+[entry 2026-11-16T18:47:03Z + 122.3 min]           p=0.003: PyMatching alone fails on 0; pipeline fails on 0; pipeline fails where PyMatching alone succeeds: 0
+[entry 2026-11-16T18:47:03Z + 122.3 min]           p=0.006: PyMatching alone fails on 0; pipeline fails on 0; pipeline fails where PyMatching alone succeeds: 0
+[entry 2026-11-16T18:47:03Z + 122.3 min]       basis Z: 177 mechanisms, 0.0016797855075469798 s each; two-path check: all; with a decision inside the margin: 1
+[entry 2026-11-16T18:47:03Z + 122.3 min]           p=0.003: PyMatching alone fails on 0; pipeline fails on 0; pipeline fails where PyMatching alone succeeds: 0
+[entry 2026-11-16T18:47:03Z + 122.3 min]           p=0.006: PyMatching alone fails on 0; pipeline fails on 0; pipeline fails where PyMatching alone succeeds: 0
+[entry 2026-11-16T18:47:03Z + 122.3 min] 
+[entry 2026-11-16T18:47:03Z + 122.3 min] FLAGS
+[entry 2026-11-16T18:47:03Z + 122.3 min]   comparison Fast d=9: its summary says RULE 1: PASS and rule 2: PASS, with flags that are information: see /kaggle/temp/ideaA_work/session1/compare_fast_d9/compare_table.txt
+[entry 2026-11-16T18:47:03Z + 122.3 min]   comparison Accurate d=13: its summary says RULE 1: PASS and rule 2: PASS, with flags that are information: see /kaggle/temp/ideaA_work/session1/compare_accurate_d13/compare_table.txt
+[entry 2026-11-16T18:47:03Z + 122.3 min] 
+[entry 2026-11-16T18:47:03Z + 122.3 min] Nothing was shut down or deleted by the session script.
+[entry 2026-11-16T18:47:03Z + 122.3 min] ===== STATUS =====
+[entry 2026-11-16T18:47:03Z + 122.3 min] IDEA A, SESSION 1 ON KAGGLE -- STATUS
+[entry 2026-11-16T18:47:03Z + 122.3 min] status            : SESSION FINISHED WITH FLAGS (read SESSION1_SUMMARY.txt)
+[entry 2026-11-16T18:47:03Z + 122.3 min] reason            : -
+[entry 2026-11-16T18:47:03Z + 122.3 min] session exit code : 3   (0 = finished, nothing flagged; 3 = finished with flags; 10 = stopped by a stop rule or a failed step, which includes 'stop rule 1 not passed for the Fast model, or the cap of rule 1b fired: fault scan not run'; 11 = ended with stop rule 1 not passed for the Accurate model (incomplete or not evaluated), the fault scan of the Fast model was run; None = the session did not run)
+[entry 2026-11-16T18:47:03Z + 122.3 min] set-up exit code  : 0
+[entry 2026-11-16T18:47:03Z + 122.3 min] minutes           : 122.3
+[entry 2026-11-16T18:47:03Z + 122.3 min] graphics card     : Tesla T4 (CUDA compute capability 7.5)
+[entry 2026-11-16T18:47:03Z + 122.3 min] Python / PyTorch  : 3.13.16 / 2.11.0+cu130
+[entry 2026-11-16T18:47:03Z + 122.3 min] rules file SHA-256: e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a
+[entry 2026-11-16T18:47:03Z + 122.3 min] rules accepted    : yes   (> **Aceptación:** ACEPTADO por el autor el 16-11-2026)
+[entry 2026-11-16T18:47:03Z + 122.3 min] rule text (block) : SHA-256 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d; identical to the text pinned in the code: yes
+[entry 2026-11-16T18:47:03Z + 122.3 min] large outputs     : written to /kaggle/temp/ideaA_work; in the notebook output: None
+[entry 2026-11-16T18:47:03Z + 122.3 min] 
+[entry 2026-11-16T18:47:03Z + 122.3 min] Kaggle's own status 'complete' only says that the notebook ended.  Whether the stop rules passed is in
+[entry 2026-11-16T18:47:03Z + 122.3 min] SESSION1_SUMMARY.txt (in this folder, when the session ran).
+[entry 2026-11-16T18:47:03Z + 122.3 min] Nothing was shut down or deleted.
+[entry 2026-11-16T18:47:04Z + 122.3 min] large outputs: wrote /kaggle/working/ideaA_large_outputs/compare_accurate_d13.tar (0.84 GB)
+[entry 2026-11-16T18:47:05Z + 122.4 min] large outputs: wrote /kaggle/working/ideaA_large_outputs/compare_fast_d9.tar (1.00 GB)
+[entry 2026-11-16T18:47:05Z + 122.4 min] large outputs: wrote /kaggle/working/ideaA_large_outputs/logs.tar (0.00 GB)
+[entry 2026-11-16T18:47:07Z + 122.4 min] large outputs: wrote /kaggle/working/ideaA_large_outputs/ref_accurate_d13.tar (2.35 GB)
+[entry 2026-11-16T18:47:11Z + 122.5 min] large outputs: wrote /kaggle/working/ideaA_large_outputs/ref_fast_d9.tar (2.83 GB)
+[entry 2026-11-16T18:47:11Z + 122.5 min] large outputs: wrote /kaggle/working/ideaA_large_outputs/scan_fast_d9.tar (0.05 GB)
+[entry 2026-11-16T18:47:11Z + 122.5 min] large outputs: wrote /kaggle/working/ideaA_large_outputs/smoke_compare_d3.tar (0.00 GB)
+[entry 2026-11-16T18:47:11Z + 122.5 min] large outputs: wrote /kaggle/working/ideaA_large_outputs/smoke_ref_d3.tar (0.00 GB)
+[entry 2026-11-16T18:47:11Z + 122.5 min] large outputs: wrote /kaggle/working/ideaA_large_outputs/smoke_scan_d3.tar (0.00 GB)
+[entry 2026-11-16T18:47:11Z + 122.5 min] large outputs: wrote /kaggle/working/ideaA_large_outputs/steps.tar (0.00 GB)

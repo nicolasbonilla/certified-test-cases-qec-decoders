@@ -1,0 +1,18 @@
+% tables/tab_rt_h2.tex -- written by paper/retraining/make_retraining_tables.py; do not edit by hand.
+% inputs file SHA-256 46f84399dd688d279eb2d20095312fb7579e5dbcfa1cb6e3a9ec7ffa110dc7dc; written 2026-12-20 03:47 UTC
+
+\begin{table*}[tbp]
+\caption{\textbf{Tests H2a, H2c and H2b} ($d=9$; one shot list per seed and point, shared by all arms). H2a and H2c: Mantel--Haenszel test on discordant shots (for 1:1 matched shots, the exact conditional binomial test on the summed discordant counts), one-sided; counts are shots on which only A3 is wrong / only the comparator is wrong. H2b: upper one-sided $97.5\%$ limit of $\mathrm{LER}(\mathrm{A3})/\mathrm{LER}(\mathrm{A0})$ by the exact conditional method, counts only A3 / only A0 / both wrong; both points must pass. Fixed order H2a$\to$H2c$\to$H2b at $\alpha=0.025$ each, each tested only if the previous one is rejected. $^{\dagger}$Not tested in the sequence; value shown for description only.}
+\label{tab:rt_h2}
+\footnotesize
+\begin{ruledtabular}
+\begin{tabular}{lllllll}
+Test & Comparison & Shots & Counts & Statistic / $p$ & mid-$p$ / margin & Verdict \\
+\hline
+H2a & A3 vs A0 & $p\in\{0.001,0.0015\}$, $6\times2$ strata & $2\,728$ / $2\,373$ & 1.000 & 1.000 & not rejected \\
+H2c & A3 vs A2 & $p\in\{0.001,0.0015\}$, $6\times2$ strata & $2\,641$ / $1\,831$ & 1.000$^{\dagger}$ & 1.000 & not tested \\
+H2b & A3 vs A0 & $p=0.003$, six lists pooled & $4\,040$ / $3\,996$ / $12\,020$ & ratio 1.003, upper 1.014$^{\dagger}$ & below 1.05: yes & not tested \\
+H2b & A3 vs A0 & $p=0.006$, six lists pooled & $4\,452$ / $4\,204$ / $15\,535$ & ratio 1.013, upper 1.022$^{\dagger}$ & below 1.05: yes &  \\
+\end{tabular}
+\end{ruledtabular}
+\end{table*}

@@ -1,0 +1,303 @@
+[{"stream_name":"stdout","time":1.5404716760000001,"data":"[entry 2026-12-15T10:36:53Z +   0.0 min] separate study PLAN_ESTUDIO_PAREJAS_D9.md, mode dual, notebook ideaa-pairs-d9-a3s1101-k3run2\n"}
+,{"stream_name":"stdout","time":10.87733751,"data":"[entry 2026-12-15T10:37:02Z +   0.2 min] graphics card: 0, Tesla T4, 15360 MiB, 580.178.04\n"}
+,{"stream_name":"stdout","time":10.877377206,"data":"[entry 2026-12-15T10:37:02Z +   0.2 min] graphics card: 1, Tesla T4, 15360 MiB, 580.178.04\n"}
+,{"stream_name":"stdout","time":10.877390989,"data":"[entry 2026-12-15T10:37:02Z +   0.2 min] logical CPUs 4; torch 2.11.0+cu130; cards [{'name': 'Tesla T4', 'cap': [7, 5]}, {'name': 'Tesla T4', 'cap': [7, 5]}]\n"}
+,{"stream_name":"stdout","time":17.964471516,"data":"[entry 2026-12-15T10:37:09Z +   0.3 min] code copied from /kaggle/input/datasets/OTHER_KAGGLE_ACCOUNT/ideaa-pairs-d9-code (tree)\n"}
+,{"stream_name":"stdout","time":18.097418828,"data":"[entry 2026-12-15T10:37:09Z +   0.3 min] RULES GATE: file /kaggle/working/ideaA_code/REGLAS_DE_PARADA.md\n"}
+,{"stream_name":"stdout","time":18.09744471,"data":"[entry 2026-12-15T10:37:09Z +   0.3 min] RULES GATE: SHA-256 e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a (11544 bytes)\n"}
+,{"stream_name":"stdout","time":18.097450793,"data":"[entry 2026-12-15T10:37:09Z +   0.3 min] RULES GATE: text of the 'Segundo cambio' block without its last line (lines 37-109): SHA-256 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d; pinned in rules_gate.py: 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d; identical: yes\n"}
+,{"stream_name":"stdout","time":18.097457035,"data":"[entry 2026-12-15T10:37:09Z +   0.3 min] RULES GATE: ACCEPTED: line 111 of the rules file is the last line of the 'Segundo cambio' block and reads '\u003e **Aceptación:** ACEPTADO por el autor el 16-11-2026'; the text of the block without that line is the pinned text (SHA-256 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d) (date 2026-11-16)\n"}
+,{"stream_name":"stdout","time":18.108307887,"data":"[entry 2026-12-15T10:37:09Z +   0.3 min] weight file (read in place, never copied): /kaggle/input/datasets/OTHER_KAGGLE_ACCOUNT/ideaa-p6-eval-models/A3_1101__ema_fp16.safetensors\n"}
+,{"stream_name":"stdout","time":18.319822738,"data":"[entry 2026-12-15T10:37:10Z +   0.3 min] model A3_1101: weight file as verified; pin of pq_core.py replaced (b86b9ccc51eb -\u003e e04e6640c9bb); eval shim written\n"}
+,{"stream_name":"stdout","time":18.350820942,"data":"[entry 2026-12-15T10:37:10Z +   0.3 min] START vm/setup.sh (hosted, part base) (stopped at the latest 12.0 min after the start)\n"}
+,{"stream_name":"stdout","time":18.368358596,"data":"\n"}
+,{"stream_name":"stdout","time":18.368868637,"data":"===== [setup 2026-12-15T10:37:10Z] 0. where things are (mode: hosted; part: base) =====\n"}
+,{"stream_name":"stdout","time":18.368883306,"data":"audit code : /kaggle/working/ideaA_code\n"}
+,{"stream_name":"stdout","time":18.368888866,"data":"work folder: /kaggle/working/ideaA_work\n"}
+,{"stream_name":"stdout","time":18.368893766,"data":"NVIDIA code: /tmp/ideaA_nvidia/Ising-Decoding\n"}
+,{"stream_name":"stdout","time":18.373418041,"data":"vm/run_session1.sh: shell syntax OK\n"}
+,{"stream_name":"stdout","time":18.377169752,"data":"vm/run_session2.sh: shell syntax OK\n"}
+,{"stream_name":"stdout","time":18.377469303,"data":"checking the author's acceptance of stop rule 1 in /kaggle/working/ideaA_code/REGLAS_DE_PARADA.md\n"}
+,{"stream_name":"stdout","time":18.483706415,"data":"RULES GATE: file /kaggle/working/ideaA_code/REGLAS_DE_PARADA.md\n"}
+,{"stream_name":"stdout","time":18.483727202,"data":"RULES GATE: SHA-256 e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a (11544 bytes)\n"}
+,{"stream_name":"stdout","time":18.483734313,"data":"RULES GATE: text of the 'Segundo cambio' block without its last line (lines 37-109): SHA-256 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d; pinned in rules_gate.py: 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d; identical: yes\n"}
+,{"stream_name":"stdout","time":18.483772741,"data":"RULES GATE: ACCEPTED: line 111 of the rules file is the last line of the 'Segundo cambio' block and reads '\u003e **Aceptación:** ACEPTADO por el autor el 16-11-2026'; the text of the block without that line is the pinned text (SHA-256 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d) (date 2026-11-16)\n"}
+,{"stream_name":"stdout","time":18.499098359,"data":"\n"}
+,{"stream_name":"stdout","time":18.500825511,"data":"===== [setup 2026-12-15T10:37:10Z] 1. machine =====\n"}
+,{"stream_name":"stdout","time":18.503378896,"data":"Linux d7770c11c218 6.18.55+ #1 SMP Wed Nov  4 17:28:35 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux\n"}
+,{"stream_name":"stdout","time":18.506616768,"data":"PRETTY_NAME=\"Ubuntu 24.04.4 LTS\"\n"}
+,{"stream_name":"stdout","time":18.506631103,"data":"NAME=\"Ubuntu\"\n"}
+,{"stream_name":"stdout","time":18.506635241,"data":"VERSION_ID=\"24.04\"\n"}
+,{"stream_name":"stdout","time":18.506640781,"data":"VERSION=\"24.04.4 LTS (Noble Numbat)\"\n"}
+,{"stream_name":"stdout","time":18.506648476,"data":"VERSION_CODENAME=noble\n"}
+,{"stream_name":"stdout","time":18.506651173,"data":"ID=ubuntu\n"}
+,{"stream_name":"stdout","time":18.506653422,"data":"ID_LIKE=debian\n"}
+,{"stream_name":"stdout","time":18.506685737,"data":"HOME_URL=\"https://www.ubuntu.com/\"\n"}
+,{"stream_name":"stdout","time":18.506690644,"data":"SUPPORT_URL=\"https://help.ubuntu.com/\"\n"}
+,{"stream_name":"stdout","time":18.506694825,"data":"BUG_REPORT_URL=\"https://bugs.launchpad.net/ubuntu/\"\n"}
+,{"stream_name":"stdout","time":18.506698964,"data":"PRIVACY_POLICY_URL=\"https://www.ubuntu.com/legal/terms-and-policies/privacy-policy\"\n"}
+,{"stream_name":"stdout","time":18.506703029,"data":"UBUNTU_CODENAME=noble\n"}
+,{"stream_name":"stdout","time":18.506707268,"data":"LOGO=ubuntu-logo\n"}
+,{"stream_name":"stdout","time":18.51562299,"data":"Architecture:                            x86_64\n"}
+,{"stream_name":"stdout","time":18.515636562,"data":"CPU op-mode(s):                          32-bit, 64-bit\n"}
+,{"stream_name":"stdout","time":18.515641122,"data":"Address sizes:                           46 bits physical, 48 bits virtual\n"}
+,{"stream_name":"stdout","time":18.515644188,"data":"Byte Order:                              Little Endian\n"}
+,{"stream_name":"stdout","time":18.515647531,"data":"CPU(s):                                  4\n"}
+,{"stream_name":"stdout","time":18.515651779,"data":"On-line CPU(s) list:                     0-3\n"}
+,{"stream_name":"stdout","time":18.515655627,"data":"Vendor ID:                               GenuineIntel\n"}
+,{"stream_name":"stdout","time":18.515659559,"data":"Model name:                              Intel(R) Xeon(R) CPU @ 2.00GHz\n"}
+,{"stream_name":"stdout","time":18.515663177,"data":"CPU family:                              6\n"}
+,{"stream_name":"stdout","time":18.515700031,"data":"Model:                                   85\n"}
+,{"stream_name":"stdout","time":18.515704133,"data":"Thread(s) per core:                      2\n"}
+,{"stream_name":"stdout","time":18.515708205,"data":"Core(s) per socket:                      2\n"}
+,{"stream_name":"stdout","time":18.515715446,"data":"Socket(s):                               1\n"}
+,{"stream_name":"stdout","time":18.515719757,"data":"Stepping:                                3\n"}
+,{"stream_name":"stdout","time":18.515724119,"data":"BogoMIPS:                                4000.30\n"}
+,{"stream_name":"stdout","time":18.51575349,"data":"Flags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ss ht syscall nx pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology nonstop_tsc cpuid tsc_known_freq pni pclmulqdq ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm abm 3dnowprefetch pti ssbd ibrs ibpb stibp fsgsbase tsc_adjust bmi1 hle avx2 smep bmi2 erms invpcid rtm mpx avx512f avx512dq rdseed adx smap clflushopt clwb avx512cd avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves arat md_clear arch_capabilities\n"}
+,{"stream_name":"stdout","time":18.515763755000002,"data":"Hypervisor vendor:                       KVM\n"}
+,{"stream_name":"stdout","time":18.515768486,"data":"Virtualization type:                     full\n"}
+,{"stream_name":"stdout","time":18.515772502,"data":"L1d cache:                               64 KiB (2 instances)\n"}
+,{"stream_name":"stdout","time":18.515776638,"data":"L1i cache:                               64 KiB (2 instances)\n"}
+,{"stream_name":"stdout","time":18.515781085,"data":"L2 cache:                                2 MiB (2 instances)\n"}
+,{"stream_name":"stdout","time":18.515805104000002,"data":"L3 cache:                                38.5 MiB (1 instance)\n"}
+,{"stream_name":"stdout","time":18.515810267,"data":"NUMA node(s):                            1\n"}
+,{"stream_name":"stdout","time":18.515814259,"data":"NUMA node0 CPU(s):                       0-3\n"}
+,{"stream_name":"stdout","time":18.515818639,"data":"Vulnerability Gather data sampling:      Not affected\n"}
+,{"stream_name":"stdout","time":18.515829719,"data":"Vulnerability Ghostwrite:                Not affected\n"}
+,{"stream_name":"stdout","time":18.51588434,"data":"Vulnerability Indirect target selection: Mitigation; Aligned branch/return thunks\n"}
+,{"stream_name":"stdout","time":18.515890212,"data":"Vulnerability Itlb multihit:             Not affected\n"}
+,{"stream_name":"stdout","time":18.51589385,"data":"Vulnerability L1tf:                      Mitigation; PTE Inversion\n"}
+,{"stream_name":"stdout","time":18.515897408,"data":"Vulnerability Mds:                       Mitigation; Clear CPU buffers; SMT Host state unknown\n"}
+,{"stream_name":"stdout","time":18.515901128,"data":"Vulnerability Meltdown:                  Mitigation; PTI\n"}
+,{"stream_name":"stdout","time":18.516114115,"data":"Vulnerability Mmio stale data:           Vulnerable: Clear CPU buffers attempted, no microcode; SMT Host state unknown\n"}
+,{"stream_name":"stdout","time":18.516121458,"data":"Vulnerability Old microcode:             Not affected\n"}
+,{"stream_name":"stdout","time":18.516125107,"data":"Vulnerability Reg file data sampling:    Not affected\n"}
+,{"stream_name":"stdout","time":18.516129236,"data":"Vulnerability Retbleed:                  Mitigation; IBRS\n"}
+,{"stream_name":"stdout","time":18.516133212,"data":"Vulnerability Spec rstack overflow:      Not affected\n"}
+,{"stream_name":"stdout","time":18.51613718,"data":"Vulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl\n"}
+,{"stream_name":"stdout","time":18.51614116,"data":"Vulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization\n"}
+,{"stream_name":"stdout","time":18.51614697,"data":"Vulnerability Spectre v2:                Mitigation; IBRS; IBPB conditional; STIBP conditional; RSB filling; PBRSB-eIBRS Not affected; BHI SW loop, KVM SW loop\n"}
+,{"stream_name":"stdout","time":18.516150752,"data":"Vulnerability Srbds:                     Not affected\n"}
+,{"stream_name":"stdout","time":18.516154141,"data":"Vulnerability Tsa:                       Not affected\n"}
+,{"stream_name":"stdout","time":18.516164564,"data":"Vulnerability Tsx async abort:           Mitigation; Clear CPU buffers; SMT Host state unknown\n"}
+,{"stream_name":"stdout","time":18.516170478,"data":"Vulnerability Vmscape:                   Not affected\n"}
+,{"stream_name":"stdout","time":18.522496546,"data":"logical CPUs: 4\n"}
+,{"stream_name":"stdout","time":18.53770148,"data":"               total        used        free      shared  buff/cache   available\n"}
+,{"stream_name":"stdout","time":18.537717003,"data":"Mem:              31           1          25           0           5          30\n"}
+,{"stream_name":"stdout","time":18.537721257,"data":"Swap:              0           0           0\n"}
+,{"stream_name":"stdout","time":18.541401754,"data":"Filesystem      Size  Used Avail Use% Mounted on\n"}
+,{"stream_name":"stdout","time":18.541414371,"data":"/dev/loop2       20G  4.8M   20G   1% /kaggle/working\n"}
+,{"stream_name":"stdout","time":18.541782032,"data":"nvidia-smi is present on this machine:\n"}
+,{"stream_name":"stdout","time":18.572963953,"data":"Tue Dec 15 10:37:10 2026       \n"}
+,{"stream_name":"stdout","time":18.573008116,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":18.573014489,"data":"| NVIDIA-SMI 580.178.04             Driver Version: 580.178.04     CUDA Version: 13.0     |\n"}
+,{"stream_name":"stdout","time":18.573019042,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":18.573023709,"data":"| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n"}
+,{"stream_name":"stdout","time":18.573028003,"data":"| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n"}
+,{"stream_name":"stdout","time":18.57303192,"data":"|                                         |                        |               MIG M. |\n"}
+,{"stream_name":"stdout","time":18.573035804,"data":"|=========================================+========================+======================|\n"}
+,{"stream_name":"stdout","time":18.606571724,"data":"|   0  Tesla T4                       Off |   00000000:00:04.0 Off |                    0 |\n"}
+,{"stream_name":"stdout","time":18.606604597,"data":"| N/A   53C    P8             11W /   70W |       0MiB /  15360MiB |      0%      Default |\n"}
+,{"stream_name":"stdout","time":18.60661021,"data":"|                                         |                        |                  N/A |\n"}
+,{"stream_name":"stdout","time":18.606614408,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":18.60661872,"data":"|   1  Tesla T4                       Off |   00000000:00:05.0 Off |                    0 |\n"}
+,{"stream_name":"stdout","time":18.606622414,"data":"| N/A   51C    P8             10W /   70W |       0MiB /  15360MiB |      0%      Default |\n"}
+,{"stream_name":"stdout","time":18.606626044,"data":"|                                         |                        |                  N/A |\n"}
+,{"stream_name":"stdout","time":18.60663048,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":18.607135102,"data":"\n"}
+,{"stream_name":"stdout","time":18.607145355,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":18.607149599,"data":"| Processes:                                                                              |\n"}
+,{"stream_name":"stdout","time":18.607168817,"data":"|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n"}
+,{"stream_name":"stdout","time":18.607171643,"data":"|        ID   ID                                                               Usage      |\n"}
+,{"stream_name":"stdout","time":18.607174205,"data":"|=========================================================================================|\n"}
+,{"stream_name":"stdout","time":18.608739608,"data":"|  No running processes found                                                             |\n"}
+,{"stream_name":"stdout","time":18.608753406,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":18.926923869,"data":"\n"}
+,{"stream_name":"stdout","time":18.928767474,"data":"===== [setup 2026-12-15T10:37:10Z] 2. system packages: none installed in hosted mode =====\n"}
+,{"stream_name":"stdout","time":18.92905897,"data":"\n"}
+,{"stream_name":"stdout","time":18.930878905,"data":"===== [setup 2026-12-15T10:37:10Z] 3. Python: the interpreter of the service =====\n"}
+,{"stream_name":"stdout","time":19.042570612,"data":"interpreter: /usr/bin/python3 (Python 3.13)\n"}
+,{"stream_name":"stdout","time":21.011309585,"data":"\n"}
+,{"stream_name":"stdout","time":21.013176495,"data":"===== [setup 2026-12-15T10:37:12Z] 4. missing Python packages (PyTorch and numpy are frozen by a constraints file) =====\n"}
+,{"stream_name":"stdout","time":23.07432148,"data":"constraints:\n"}
+,{"stream_name":"stdout","time":23.075985475,"data":"numpy==2.1.3\n"}
+,{"stream_name":"stdout","time":23.076005304,"data":"torch==2.11.0\n"}
+,{"stream_name":"stdout","time":23.076169258,"data":"installing stim==1.16.0 pymatching==2.4.0\n"}
+,{"stream_name":"stdout","time":24.241075778,"data":"Collecting stim==1.16.0\n"}
+,{"stream_name":"stdout","time":24.317520752,"data":"  Downloading stim-1.16.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (4.4 kB)\n"}
+,{"stream_name":"stdout","time":24.413414518,"data":"Collecting pymatching==2.4.0\n"}
+,{"stream_name":"stdout","time":24.418702553,"data":"  Downloading pymatching-2.4.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (18 kB)\n"}
+,{"stream_name":"stdout","time":24.436160396,"data":"Requirement already satisfied: numpy in /usr/local/lib/python3.13/dist-packages (from stim==1.16.0) (2.1.3)\n"}
+,{"stream_name":"stdout","time":24.437153478,"data":"Requirement already satisfied: scipy in /usr/local/lib/python3.13/dist-packages (from pymatching==2.4.0) (1.16.3)\n"}
+,{"stream_name":"stdout","time":24.43790143,"data":"Requirement already satisfied: networkx in /usr/local/lib/python3.13/dist-packages (from pymatching==2.4.0) (3.7)\n"}
+,{"stream_name":"stdout","time":24.438537915,"data":"Requirement already satisfied: matplotlib in /usr/local/lib/python3.13/dist-packages (from pymatching==2.4.0) (3.10.0)\n"}
+,{"stream_name":"stdout","time":24.440957007,"data":"Requirement already satisfied: contourpy\u003e=1.0.1 in /usr/local/lib/python3.13/dist-packages (from matplotlib-\u003epymatching==2.4.0) (1.4.0)\n"}
+,{"stream_name":"stdout","time":24.441620317,"data":"Requirement already satisfied: cycler\u003e=0.10 in /usr/local/lib/python3.13/dist-packages (from matplotlib-\u003epymatching==2.4.0) (0.12.1)\n"}
+,{"stream_name":"stdout","time":24.442349379,"data":"Requirement already satisfied: fonttools\u003e=4.22.0 in /usr/local/lib/python3.13/dist-packages (from matplotlib-\u003epymatching==2.4.0) (4.67.0)\n"}
+,{"stream_name":"stdout","time":24.443157122,"data":"Requirement already satisfied: kiwisolver\u003e=1.3.1 in /usr/local/lib/python3.13/dist-packages (from matplotlib-\u003epymatching==2.4.0) (1.5.1)\n"}
+,{"stream_name":"stdout","time":24.444038986,"data":"Requirement already satisfied: packaging\u003e=20.0 in /usr/local/lib/python3.13/dist-packages (from matplotlib-\u003epymatching==2.4.0) (26.3)\n"}
+,{"stream_name":"stdout","time":24.444763716,"data":"Requirement already satisfied: pillow\u003e=8 in /usr/local/lib/python3.13/dist-packages (from matplotlib-\u003epymatching==2.4.0) (13.0.0)\n"}
+,{"stream_name":"stdout","time":24.445505926,"data":"Requirement already satisfied: pyparsing\u003e=2.3.1 in /usr/local/lib/python3.13/dist-packages (from matplotlib-\u003epymatching==2.4.0) (3.3.3)\n"}
+,{"stream_name":"stdout","time":24.446295218,"data":"Requirement already satisfied: python-dateutil\u003e=2.7 in /usr/local/lib/python3.13/dist-packages (from matplotlib-\u003epymatching==2.4.0) (2.9.0.post0)\n"}
+,{"stream_name":"stdout","time":24.470544792,"data":"Requirement already satisfied: six\u003e=1.5 in /usr/local/lib/python3.13/dist-packages (from python-dateutil\u003e=2.7-\u003ematplotlib-\u003epymatching==2.4.0) (1.17.0)\n"}
+,{"stream_name":"stdout","time":24.486669762,"data":"Downloading stim-1.16.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (5.3 MB)\n"}
+,{"stream_name":"stdout","time":24.608931262,"data":"   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.3/5.3 MB 63.2 MB/s  0:00:00\n"}
+,{"stream_name":"stdout","time":24.614413989,"data":"Downloading pymatching-2.4.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (625 kB)\n"}
+,{"stream_name":"stdout","time":24.640079297,"data":"   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 625.9/625.9 kB 15.9 MB/s  0:00:00\n"}
+,{"stream_name":"stdout","time":26.263339805,"data":"Installing collected packages: stim, pymatching\n"}
+,{"stream_name":"stdout","time":26.410157948,"data":"\n"}
+,{"stream_name":"stdout","time":26.491346283,"data":"Successfully installed pymatching-2.4.0 stim-1.16.0\n"}
+,{"stream_name":"stdout","time":26.638572279,"data":"\n"}
+,{"stream_name":"stdout","time":26.640347576,"data":"===== [setup 2026-12-15T10:37:18Z] 5. NVIDIA's repository: NOT cloned (part 'base'; session 2 clones it only if its search finds a hit) =====\n"}
+,{"stream_name":"stdout","time":26.640366279,"data":"\n"}
+,{"stream_name":"stdout","time":26.642099641,"data":"===== [setup 2026-12-15T10:37:18Z] 6. versions, hashes, syntax and import checks =====\n"}
+,{"stream_name":"stdout","time":27.636438231,"data":"pip freeze written to /kaggle/working/ideaA_work/logs/pip_freeze.txt (937 packages)\n"}
+,{"stream_name":"stdout","time":27.659055771,"data":"sha256 of our own code written to /kaggle/working/ideaA_work/logs/audit_code_sha256.txt:\n"}
+,{"stream_name":"stdout","time":27.660219947999998,"data":"ef4b951b24ea23730c0650612410b35677b0049efc1c4b8de9737598d9977ae7  src/_util.py\n"}
+,{"stream_name":"stdout","time":27.660234191,"data":"94beed41c3542c3bdfc2de2ef2c11c54c181825858f0ab2785a4e422debc7eb6  src/certify_interval.py\n"}
+,{"stream_name":"stdout","time":27.660238682,"data":"323500578fd9c5cbc632aec328e2c898239b8f2a4431b38714e85ec8fb4581cc  src/circuit.py\n"}
+,{"stream_name":"stdout","time":27.660243197,"data":"7976c3f9771d4afecd32ab64bf25f1ecd059ed298093497a26cff158edef1209  src/compare_reference.py\n"}
+,{"stream_name":"stdout","time":27.660247977,"data":"0a1b0fa2c7944d921bdb46a641d1d2f2d34f0d358aabeea600a31e0fc2b76734  src/confirm_hits.py\n"}
+,{"stream_name":"stdout","time":27.660252553,"data":"1431a21a663d809f48299caffade43b31f02124f687081dd2439766f53b0819a  src/encode.py\n"}
+,{"stream_name":"stdout","time":27.660256364,"data":"47e7cc5eaaccce06e00f4a6303065916b374cf6f7abaf242e2a512301591fc0b  src/exact_matching.py\n"}
+,{"stream_name":"stdout","time":27.660268551,"data":"dbd84c9ed74b0b3779e2f6f38a3dae7c3ea2bff71f3c754e1d996aae4ebf968d  src/f_core.py\n"}
+,{"stream_name":"stdout","time":27.660272726,"data":"5e6bdb521b999b764a940fee6704f60012cfe2ec26f4ff81356f54336f57798d  src/f_ledger.py\n"}
+,{"stream_name":"stdout","time":27.6602765,"data":"385766ef59ca30abf82f54c6d7696ead0a06619fe7c844738ed096aa7e4f2433  src/f_measure.py\n"}
+,{"stream_name":"stdout","time":27.660291515,"data":"b5735d9b196c877c7a01b11d97c8a3dc0530e606269c8552e32651d0bac00b1e  src/f_reeval.py\n"}
+,{"stream_name":"stdout","time":27.660295601,"data":"3ac06391c0b26ebe2894e5af2845e917e27f5409ce989724b263dcb3fd012efd  src/f_stats.py\n"}
+,{"stream_name":"stdout","time":27.660299333,"data":"dd4fe47cbc46c86f84863d1b1cd407ee5bbb2d7e9b1a77bf52f08fabb7afdd4e  src/f_summary.py\n"}
+,{"stream_name":"stdout","time":27.660303061,"data":"7dcc767a12b3ffed37171caba07fd5ff73d1ca1b28cdef3ae27530bd1bee5ec5  src/g_core.py\n"}
+,{"stream_name":"stdout","time":27.660306761,"data":"4573f6527b988a8f8bf413f8b05891cc06744f100a5552cc4b89faac28154891  src/g_dump.py\n"}
+,{"stream_name":"stdout","time":27.660311198,"data":"b640efbb9a2de4207532f149e7fdff127cccd04087c34bca6952302fbfd9fd90  src/g_ledger.py\n"}
+,{"stream_name":"stdout","time":27.660345423,"data":"e53e5e2798e342a093e02281b5ad9156529e86e3fab9550e36b144592477751f  src/g_measure.py\n"}
+,{"stream_name":"stdout","time":27.660415856,"data":"1eb181894a4d2bec3cab0182b7ae635b25e8b60c19c7605f25aa83c88b50f4f8  src/g_stats.py\n"}
+,{"stream_name":"stdout","time":27.660422873,"data":"700ecce7c358ba2bf3cc89d2e4b871023d97265c16f7c022e12ab2b9e354f853  src/g_summary.py\n"}
+,{"stream_name":"stdout","time":27.660427292,"data":"e56be32ce08dd2b8df3f29351d3603f9f0e90ece8c8fdbb3b9220ae931a6ac77  src/g_vendor.py\n"}
+,{"stream_name":"stdout","time":27.66043164,"data":"50d8dd948f31eec21dfd6b724fc98f6acde4b05060b757f6888f4024dce28831  src/inspect_weights_header.py\n"}
+,{"stream_name":"stdout","time":27.66049867,"data":"cea492bf3a6ebf7ff68e69a1bb3f77487af6547980968297fe91cf287a3e6543  src/model.py\n"}
+,{"stream_name":"stdout","time":27.661202955,"data":"8f392081baf5cfd7f0b0bf4bcac74b33253772edd1058d13667b4120abd920cd  src/pipeline.py\n"}
+,{"stream_name":"stdout","time":27.661217104,"data":"e04e6640c9bbc9424cd9f863cd73376588860b3ece2d9de4d1251a183249bc23  src/pq_core.py\n"}
+,{"stream_name":"stdout","time":27.661221985,"data":"8a959fe54d4b2326ad8e7680bc68ef2a7787a900053f65ad95126b4a395f3147  src/pq_dual.py\n"}
+,{"stream_name":"stdout","time":27.661226924,"data":"acc326798a5fcebd785895834c893fc6ea25b668334585033776d0e29ed763fb  src/pq_run.py\n"}
+,{"stream_name":"stdout","time":27.661231739,"data":"ddc3e4b88e261d3f11c2c459b92d2353e635aab0db9e7795371ffa7a4f44f857  src/rate_sums.py\n"}
+,{"stream_name":"stdout","time":27.661236082,"data":"3348ee8cc01fe8df32c58c8bea684e13d334e6d8d1855fb382a706751ad782b0  src/reference_dump.py\n"}
+,{"stream_name":"stdout","time":27.66124116,"data":"d2f4485515e3c58e86f5c6b977ad4b98eb50e1a2993a50445c19109bd6288649  src/rules_gate.py\n"}
+,{"stream_name":"stdout","time":27.661245042,"data":"b459cc143f0b2a5fedc460c10989e158780fa591995cacd6a9f560608c1ada5f  src/s3_common.py\n"}
+,{"stream_name":"stdout","time":27.661249311,"data":"10a3b3504008059519f4a535fe33cdfe6bd93dc29c3696589fb9294d1cf7770d  src/s3_section4.py\n"}
+,{"stream_name":"stdout","time":27.661253364,"data":"3b45aff6d531b9995b7e8f430c74371a4f4250f68e02def200d1191fa7d0f88e  src/s3_summary.py\n"}
+,{"stream_name":"stdout","time":27.661257546,"data":"a720bb34dbe2475ba876b2839dca6058ed561acc93870215e4a83b077b4981bb  src/s4_rule4.py\n"}
+,{"stream_name":"stdout","time":27.661268553,"data":"7b441d277d1832c8770bc6a52fb984cb8ef01784fe07f6a9231dc8fb04c14dd9  src/s4_summary.py\n"}
+,{"stream_name":"stdout","time":27.661272934,"data":"ee61773acc531fa31697edd74b0254e9afd960527aff70c8688abc3f32e9fa8d  src/s5a_ball.py\n"}
+,{"stream_name":"stdout","time":27.661277255999998,"data":"7b57ebd6e8f1e473bee5c4309da5d9f866362d232e72d065bf27c3098dc8c680  src/s5a_deposit.py\n"}
+,{"stream_name":"stdout","time":27.661281823,"data":"7b06719cb558f9aeaa0cbf52d1bb2dedc887af8ce2fca16129b91324a9d36629  src/s5a_distance.py\n"}
+,{"stream_name":"stdout","time":27.661285499,"data":"241bc0a8a2e349e176fcfd127fe2fba0b52956d6732cab6abd7f034af3cd371a  src/s5a_inputs.py\n"}
+,{"stream_name":"stdout","time":27.661289505,"data":"46f2a0d2ed5e6e62fb3aae28419a48bd0f9af93b714a229eb72dbd846ab54d22  src/s5a_radius.py\n"}
+,{"stream_name":"stdout","time":27.661293545,"data":"2862547804cd3a82baab5bda880fadafb228233a57b8ab299a60a56218a7d55c  src/s5a_summary.py\n"}
+,{"stream_name":"stdout","time":27.661297668,"data":"ac075753df76ad24c78f88e4667a355b9f639d5eac5167cc94465e0c2ab54055  src/s5b_core.py\n"}
+,{"stream_name":"stdout","time":27.661301586,"data":"06a49b1c5559bff89b3c478f4d54000852e596ce08931c946be8fc3d515afd5d  src/s5b_rule4.py\n"}
+,{"stream_name":"stdout","time":27.661305744,"data":"ee1611e2ad3ae4b73976292e2ed91ffa5edba0c2631418e1009cdbcabfd16ffe  src/s5b_summary.py\n"}
+,{"stream_name":"stdout","time":27.661310068,"data":"27f10ed125f97385e131f7ad638acb77cb990222a1b3777d5381361bd5cafa3a  src/s6_core.py\n"}
+,{"stream_name":"stdout","time":27.661314011,"data":"7f69d194b287f70a0c753bed3b5a4dae1ded9cc1a8916413110d3e07b5fa9ec3  src/s6_families.py\n"}
+,{"stream_name":"stdout","time":27.661317554,"data":"287e1f20555815cc42a58d4c607f9d838314fd218638f5b29b39a35c53c9396d  src/s6_ledger.py\n"}
+,{"stream_name":"stdout","time":27.661322704,"data":"b3cec0fb8178463ab39707fbf22dc7821f83198ad9ec2ea595fa271b0ef87ca2  src/s6_rule4.py\n"}
+,{"stream_name":"stdout","time":27.661327082,"data":"143b3e07bc5ea31a1f1038faffae5a0daa85b6ba9f592bebc3efeed8760ae231  src/s6_search_step.py\n"}
+,{"stream_name":"stdout","time":27.661331432,"data":"243a933c6fe218ed3da9c83eed3f028c1ed0ae93b98f0115d16918f9e0b16ad5  src/s6_summary.py\n"}
+,{"stream_name":"stdout","time":27.66133534,"data":"2e6405219c98ecea76542df6792fd9ede804e8c2e6c2d55c6830af2ed93fec35  src/s7_core.py\n"}
+,{"stream_name":"stdout","time":27.661339268,"data":"ba35bb8562e21c3f5270400c2022f81acd8dbb47c2933992ac97437ffa464072  src/s7_eval.py\n"}
+,{"stream_name":"stdout","time":27.661343178,"data":"6d23d805d4083edde4700d935688839b98de332baef2c9e37826cd0f240cb24f  src/s7_ledger.py\n"}
+,{"stream_name":"stdout","time":27.661346992,"data":"6d87849a26850403ea53b558ba012cf1030bda01f7a7cffb877a33a0b0cc3b62  src/s7_rule4.py\n"}
+,{"stream_name":"stdout","time":27.661351624,"data":"bb4015d63b31ee3e355b0286b8a69d559de07a8308fd602d46d2f8492cee3311  src/s7_summary.py\n"}
+,{"stream_name":"stdout","time":27.661355919000002,"data":"8185079c835142dd65096b5cb711cbae5a2454fc665415c9dac0bca11e9a2cf2  src/scan_weight1.py\n"}
+,{"stream_name":"stdout","time":27.661360078,"data":"7346476cc0da77a226d268b0270477af53f1999b6a6f256fe20cc7bf1119dffa  src/screen_torch.py\n"}
+,{"stream_name":"stdout","time":27.661364005,"data":"44a5fba9b1b39aecbb1715189d1ddc2d7d88c6ab2145c13239522f57baa4c270  src/search4.py\n"}
+,{"stream_name":"stdout","time":27.661367759,"data":"a286fff029ec6ff0bad5db0b0d2ce623d5fb86e055c1c23acc8bc30c10e3f1bc  src/search5.py\n"}
+,{"stream_name":"stdout","time":27.661371804,"data":"04debabcd0ad077c78b81bcd022246db0501ce799a3286abde9f22a97973e88f  src/search6.py\n"}
+,{"stream_name":"stdout","time":27.661376121,"data":"3390d3d713be293e1e642af9abc7c0c13769b5d55fa7a4103c67c13084e679ca  src/search_multi.py\n"}
+,{"stream_name":"stdout","time":27.661384362,"data":"fa39c41a0e8aa68e3202cad14615dae6e8dafe1d59f8ce6e81417033a0a71e50  src/session3.py\n"}
+,{"stream_name":"stdout","time":27.661389389,"data":"e08fa1ebd6b7f9a1a51a611116af0ee8dadb4ebbd7f9fd0d4ba13d7b091ba803  src/session4.py\n"}
+,{"stream_name":"stdout","time":27.661393382,"data":"ed5d54727d097b56c4aeed4ce51fae65d48ebac94cabff49d0634c0398c7885c  src/session5a.py\n"}
+,{"stream_name":"stdout","time":27.661397194,"data":"adc2d6382d386b4ce823caddf48a44b26267aa2ebd41ec874ad4f1c931fc9c85  src/session5b.py\n"}
+,{"stream_name":"stdout","time":27.661401128,"data":"910539ebc228a1534edbaf26c9717eadcba43f39dc0be7593ec9233c4679a98b  src/session6.py\n"}
+,{"stream_name":"stdout","time":27.661405546,"data":"7ecbc8fd93656d44388003280ac93365291832a83330b9dbe2aa6ead34da9e38  src/session7.py\n"}
+,{"stream_name":"stdout","time":27.661409635,"data":"3b475e4a4766341ba339cc668114085a98a8d7015a88befa8777e4dc77d48682  src/st_reader.py\n"}
+,{"stream_name":"stdout","time":27.661413886,"data":"f560dfd1710a7d1f84dc9aa7b0bd6221bf2f9d9a7e756eac9f4f55957277ea38  src/tests/run_all.py\n"}
+,{"stream_name":"stdout","time":27.661418106,"data":"f2184e5af3be881853907a483a000d85ec18f64e090498c13ad345443fb94433  src/tests/test_certify_interval.py\n"}
+,{"stream_name":"stdout","time":27.661422593,"data":"1826884ccefe7386f72234bb0f27bdf4f0e8f346314eb20da5c9b4d9b4442213  src/tests/test_circuit.py\n"}
+,{"stream_name":"stdout","time":27.661427602,"data":"ec9737e60312a4b7650511a707fe21f0ae0337fe56438eab8f9ee9a38ace011c  src/tests/test_encode.py\n"}
+,{"stream_name":"stdout","time":27.66143228,"data":"58e0df7e2e3061cfc636f24c338a84c910af2a5ba77d943121f3b4e4dd8544d2  src/tests/test_exact_matching.py\n"}
+,{"stream_name":"stdout","time":27.661436754,"data":"7508acada95239e9272444520ef3e7fe27e5d01c1b32f613509a68ca8e04ad3f  src/tests/test_integration.py\n"}
+,{"stream_name":"stdout","time":27.66144163,"data":"9a9eb36073f12fb5e7e56bfea4ae1aae3988b89e364ae63636f263407ad56d46  src/tests/test_measure_f.py\n"}
+,{"stream_name":"stdout","time":27.661446394,"data":"c1665e769dec0ede6d9280ea971c3be56fd4b33abf20a3539919085fc4ea3ceb  src/tests/test_measure_g.py\n"}
+,{"stream_name":"stdout","time":27.661451165,"data":"9eddd03545145d35391d5106f7343338119ae4dbbb9c09ad9a5dbf0c026c939c  src/tests/test_model.py\n"}
+,{"stream_name":"stdout","time":27.661456128,"data":"5c81d959b3ab4e94dbe6b754e2f5d65ec3370ee51a1c0f6db7832c572160b2c7  src/tests/test_pipeline.py\n"}
+,{"stream_name":"stdout","time":27.661460348,"data":"f11407c97781623ad2184589dca4bede464291ee32acea8697a5450380dd8159  src/tests/test_pq_core.py\n"}
+,{"stream_name":"stdout","time":27.661464548,"data":"f9e818fbbe697d5c4b726321a3b3e9c7ae78ca10b2c2c1a355be92a678770016  src/tests/test_pq_dual.py\n"}
+,{"stream_name":"stdout","time":27.661468614,"data":"e7884fe8aab5c256576abf61f12a82510b0a60e6c1e585f5e7cdf941f0d4b15e  src/tests/test_pq_run_mock.py\n"}
+,{"stream_name":"stdout","time":27.661473005,"data":"694a3d6231e708e2bd2ba8615e50e74c0708bdc581964b350ad2d6337271447f  src/tests/test_rules_gate.py\n"}
+,{"stream_name":"stdout","time":27.661477359,"data":"23004281468b81d2527ce825af1a79e539d43bbd69376bbe71a469318fae8f77  src/tests/test_screen_torch.py\n"}
+,{"stream_name":"stdout","time":27.6614817,"data":"95b10d5a819528491028d5042d1824ad4a83c2350c3aa21ab6ea92b8a756e100  src/tests/test_search4.py\n"}
+,{"stream_name":"stdout","time":27.661485726,"data":"827261bb546e501a7f750d3b8a901340dd19725c48d9cfbb0055c7411d1c7c63  src/tests/test_search_multi.py\n"}
+,{"stream_name":"stdout","time":27.661489608,"data":"f714d4792820edd44f94ee0745755748b49bc34f8c214b023204442283e17c03  src/tests/test_session3.py\n"}
+,{"stream_name":"stdout","time":27.661494077,"data":"4e823aa83a368786b233c5775638fb6e05a1b370322f8c56c10801f4b0ba71b9  src/tests/test_session4.py\n"}
+,{"stream_name":"stdout","time":27.661501013,"data":"28c6de788780ffb44bde04474121b55d5c9e4c583f2ea9cfd987843ed878717c  src/tests/test_session5a.py\n"}
+,{"stream_name":"stdout","time":27.661505557,"data":"aff0947749120ca07e0a8690bc2367d11ae4d969060fad289558bc696c652931  src/tests/test_session5b.py\n"}
+,{"stream_name":"stdout","time":27.661509554,"data":"6665c45451fedf116e9663602ef6ff4465e87f5ef8de93dc02005808e7688187  src/tests/test_session6.py\n"}
+,{"stream_name":"stdout","time":27.661513348,"data":"55409f8ff6c41a5591d937b1e81cdb71852b4fd110be90a8000cc8129c8ca6cf  src/tests/test_session7.py\n"}
+,{"stream_name":"stdout","time":27.661517136,"data":"bdb1a577eba078c1a2df4379e54b679794135577daca66dbd7ff0bd5b483932d  src/tests/test_st_reader.py\n"}
+,{"stream_name":"stdout","time":27.661521309,"data":"80b037c0742ece0a7d7599199c40328d5b4b59193bb43271b491985bc0d11e90  src/transfer.py\n"}
+,{"stream_name":"stdout","time":27.66152584,"data":"ac7ba20151050216e3b92bacb4d639b051c138a281fde1828f9a8b77c8aa811e  vm/collect_small_results.py\n"}
+,{"stream_name":"stdout","time":27.66153019,"data":"00a597633c47d5a3f00cd78610606e1c63b02b1a55578dc5a2d840a18a7185db  vm/run_measure_f.sh\n"}
+,{"stream_name":"stdout","time":27.66153469,"data":"6f6922ab9da6f93b6c8299293e94829db9dea3a95fd3dfe595f2a262036308e6  vm/run_measure_g.sh\n"}
+,{"stream_name":"stdout","time":27.661538682,"data":"8d1ba5c9ec6bc6920044cb346ee7c5748fa3281d4f6930c3f6f84aca054789a8  vm/run_session1.sh\n"}
+,{"stream_name":"stdout","time":27.661542582,"data":"c9a9a9b3f1f643388fca400febee350c4a83517af7ef452cfce6946a68067427  vm/run_session2.sh\n"}
+,{"stream_name":"stdout","time":27.66154678,"data":"3bd0260b7c711d51539657a3a2f2265d72243f1a90b5dc0d376ff80ca2b39402  vm/run_session3.sh\n"}
+,{"stream_name":"stdout","time":27.661550968,"data":"b1b990e19d3c743b8a0ddcab29771c74ef15bd0c01b636901ae927438bf2d9a3  vm/run_session4.sh\n"}
+,{"stream_name":"stdout","time":27.66155458,"data":"6056d4f02e43a6209e1f42a8eb3db61c2df6e0857896fcb5fad7029e32b4e448  vm/run_session5a.sh\n"}
+,{"stream_name":"stdout","time":27.661558632,"data":"a451bf9525912b3186947183fdf37bae6392847490b3e24b4e9cc83a185b283d  vm/run_session5b.sh\n"}
+,{"stream_name":"stdout","time":27.661562634,"data":"8fee4f79362f114cd722b4f54c9ed0547bbbe99e242c5902d6b018985c42c378  vm/run_session6.sh\n"}
+,{"stream_name":"stdout","time":27.661566958,"data":"b3478ac783149657d596b10a46232c9f5fd9f6ac8e0b9566921fc9aa2c908559  vm/run_session7a.sh\n"}
+,{"stream_name":"stdout","time":27.661570238,"data":"355c9843503b9c799d8182fbae88c3cb18cc36f4e53412a40ff582ea7e23ce89  vm/run_session7b.sh\n"}
+,{"stream_name":"stdout","time":27.661573632,"data":"c218b5081dda624df1bff67e33ee5b1b6e7bb0b2b7a59b3f98efbb70866e7b4c  vm/setup.sh\n"}
+,{"stream_name":"stdout","time":27.661576862,"data":"syntax of our own Python files (parsed, not executed, nothing written):\n"}
+,{"stream_name":"stdout","time":28.604552122,"data":"93 files parse\n"}
+,{"stream_name":"stdout","time":30.277812215,"data":"python       3.13.16\n"}
+,{"stream_name":"stdout","time":30.277854035,"data":"numpy        2.1.3\n"}
+,{"stream_name":"stdout","time":30.487720384,"data":"torch        2.11.0+cu130 | CUDA available: True | threads: 2\n"}
+,{"stream_name":"stdout","time":31.13229297,"data":"graphics card Tesla T4 | cards: 2 | CUDA 13.0 | cuDNN 92700\n"}
+,{"stream_name":"stdout","time":31.141312503,"data":"stim         1.16.0\n"}
+,{"stream_name":"stdout","time":32.654381169,"data":"pymatching   2.4.0\n"}
+,{"stream_name":"stdout","time":33.199882849,"data":"NVIDIA's modules: not imported (part 'base': NVIDIA's repository is not cloned)\n"}
+,{"stream_name":"stdout","time":33.199919033,"data":"weight files (nothing is downloaded):\n"}
+,{"stream_name":"stdout","time":33.216217396,"data":"  ising_decoder_surface_code_1_fast_r9_v1.0.77_fp16.safetensors: not found in /kaggle/working/ideaA_work/weights nor under /kaggle/input\n"}
+,{"stream_name":"stdout","time":33.229148667,"data":"  ising_decoder_surface_code_1_accurate_r13_v1.0.86_fp16.safetensors: not found in /kaggle/working/ideaA_work/weights nor under /kaggle/input\n"}
+,{"stream_name":"stdout","time":33.231455738,"data":"wrote /kaggle/working/ideaA_work/setup_env.sh:\n"}
+,{"stream_name":"stdout","time":33.23261896,"data":"# written by vm/setup.sh (mode hosted); read by vm/run_session1.sh.\n"}
+,{"stream_name":"stdout","time":33.232632726,"data":"# Values already set in the environment win over these.\n"}
+,{"stream_name":"stdout","time":33.232637882,"data":": \"${IDEA_A_PYTHON:=/usr/bin/python3}\"\n"}
+,{"stream_name":"stdout","time":33.232642873,"data":": \"${IDEA_A_NVIDIA_DIR:=/tmp/ideaA_nvidia/Ising-Decoding}\"\n"}
+,{"stream_name":"stdout","time":33.232646826,"data":"export IDEA_A_PYTHON IDEA_A_NVIDIA_DIR\n"}
+,{"stream_name":"stdout","time":33.232846263,"data":"\n"}
+,{"stream_name":"stdout","time":33.234607568,"data":"===== [setup 2026-12-15T10:37:24Z] done =====\n"}
+,{"stream_name":"stdout","time":33.234692532,"data":"SETUP OK (part: base)\n"}
+,{"stream_name":"stdout","time":33.235082286,"data":"[entry 2026-12-15T10:37:24Z +   0.5 min] END vm/setup.sh (hosted, part base): exit code 0\n"}
+,{"stream_name":"stdout","time":33.311588418,"data":"[entry 2026-12-15T10:37:25Z +   0.5 min] states of earlier notebooks found: ['/kaggle/input/notebooks/OTHER_KAGGLE_ACCOUNT/ideaa-pairs-d9-a3s1101-k3run1/pairs_out', '/kaggle/input/notebooks/OTHER_KAGGLE_ACCOUNT/ideaa-pairs-d9-a3s1101-k3run1/pairs_out/cc0', '/kaggle/input/notebooks/OTHER_KAGGLE_ACCOUNT/ideaa-pairs-d9-a3s1101-k3run1/pairs_out/cc1', '/kaggle/input/notebooks/OTHER_KAGGLE_ACCOUNT/ideaa-pairs-d9-a3s1101-k3run1/pairs_out/timing_reference', '/kaggle/input/notebooks/OTHER_KAGGLE_ACCOUNT/ideaa-pairs-d9-a3s1101-k3run1/pairs_out/w0', '/kaggle/input/notebooks/OTHER_KAGGLE_ACCOUNT/ideaa-pairs-d9-a3s1101-k3run1/pairs_out/w1']\n"}
+,{"stream_name":"stdout","time":33.559555048,"data":"[entry 2026-12-15T10:37:25Z +   0.5 min] earlier states: 6, each with the marker of model A3_1101\n"}
+,{"stream_name":"stdout","time":33.559585046,"data":"[entry 2026-12-15T10:37:25Z +   0.5 min] START src/pq_dual.py (stopped at the latest 325.0 min after the start)\n"}
+,{"stream_name":"stdout","time":92.545344581,"data":"[dual 2026-12-15T10:38:24Z +   58.8s] earlier notebooks merged: 326 blocks recorded; 242 without a record (card 0: 124, card 1: 118)\n"}
+,{"stream_name":"stdout","time":94.580799449,"data":"[dual 2026-12-15T10:38:26Z +   60.8s] torch.cuda.device_count() = 2\n"}
+,{"stream_name":"stdout","time":94.580826741,"data":"[dual 2026-12-15T10:38:26Z +   60.8s] cross-check reference: stored record (the enumeration's)\n"}
+,{"stream_name":"stdout","time":94.580832004,"data":"[dual 2026-12-15T10:38:26Z +   60.8s] cross-check: both cards evaluate X-0000\n"}
+,{"stream_name":"stdout","time":549.622936238,"data":"[dual 2026-12-15T10:46:01Z +  515.9s] cross-check passed: the two cards and the stored record are identical on X-0000\n"}
+,{"stream_name":"stdout","time":16910.833964457,"data":"[dual 2026-12-15T15:18:42Z +16877.1s] PAIRS AT d = 9 (PLAN_ESTUDIO_PAREJAS_D9.md + amendment 1) -- two cards (amendment 1)\n"}
+,{"stream_name":"stdout","time":16910.834002014,"data":"[dual 2026-12-15T15:18:42Z +16877.1s] exit 0 (workers [0, 0])\n"}
+,{"stream_name":"stdout","time":16910.834007799,"data":"[dual 2026-12-15T15:18:42Z +16877.1s] case (c): the enumeration is incomplete: 112787151 of 141562404 pairs evaluated (fraction 0.796731; X 1.000000, Z 0.593428) and none of them is a failing set in double precision; no claim of exhaustiveness is made\n"}
+,{"stream_name":"stdout","time":16910.834023042,"data":"[dual 2026-12-15T15:18:42Z +16877.1s] blocks recorded 452 of 568; X 284 of 284, Z 168 of 284\n"}
+,{"stream_name":"stdout","time":16910.834028018,"data":"[dual 2026-12-15T15:18:42Z +16877.1s] ledger (own; never added to rule 3's): {\"f64:crosscheck\": 10392, \"f64:pairs\": 1246261, \"f64:port_check\": 2304, \"f64:rule2\": 18, \"f64:selfcheck\": 0, \"interval\": 0, \"screen:crosscheck\": 1000000, \"screen:pairs\": 113287151, \"screen:port_check\": 2304, \"screen:rule2\": 18, \"screen:selfcheck\": 3564}\n"}
+,{"stream_name":"stdout","time":16910.857504599,"data":"[entry 2026-12-15T15:18:42Z + 281.8 min] END src/pq_dual.py: exit code 0\n"}
+,{"stream_name":"stderr","time":16916.459034649,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":16916.459061806,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":16916.67605119,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":16916.676076347,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":16917.472620163,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":16918.462173937,"data":"[NbConvertApp] Writing 374834 bytes to __results__.html\n"}
+]

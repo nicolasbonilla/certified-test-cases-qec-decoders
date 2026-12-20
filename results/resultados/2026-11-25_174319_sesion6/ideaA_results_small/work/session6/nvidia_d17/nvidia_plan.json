@@ -1,0 +1,30 @@
+{
+  "bases": "X,Z",
+  "distance": 17,
+  "distinct_hits_sent": 256,
+  "file": "/kaggle/temp/ideaA_work/session6/search_d17/s6_fast_d17_hits_for_nvidia.npz",
+  "file_sha256": "3ccb033bbc3b627ec47c2fe5fe88e601b362f55314d7e8154b2845ac5920c829",
+  "hits_per_basis": {
+    "X": 128,
+    "Z": 128
+  },
+  "ledger_passes_meaning": "rows x bases x 2 p x 5 (fp64, asshipped, asshipped_nocompile, the unmodified program with and without torch.compile), reserved in the ledger of rule 3 BEFORE the dump is launched: a run of NVIDIA's code that crashes is already paid (PLAN_SESION_6.md section 2)",
+  "ledger_passes_to_reserve": 5120,
+  "ledger_reserved": 5120,
+  "list_digest": "ccba1c536ce408bf74a348c43daeadd1c709f39fd0885f4356127caf28fa8bad",
+  "meta": "/kaggle/temp/ideaA_work/session6/search_d17/s6_fast_d17_hits_for_nvidia.json",
+  "n_rows": 256,
+  "passes_counted_apart": {
+    "confirm_hits_emulation_fp16": 0,
+    "confirm_hits_my_copy_f64": 256,
+    "nvidia_compile_warmup_rows": 8,
+    "nvidia_hooked_rows": 3072,
+    "nvidia_runs_not_finished": 0,
+    "nvidia_unmodified_program_rows": 2048
+  },
+  "passes_notes": [],
+  "reserved_for_sha256": "3ccb033bbc3b627ec47c2fe5fe88e601b362f55314d7e8154b2845ac5920c829",
+  "reserved_under": "nvidia_rows",
+  "reserved_utc": "2026-11-25T16:16:42Z",
+  "run": true
+}

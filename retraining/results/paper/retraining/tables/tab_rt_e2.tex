@@ -1,0 +1,49 @@
+% tables/tab_rt_e2.tex -- written by paper/retraining/make_retraining_tables.py; do not edit by hand.
+% inputs file SHA-256 46f84399dd688d279eb2d20095312fb7579e5dbcfa1cb6e3a9ec7ffa110dc7dc; written 2026-12-20 03:47 UTC
+
+\begin{table*}[tbp]
+\caption{\textbf{E2 and E4 at $d=9$: logical error rates on the registered shot lists,} the six seed lists of each $p$ pooled (every arm and A0 on the same shots). Ratio: LER(arm)/LER(A0) with its two-sided $95\%$ exact conditional interval. E4: negative flips, shots on which A0 is right and the model wrong; last column: the reverse. PyMatching alone and A0+W are read from A0's files. Every per-seed value, with the exact McNemar test (mid-$p$ secondary) and Newcombe's paired $95\%$ interval, is in data/e2\_per\_seed.csv. n.m.: not measured. $^{*}$Fewer than six seeds.}
+\label{tab:rt_e2}
+\footnotesize
+\begin{ruledtabular}
+\begin{tabular}{llrllrr}
+$p$ & Model & Shots & LER & Ratio to A0 (interval) & E4: only model wrong & Only A0 wrong \\
+\hline
+$0.001$ & A0 & $180\,092\,928$ & $1.06\times10^{-5}$ & -- & -- & -- \\
+ & PyMatching alone & $180\,092\,928$ & $5.33\times10^{-6}$ & -- & -- & -- \\
+ & A0+W & $180\,092\,928$ & $7.82\times10^{-6}$ & -- & -- & -- \\
+ & A1 & $180\,092\,928$ & $1.06\times10^{-5}$ & 0.999 (0.976--1.024) & 261 & 262 \\
+ & A2 & $180\,092\,928$ & $9.94\times10^{-6}$ & 0.942 (0.919--0.966) & 221 & 332 \\
+ & A3 & $180\,092\,928$ & $1.13\times10^{-5}$ & 1.070 (1.031--1.110) & 736 & 603 \\
+ & A4 & $180\,092\,928$ & $1.14\times10^{-5}$ & 1.081 (1.045--1.118) & 643 & 489 \\
+ & A5 & $180\,092\,928$ & $9.87\times10^{-6}$ & 0.935 (0.907--0.964) & 341 & 465 \\
+\hline
+$0.0015$ & A0 & $102\,760\,448$ & $5.87\times10^{-5}$ & -- & -- & -- \\
+ & PyMatching alone & $102\,760\,448$ & $4.07\times10^{-5}$ & -- & -- & -- \\
+ & A0+W & $102\,760\,448$ & $4.98\times10^{-5}$ & -- & -- & -- \\
+ & A1 & $102\,760\,448$ & $5.81\times10^{-5}$ & 0.990 (0.978--1.003) & 745 & 803 \\
+ & A2 & $102\,760\,448$ & $5.53\times10^{-5}$ & 0.943 (0.930--0.956) & 675 & $1\,019$ \\
+ & A3 & $102\,760\,448$ & $6.08\times10^{-5}$ & 1.037 (1.017--1.057) & $1\,992$ & $1\,770$ \\
+ & A4 & $102\,760\,448$ & $5.94\times10^{-5}$ & 1.013 (0.995--1.030) & $1\,482$ & $1\,406$ \\
+ & A5 & $102\,760\,448$ & $5.57\times10^{-5}$ & 0.950 (0.934--0.966) & $1\,067$ & $1\,369$ \\
+\hline
+$0.003$ & A0 & $12\,976\,128$ & $1.23\times10^{-3}$ & -- & -- & -- \\
+ & PyMatching alone & $12\,976\,128$ & $1.25\times10^{-3}$ & -- & -- & -- \\
+ & A0+W & $12\,976\,128$ & $1.24\times10^{-3}$ & -- & -- & -- \\
+ & A1 & $12\,976\,128$ & $1.23\times10^{-3}$ & 0.993 (0.986--1.001) & $1\,901$ & $2\,008$ \\
+ & A2 & $12\,976\,128$ & $1.19\times10^{-3}$ & 0.967 (0.959--0.975) & $1\,864$ & $2\,392$ \\
+ & A3 & $12\,976\,128$ & $1.24\times10^{-3}$ & 1.003 (0.992--1.014) & $4\,040$ & $3\,996$ \\
+ & A4 & $12\,976\,128$ & $1.22\times10^{-3}$ & 0.987 (0.977--0.996) & $2\,897$ & $3\,107$ \\
+ & A5 & $12\,976\,128$ & $1.20\times10^{-3}$ & 0.972 (0.963--0.981) & $2\,673$ & $3\,124$ \\
+\hline
+$0.006$ & A0 & $786\,432$ & 0.0251 & -- & -- & -- \\
+ & PyMatching alone & $786\,432$ & 0.0295 & -- & -- & -- \\
+ & A0+W & $786\,432$ & 0.0254 & -- & -- & -- \\
+ & A1 & $786\,432$ & 0.0249 & 0.994 (0.987--1.001) & $2\,398$ & $2\,525$ \\
+ & A2 & $786\,432$ & 0.0249 & 0.993 (0.986--1.000) & $2\,556$ & $2\,694$ \\
+ & A3 & $786\,432$ & 0.0254 & 1.013 (1.003--1.022) & $4\,452$ & $4\,204$ \\
+ & A4 & $786\,432$ & 0.0249 & 0.992 (0.984--1.000) & $3\,138$ & $3\,300$ \\
+ & A5 & $786\,432$ & 0.0251 & 0.999 (0.991--1.008) & $3\,404$ & $3\,419$ \\
+\end{tabular}
+\end{ruledtabular}
+\end{table*}

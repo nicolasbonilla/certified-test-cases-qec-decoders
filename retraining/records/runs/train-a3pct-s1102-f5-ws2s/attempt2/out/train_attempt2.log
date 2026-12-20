@@ -1,0 +1,387 @@
+==========================================
+Local run
+==========================================
+workflow.task: train
+config: config_public
+GPUS: 2 (CUDA_VISIBLE_DEVICES=0)
+output: /work/train/nvout_a2/p6_A3PCT_s1102
+logs: /work/train/nvout_a2/logs/p6_A3PCT_s1102_20261212_073600
+overrides: hydra.run.dir=/work/train/nvout_a2/p6_A3PCT_s1102
+==========================================
+[P6] determinism: {"configured": true, "cublas_workspace_config": ":4096:8", "cudnn_benchmark": false, "cudnn_deterministic": true, "tf32_cudnn": true, "tf32_matmul": true, "use_deterministic_algorithms": true, "warn_only": true}
+Effective workflow.task: train
+Using LR scheduler type: warmup_then_decay
+Rank 1 running on cuda:0
+Config summary:
+batch_schedule:
+  enabled: true
+  end_epoch: 0
+  final: 2048
+  initial: 2048
+  start_epoch: 0
+code: surface
+data:
+  code_rotation: XV
+  decompose_y: true
+  enable_correlated_pymatching: false
+  error_mode: circuit_level_surface_custom
+  max_passes_w1: 8
+  max_passes_w2: 4
+  noise_model:
+    p_cnot_IX: 0.0002
+    p_cnot_IY: 0.0002
+    p_cnot_IZ: 0.0002
+    p_cnot_XI: 0.0002
+    p_cnot_XX: 0.0002
+    p_cnot_XY: 0.0002
+    p_cnot_XZ: 0.0002
+    p_cnot_YI: 0.0002
+    p_cnot_YX: 0.0002
+    p_cnot_YY: 0.0002
+    p_cnot_YZ: 0.0002
+    p_cnot_ZI: 0.0002
+    p_cnot_ZX: 0.0002
+    p_cnot_ZY: 0.0002
+    p_cnot_ZZ: 0.0002
+    p_idle_cnot_X: 0.001
+    p_idle_cnot_Y: 0.001
+    p_idle_cnot_Z: 0.001
+    p_idle_spam_X: 0.001996
+    p_idle_spam_Y: 0.001996
+    p_idle_spam_Z: 0.001996
+    p_meas_X: 0.002
+    p_meas_Z: 0.002
+    p_prep_X: 0.002
+    p_prep_Z: 0.002
+  num_he_cycles: 1
+  p_error: null
+  p_max: 0.006
+  p_min: 0.001
+  precomputed_frames_dir: /work/train/repo_a2/frames_data
+  skip_noise_upscaling: false
+  timelike_he: true
+  use_compile: false
+  use_multiple_patches: false
+  use_parallel_spacelike: false
+  use_weight2_timelike: false
+data_method: train
+datapipe: memory
+distance: 9
+early_stopping:
+  enabled: true
+  patience: 100
+ema:
+  decay: 0.0001
+  use_ema: true
+enable_bf16: false
+enable_cudnn_benchmark: true
+enable_cudnn_tf32: true
+enable_fp16: true
+enable_matmul_tf32: true
+exp_tag: p6_A3PCT_s1102
+hydra:
+  output_subdir: hydra
+  run:
+    dir: ${output}
+job_start_datetime: Sat Dec 12 07:36:00 UTC 2026
+job_start_timestamp: 1797060960.0
+job_time_limit_seconds: null
+load_checkpoint: true
+lr_scheduler:
+  gamma: 0.7
+  milestones:
+  - 0.25
+  - 0.5
+  - 1.0
+  min_lr: 1.0e-06
+  type: warmup_then_decay
+  warmup_steps: 100
+meas_basis: both
+model:
+  activation: gelu
+  dropout_p: 0.05
+  input_channels: 4
+  kernel_size:
+  - 3
+  - 3
+  - 3
+  - 3
+  num_filters:
+  - 128
+  - 128
+  - 128
+  - 4
+  out_channels: 4
+  version: predecoder_memory_v1
+model_id: 1
+multiple_distances: null
+multiple_rounds: null
+n_rounds: 9
+optimizer:
+  beta2: 0.95
+  lr: 3.0e-05
+  weight_decay: 1.0e-07
+optimizer_type: Lion
+output: /work/train/nvout_a2/${exp_tag}
+resume_dir: /work/train/nvout_a2/${exp_tag}/models
+test:
+  dataloader:
+    batch_size: 2048
+    num_workers: 4
+    persistent_workers: true
+    prefetch_factor: 2
+  distance: 7
+  meas_basis_test: both
+  n_rounds: 7
+  noise_model: train
+  num_samples: 8192
+  p_error: 0.006
+  per_round: false
+  sampler:
+    drop_last: false
+    shuffle: false
+  sampling_mode: threshold
+  syn_red: full
+  temperature: 0.0
+  temperature_data: null
+  temperature_syn: null
+  th_data: 0.0
+  th_syn: 0.0
+  trials: 1
+  use_model_checkpoint: -1
+threshold:
+  distances:
+  - 5
+  - 7
+  - 9
+  - 11
+  - 13
+  n_rounds: null
+  p_values:
+  - 0.002
+  - 0.003
+  - 0.004
+  - 0.005
+  - 0.006
+  - 0.007
+  - 0.008
+time_based_early_stopping:
+  enabled: false
+  safety_margin_minutes: 5
+torch_compile: false
+torch_compile_mode: default
+train:
+  accumulate_steps: 2
+  checkpoint_interval: 1
+  epochs: 1
+  num_samples: 20000000
+  save_every_datasets: 5
+use_multiple_patches: false
+val:
+  num_samples: 65536
+  threshold: 0.5
+  trials: 1
+validation_ler: true
+workflow:
+  task: train
+
+Rank 0 running on cuda:0
+[Evaluation] Using Stim-based surface-code validation functions
+================================================================================
+🚀 Setting up on-the-fly data generation
+================================================================================
+🎲 Random base seed for this session: 1102
+[Train] Using explicit noise_model from config (25p). p_error/p_min/p_max sizing placeholder -> 0.005
+[Train] configured noise_model summary: NoiseModel(prep=[X:0.0020, Z:0.0020], meas=[X:0.0020, Z:0.0020], idle_cnot=[X:0.0010, Y:0.0010, Z:0.0010], idle_spam=[X:0.0020, Y:0.0020, Z:0.0020], cnot_total=0.0030)
+[Train] training noise_model summary: NoiseModel(prep=[X:0.0040, Z:0.0040], meas=[X:0.0040, Z:0.0040], idle_cnot=[X:0.0020, Y:0.0020, Z:0.0020], idle_spam=[X:0.0040, Y:0.0040, Z:0.0040], cnot_total=0.0060)
+[Train] training noise upscaling: Upscaled training noise: max_group=0.003 -> target=6.0e-03 (scale=2). Evaluation uses user-specified noise model as-is.
+[Train] training noise grouped totals: max_group=0.006, prep_X=0.004, prep_Z=0.004, meas_X=0.004, meas_Z=0.004, idle_cnot=0.006, idle_spam_effective=0.005988, cnot=0.006
+[Train] noise_model idle semantics: bulk/CNOT-layer idles use p_idle_cnot_*, data-idle during ancilla prep/reset uses p_idle_spam_*, data-idle during ancilla measurement is ignored.
+[Train] noise_model totals: idle_cnot_total=0.006, idle_spam_total=0.011976, cnot_total=0.006
+[QCDataGeneratorTorch] precomputed DEM metadata mismatch (missing p artifact for basis X) -> building in-memory DEM bundle at p=0.005, noise_model=25p
+[QCDataGeneratorTorch] Initialized (d=9, r=9, basis=both, device=cuda:0)
+[QCDataGeneratorTorch] precomputed DEM metadata mismatch (missing p artifact for basis X) -> building in-memory DEM bundle at p=0.005, noise_model=25p
+[QCDataGeneratorTorch] precomputed DEM metadata mismatch (missing p artifact for basis X) -> building in-memory DEM bundle at p=0.005, noise_model=25p
+[QCDataGeneratorTorch] precomputed DEM metadata mismatch (missing p artifact for basis X) -> building in-memory DEM bundle at p=0.005, noise_model=25p
+[QCDataGeneratorTorch] precomputed DEM metadata mismatch (missing p artifact for basis X) -> building in-memory DEM bundle at p=0.005, noise_model=25p
+[QCDataGeneratorTorch] precomputed DEM metadata mismatch (missing p artifact for basis X) -> building in-memory DEM bundle at p=0.005, noise_model=25p
+[QCDataGeneratorTorch] precomputed DEM metadata mismatch (missing p artifact for basis X) -> building in-memory DEM bundle at p=0.005, noise_model=25p
+[QCDataGeneratorTorch] precomputed DEM metadata mismatch (missing p artifact for basis X) -> building in-memory DEM bundle at p=0.005, noise_model=25p
+[P6] wiring: {"base_seed": 1102, "batch_hashes_first_steps": 20, "fixed": {"frac": 0.05, "npz": "pool_A3PCT.npz", "per_gpu_batch": 2048, "pool_arrays_sha256": "0c056d9d9e1a17babb4f31f1f3d08b2b59befa687e463edb6644cae1a4468320", "pool_sizes": {"X": 170, "Z": 124}}, "mix_member_0.006_equals_A1_noise": {"X": true, "Z": true}, "noise": "mix (0.001, 0.0015, 0.002, 0.003, 0.006) (noise_mix.py)", "rank": 0, "validation": "config noise model (p = 0.003, not upscaled), same for every arm", "world_size": 2}
+✅ Data generator initialized successfully
+================================================================================
+---- [dem_sampling] Using cuST BitMatrixSampler path (max_shots=1024, gpu_native=True, matrix=sparse CSR, device_id=0)
+/work/train/repo_a2/code/qec/surface_code/homological_equivalence_torch.py:1948: RuntimeWarning: Int8 GEMM failed on cuda:0, permanently falling back to float32 for weight reduction: "addmm_cuda" not implemented for 'Char'
+  cfg = _weight_reduction(cfg, cache)
+[2026-12-12 07:36:13,813][checkpoint][INFO] - Loaded model state dict /work/train/nvout_a2/p6_A3PCT_s1102/models/PreDecoderModelMemory_v1.0.0.pt to cuda:0
+[2026-12-12 07:36:13,813][checkpoint][WARNING] - Could not find valid checkpoint file, skipping load
+---- [dem_sampling] Using cuST BitMatrixSampler path (max_shots=1024, gpu_native=True, matrix=sparse CSR, device_id=0)
+/work/train/repo_a2/code/qec/surface_code/homological_equivalence_torch.py:1948: RuntimeWarning: Int8 GEMM failed on cuda:0, permanently falling back to float32 for weight reduction: "addmm_cuda" not implemented for 'Char'
+  cfg = _weight_reduction(cfg, cache)
+[2026-12-12 07:36:14,175][checkpoint][WARNING] - Could not find valid checkpoint file, skipping load
+Model summary:
+==========================================================================================
+Layer (type:depth-idx)                   Output Shape              Param #
+==========================================================================================
+PreDecoderModelMemory_v1                 [1, 4, 9, 9, 9]           --
+├─Sequential: 1-1                        [1, 4, 9, 9, 9]           --
+│    └─Conv3d: 2-1                       [1, 128, 9, 9, 9]         13,952
+│    └─Dropout3d: 2-2                    [1, 128, 9, 9, 9]         --
+│    └─GELU: 2-3                         [1, 128, 9, 9, 9]         --
+│    └─Conv3d: 2-4                       [1, 128, 9, 9, 9]         442,496
+│    └─Dropout3d: 2-5                    [1, 128, 9, 9, 9]         --
+│    └─GELU: 2-6                         [1, 128, 9, 9, 9]         --
+│    └─Conv3d: 2-7                       [1, 128, 9, 9, 9]         442,496
+│    └─Dropout3d: 2-8                    [1, 128, 9, 9, 9]         --
+│    └─GELU: 2-9                         [1, 128, 9, 9, 9]         --
+│    └─Conv3d: 2-10                      [1, 4, 9, 9, 9]           13,828
+==========================================================================================
+Total params: 912,772
+Trainable params: 912,772
+Non-trainable params: 0
+Total mult-adds (Units.MEGABYTES): 665.41
+==========================================================================================
+Input size (MB): 0.01
+Forward/backward pass size (MB): 2.26
+Params size (MB): 3.65
+Estimated Total Size (MB): 5.93
+==========================================================================================
+
+Calculating total_steps with 20,000,000 samples per epoch
+Learning Rate Scheduler: warmup_then_decay, Total steps: 2,441
+[2026-12-12 07:36:14,307][checkpoint][WARNING] - Could not find valid checkpoint file, skipping load
+[2026-12-12 07:36:14,307][checkpoint][WARNING] - Could not find valid checkpoint file, skipping load
+[P6] checkpoints in /work/ckpt every 100 updates (accumulate_steps 2)
+[P6] fresh_start {"fingerprint": {"env": {"cuda": "12.8", "cudnn": 91900, "driver": "580.178.04", "gpu": "NVIDIA L4", "python": "3.12.3", "torch": "2.11.0+cu128"}, "strict": {"accumulate_steps": 2, "backend": "gloo", "batch_schedule": [2048, 2048], "ckpt_every_updates": 100, "deterministic": true, "enable_fp16": true, "epochs": 1, "image": "projects/deeplearning-platform-release/global/images/pytorch-2-9-cu129-ubuntu-2404-nvidia-580-v20261125", "lr": 3e-05, "run": {"arm": "A3PCT", "backend": "gloo", "code_manifest_sha256": "0ac2c6dbd6ec56202c0b03085307a2e0e3f78d34f60e0e758a8e8a489a153a0d", "data_manifest_sha256": "4ca842e16575388cc20fee025d36f2894e076532eb17105a8dad8cd2ae9dc202", "epochs": "1", "frac": "0.0500", "n_samples": "20000000", "noise": "mix", "nvidia_commit": "2747f529d7056e20ec3d70870a107801fdc7fa3c", "patch_diff_sha256": "efa4cb54b77319f69de64b4cd3706c4fab53146553e8d642233c1ab6ca592c83", "pool_arrays_sha256": "0c056d9d9e1a17babb4f31f1f3d08b2b59befa687e463edb6644cae1a4468320", "python_stack": "wheels:b0f7ef0f38937423ca501e5933e72771c6f221ebd3573f23f4fccf4ead1a9bf5", "seed": "1102", "shared_gpu": "1", "venue": "gcp-l4x1-shared"}, "shared_gpu": true, "train_num_samples": 20000000, "variant": {"a0_pt_sha256": "11eb2d818410f7c0e599039375f846c297936415c4648806d8225117da474b66", "alpha": 1.0, "beta": 5.0, "correct": "released model's logit >= 0 equals the target element", "name": "pct", "teacher": "released model, eval mode, same autocast as training"}, "wiring": {"base_seed": 1102, "batch_hashes_first_steps": 20, "fixed": {"frac": 0.05, "npz": "pool_A3PCT.npz", "per_gpu_batch": 2048, "pool_arrays_sha256": "0c056d9d9e1a17babb4f31f1f3d08b2b59befa687e463edb6644cae1a4468320", "pool_sizes": {"X": 170, "Z": 124}}, "mix_member_0.006_equals_A1_noise": {"X": true, "Z": true}, "noise": "mix (0.001, 0.0015, 0.002, 0.003, 0.006) (noise_mix.py)", "validation": "config noise model (p = 0.003, not upscaled), same for every arm", "world_size": 2}, "world_size": 2}}}
+Device cuda:0, epoch 0:
+[Epoch 0] Effective batch size = per_device × accumulate_steps × world_size
+[Epoch 0] Effective batch size: 8192 (2048 × 2 × 2)
+train_epoch_generator: Starting 4882 batches...
+[Epoch 0] Batch 0/4882 | Elapsed: 1.0s
+[Epoch 0] Batch 1/4882 | Loss: 0.01228 | Elapsed: 2.7s | Per-batch: 2682.6ms | ETA: 13093.6s
+[Epoch 0] Batch 200/4882 | Loss: 0.02719 | Elapsed: 329.0s | Per-batch: 1645.0ms | ETA: 7702.0s
+[Epoch 0] Batch 400/4882 | Loss: 0.02754 | Elapsed: 652.4s | Per-batch: 1617.1ms | ETA: 7247.6s
+[Epoch 0] Batch 600/4882 | Loss: 0.02698 | Elapsed: 970.1s | Per-batch: 1588.7ms | ETA: 6802.6s
+[Epoch 0] Batch 800/4882 | Loss: 0.02670 | Elapsed: 1290.5s | Per-batch: 1601.6ms | ETA: 6537.7s
+[Epoch 0] Batch 1000/4882 | Loss: 0.02569 | Elapsed: 1602.2s | Per-batch: 1558.6ms | ETA: 6050.7s
+[Epoch 0] Batch 1200/4882 | Loss: 0.02513 | Elapsed: 1915.2s | Per-batch: 1565.0ms | ETA: 5762.4s
+[Epoch 0] Batch 1400/4882 | Loss: 0.02499 | Elapsed: 2231.0s | Per-batch: 1579.2ms | ETA: 5498.7s
+[Epoch 0] Batch 1600/4882 | Loss: 0.02469 | Elapsed: 2548.0s | Per-batch: 1584.7ms | ETA: 5201.1s
+[Epoch 0] Batch 1800/4882 | Loss: 0.02463 | Elapsed: 2864.9s | Per-batch: 1584.7ms | ETA: 4884.0s
+[Epoch 0] Batch 2000/4882 | Loss: 0.02448 | Elapsed: 3182.4s | Per-batch: 1587.2ms | ETA: 4574.2s
+[Epoch 0] Batch 2200/4882 | Loss: 0.02427 | Elapsed: 3493.2s | Per-batch: 1554.1ms | ETA: 4168.0s
+[Epoch 0] Batch 2400/4882 | Loss: 0.02443 | Elapsed: 3814.8s | Per-batch: 1608.2ms | ETA: 3991.5s
+[Epoch 0] Batch 2600/4882 | Loss: 0.02436 | Elapsed: 4132.6s | Per-batch: 1589.1ms | ETA: 3626.4s
+[Epoch 0] Batch 2800/4882 | Loss: 0.02452 | Elapsed: 4456.1s | Per-batch: 1617.3ms | ETA: 3367.3s
+[Epoch 0] Batch 3000/4882 | Loss: 0.02452 | Elapsed: 4774.0s | Per-batch: 1589.6ms | ETA: 2991.7s
+[Epoch 0] Batch 3200/4882 | Loss: 0.02436 | Elapsed: 5085.0s | Per-batch: 1554.7ms | ETA: 2615.1s
+[Epoch 0] Batch 3400/4882 | Loss: 0.02431 | Elapsed: 5400.8s | Per-batch: 1579.4ms | ETA: 2340.7s
+[Epoch 0] Batch 3600/4882 | Loss: 0.02428 | Elapsed: 5717.3s | Per-batch: 1582.4ms | ETA: 2028.6s
+[Epoch 0] Batch 3800/4882 | Loss: 0.02418 | Elapsed: 6029.8s | Per-batch: 1562.2ms | ETA: 1690.3s
+[Epoch 0] Batch 4000/4882 | Loss: 0.02431 | Elapsed: 6351.5s | Per-batch: 1608.5ms | ETA: 1418.7s
+[Epoch 0] Batch 4200/4882 | Loss: 0.02430 | Elapsed: 6668.7s | Per-batch: 1586.2ms | ETA: 1081.8s
+[Epoch 0] Batch 4400/4882 | Loss: 0.02429 | Elapsed: 6984.5s | Per-batch: 1579.0ms | ETA: 761.1s
+[Epoch 0] Batch 4600/4882 | Loss: 0.02423 | Elapsed: 7298.1s | Per-batch: 1568.1ms | ETA: 442.2s
+[Epoch 0] Batch 4800/4882 | Loss: 0.02426 | Elapsed: 7615.7s | Per-batch: 1587.8ms | ETA: 130.2s
+train_epoch_generator: Completed 4882 batches in 7745.6s (1586.6ms/batch), avg_loss=0.02428
+[Validation] Starting validation with data generator, 16 batches...
+[Validation] Completed 16 batches in 20.1s (1257.2ms/batch), avg_vloss=0.00337
+[P6] finished {"ema_tensors_sha256": "29fe037c6d68bf761caa5b88d31f5c91e19bb5137f6136567bc9adde5868cd17", "g": 4882, "global_step": 2428}
+[Syndrome Density] Skipped (PREDECODER_DISABLE_SDR=1)
+[LER Validation] Computing logical error rate...
+[LER Config] ONNX_WORKFLOW=torch-only | torch.compile=off(env) | channels_last_3d=on | prefetcher=on | timing=off
+Creating Stim inference datapipe: d=7, n_rounds=7, num_samples=4096, error_mode=circuit_level_surface_custom, test.noise_model=train, p_error=0.006, measure_basis=X, code_rotation=XV
+[Inference] Using explicit noise_model (25p): NoiseModel(prep=[X:0.0020, Z:0.0020], meas=[X:0.0020, Z:0.0020], idle_cnot=[X:0.0010, Y:0.0010, Z:0.0010], idle_spam=[X:0.0020, Y:0.0020, Z:0.0020], cnot_total=0.0030)
+[DEM Timing] build=0.02s decode=0.03s (basis=X, batches=2)
+[LER Config] ONNX_WORKFLOW=torch-only | torch.compile=off(env) | channels_last_3d=on | prefetcher=on | timing=off
+Creating Stim inference datapipe: d=7, n_rounds=7, num_samples=4096, error_mode=circuit_level_surface_custom, test.noise_model=train, p_error=0.006, measure_basis=Z, code_rotation=XV
+[Inference] Using explicit noise_model (25p): NoiseModel(prep=[X:0.0020, Z:0.0020], meas=[X:0.0020, Z:0.0020], idle_cnot=[X:0.0010, Y:0.0010, Z:0.0010], idle_spam=[X:0.0020, Y:0.0020, Z:0.0020], cnot_total=0.0030)
+[DEM Timing] build=0.02s decode=0.03s (basis=Z, batches=2)
+[LER Validation] Logical error rate: 0.001953 | LER reduction factor: 1.2098x | PyMatching speedup: 1.716x | PyMatching latency (µs/round, single-shot): 2.498 -> 1.453
+[2026-12-12 09:45:53] LOSS train 0.02427 valid 0.00336 LER 0.001953
+[2026-12-12 09:45:53,367][checkpoint][INFO] - Saved model state dictionary: /work/train/nvout_a2/p6_A3PCT_s1102/models/best_model/PreDecoderModelMemory_v1.0.1.pt
+[2026-12-12 09:45:53,372][checkpoint][INFO] - Saved training checkpoint: /work/train/nvout_a2/p6_A3PCT_s1102/models/best_model/checkpoint.0.1.pt
+[2026-12-12 09:45:53] Best metric 0.001953, Epochs since best: 0, Epoch time 129.7m
+[2026-12-12 09:45:53,554][checkpoint][INFO] - Saved model state dictionary: /work/train/nvout_a2/p6_A3PCT_s1102/models/PreDecoderModelMemory_v1.0.1.pt
+[2026-12-12 09:45:53,559][checkpoint][INFO] - Saved training checkpoint: /work/train/nvout_a2/p6_A3PCT_s1102/models/checkpoint.0.1.pt
+Exception ignored in: <function _ManagedOptions.__del__ at 0x7bbc63fc94e0>
+Traceback (most recent call last):
+  File "/work/venv/lib/python3.12/site-packages/cuquantum/stabilizer/_options.py", line 162, in __del__
+  File "/work/venv/lib/python3.12/site-packages/nvmath/memory.py", line 51, in free
+RuntimeError: The buffer has already been freed.
+Exception ignored in: <function _ManagedOptions.__del__ at 0x7bbc63fc94e0>
+Traceback (most recent call last):
+  File "/work/venv/lib/python3.12/site-packages/cuquantum/stabilizer/_options.py", line 162, in __del__
+  File "/work/venv/lib/python3.12/site-packages/nvmath/memory.py", line 51, in free
+RuntimeError: The buffer has already been freed.
+Exception ignored in: <function _ManagedOptions.__del__ at 0x7bbc63fc94e0>
+Traceback (most recent call last):
+  File "/work/venv/lib/python3.12/site-packages/cuquantum/stabilizer/_options.py", line 162, in __del__
+  File "/work/venv/lib/python3.12/site-packages/nvmath/memory.py", line 51, in free
+RuntimeError: The buffer has already been freed.
+Exception ignored in: <function _ManagedOptions.__del__ at 0x7bbc63fc94e0>
+Traceback (most recent call last):
+  File "/work/venv/lib/python3.12/site-packages/cuquantum/stabilizer/_options.py", line 162, in __del__
+  File "/work/venv/lib/python3.12/site-packages/nvmath/memory.py", line 51, in free
+RuntimeError: The buffer has already been freed.
+Exception ignored in: <function _ManagedOptions.__del__ at 0x7bbc63fc94e0>
+Traceback (most recent call last):
+  File "/work/venv/lib/python3.12/site-packages/cuquantum/stabilizer/_options.py", line 162, in __del__
+  File "/work/venv/lib/python3.12/site-packages/nvmath/memory.py", line 51, in free
+RuntimeError: The buffer has already been freed.
+Exception ignored in: <function _ManagedOptions.__del__ at 0x7bbc63fc94e0>
+Traceback (most recent call last):
+  File "/work/venv/lib/python3.12/site-packages/cuquantum/stabilizer/_options.py", line 162, in __del__
+  File "/work/venv/lib/python3.12/site-packages/nvmath/memory.py", line 51, in free
+RuntimeError: The buffer has already been freed.
+Exception ignored in: <function _ManagedOptions.__del__ at 0x7bbc63fc94e0>
+Traceback (most recent call last):
+  File "/work/venv/lib/python3.12/site-packages/cuquantum/stabilizer/_options.py", line 162, in __del__
+  File "/work/venv/lib/python3.12/site-packages/nvmath/memory.py", line 51, in free
+RuntimeError: The buffer has already been freed.
+Exception ignored in: <function _ManagedOptions.__del__ at 0x7bbc63fc94e0>
+Traceback (most recent call last):
+  File "/work/venv/lib/python3.12/site-packages/cuquantum/stabilizer/_options.py", line 162, in __del__
+  File "/work/venv/lib/python3.12/site-packages/nvmath/memory.py", line 51, in free
+RuntimeError: The buffer has already been freed.
+Exception ignored in: <function _ManagedOptions.__del__ at 0x76aad5500d60>
+Traceback (most recent call last):
+  File "/work/venv/lib/python3.12/site-packages/cuquantum/stabilizer/_options.py", line 162, in __del__
+  File "/work/venv/lib/python3.12/site-packages/nvmath/memory.py", line 51, in free
+RuntimeError: The buffer has already been freed.
+Exception ignored in: <function _ManagedOptions.__del__ at 0x76aad5500d60>
+Traceback (most recent call last):
+  File "/work/venv/lib/python3.12/site-packages/cuquantum/stabilizer/_options.py", line 162, in __del__
+  File "/work/venv/lib/python3.12/site-packages/nvmath/memory.py", line 51, in free
+RuntimeError: The buffer has already been freed.
+Exception ignored in: <function _ManagedOptions.__del__ at 0x76aad5500d60>
+Traceback (most recent call last):
+  File "/work/venv/lib/python3.12/site-packages/cuquantum/stabilizer/_options.py", line 162, in __del__
+  File "/work/venv/lib/python3.12/site-packages/nvmath/memory.py", line 51, in free
+RuntimeError: The buffer has already been freed.
+Exception ignored in: <function _ManagedOptions.__del__ at 0x76aad5500d60>
+Traceback (most recent call last):
+  File "/work/venv/lib/python3.12/site-packages/cuquantum/stabilizer/_options.py", line 162, in __del__
+  File "/work/venv/lib/python3.12/site-packages/nvmath/memory.py", line 51, in free
+RuntimeError: The buffer has already been freed.
+Exception ignored in: <function _ManagedOptions.__del__ at 0x76aad5500d60>
+Traceback (most recent call last):
+  File "/work/venv/lib/python3.12/site-packages/cuquantum/stabilizer/_options.py", line 162, in __del__
+  File "/work/venv/lib/python3.12/site-packages/nvmath/memory.py", line 51, in free
+RuntimeError: The buffer has already been freed.
+Exception ignored in: <function _ManagedOptions.__del__ at 0x76aad5500d60>
+Traceback (most recent call last):
+  File "/work/venv/lib/python3.12/site-packages/cuquantum/stabilizer/_options.py", line 162, in __del__
+  File "/work/venv/lib/python3.12/site-packages/nvmath/memory.py", line 51, in free
+RuntimeError: The buffer has already been freed.
+Exception ignored in: <function _ManagedOptions.__del__ at 0x76aad5500d60>
+Traceback (most recent call last):
+  File "/work/venv/lib/python3.12/site-packages/cuquantum/stabilizer/_options.py", line 162, in __del__
+  File "/work/venv/lib/python3.12/site-packages/nvmath/memory.py", line 51, in free
+RuntimeError: The buffer has already been freed.
+Exception ignored in: <function _ManagedOptions.__del__ at 0x76aad5500d60>
+Traceback (most recent call last):
+  File "/work/venv/lib/python3.12/site-packages/cuquantum/stabilizer/_options.py", line 162, in __del__
+  File "/work/venv/lib/python3.12/site-packages/nvmath/memory.py", line 51, in free
+RuntimeError: The buffer has already been freed.
+Done. Log: /work/train/nvout_a2/logs/p6_A3PCT_s1102_20261212_073600/train.log

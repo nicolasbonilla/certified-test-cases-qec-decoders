@@ -1,0 +1,132 @@
+IDEA A -- SESSION 2 SUMMARY (PLAN_SESION_2.md: the search with 2 to 4 faults, Fast model, d = 9)
+written (UTC): 2026-11-18 06:02:14
+status       : THE SEARCH FOUND 490 HIT(S); CONFIRMATION: DONE: AT LEAST ONE HIT HOLDS IN ALL FOUR OF NVIDIA'S AS-SHIPPED RUNS (AT LEAST ONE HIT HOLDS IN ALL FOUR OF NVIDIA'S AS-SHIPPED RUNS: still only a candidate for a case (rule 4 asks for steps 3 and 4 of the plan))
+reason       : each hit is only a candidate for a case; the author decides with the numbers (decision date 2026-11-29)
+minutes used : 78 of the 540 allowed
+graphics card: Tesla T4 (CUDA compute capability 7.5)
+code hash    : a64e4559f4f90e922bbe369e1d2bf1e432f0d52e456742565afe542c09124c76
+
+FILES THE SESSION RAN UNDER
+  REGLAS_DE_PARADA.md : SHA-256 e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a; accepted: True; acceptance line 111: > **Aceptación:** ACEPTADO por el autor el 16-11-2026
+      text of the 'Segundo cambio' block without that line: SHA-256 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d; pinned in the code: 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d; identical: yes
+  PLAN_SESION_2.md    : SHA-256 7fafe3edc345f7c33f4d32e48dae1d5a209290767b75744417222eeb9a49a62c
+  session 1, comparison summary of the Fast model: /kaggle/working/ideaA_code/session1_inputs/compare_fast_d9_summary.json (SHA-256 cca2a5a4c20ae082ad5f8e79b165b16d475931e0a2128425267d0de9b52c0433, as written by session 1)
+  session 1, single-fault scan summary: /kaggle/working/ideaA_code/session1_inputs/fast_d9_T9_scan_summary.json (SHA-256 8153a68765eef0cc20dea67d3583f30f3d9b8617ab5411642fcae02d758aaba3, as written by session 1)
+  stop rule 1 of the Fast model, from session 1: PASS
+  candidates counted toward rule 3 before this session (PRIOR_EVALUATIONS): 24152 (PLAN_SESION_2.md section 5, D1, fixes 24152: session 1's 23,797 single faults at d = 9 and the 355 of its d = 3 code exercise)
+
+STEPS (name, exit code, seconds; 124 = time limit, 125 = not started, session cap)
+  00_weights_fast    0    0
+  00_model_fast    0    0
+  01_selfcheck    0    26
+  02_search_fast_d9    8    4355
+  03_setup_nvidia    0    44
+  04_dump_hits    0    167
+  05_confirm_hits    30    50
+
+THE SEARCH (stop rules 2 and 3)
+  step 02: HITS FOUND: 490 (the search finished: True); each is only a candidate for a case
+  numbers as PLAN_SESION_2.md fixes them: True; finished: True; stop reason: None; cap of rule 3 reached: False
+  readings and precisions: fixed in PLAN_SESION_2.md section 5 (2026-11-17, evening, before session 2 ran) and followed by the code: D1, rule 3 and session 1: 24,152 prior evaluations (session 1's 23,797 single faults at d = 9 and the 355 of its d = 3 code exercise), the search stops when the total reaches 500,000; D2, section 0: session 1's large outputs are not attached (its two small files travel SHA-256 pinned; the mechanism lists are rebuilt and checked); family A: the exact path is path 1, then the distinct paths of the randomised runs; family B: the chains advance together, the voxels of the score, the mutation draw, duplicate steps, integer acceptance; generators and order; hits and confirmation: the 16-bit emulation inside the search step, NVIDIA's module on at least 256 rows and at most 2,000 distinct hits per basis; section 4, the case below the cap
+  margin of rule 1b: 0.014380839148401492 (stop rule 1b margin from /kaggle/working/ideaA_code/session1_inputs/compare_fast_d9_summary.json); 16-bit emulation: fp16 / separate (from /kaggle/working/ideaA_code/session1_inputs/compare_fast_d9_summary.json)
+  stop rule 2, basis X: decisions equal to 1 on the zero syndrome: 0 (largest decision logit -4.6952834305319815)
+  stop rule 2, basis Z: decisions equal to 1 on the zero syndrome: 0 (largest decision logit -4.7544271347371305)
+  candidates evaluated and stored: 97756; evaluations started (ledger of rule 3): 97756; cap 500000 - prior 24152
+  seconds per candidate in this run: 0.04106191435638341
+  family  basis  budget   evaluated  unused   how it ended
+  A       X      150000   246        149754   candidates exhausted
+  A       Z      150000   246        149754   candidates exhausted
+  B       X      75000    23003      51997    steps done
+  B       Z      75000    24261      50739    steps done
+  C       X      25000    25000      0        budget used
+  C       Z      25000    25000      0        budget used
+  family A, basis X: W_min 33.069227932385864 (9 edges); path 1 is the exact path: True; 20000 runs; 1 distinct minimum-weight paths (max_runs); kept 1; dropped: 0 without a mechanism, 0 with a repeated edge; matcher edges without a mechanism: 0 of 3296
+  family A, basis Z: W_min 33.59485394744581 (9 edges); path 1 is the exact path: True; 20000 runs; 1 distinct minimum-weight paths (max_runs); kept 1; dropped: 0 without a mechanism, 0 with a repeated edge; matcher edges without a mechanism: 0 of 3296
+  family C, basis X: 1039873 pairs share a detector; fraction evaluated 0.024041397362947206
+  family C, basis Z: 1039963 pairs share a detector; fraction evaluated 0.024039316783385563
+  basis X: 48249 candidates; HITS 283; both fail 10; with a decision inside the margin 1563; largest s 17
+      p=0.003: PyMatching alone fails 7 | pipeline fails 288 | pipeline fails and PyMatching alone succeeds (HITS) 281 | both fail 7
+      p=0.006: PyMatching alone fails 11 | pipeline fails 290 | pipeline fails and PyMatching alone succeeds (HITS) 280 | both fail 10
+      my 16-bit emulation (information) on 1842 candidates: decisions differ on 43; p=0.003: emulated pipeline fails where PyMatching alone succeeds on 281 (of which not a hit in double precision: 0); p=0.006: emulated pipeline fails where PyMatching alone succeeds on 280 (of which not a hit in double precision: 0)
+      two independent paths to the detection events: passed True on 481 candidates
+  basis Z: 49507 candidates; HITS 207; both fail 7; with a decision inside the margin 1301; largest s 15
+      p=0.003: PyMatching alone fails 2 | pipeline fails 209 | pipeline fails and PyMatching alone succeeds (HITS) 207 | both fail 2
+      p=0.006: PyMatching alone fails 7 | pipeline fails 209 | pipeline fails and PyMatching alone succeeds (HITS) 202 | both fail 7
+      my 16-bit emulation (information) on 1503 candidates: decisions differ on 42; p=0.003: emulated pipeline fails where PyMatching alone succeeds on 207 (of which not a hit in double precision: 0); p=0.006: emulated pipeline fails where PyMatching alone succeeds on 202 (of which not a hit in double precision: 0)
+      two independent paths to the detection events: passed True on 407 candidates
+  HITS IN ALL: 490
+
+CONFIRMATION WITH NVIDIA'S MODULE (only when there are hits)
+  NVIDIA's repository cloned in this session: yes, at the pinned commit 12bbeb13c5cfc1a064171ac91b07aea61f2eaae8, because the search found hits
+  steps 03-05: DONE: AT LEAST ONE HIT HOLDS IN ALL FOUR OF NVIDIA'S AS-SHIPPED RUNS (AT LEAST ONE HIT HOLDS IN ALL FOUR OF NVIDIA'S AS-SHIPPED RUNS: still only a candidate for a case (rule 4 asks for steps 3 and 4 of the plan))
+  dump of the hits: device cuda; exact tier complete True; deployed 16-bit tier complete; problems 0
+  verdict: AT LEAST ONE HIT HOLDS IN ALL FOUR OF NVIDIA'S AS-SHIPPED RUNS: still only a candidate for a case (rule 4 asks for steps 3 and 4 of the plan)
+  hits examined: 490; confirmed as shipped at some p: 490
+      basis X hit 6 (members [602, 631, 986, 1169]): confirmed as shipped at some p: YES
+      basis X hit 21 (members [631, 803, 986, 1169]): confirmed as shipped at some p: YES
+      basis X hit 22 (members [631, 803, 986, 1352]): confirmed as shipped at some p: YES
+      basis X hit 36 (members [631, 986, 1169, 1352]): confirmed as shipped at some p: YES
+      basis X hit 56 (members [602, 803, 986, 1169]): confirmed as shipped at some p: YES
+      basis X hit 57 (members [602, 803, 986, 1352]): confirmed as shipped at some p: YES
+      basis X hit 61 (members [602, 803, 1169, 1352]): confirmed as shipped at some p: YES
+      basis X hit 71 (members [602, 986, 1169, 1352]): confirmed as shipped at some p: YES
+      basis X hit 72 (members [602, 986, 1169, 1535]): confirmed as shipped at some p: YES
+      basis X hit 91 (members [803, 986, 1169, 1352]): confirmed as shipped at some p: YES
+      basis X hit 92 (members [803, 986, 1169, 1535]): confirmed as shipped at some p: YES
+      basis X hit 93 (members [803, 986, 1169, 1718]): confirmed as shipped at some p: YES
+      basis X hit 95 (members [803, 986, 1352, 1535]): confirmed as shipped at some p: YES
+      basis X hit 101 (members [803, 1169, 1352, 1535]): confirmed as shipped at some p: YES
+      basis X hit 102 (members [803, 1169, 1352, 1718]): confirmed as shipped at some p: YES
+      basis X hit 104 (members [803, 1169, 1535, 1718]): confirmed as shipped at some p: YES
+      basis X hit 111 (members [986, 1169, 1352, 1535]): confirmed as shipped at some p: YES
+      basis X hit 112 (members [986, 1169, 1352, 1718]): confirmed as shipped at some p: YES
+      basis X hit 113 (members [986, 1169, 1352, 1874]): confirmed as shipped at some p: YES
+      basis X hit 114 (members [986, 1169, 1535, 1718]): confirmed as shipped at some p: YES
+      basis X hit 115 (members [986, 1169, 1535, 1874]): confirmed as shipped at some p: YES
+      basis X hit 117 (members [986, 1352, 1535, 1718]): confirmed as shipped at some p: YES
+      basis X hit 118 (members [986, 1352, 1535, 1874]): confirmed as shipped at some p: YES
+      basis X hit 121 (members [1169, 1352, 1535, 1718]): confirmed as shipped at some p: YES
+      basis X hit 122 (members [1169, 1352, 1535, 1874]): confirmed as shipped at some p: YES
+      basis X hit 123 (members [1169, 1352, 1718, 1874]): confirmed as shipped at some p: YES
+      basis X hit 252 (members [631, 986, 1179, 1352]): confirmed as shipped at some p: YES
+      basis X hit 254 (members [803, 986, 1169, 1542]): confirmed as shipped at some p: YES
+      basis X hit 264 (members [602, 816, 986, 1169]): confirmed as shipped at some p: YES
+      basis X hit 285 (members [450, 1169, 1352, 1718]): confirmed as shipped at some p: YES
+      basis Z hit 6 (members [2084, 2138, 2241, 2283]): confirmed as shipped at some p: YES
+      basis Z hit 21 (members [2084, 2138, 2187, 2283]): confirmed as shipped at some p: YES
+      basis Z hit 22 (members [2035, 2138, 2187, 2283]): confirmed as shipped at some p: YES
+      basis Z hit 26 (members [2035, 2084, 2187, 2283]): confirmed as shipped at some p: YES
+      basis Z hit 36 (members [2035, 2084, 2138, 2283]): confirmed as shipped at some p: YES
+      basis Z hit 56 (members [2084, 2138, 2187, 2241]): confirmed as shipped at some p: YES
+      basis Z hit 57 (members [2035, 2138, 2187, 2241]): confirmed as shipped at some p: YES
+      basis Z hit 61 (members [2035, 2084, 2187, 2241]): confirmed as shipped at some p: YES
+      basis Z hit 62 (members [1980, 2084, 2187, 2241]): confirmed as shipped at some p: YES
+      basis Z hit 71 (members [2035, 2084, 2138, 2241]): confirmed as shipped at some p: YES
+      basis Z hit 72 (members [1980, 2084, 2138, 2241]): confirmed as shipped at some p: YES
+      basis Z hit 81 (members [1980, 2035, 2084, 2241]): confirmed as shipped at some p: YES
+      basis Z hit 91 (members [2035, 2084, 2138, 2187]): confirmed as shipped at some p: YES
+      basis Z hit 95 (members [1980, 2035, 2138, 2187]): confirmed as shipped at some p: YES
+      basis Z hit 101 (members [1980, 2035, 2084, 2187]): confirmed as shipped at some p: YES
+      basis Z hit 102 (members [1941, 2035, 2084, 2187]): confirmed as shipped at some p: YES
+      basis Z hit 111 (members [1980, 2035, 2084, 2138]): confirmed as shipped at some p: YES
+      basis Z hit 112 (members [1941, 2035, 2084, 2138]): confirmed as shipped at some p: YES
+      basis Z hit 113 (members [1950, 2035, 2084, 2138]): confirmed as shipped at some p: YES
+      basis Z hit 114 (members [1941, 1980, 2084, 2138]): confirmed as shipped at some p: YES
+      basis Z hit 115 (members [1950, 1980, 2084, 2138]): confirmed as shipped at some p: YES
+      basis Z hit 117 (members [1941, 1980, 2035, 2138]): confirmed as shipped at some p: YES
+      basis Z hit 118 (members [1950, 1980, 2035, 2138]): confirmed as shipped at some p: YES
+      basis Z hit 121 (members [1941, 1980, 2035, 2084]): confirmed as shipped at some p: YES
+      basis Z hit 122 (members [1950, 1980, 2035, 2084]): confirmed as shipped at some p: YES
+      basis Z hit 123 (members [1941, 1950, 2035, 2084]): confirmed as shipped at some p: YES
+      basis Z hit 312 (members [832, 1941, 2084, 2138]): confirmed as shipped at some p: YES
+      basis Z hit 316 (members [1009, 2138, 2241, 2283]): confirmed as shipped at some p: YES
+      basis Z hit 319 (members [1757, 2035, 2084, 2187]): confirmed as shipped at some p: YES
+      basis Z hit 340 (members [257, 1980, 2187, 2241]): confirmed as shipped at some p: YES
+
+FLAGS
+  the search found 490 hit(s): the pipeline fails where PyMatching alone succeeds, in my copy in double precision; they go to the confirmation
+  information, not hits: the search listed 17 candidate(s) on which PyMatching alone and the pipeline both fail at some p, and 2864 with a decision inside the margin of rule 1b (the two lists may overlap, and may include hits; /kaggle/temp/ideaA_work/session2/search_fast_d9/fast_d9_T9_multi_flagged.csv)
+  confirmation: at least one hit holds in NVIDIA's own module as shipped (16 bits, both modes, and its unmodified program twice); rule 4 still asks for steps 3 and 4 of the plan
+
+A hit is only a candidate for a case: rule 4 asks for the confirmation steps of the plan, section 2.
+Nothing was shut down or deleted by the session script.

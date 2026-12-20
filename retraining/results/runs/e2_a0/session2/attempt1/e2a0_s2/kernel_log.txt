@@ -1,0 +1,54 @@
+[   0.00 min] E2 role a0, session 2 (frozen e2_ler.py; Kaggle T4 x2; outputs sealed)
+[   0.00 min] step gpus: rc=0; GPU0 Tesla T4; GPU1 Tesla T4
+[   0.59 min] step code: package manifest 0ac2c6dbd6ec56202c0b03085307a2e0e3f78d34f60e0e758a8e8a489a153a0d = registered; 673 files verified; e2_ler.py f21a8d93d0fa9b99d965af925592f1581af56fc853388e244e0ad28069054be3; eval_common.py a35c4d59c06a0e46e83098223f2ba5bf5bed2f648fbb092f3da95aedd326a0ed
+[   0.59 min] step weights: A0 ising_decoder_surface_code_1_fast_r9_v1.0.77_fp16.safetensors sha256 22db7ad25b584d7588493d6ef815381c8d1263cfb29f212391a591b285ad0a05
+[   0.83 min] step pins: pip rc=0; versions {"cudnn": 92700, "numpy": "2.1.3", "pymatching": "2.4.0", "python": "3.13.16", "scipy": "1.16.3", "stim": "1.16.0", "torch": "2.11.0+cu130", "torch_cuda": "13.0"}
+[   0.87 min] step gpu probe: process gpu0 (CUDA_VISIBLE_DEVICES=0) sees Tesla T4
+[   0.90 min] step gpu probe: process gpu1 (CUDA_VISIBLE_DEVICES=1) sees Tesla T4
+[   0.91 min] step registered lists: 36 registered lists in e2_ler.POINTS; this session runs 5 whole lists; session table names every registered list: True; re-run entries: []
+[   0.91 min] step stim check: rc=0; 10 re-drawn reference chunks identical: True
+list s1102_d9_p0.001: process gpu0, exit code 0, status ok
+list s1102_d9_p0.003: process gpu0, exit code 0, status ok
+list s1102_d9_p0.006: process gpu0, exit code 0, status ok
+list s1103_d9_p0.0015: process gpu1, exit code 0, status ok
+list s1104_d9_p0.0015: process gpu1, exit code 0, status ok
+[ 411.67 min] sha256 44bb2436636bbccfe5e4ec37542e89bf08838546775ad3b58776b818612c3ff6  SEALED_DO_NOT_OPEN/s1102_d9_p0.001/A0__s1102_d9_p0.001.npz
+[ 411.67 min] sha256 ec55b669ea6a47b9be57f30a0500b40ddff5a18c6ad00060e9964da5514e8813  SEALED_DO_NOT_OPEN/s1102_d9_p0.001/e2_stdout.txt
+[ 411.67 min] sha256 f43fa3feaeeabecc616208f17d273d0451293aa54e9995ab0d935ef4773ff1e3  SEALED_DO_NOT_OPEN/s1102_d9_p0.001/lists.json
+[ 411.67 min] sha256 1906c6a3ada4892cac801224fc59de4893eb077b6e12004bf3da4278c3786c4c  SEALED_DO_NOT_OPEN/s1102_d9_p0.001/summary_A0.json
+[ 411.67 min] sha256 5b19127df80c84d639ecc85e8a7fb6356e264eda9e8148cad42e499a875e1bed  SEALED_DO_NOT_OPEN/s1102_d9_p0.001/timing.json
+[ 411.67 min] sha256 8473f536680d7c22681b757faebf93cf4b4c0a838613b228f04018d355f07efd  SEALED_DO_NOT_OPEN/s1102_d9_p0.003/A0__s1102_d9_p0.003.npz
+[ 411.67 min] sha256 a62ba752b4b9adfff69533ef440cd01d83a97b609e4ac8315160fe21ea1aa4c4  SEALED_DO_NOT_OPEN/s1102_d9_p0.003/e2_stdout.txt
+[ 411.67 min] sha256 5c18e805c16694160a753b6d677eb75d28cde2599d9c6fdd95cb8a7319b5a60e  SEALED_DO_NOT_OPEN/s1102_d9_p0.003/lists.json
+[ 411.67 min] sha256 7e9c0fae6703df384465cf5f188ef48d1b9c11a4a42d0714f1eb51eee0b53cf8  SEALED_DO_NOT_OPEN/s1102_d9_p0.003/summary_A0.json
+[ 411.67 min] sha256 c86a1a51c21d6a8b214f64ec1ef5aae9b2ffc10f5425ab8eb02c0dc751c8d448  SEALED_DO_NOT_OPEN/s1102_d9_p0.003/timing.json
+[ 411.67 min] sha256 7b19b07d3a7ba10fa1f9c88681292989df9a608e8372c68d9fd94b26f58c2590  SEALED_DO_NOT_OPEN/s1102_d9_p0.006/A0__s1102_d9_p0.006.npz
+[ 411.67 min] sha256 baa37878858bffff6eb33f8cf56df4e708b541f20ff6ed62f899f174902e0ce7  SEALED_DO_NOT_OPEN/s1102_d9_p0.006/e2_stdout.txt
+[ 411.67 min] sha256 c08ef7e6422994dfb04d3361bd868985ca92b4225984d7c91abfa76b2d7f855f  SEALED_DO_NOT_OPEN/s1102_d9_p0.006/lists.json
+[ 411.67 min] sha256 74526b47777d8dd624edcb32033912dc141b5193155542ea391bac4a71044b56  SEALED_DO_NOT_OPEN/s1102_d9_p0.006/summary_A0.json
+[ 411.67 min] sha256 9b7a827aa5cf71e8cc878b926199384cf9d216a790e1e3f45cbee0b4891b2ed7  SEALED_DO_NOT_OPEN/s1102_d9_p0.006/timing.json
+[ 411.67 min] sha256 15cbebc6feedec511d751de83c051194179f1c0cdb9b343564019b36dc333951  SEALED_DO_NOT_OPEN/s1103_d9_p0.0015/A0__s1103_d9_p0.0015.npz
+[ 411.67 min] sha256 bb5155526cc49a26abded9d6f2a63411426ff8385ec8e5190c80edd1526de9a1  SEALED_DO_NOT_OPEN/s1103_d9_p0.0015/e2_stdout.txt
+[ 411.67 min] sha256 a29bfd146a09059c24f22f981a7b8957234262db108d055a12bcd20fe9d3cc75  SEALED_DO_NOT_OPEN/s1103_d9_p0.0015/lists.json
+[ 411.67 min] sha256 94fcb793bf373dc93f2ec05d631453509b0f8650e5d77a016fe2299d766c24ee  SEALED_DO_NOT_OPEN/s1103_d9_p0.0015/summary_A0.json
+[ 411.67 min] sha256 4544b5c55991a1cb69b936a949abaafaf49ce0f86583cd4e17792c5a1ee909d5  SEALED_DO_NOT_OPEN/s1103_d9_p0.0015/timing.json
+[ 411.67 min] sha256 5c10a44fe5be31a9d7822665b9b7b1a2654ffad972dad3670713071da17673e1  SEALED_DO_NOT_OPEN/s1104_d9_p0.0015/A0__s1104_d9_p0.0015.npz
+[ 411.67 min] sha256 2c1b9d0c55a6605e9826b184dbb13c86128ba37499a7bf70204d6e519b7f382a  SEALED_DO_NOT_OPEN/s1104_d9_p0.0015/e2_stdout.txt
+[ 411.67 min] sha256 07c31b1fd9154bfb87a8172f0d681952277f6f2bf288ff73b3621196d3b06100  SEALED_DO_NOT_OPEN/s1104_d9_p0.0015/lists.json
+[ 411.67 min] sha256 e58045355b85c40680c3cd57b042e3d622a42a1f48abce3b9cd7c4bdb7068200  SEALED_DO_NOT_OPEN/s1104_d9_p0.0015/summary_A0.json
+[ 411.67 min] sha256 9a69f9de8756b83e6874d743ea242f16e163843e8217fda33a8716e502594dcc  SEALED_DO_NOT_OPEN/s1104_d9_p0.0015/timing.json
+[ 411.67 min] sha256 f3d1e5400454c206f28d3d0775428b86f7867ede58a8ffcdcf087144d8d06632  SESSION_MANIFEST.json
+[ 411.67 min] sha256 2481b995b0688b50d6e6ac6897aff577f8497555a03682832245e436167435c7  diagnostics/gpu_probe_0.txt
+[ 411.67 min] sha256 6a4454c6c95a4dfa01aea95c43122c60978c8212b3fe7d3ef0c3ca1caa5bf38a  diagnostics/gpu_probe_1.txt
+[ 411.67 min] sha256 bfbe2e1edc816c6c7832cc2dc6bab79a7c3bae1226742cac280317d1c6973ed9  diagnostics/nvidia_smi.txt
+[ 411.67 min] sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  diagnostics/pip_install.txt
+[ 411.67 min] sha256 a617cec329d97a91d399df46583b8b8639033e756ee571b4c9cf99840a18f4f4  diagnostics/registered_lists.txt
+[ 411.67 min] sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  diagnostics/s1102_d9_p0.001.stderr.txt
+[ 411.67 min] sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  diagnostics/s1102_d9_p0.003.stderr.txt
+[ 411.67 min] sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  diagnostics/s1102_d9_p0.006.stderr.txt
+[ 411.67 min] sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  diagnostics/s1103_d9_p0.0015.stderr.txt
+[ 411.67 min] sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  diagnostics/s1104_d9_p0.0015.stderr.txt
+[ 411.67 min] sha256 4d7603acb1f8db69c96cf4c5f4e5e0e01639608d488ef6ecdf8aef467bbd6012  diagnostics/stim_check.txt
+[ 411.67 min] sha256 b890c849b3208f2587f4ef465bdcef269122db2162244a105c3ed90aeac27c25  diagnostics/versions_probe.txt
+[ 411.67 min] session status: DONE
+[ 411.67 min] END

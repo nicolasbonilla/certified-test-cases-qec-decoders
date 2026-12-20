@@ -1,0 +1,118 @@
+{
+ "accelerated_program_used": false,
+ "code_manifest_sha256": "0ac2c6dbd6ec56202c0b03085307a2e0e3f78d34f60e0e758a8e8a489a153a0d",
+ "cpu_count": 4,
+ "deadline": {
+  "deadline_h": 10.75,
+  "grace_s": 300,
+  "quota_h_at_push": null
+ },
+ "end_utc": "2026-12-12T09:34:18Z",
+ "eval_shim_sha256": "975f8812ef83a4678d3fae73b8366673950f1de05af549d515b73e4534bdc0e6",
+ "gpus_nvidia_smi": [],
+ "lists_table": null,
+ "mode": "cpu",
+ "models": {
+  "A3_1106": {
+   "file": "A3_1106__ema_fp16.safetensors",
+   "kind": "finetuned",
+   "sha256": "c266edcc19f33e5d7e7d83a2f92acd437219fc4e0105a22b8fb7b6471a7198a4"
+  }
+ },
+ "models_table": {
+  "A3_1106": {
+   "file": "A3_1106__ema_fp16.safetensors",
+   "kind": "finetuned",
+   "sha256": "c266edcc19f33e5d7e7d83a2f92acd437219fc4e0105a22b8fb7b6471a7198a4"
+  }
+ },
+ "pad_exceeded": false,
+ "pad_target_h": 10.9,
+ "program_sha256": {
+  "audit/data_prep/eval_fp16.py": "57076e50cea305ea42e1082aa21140f134857865e1bac17c69cd3fed72d03b5a",
+  "audit/data_prep/h1_certified_sample.json": "017cfd8c4907b033f3664f6cab27529584cde2d8f4d36a78808f8ff8748d3389",
+  "audit/data_prep/kaggle_shift_test.py": "03ad3b398a268e59bfc99f011a03fd676a6b19f444b9992ba171996a4036502f",
+  "audit/data_prep/overlap_report_d9.json": "5ad1e86955d9025a181a6cffae7ee1a900749822b45304c0a60d301b544d8f36",
+  "audit/data_prep/split_d9_v2.json": "604c827c82453d5d3d54b0e1fcae56f175abf3978cd9bd96c89b64b5b2a6e5a9",
+  "audit/eval_programs/e1_certified.py": "4d5e104be5851aa2a64bc87a15e466be683d4fd45edfd6432f4a1a6b3ee31431",
+  "audit/eval_programs/e2_ler.py": "f21a8d93d0fa9b99d965af925592f1581af56fc853388e244e0ad28069054be3",
+  "audit/eval_programs/e3_search.py": "0a357ae2be07cb19e6b04880b2981528ca091497db229bc96724019e72193fa8",
+  "audit/eval_programs/eval_common.py": "a35c4d59c06a0e46e83098223f2ba5bf5bed2f648fbb092f3da95aedd326a0ed",
+  "audit/kaggle/resultados/2026-12-01_e3a_list/e3a/e3a_list_d9.npz": "fbbef6a16c322237e5d8acdb1a514fbb974f347032b0d24dd81df78a5b67cb5a",
+  "audit/release/data/certified_fast_d9.json": "085670736a9b042f699284841498089cba8d9afbc45342e1c84b6fa399b1867c"
+ },
+ "python": "3.13.18",
+ "script_path_runtime": "script.py",
+ "script_sha256_runtime": "03d7fe80851a8cea3c4530d703036bb13e88f84359bcbf7cb9c7cb35375e40fa",
+ "session": "c049",
+ "start_utc": "2026-12-11T22:40:18Z",
+ "status": "DONE",
+ "task_table": {
+  "p0": [
+   {
+    "collections": [
+     "h1",
+     "d9_train",
+     "d9_val",
+     "d9_test"
+    ],
+    "id": "e1__A3_1106__p1",
+    "kind": "e1",
+    "label": "A3_1106",
+    "part": "p1"
+   }
+  ],
+  "p1": []
+ },
+ "tasks": {
+  "e1__A3_1106__p1": {
+   "checks": {
+    "collections_present": true,
+    "program_label": true,
+    "required_ok": true,
+    "weights_hash": true
+   },
+   "collections": [
+    "h1",
+    "d9_train",
+    "d9_val",
+    "d9_test"
+   ],
+   "exit_codes": [
+    0
+   ],
+   "files_sha256": {
+    "SEALED_DO_NOT_OPEN/e1__A3_1106__p1/e1_A3_1106.json": "bda15bf49b286b073b35e0dad1996320909f0907d437257a0a769b4d6634141a",
+    "SEALED_DO_NOT_OPEN/e1__A3_1106__p1/stdout.txt": "1e1b04e748499908d382ff479d6fb656d3671cc5c42b52b97c929dec3003aaae"
+   },
+   "gpu": null,
+   "key": null,
+   "kind": "e1",
+   "label": "A3_1106",
+   "process": "p0",
+   "status": "ok",
+   "weights_sha256": "c266edcc19f33e5d7e7d83a2f92acd437219fc4e0105a22b8fb7b6471a7198a4"
+  }
+ },
+ "venue": "kaggle-cpu",
+ "versions": {
+  "gmpy2": "2.2.1",
+  "mpmath": "1.3.0",
+  "numpy": "2.1.3",
+  "pymatching": "2.4.0",
+  "python": "3.13.18",
+  "scipy": "1.16.3",
+  "stim": "1.16.0",
+  "torch": "2.11.0+cpu"
+ },
+ "weight_like_files_removed_from_output": 0,
+ "weight_load_selfcheck": {
+  "four_convolutions": true,
+  "fp16_exact": true,
+  "label": "A3_1106",
+  "loaded_file_is_the_expected_one": true,
+  "ok": true,
+  "shim_active_in_this_process": true
+ },
+ "what": "evaluation of fine-tuned models with the frozen programs (preregistration 2026-12-05)"
+}

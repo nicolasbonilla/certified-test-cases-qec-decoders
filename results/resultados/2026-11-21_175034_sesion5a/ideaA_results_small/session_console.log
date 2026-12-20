@@ -1,0 +1,403 @@
+[session 2026-11-21T12:07:46Z] Idea A, session 5, part A (no graphics card).  Output: /kaggle/temp/ideaA_work/session5a
+[session 2026-11-21T12:07:46Z] machine: 4 logical CPUs; Linux 6.18.55+; Kaggle: 1; session cap: 550 min, of which 0 already used
+               total        used        free      shared  buff/cache   available
+Mem:              31           0          24           0           5          30
+Swap:              0           0           0
+        | RULES GATE: file /kaggle/working/ideaA_code/REGLAS_DE_PARADA.md
+        | RULES GATE: SHA-256 e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a (11544 bytes)
+        | RULES GATE: text of the 'Segundo cambio' block without its last line (lines 37-109): SHA-256 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d; pinned in rules_gate.py: 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d; identical: yes
+        | RULES GATE: ACCEPTED: line 111 of the rules file is the last line of the 'Segundo cambio' block and reads '> **Aceptación:** ACEPTADO por el autor el 16-11-2026'; the text of the block without that line is the pinned text (SHA-256 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d) (date 2026-11-16)
+[session 2026-11-21T12:07:46Z] stop rules file: /kaggle/working/ideaA_code/REGLAS_DE_PARADA.md; SHA-256 e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a; rules_gate.py found the author's acceptance
+[session 2026-11-21T12:07:46Z] plan of the session: /kaggle/working/ideaA_code/PLAN_SESION_5.md; SHA-256 e14322188dc3b240d02d4ab6e4281ec1c5b5d9943489a821776fc43c3a6a9bb5 (src/session5a.py check-inputs compares it with the value pinned in src/s5a_inputs.py)
+[session 2026-11-21T12:07:46Z] earlier runs of part A declared: 0; session5a_prior/ present: 0
+        | PLAN_SESION_5.md SHA-256 e14322188dc3b240d02d4ab6e4281ec1c5b5d9943489a821776fc43c3a6a9bb5 (the pinned value)
+        | REGLAS_DE_PARADA.md SHA-256 e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a (the accepted file)
+        | inputs of sessions 2-4: 16 files with their pinned SHA-256 (the list of plan section 0)
+        | the deposit's copy: 484 files, 225675108 bytes; manifest SHA-256 9e079995f3cbb7b95a37a8f31bc738211a08b2a31b42a7b8dd521bac5615c8ac (the pinned value); its copy of the plan is the pinned plan
+        | certified sets: Fast d=9 490 (8 with three faults, 480 at both p), d=11 11, d=13 1; Accurate d=13 584; two proofs only: 25 translations in time at d=9, 1337 sets of the Accurate model (and 8 more at one p only)
+        | A3: 26 + 9 pairs (set, p) of the flagged lists of sessions 2 and 4 (17 + 6 sets); 61 grid values
+        | A4: 32 sets in the plan's order; the seven drawn positions: [366, 450, 557, 210, 467, 569, 524] (numpy 2.1.3)
+        | rule 3, Fast model: prior 131291 (plan section 0) + 0 of earlier runs of part A (declared: 0); part A may still use 1566 of its 1566 passes; internal file certified_sets.json SHA-256 3b5bff239d8b58df3d7998a7a15cd429f7851ce406c41db81a40f0bc9ddb5507
+        | RESULT: INPUTS OK
+[session 2026-11-21T12:07:50Z] START 00_gmpy2 (time limit 5 min); log: /kaggle/temp/ideaA_work/session5a/logs/00_gmpy2.log
+[session 2026-11-21T12:07:53Z] END   00_gmpy2: exit code 0 after 0 min 3 s
+        | Collecting gmpy2==2.2.1
+        |   Downloading gmpy2-2.2.1-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (2.8 kB)
+        | Downloading gmpy2-2.2.1-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (1.7 MB)
+        |    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.7/1.7 MB 9.2 MB/s  0:00:00
+        | Installing collected packages: gmpy2
+        | Successfully installed gmpy2-2.2.1
+[session 2026-11-21T12:07:53Z] gmpy2 2.2.1 (the pinned version)
+[session 2026-11-21T12:07:53Z] START 00_python_flint (time limit 5 min); log: /kaggle/temp/ideaA_work/session5a/logs/00_python_flint.log
+[session 2026-11-21T12:07:56Z] END   00_python_flint: exit code 0 after 0 min 3 s
+        | Collecting python-flint==0.9.0
+        |   Downloading python_flint-0.9.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (23 kB)
+        | Downloading python_flint-0.9.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (10.2 MB)
+        |    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 10.2/10.2 MB 75.0 MB/s  0:00:00
+        | Installing collected packages: python-flint
+        | Successfully installed python-flint-0.9.0
+[session 2026-11-21T12:07:56Z] python-flint 0.9.0 (the pinned version)
+[session 2026-11-21T12:07:57Z] START 00_python_sat (time limit 5 min); log: /kaggle/temp/ideaA_work/session5a/logs/00_python_sat.log
+[session 2026-11-21T12:08:00Z] END   00_python_sat: exit code 0 after 0 min 3 s
+        | Collecting python-sat==1.9.dev24
+        |   Downloading python_sat-1.9.dev24-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (1.8 kB)
+        | Requirement already satisfied: six in /usr/local/lib/python3.13/dist-packages (from python-sat==1.9.dev24) (1.17.0)
+        | Downloading python_sat-1.9.dev24-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (4.1 MB)
+        |    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.1/4.1 MB 45.9 MB/s  0:00:00
+        | Installing collected packages: python-sat
+        | Successfully installed python-sat-1.9.dev24
+[session 2026-11-21T12:08:00Z] python-sat 1.9.dev24 (the pinned version)
+[session 2026-11-21T12:08:02Z] stim 1.16.0; pymatching 2.4.0; numpy 2.1.3 (stim and pymatching were installed by vm/setup.sh, pinned there)
+        | Python 3.13.18; numpy 2.1.3; stim 1.16.0; pymatching 2.4.0; mpmath 1.3.0; gmpy2 2.2.1
+        | A1: Stim's calls present: {"Circuit.search_for_undetectable_logical_errors": true, "Circuit.shortest_error_sat_problem": true, "DetectorErrorModel.shortest_error_sat_problem": false, "DetectorErrorModel.shortest_graphlike_error": true}; python-sat 1.9.dev24, RC2 on a problem of cost 2 gives 2; the process memory limit (RLIMIT_AS) now reads [-1, -1]
+        | A4: python-flint 0.9.0 at 128 bits; 1/3 is a ball of radius 1.47e-39; comparisons of balls are True only when certain; tanh(1) = (e^2 - 1)/(e^2 + 1), sqrt(2)^2 = 2, pi between its known digits; arb_mat products: whole numbers exact, balls tight; tiny self-test against the double-precision copy: largest relative difference 4.26e-15, largest logit radius 5.29e-36
+        | R4.3's rigorous library: gmpy2 2.2.1
+        | RESULT: PROBE OK
+[session 2026-11-21T12:08:04Z] the probe of the interfaces passed
+[session 2026-11-21T12:08:04Z] python: /usr/bin/python3; code hash: 73ca8b345bbd8ab7f2dd05c22df5fa02b420afe77233864c225573b858368eed; free disk space in the output folder: 2514 GB
+[session 2026-11-21T12:08:04Z] START 00_weights_fast (time limit 5 min); log: /kaggle/temp/ideaA_work/session5a/logs/00_weights_fast.log
+[session 2026-11-21T12:08:04Z] END   00_weights_fast: exit code 0 after 0 min 0 s
+        |     num_filters        = [128, 128, 128, 4]
+        |     quant_format       = fp16
+        |     receptive_field    = 9
+        | tensors     : 8, 912772 elements in total
+        |     key                    dtype shape                    elements          min          max       max|v|
+        |     net.0.bias             F16   (128,)                        128   [three statistics of the weight file removed in the public deposit]
+        |     net.0.weight           F16   (128, 4, 3, 3, 3)           13824   [three statistics of the weight file removed in the public deposit]
+        |     net.3.bias             F16   (128,)                        128   [three statistics of the weight file removed in the public deposit]
+        |     net.3.weight           F16   (128, 128, 3, 3, 3)        442368   [three statistics of the weight file removed in the public deposit]
+        |     net.6.bias             F16   (128,)                        128   [three statistics of the weight file removed in the public deposit]
+        |     net.6.weight           F16   (128, 128, 3, 3, 3)        442368   [three statistics of the weight file removed in the public deposit]
+        |     net.9.bias             F16   (4,)                            4   [three statistics of the weight file removed in the public deposit]
+        |     net.9.weight           F16   (4, 128, 3, 3, 3)           13824   [three statistics of the weight file removed in the public deposit]
+        | RESULT: OK
+[session 2026-11-21T12:08:04Z] START 00_model_fast (time limit 5 min); log: /kaggle/temp/ideaA_work/session5a/logs/00_model_fast.log
+[session 2026-11-21T12:08:05Z] END   00_model_fast: exit code 0 after 0 min 1 s
+        | metadata         : {'receptive_field': '9', 'model_id': '1', 'model_version': 'predecoder_memory_v1', 'num_filters': '[128, 128, 128, 4]', 'quant_format': 'fp16', 'kernel_size': '[3, 3, 3, 3]'}
+        | convolutions     : 4   receptive field R = 9
+        | parameters       : 912772
+        | all values fp16  : True
+        |     layer         in   out       max|w|       max|b|     max_o sum|w|
+        |     net.0          4   128   [three statistics of the weight file removed in the public deposit]
+        |     net.3        128   128   [three statistics of the weight file removed in the public deposit]
+        |     net.6        128   128   [three statistics of the weight file removed in the public deposit]
+        |     net.9        128     4   [three statistics of the weight file removed in the public deposit]
+        | weights-only bound on |fp16 logit - exact logit| (the margin of the ORIGINAL stop rule 1,
+        | most favourable rounding model)           : 7.14148e+07
+        | weights-only bound on |logit|              : 1.76875e+10
+        | (compare_reference.py reports how many decisions such a margin would swallow)
+        | RESULT: OK
+[session 2026-11-21T12:08:05Z] START 00_weights_accurate (time limit 5 min); log: /kaggle/temp/ideaA_work/session5a/logs/00_weights_accurate.log
+[session 2026-11-21T12:08:05Z] END   00_weights_accurate: exit code 0 after 0 min 0 s
+        |     key                    dtype shape                    elements          min          max       max|v|
+        |     net.0.bias             F16   (128,)                        128   [three statistics of the weight file removed in the public deposit]
+        |     net.0.weight           F16   (128, 4, 3, 3, 3)           13824   [three statistics of the weight file removed in the public deposit]
+        |     net.12.bias            F16   (128,)                        128   [three statistics of the weight file removed in the public deposit]
+        |     net.12.weight          F16   (128, 128, 3, 3, 3)        442368   [three statistics of the weight file removed in the public deposit]
+        |     net.15.bias            F16   (4,)                            4   [three statistics of the weight file removed in the public deposit]
+        |     net.15.weight          F16   (4, 128, 3, 3, 3)           13824   [three statistics of the weight file removed in the public deposit]
+        |     net.3.bias             F16   (128,)                        128   [three statistics of the weight file removed in the public deposit]
+        |     net.3.weight           F16   (128, 128, 3, 3, 3)        442368   [three statistics of the weight file removed in the public deposit]
+        |     net.6.bias             F16   (128,)                        128   [three statistics of the weight file removed in the public deposit]
+        |     net.6.weight           F16   (128, 128, 3, 3, 3)        442368   [three statistics of the weight file removed in the public deposit]
+        |     net.9.bias             F16   (128,)                        128   [three statistics of the weight file removed in the public deposit]
+        |     net.9.weight           F16   (128, 128, 3, 3, 3)        442368   [three statistics of the weight file removed in the public deposit]
+        | RESULT: OK
+[session 2026-11-21T12:08:05Z] START 00_model_accurate (time limit 5 min); log: /kaggle/temp/ideaA_work/session5a/logs/00_model_accurate.log
+[session 2026-11-21T12:08:05Z] END   00_model_accurate: exit code 0 after 0 min 0 s
+        | parameters       : 1797764
+        | all values fp16  : True
+        |     layer         in   out       max|w|       max|b|     max_o sum|w|
+        |     net.0          4   128   [three statistics of the weight file removed in the public deposit]
+        |     net.3        128   128   [three statistics of the weight file removed in the public deposit]
+        |     net.6        128   128   [three statistics of the weight file removed in the public deposit]
+        |     net.9        128   128   [three statistics of the weight file removed in the public deposit]
+        |     net.12       128   128   [three statistics of the weight file removed in the public deposit]
+        |     net.15       128     4   [three statistics of the weight file removed in the public deposit]
+        | weights-only bound on |fp16 logit - exact logit| (the margin of the ORIGINAL stop rule 1,
+        | most favourable rounding model)           : 1.74798e+13
+        | weights-only bound on |logit|              : 2.4121e+15
+        | (compare_reference.py reports how many decisions such a margin would swallow)
+        | RESULT: OK
+[session 2026-11-21T12:08:05Z] START 01_selfcheck_sessions_1_3 (time limit 12 min); log: /kaggle/temp/ideaA_work/session5a/logs/01_selfcheck_sessions_1_3.log
+[session 2026-11-21T12:09:03Z] END   01_selfcheck_sessions_1_3: exit code 0 after 0 min 58 s
+        | pass  test_session3.test_the_plan_is_what_the_code_runs         0.00s
+        | pass  test_session3.test_the_prior_of_rule_3_from_an_earlier_session3_run   0.01s
+        | [2026-11-21T12:08:58Z +    44.5s] d=3 basis X: 24 detectors, 178 mechanisms; circuits {"0.003": "112f3cf511686ff35f98c04f014cb413e2e74096b76b76bc480733e99204676c", "0.006": "44a1b74d98f6d35beeefb798b6ac74b4d154489a72cfa780a1213901b59a7b44"} (0.0 s)
+        | pass  test_session3.test_the_r43_budget_is_enforced_inside_a_certificate   0.08s
+        | pass  test_session3.test_the_selection_of_the_cases_to_transfer   0.00s
+        | pass  test_session3.test_the_session2_inputs_when_the_dataset_carries_them   0.04s
+        | pass  test_session3.test_the_sums_the_grid_and_p_star           0.01s
+        | [2026-11-21T12:08:58Z +    44.7s] d=3 basis X: 24 detectors, 178 mechanisms; circuits {"0.003": "112f3cf511686ff35f98c04f014cb413e2e74096b76b76bc480733e99204676c", "0.006": "44a1b74d98f6d35beeefb798b6ac74b4d154489a72cfa780a1213901b59a7b44"} (0.0 s)
+        | [2026-11-21T12:08:59Z +    45.3s] d=3 basis Z: 24 detectors, 177 mechanisms; circuits {"0.003": "4e626fba0090b3fd0854094b5acee3911caf5862c54d91e351e13851c4213a61", "0.006": "64c39d6a89c6afe719648c2a9f4a73ca9d606c38fd7a55883c2b4db4aa3d054c"} (0.0 s)
+        | pass  test_session3.test_the_transfer_maps_a_fault_to_itself_when_d_is_the_same   3.96s
+        | pass  test_session3.test_translations_in_time_keep_the_faults_inside_and_change_nothing_else   0.18s
+        | ------------------------------------------------------------------------------
+        | tests passed: 110   failed: 0   total time: 57.0s
+        | RESULT: OK
+[session 2026-11-21T12:09:03Z] START 01_selfcheck_5a (time limit 29 min); log: /kaggle/temp/ideaA_work/session5a/logs/01_selfcheck_5a.log
+[session 2026-11-21T12:09:32Z] END   01_selfcheck_5a: exit code 0 after 0 min 29 s
+        | A5. THE DEPOSIT'S VERIFICATION SCRIPT (a test of the script, not a new result)
+        |   level0           mismatch  at least one mismatch (exit code 1)
+        |       [FAIL] paper x
+        | 
+        | RULE 3, FAST MODEL (part A's own ledger; part B's prior is 132857 whatever part A did)
+        |   prior 131291 + started in this run 3 = 131294 of 500000; part A in all its runs: 3 of its 1566 (A4 3 of 60, A5 0 of 1506; unattributed 0)
+        |   counted apart (sets of the Accurate model, in no ledger): A4 0, A5 0
+        | 
+        | Nothing was shut down or deleted.  No candidate was searched; NVIDIA's code was not downloaded or run.
+        | 
+        | pass  test_session5a.test_the_summary_and_its_exit_codes                       0.03s
+        | ------------------------------------------------------------------------------
+        | tests passed: 24   failed: 0   skipped: 0   total time: 29.1s
+        | RESULT: OK
+[session 2026-11-21T12:09:32Z] START 02_a1 (time limit 240 min); log: /kaggle/temp/ideaA_work/session5a/logs/02_a1.log
+[session 2026-11-21T15:54:01Z] END   02_a1: exit code 0 after 224 min 29 s
+        | [2026-11-21T15:54:00Z + 13467.5s] A1 item1_d21_X: decided after 0.6 s
+        | [2026-11-21T15:54:00Z + 13467.5s] A1 item1_d21_Z: start (limit 14.0 min)
+        | [2026-11-21T15:54:01Z + 13468.1s] A1 item1_d21_Z: decided after 0.6 s
+        | A1 d11_X: matcher's model 11 edges; undecomposed model: graph-like 11, heuristic search None, exact minimum None (not decided); equals d: None
+        | A1 d11_Z: matcher's model 11 edges; undecomposed model: graph-like 11, heuristic search None, exact minimum None (not decided); equals d: None
+        | A1 d13_X: matcher's model 13 edges; undecomposed model: graph-like 13, heuristic search None, exact minimum None (not decided); equals d: None
+        | A1 d13_Z: matcher's model 13 edges; undecomposed model: graph-like 13, heuristic search None, exact minimum None (not decided); equals d: None
+        | A1 d17_X: matcher's model 17 edges (decided)
+        | A1 d17_Z: matcher's model 17 edges (decided)
+        | A1 d21_X: matcher's model 21 edges (decided)
+        | A1 d21_Z: matcher's model 21 edges (decided)
+        | A1 d9_X: matcher's model 9 edges; undecomposed model: graph-like 9, heuristic search None, exact minimum None (not decided); equals d: None
+        | A1 d9_Z: matcher's model 9 edges; undecomposed model: graph-like 9, heuristic search None, exact minimum None (not decided); equals d: None
+        | RESULT: A1 ended (224.5 min; calls not started: 0)
+[session 2026-11-21T15:54:01Z] START 03_a2_a3 (time limit 45 min); log: /kaggle/temp/ideaA_work/session5a/logs/03_a2_a3.log
+[session 2026-11-21T15:55:43Z] END   03_a2_a3: exit code 0 after 1 min 42 s
+        | [2026-11-21T15:54:06Z +     5.3s] A2/A3 d=9 basis Z: 219 sets, 7 sets of A3; 2.0 s
+        | [2026-11-21T15:54:09Z +     7.8s] A2 d=11 basis X p=0.006: W_min 40.811293137 (the boundary-to-boundary path; boundary path 40.811293137, 11 edges); components joining the two check types 0; restricted to the carrier type: True
+        | [2026-11-21T15:54:09Z +     7.8s] A2 d=11 basis X p=0.003: W_min 48.444907196 (the boundary-to-boundary path; boundary path 48.444907196, 11 edges); components joining the two check types 0; restricted to the carrier type: True
+        | [2026-11-21T15:54:09Z +     7.8s] A2/A3 d=11 basis X: 8 sets, 0 sets of A3; 2.4 s
+        | [2026-11-21T15:54:11Z +    10.2s] A2 d=11 basis Z p=0.006: W_min 41.336919152 (the boundary-to-boundary path; boundary path 41.336919152, 11 edges); components joining the two check types 0; restricted to the carrier type: True
+        | [2026-11-21T15:54:11Z +    10.2s] A2 d=11 basis Z p=0.003: W_min 48.970704865 (the boundary-to-boundary path; boundary path 48.970704865, 11 edges); components joining the two check types 0; restricted to the carrier type: True
+        | [2026-11-21T15:54:11Z +    10.3s] A2/A3 d=11 basis Z: 3 sets, 0 sets of A3; 2.3 s
+        | [2026-11-21T15:54:15Z +    14.4s] A2 d=13 basis X p=0.006: W_min 48.553358342 (the boundary-to-boundary path; boundary path 48.553358342, 13 edges); components joining the two check types 0; restricted to the carrier type: True
+        | [2026-11-21T15:54:15Z +    14.4s] A2 d=13 basis X p=0.003: W_min 57.574967327 (the boundary-to-boundary path; boundary path 57.574967327, 13 edges); components joining the two check types 0; restricted to the carrier type: True
+        | [2026-11-21T15:54:24Z +    23.0s] A2/A3 d=13 basis X: 1085 sets, 5 sets of A3; 12.7 s
+        | [2026-11-21T15:54:28Z +    27.3s] A2 d=13 basis Z p=0.006: W_min 49.078984357 (the boundary-to-boundary path; boundary path 49.078984357, 13 edges); components joining the two check types 0; restricted to the carrier type: True
+        | [2026-11-21T15:54:28Z +    27.3s] A2 d=13 basis Z p=0.003: W_min 58.100764996 (the boundary-to-boundary path; boundary path 58.100764996, 13 edges); components joining the two check types 0; restricted to the carrier type: True
+        | [2026-11-21T15:54:34Z +    32.7s] A2/A3 d=13 basis Z: 845 sets, 1 sets of A3; 9.5 s
+        | RESULT: A2 and A3 ended: {"a2_complete": true, "a2_graphs_not_done": 0, "a2_rows": 4894, "a3_complete": true, "a3_grid_graphs_not_done": 0, "a3_grid_rows": 1037, "a3_grid_values_done": 61, "a3_grid_values_not_reached": 0, "a3_rows": 35, "cut": null, "minutes": 1.6903713742891948}
+[session 2026-11-21T15:55:43Z] START 04_a4 (time limit 150 min); log: /kaggle/temp/ideaA_work/session5a/logs/04_a4.log
+[session 2026-11-21T16:08:28Z] END   04_a4: exit code 0 after 12 min 45 s
+        | [2026-11-21T15:59:45Z +   242.2s] A4: accurate weights loaded twice: my copy (model.py) and the ball layers (st_reader, 6 layers, SHA-256 a78bc059543aca37a56ca6c7c4ebb791df7830f274a3bfc773e6605ce07e925b)
+        | [2026-11-21T16:00:29Z +   286.5s] A4 21/32 accurate_d13:X:54412 (accurate_d13: one of the four smallest min_abs_centre): holds; largest ball radius 1.24e-30, largest |midpoint - f64| 6.39e-14, smallest |midpoint| 0.00174005; 44.4 s
+        | [2026-11-21T16:01:14Z +   330.9s] A4 22/32 accurate_d13:Z:110986 (accurate_d13: one of the four smallest min_abs_centre): holds; largest ball radius 1.25e-30, largest |midpoint - f64| 6.39e-14, smallest |midpoint| 0.00263674; 43.7 s
+        | [2026-11-21T16:01:57Z +   374.2s] A4 23/32 accurate_d13:Z:97828 (accurate_d13: one of the four smallest min_abs_centre): holds; largest ball radius 1.26e-30, largest |midpoint - f64| 5.68e-14, smallest |midpoint| 0.00311037; 43.3 s
+        | [2026-11-21T16:02:40Z +   417.5s] A4 24/32 accurate_d13:Z:54298 (accurate_d13: one of the four smallest min_abs_centre): holds; largest ball radius 1.33e-30, largest |midpoint - f64| 7.46e-14, smallest |midpoint| 0.00439248; 43.3 s
+        | [2026-11-21T16:03:24Z +   460.9s] A4 25/32 accurate_d13:X:98108 (accurate_d13: the set X:98108 (both proofs, not confirmed by NVIDIA's compiled run)): holds; largest ball radius 1.24e-30, largest |midpoint - f64| 5.68e-14, smallest |midpoint| 0.001141; 43.4 s
+        | [2026-11-21T16:04:07Z +   504.3s] A4 26/32 accurate_d13:X:101187 (accurate_d13: drawn (position 366 of the 580 others in R4.3's order)): holds; largest ball radius 1.29e-30, largest |midpoint - f64| 6.39e-14, smallest |midpoint| 0.193769; 43.4 s
+        | [2026-11-21T16:04:50Z +   547.7s] A4 27/32 accurate_d13:X:109599 (accurate_d13: drawn (position 450 of the 580 others in R4.3's order)): holds; largest ball radius 1.29e-30, largest |midpoint - f64| 6.39e-14, smallest |midpoint| 1.20793; 43.4 s
+        | [2026-11-21T16:05:34Z +   591.3s] A4 28/32 accurate_d13:Z:110693 (accurate_d13: drawn (position 557 of the 580 others in R4.3's order)): holds; largest ball radius 1.25e-30, largest |midpoint - f64| 5.68e-14, smallest |midpoint| 0.214473; 43.5 s
+        | [2026-11-21T16:06:17Z +   634.5s] A4 29/32 accurate_d13:Z:53929 (accurate_d13: drawn (position 210 of the 580 others in R4.3's order)): holds; largest ball radius 1.29e-30, largest |midpoint - f64| 6.39e-14, smallest |midpoint| 0.390125; 43.2 s
+        | [2026-11-21T16:07:01Z +   678.6s] A4 30/32 accurate_d13:X:110138 (accurate_d13: drawn (position 467 of the 580 others in R4.3's order)): holds; largest ball radius 1.24e-30, largest |midpoint - f64| 5.68e-14, smallest |midpoint| 0.250568; 44.1 s
+        | [2026-11-21T16:07:44Z +   721.6s] A4 31/32 accurate_d13:Z:111010 (accurate_d13: drawn (position 569 of the 580 others in R4.3's order)): holds; largest ball radius 1.25e-30, largest |midpoint - f64| 5.68e-14, smallest |midpoint| 0.569354; 43.1 s
+        | [2026-11-21T16:08:28Z +   764.8s] A4 32/32 accurate_d13:Z:104010 (accurate_d13: drawn (position 524 of the 580 others in R4.3's order)): holds; largest ball radius 1.25e-30, largest |midpoint - f64| 6.04e-14, smallest |midpoint| 0.0102152; 43.2 s
+        | RESULT: A4 ended: holds 32, does not hold 0, not reached 0, not done 0, adopted from an earlier run 0 (of 32 sets); passes: Fast 60 in the ledger (0 left for A4), Accurate 36 apart
+[session 2026-11-21T16:08:28Z] START 05_a5 (time limit 60 min); log: /kaggle/temp/ideaA_work/session5a/logs/05_a5.log
+[session 2026-11-21T16:29:10Z] END   05_a5: exit code 0 after 20 min 42 s
+        | [2026-11-21T16:08:29Z +     1.3s] A5 level0: start (limit 5.0 min): /usr/bin/python3 -I -B verify/verify.py --level 0 --report /kaggle/temp/ideaA_work/session5a/a5/level0_report.json
+        | [2026-11-21T16:08:42Z +    13.8s] A5 level0: pass -- the level passed (12.5 s)
+        | [2026-11-21T16:08:42Z +    13.8s] A5 level1: start (limit 23.8 min): /usr/bin/python3 -B verify/verify.py --level 1 --report /kaggle/temp/ideaA_work/session5a/a5/level1_report.json
+        | [2026-11-21T16:09:07Z +    39.0s] A5 level1: pass -- the level passed (25.2 s)
+        | [2026-11-21T16:09:07Z +    39.3s] A5 level2_fast: start (limit 44.4 min): /usr/bin/python3 -B verify/verify.py --level 2 --only-model fast --weights-fast /kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-nvidia-ising-weights/ising_decoder_surface_code_1_fast_r9_v1.0.77_fp16.safetensors --report /kaggle/temp/ideaA_work/session5a/a5/level2_fast_report.json
+        | [2026-11-21T16:23:31Z +   902.8s] A5 level2_fast: pass -- the level passed (863.5 s)
+        | [2026-11-21T16:23:31Z +   902.8s] A5 level2_accurate: start (limit 42.0 min): /usr/bin/python3 -B verify/verify.py --level 2 --only-model accurate --weights-accurate /kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-nvidia-ising-weights/ising_decoder_surface_code_1_accurate_r13_v1.0.86_fp16.safetensors --sample-accurate 50 --seed 20261122 --report /kaggle/temp/ideaA_work/session5a/a5/level2_accurate_report.json
+        | [2026-11-21T16:29:10Z +  1241.5s] A5 level2_accurate: pass -- the level passed (338.6 s)
+        | A5 level0: pass -- the level passed
+        | A5 level1: pass -- the level passed
+        | A5 level2_fast: pass -- the level passed
+        | A5 level2_accurate: pass -- the level passed
+        | RESULT: A5 ended; passes: Fast 1506 in the ledger, Accurate 100 apart
+[session 2026-11-21T16:29:10Z] end of the sequence of steps after 262 min (steps.tsv says which steps ran)
+IDEA A -- SESSION 5, PART A -- SUMMARY (no graphics card; no new fault set evaluated by either network)
+status       : THE STEPS ENDED
+reason       : all steps of PLAN_SESION_5.md section 1 ran
+exit code    : 0  (0 every analysis ran to its end; 14 something is incomplete; 13 a defect)
+plan SHA-256 : e14322188dc3b240d02d4ab6e4281ec1c5b5d9943489a821776fc43c3a6a9bb5  (pinned in src/s5a_inputs.py: e14322188dc3b240d02d4ab6e4281ec1c5b5d9943489a821776fc43c3a6a9bb5)
+rules SHA-256: e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a
+code hash    : 73ca8b345bbd8ab7f2dd05c22df5fa02b420afe77233864c225573b858368eed;  minutes: 262 of 550;  earlier runs of part A declared: 0
+
+STEPS (name, exit code, seconds):
+  00_gmpy2                         0        3
+  00_python_flint                  0        3
+  00_python_sat                    0        3
+  00_weights_fast                  0        0
+  00_model_fast                    0        1
+  00_weights_accurate              0        0
+  00_model_accurate                0        0
+  01_selfcheck_sessions_1_3        0       58
+  01_selfcheck_5a                  0       29
+  02_a1                            0    13469
+  03_a2_a3                         0      102
+  04_a4                            0      765
+  05_a5                            0     1242
+
+INPUTS (plan section 0): 16 files of sessions 2-4 pinned; the deposit's copy 484 files, manifest 9e079995f3cbb7b95a37a8f31bc738211a08b2a31b42a7b8dd521bac5615c8ac
+  certified sets: Fast d=9 490 (8 three-fault, 480 at both p), d=11 11, d=13 1; Accurate d=13 584; two proofs only: 25 translations at d=9, 1337 Accurate sets (8 more at one p only)
+
+A1. FAULT DISTANCE OF THE CIRCUITS (p = 0.006, T = d; each call in its own process, 12 GB and its time limit)
+  d basis  matcher's edges  graph-like (plain) heuristic    exact minimum  exact = d
+  9 X      9                9                  None         not decided    not decided
+  9 Z      9                9                  None         not decided    not decided
+  11 X     11               11                 None         not decided    not decided
+  11 Z     11               11                 None         not decided    not decided
+  13 X     13               13                 None         not decided    not decided
+  13 Z     13               13                 None         not decided    not decided
+  17 X     17               (only the matcher's model at this distance)
+  17 Z     17               (only the matcher's model at this distance)
+  21 X     21               (only the matcher's model at this distance)
+  21 Z     21               (only the matcher's model at this distance)
+  not decided: item2_d11_X: stopped at its memory limit of 12884901888 bytes (MemoryError)
+  not decided: item2_d11_Z: stopped at its memory limit of 12884901888 bytes (MemoryError)
+  not decided: item2_d13_X: stopped at its memory limit of 12884901888 bytes (MemoryError)
+  not decided: item2_d13_Z: stopped at its memory limit of 12884901888 bytes (MemoryError)
+  not decided: item2_d9_X: killed at its limit of 8.0 min
+  not decided: item2_d9_Z: killed at its limit of 8.0 min
+  not decided: item3_d11_X: killed at its limit of 25.0 min
+  not decided: item3_d11_Z: killed at its limit of 25.0 min
+  not decided: item3_d13_X: killed at its limit of 25.0 min
+  not decided: item3_d13_Z: killed at its limit of 25.0 min
+  not decided: item3_d9_X: killed at its limit of 40.0 min
+  not decided: item3_d9_Z: killed at its limit of 40.0 min
+
+A2. THE MATCHER'S GUARANTEE (exact W_min(p); verdict of the RIGHT class on the observable-carrying part)
+  d basis  p       W_min          boundary path  edges  cross-type  W_min attained by
+  9 X      0.006   33.069228      33.069228      9      0           the boundary-to-boundary path
+  9 X      0.003   39.314847      39.314847      9      0           the boundary-to-boundary path
+  9 Z      0.006   33.594854      33.594854      9      0           the boundary-to-boundary path
+  9 Z      0.003   39.840645      39.840645      9      0           the boundary-to-boundary path
+  11 X     0.006   40.811293      40.811293      11     0           the boundary-to-boundary path
+  11 X     0.003   48.444907      48.444907      11     0           the boundary-to-boundary path
+  11 Z     0.006   41.336919      41.336919      11     0           the boundary-to-boundary path
+  11 Z     0.003   48.970705      48.970705      11     0           the boundary-to-boundary path
+  13 X     0.006   48.553358      48.553358      13     0           the boundary-to-boundary path
+  13 X     0.003   57.574967      57.574967      13     0           the boundary-to-boundary path
+  13 Z     0.006   49.078984      49.078984      13     0           the boundary-to-boundary path
+  13 Z     0.003   58.100765      58.100765      13     0           the boundary-to-boundary path
+  checks: {'not_additive': 0, 'sets_whose_stored_syndrome_was_reproduced': 2456, 'sizes_not_as_stored': [], 'stored_w_min_compared': {'d13_X': True, 'd13_Z': True, 'd9_X': True, 'd9_Z': True}}
+  model     d   class             p          n   below   equal   above undecid.   ratio W(right)/W_min: min / median / max
+  accurate  13  certified         0.003    584     584       0       0        0   0.3172 / 0.3906 / 0.4110
+  accurate  13  certified         0.006    584     584       0       0        0   0.3189 / 0.3944 / 0.4300
+  accurate  13  two_proofs        0.003   1337    1335       0       2        0   0.3702 / 0.3964 / 0.5265
+  accurate  13  two_proofs        0.006   1337    1331       0       6        0   0.3754 / 0.3986 / 0.5530
+  accurate  13  two_proofs_one_p  0.006      8       7       0       1        0   0.3986 / 0.4416 / 0.5144
+  fast      11  certified         0.003     11      11       0       0        0   0.3587 / 0.3769 / 0.3769
+  fast      11  certified         0.006     11      11       0       0        0   0.3577 / 0.3794 / 0.3794
+  fast      13  certified         0.003      1       1       0       0        0   0.3172 / 0.3172 / 0.3172
+  fast      13  certified         0.006      1       1       0       0        0   0.3189 / 0.3189 / 0.3189
+  fast      9   certified         0.003    488     292       0     196        0   0.3437 / 0.4879 / 0.6289
+  fast      9   certified         0.006    482     263       0     219        0   0.3457 / 0.4960 / 0.6633
+  fast      9   two_proofs        0.003     25      19       0       6        0   0.3483 / 0.4739 / 0.5053
+  fast      9   two_proofs        0.006     25      14       0      11        0   0.3512 / 0.4923 / 0.5167
+  (per number of faults and family: the 'table' of session5a_summary.json; every set: a23/a2_results.json)
+  three faults: fast_d9:X:1847     p=0.006  W(right) 11.613098  ratio 0.3512  below
+  three faults: fast_d9:X:1847     p=0.003  W(right) 13.695090  ratio 0.3483  below
+  three faults: fast_d9:X:2032     p=0.006  W(right) 13.486042  ratio 0.4078  below
+  three faults: fast_d9:X:2032     p=0.003  W(right) 15.567497  ratio 0.3960  below
+  three faults: fast_d9:X:3111     p=0.006  W(right) 12.792635  ratio 0.3868  below
+  three faults: fast_d9:X:3111     p=0.003  W(right) 14.874218  ratio 0.3783  below
+  three faults: fast_d9:X:10072    p=0.006  W(right) 11.613098  ratio 0.3512  below
+  three faults: fast_d9:X:10072    p=0.003  W(right) 13.695090  ratio 0.3483  below
+  three faults: fast_d9:X:10985    p=0.006  W(right) 11.613098  ratio 0.3512  below
+  three faults: fast_d9:X:10985    p=0.003  W(right) 13.695090  ratio 0.3483  below
+  three faults: fast_d9:Z:11602    p=0.006  W(right) 15.359417  ratio 0.4572  below
+  three faults: fast_d9:Z:11602    p=0.003  W(right) 17.440120  ratio 0.4377  below
+  three faults: fast_d9:Z:16744    p=0.006  W(right) 13.486242  ratio 0.4014  below
+  three faults: fast_d9:Z:16744    p=0.003  W(right) 15.567597  ratio 0.3907  below
+  three faults: fast_d9:Z:19028    p=0.006  W(right) 16.539286  ratio 0.4923  below
+  three faults: fast_d9:Z:19028    p=0.003  W(right) 18.619413  ratio 0.4673  below
+
+A3. THE RECORDED FAILURES OF PYMATCHING ALONE (no network evaluated)
+  35 of 35 pairs (set, p); grid: 61 values done, 0 not reached, 1037 rows
+  pm_s2:X:2850     p=0.006  whole W(right) 23.7192 W(wrong) 23.2834 | carrier W(right) 17.9750 (ratio 0.5436) W(wrong) 17.5392 (ratio 0.5304) | PyMatching predicts 1 (fails: True) | PyMatching alone surely fails | subset of a stored path: False
+  pm_s2:X:5031     p=0.006  whole W(right) 34.1087 W(wrong) 33.0512 | carrier W(right) 19.2303 (ratio 0.5815) W(wrong) 18.1727 (ratio 0.5495) | PyMatching predicts 1 (fails: True) | PyMatching alone surely fails | subset of a stored path: False
+  pm_s2:X:5031     p=0.003  whole W(right) 38.9649 W(wrong) 38.6024 | carrier W(right) 22.0051 (ratio 0.5597) W(wrong) 21.6426 (ratio 0.5505) | PyMatching predicts 1 (fails: True) | PyMatching alone surely fails | subset of a stored path: False
+  pm_s2:X:12806    p=0.006  whole W(right) 31.8985 W(wrong) 29.5138 | carrier W(right) 21.1035 (ratio 0.6382) W(wrong) 18.7187 (ratio 0.5660) | PyMatching predicts 1 (fails: True) | PyMatching alone surely fails | subset of a stored path: False
+  pm_s2:X:12806    p=0.003  whole W(right) 36.0594 W(wrong) 34.3695 | carrier W(right) 23.8776 (ratio 0.6073) W(wrong) 22.1876 (ratio 0.5644) | PyMatching predicts 1 (fails: True) | PyMatching alone surely fails | subset of a stored path: False
+  pm_s2:X:13884    p=0.006  whole W(right) 23.2681 W(wrong) 22.2105 | carrier W(right) 19.2303 (ratio 0.5815) W(wrong) 18.1727 (ratio 0.5495) | PyMatching predicts 1 (fails: True) | PyMatching alone surely fails | subset of a stored path: False
+  pm_s2:X:13884    p=0.003  whole W(right) 26.7370 W(wrong) 26.3745 | carrier W(right) 22.0051 (ratio 0.5597) W(wrong) 21.6426 (ratio 0.5505) | PyMatching predicts 1 (fails: True) | PyMatching alone surely fails | subset of a stored path: False
+  pm_s2:X:14670    p=0.006  whole W(right) 19.2303 W(wrong) 18.1727 | carrier W(right) 19.2303 (ratio 0.5815) W(wrong) 18.1727 (ratio 0.5495) | PyMatching predicts 1 (fails: True) | PyMatching alone surely fails | subset of a stored path: False
+  pm_s2:X:14670    p=0.003  whole W(right) 22.0051 W(wrong) 21.6426 | carrier W(right) 22.0051 (ratio 0.5597) W(wrong) 21.6426 (ratio 0.5505) | PyMatching predicts 1 (fails: True) | PyMatching alone surely fails | subset of a stored path: False
+  pm_s2:X:15686    p=0.006  whole W(right) 30.0254 W(wrong) 27.6406 | carrier W(right) 21.1035 (ratio 0.6382) W(wrong) 18.7187 (ratio 0.5660) | PyMatching predicts 1 (fails: True) | PyMatching alone surely fails | subset of a stored path: False
+  pm_s2:X:15686    p=0.003  whole W(right) 34.1869 W(wrong) 32.4970 | carrier W(right) 23.8776 (ratio 0.6073) W(wrong) 22.1876 (ratio 0.5644) | PyMatching predicts 1 (fails: True) | PyMatching alone surely fails | subset of a stored path: False
+  pm_s2:X:16790    p=0.006  whole W(right) 31.4535 W(wrong) 30.3959 | carrier W(right) 19.2303 (ratio 0.5815) W(wrong) 18.1727 (ratio 0.5495) | PyMatching predicts 1 (fails: True) | PyMatching alone surely fails | subset of a stored path: False
+  pm_s2:X:16790    p=0.003  whole W(right) 36.3092 W(wrong) 35.9467 | carrier W(right) 22.0051 (ratio 0.5597) W(wrong) 21.6426 (ratio 0.5505) | PyMatching predicts 1 (fails: True) | PyMatching alone surely fails | subset of a stored path: False
+  pm_s2:X:17180    p=0.006  whole W(right) 32.0232 W(wrong) 31.5117 | carrier W(right) 19.2303 (ratio 0.5815) W(wrong) 18.7187 (ratio 0.5660) | PyMatching predicts 1 (fails: True) | PyMatching alone surely fails | subset of a stored path: False
+  pm_s2:X:19721    p=0.006  whole W(right) 27.0205 W(wrong) 26.5847 | carrier W(right) 17.9751 (ratio 0.5436) W(wrong) 17.5392 (ratio 0.5304) | PyMatching predicts 1 (fails: True) | PyMatching alone surely fails | subset of a stored path: False
+  pm_s2:X:22596    p=0.006  whole W(right) 39.0787 W(wrong) 36.7697 | carrier W(right) 19.8482 (ratio 0.6002) W(wrong) 17.5392 (ratio 0.5304) | PyMatching predicts 1 (fails: True) | PyMatching alone surely fails | subset of a stored path: False
+  pm_s2:X:22596    p=0.003  whole W(right) 44.6288 W(wrong) 43.0137 | carrier W(right) 22.6236 (ratio 0.5754) W(wrong) 21.0085 (ratio 0.5344) | PyMatching predicts 1 (fails: True) | PyMatching alone surely fails | subset of a stored path: False
+  pm_s2:Z:3848     p=0.006  whole W(right) 25.8757 W(wrong) 25.5247 | carrier W(right) 18.5366 (ratio 0.5518) W(wrong) 18.1857 (ratio 0.5413) | PyMatching predicts 1 (fails: True) | PyMatching alone surely fails | subset of a stored path: False
+  pm_s2:Z:7638     p=0.006  whole W(right) 25.1473 W(wrong) 24.6654 | carrier W(right) 17.9750 (ratio 0.5351) W(wrong) 17.4931 (ratio 0.5207) | PyMatching predicts 1 (fails: True) | PyMatching alone surely fails | subset of a stored path: False
+  pm_s2:Z:9144     p=0.006  whole W(right) 35.7698 W(wrong) 32.8525 | carrier W(right) 20.4103 (ratio 0.6075) W(wrong) 17.4931 (ratio 0.5207) | PyMatching predicts 1 (fails: True) | PyMatching alone surely fails | subset of a stored path: False
+  pm_s2:Z:9144     p=0.003  whole W(right) 40.6246 W(wrong) 38.4023 | carrier W(right) 23.1844 (ratio 0.5819) W(wrong) 20.9622 (ratio 0.5261) | PyMatching predicts 1 (fails: True) | PyMatching alone surely fails | subset of a stored path: False
+  pm_s2:Z:11731    p=0.006  whole W(right) 27.2607 W(wrong) 26.7031 | carrier W(right) 19.2303 (ratio 0.5724) W(wrong) 18.6726 (ratio 0.5558) | PyMatching predicts 1 (fails: True) | PyMatching alone surely fails | subset of a stored path: False
+  pm_s2:Z:21657    p=0.006  whole W(right) 31.8207 W(wrong) 30.7766 | carrier W(right) 18.5371 (ratio 0.5518) W(wrong) 17.4930 (ratio 0.5207) | PyMatching predicts 1 (fails: True) | PyMatching alone surely fails | subset of a stored path: False
+  pm_s2:Z:21657    p=0.003  whole W(right) 36.6767 W(wrong) 36.3269 | carrier W(right) 21.3119 (ratio 0.5349) W(wrong) 20.9621 (ratio 0.5261) | PyMatching predicts 1 (fails: True) | PyMatching alone surely fails | subset of a stored path: False
+  pm_s2:Z:22469    p=0.006  whole W(right) 30.9602 W(wrong) 30.6092 | carrier W(right) 18.5366 (ratio 0.5518) W(wrong) 18.1857 (ratio 0.5413) | PyMatching predicts 1 (fails: True) | PyMatching alone surely fails | subset of a stored path: False
+  pm_s2:Z:22534    p=0.006  whole W(right) 25.3832 W(wrong) 25.0324 | carrier W(right) 17.8438 (ratio 0.5311) W(wrong) 17.4930 (ratio 0.5207) | PyMatching predicts 1 (fails: True) | PyMatching alone surely fails | subset of a stored path: False
+  pm_s4:X:217409   p=0.006  whole W(right) 46.8206 W(wrong) 44.5118 | carrier W(right) 27.5901 (ratio 0.5682) W(wrong) 25.2813 (ratio 0.5207) | PyMatching predicts 1 (fails: True) | PyMatching alone surely fails | subset of a stored path: False
+  pm_s4:X:217409   p=0.003  whole W(right) 53.7587 W(wrong) 52.1437 | carrier W(right) 31.7535 (ratio 0.5515) W(wrong) 30.1386 (ratio 0.5235) | PyMatching predicts 1 (fails: True) | PyMatching alone surely fails | subset of a stored path: False
+  pm_s4:X:219064   p=0.006  whole W(right) 42.2564 W(wrong) 41.8206 | carrier W(right) 25.7171 (ratio 0.5297) W(wrong) 25.2813 (ratio 0.5207) | PyMatching predicts 1 (fails: True) | PyMatching alone surely fails | subset of a stored path: False
+  pm_s4:X:222308   p=0.006  whole W(right) 46.7452 W(wrong) 45.6916 | carrier W(right) 26.3349 (ratio 0.5424) W(wrong) 25.2813 (ratio 0.5207) | PyMatching predicts 1 (fails: True) | PyMatching alone surely fails | subset of a stored path: False
+  pm_s4:X:222308   p=0.003  whole W(right) 53.6840 W(wrong) 53.3230 | carrier W(right) 30.4995 (ratio 0.5297) W(wrong) 30.1386 (ratio 0.5235) | PyMatching predicts 1 (fails: True) | PyMatching alone surely fails | subset of a stored path: False
+  pm_s4:X:234121   p=0.006  whole W(right) 41.6943 W(wrong) 40.5946 | carrier W(right) 26.3349 (ratio 0.5424) W(wrong) 25.2352 (ratio 0.5197) | PyMatching predicts 1 (fails: True) | PyMatching alone surely fails | subset of a stored path: False
+  pm_s4:X:234121   p=0.003  whole W(right) 47.9397 W(wrong) 47.5324 | carrier W(right) 30.4995 (ratio 0.5297) W(wrong) 30.0922 (ratio 0.5227) | PyMatching predicts 1 (fails: True) | PyMatching alone surely fails | subset of a stored path: False
+  pm_s4:X:246893   p=0.006  whole W(right) 42.8185 W(wrong) 42.3627 | carrier W(right) 26.9725 (ratio 0.5555) W(wrong) 26.5168 (ratio 0.5461) | PyMatching predicts 1 (fails: True) | PyMatching alone surely fails | subset of a stored path: False
+  pm_s4:Z:200334   p=0.006  whole W(right) 31.4613 W(wrong) 30.9793 | carrier W(right) 25.7171 (ratio 0.5240) W(wrong) 25.2351 (ratio 0.5142) | PyMatching predicts 1 (fails: True) | PyMatching alone surely fails | subset of a stored path: False
+
+A4. INDEPENDENT RE-EVALUATION IN BALL ARITHMETIC (Arb through python-flint, 128 bits)
+  python-flint 0.9.0; R4.3's interval recomputed with gmpy2 2.2.1
+  sets: holds 32, does not hold 0, DEFECT 0, not reached 0, not done 0, never started 0 (adopted from an earlier run: 0)
+  seven drawn positions among the 580 other certified sets: [366, 450, 557, 210, 467, 569, 524]
+   1 fast_d9:X:1847           holds          decisions 2097; largest radius 1.95e-33; largest |mid - f64| 1.03e-13; smallest |mid| 0.402456
+   2 fast_d9:X:2032           holds          decisions 2097; largest radius 2.08e-33; largest |mid - f64| 1.14e-13; smallest |mid| 0.0214129
+   3 fast_d9:X:3111           holds          decisions 2097; largest radius 1.93e-33; largest |mid - f64| 1.1e-13; smallest |mid| 0.210494
+   4 fast_d9:X:10072          holds          decisions 2097; largest radius 1.97e-33; largest |mid - f64| 1.07e-13; smallest |mid| 0.352833
+   5 fast_d9:X:10985          holds          decisions 2097; largest radius 2.01e-33; largest |mid - f64| 1.1e-13; smallest |mid| 0.0434718
+   6 fast_d9:Z:11602          holds          decisions 2097; largest radius 2.29e-33; largest |mid - f64| 1.31e-13; smallest |mid| 0.566563
+   7 fast_d9:Z:16744          holds          decisions 2097; largest radius 2.05e-33; largest |mid - f64| 1.24e-13; smallest |mid| 0.0211441
+   8 fast_d9:Z:19028          holds          decisions 2097; largest radius 2e-33; largest |mid - f64| 1.24e-13; smallest |mid| 0.433195
+   9 fast_d13:X:95            holds          decisions 6409; largest radius 2.05e-33; largest |mid - f64| 1.28e-13; smallest |mid| 0.388812
+  10 fast_d11:X:61            holds          decisions 3861; largest radius 2.08e-33; largest |mid - f64| 1.28e-13; smallest |mid| 1.38241
+  11 fast_d11:X:71            holds          decisions 3861; largest radius 1.96e-33; largest |mid - f64| 1.21e-13; smallest |mid| 1.30256
+  12 fast_d11:X:91            holds          decisions 3861; largest radius 1.96e-33; largest |mid - f64| 1.28e-13; smallest |mid| 0.804243
+  13 fast_d11:X:92            holds          decisions 3861; largest radius 2.17e-33; largest |mid - f64| 1.24e-13; smallest |mid| 0.792103
+  14 fast_d11:X:95            holds          decisions 3861; largest radius 2.05e-33; largest |mid - f64| 1.21e-13; smallest |mid| 0.388812
+  15 fast_d11:X:112           holds          decisions 3861; largest radius 2.07e-33; largest |mid - f64| 1.24e-13; smallest |mid| 1.31482
+  16 fast_d11:X:113           holds          decisions 3861; largest radius 1.95e-33; largest |mid - f64| 1.24e-13; smallest |mid| 0.524067
+  17 fast_d11:X:114           holds          decisions 3861; largest radius 2.11e-33; largest |mid - f64| 1.24e-13; smallest |mid| 1.7686
+  18 fast_d11:Z:61            holds          decisions 3861; largest radius 1.97e-33; largest |mid - f64| 1.31e-13; smallest |mid| 2.12081
+  19 fast_d11:Z:71            holds          decisions 3861; largest radius 1.98e-33; largest |mid - f64| 1.31e-13; smallest |mid| 1.22277
+  20 fast_d11:Z:91            holds          decisions 3861; largest radius 1.93e-33; largest |mid - f64| 1.31e-13; smallest |mid| 0.0588267
+  21 accurate_d13:X:54412     holds          decisions 6409; largest radius 1.24e-30; largest |mid - f64| 6.39e-14; smallest |mid| 0.00174005
+  22 accurate_d13:Z:110986    holds          decisions 6409; largest radius 1.25e-30; largest |mid - f64| 6.39e-14; smallest |mid| 0.00263674
+  23 accurate_d13:Z:97828     holds          decisions 6409; largest radius 1.26e-30; largest |mid - f64| 5.68e-14; smallest |mid| 0.00311037
+  24 accurate_d13:Z:54298     holds          decisions 6409; largest radius 1.33e-30; largest |mid - f64| 7.46e-14; smallest |mid| 0.00439248
+  25 accurate_d13:X:98108     holds          decisions 6409; largest radius 1.24e-30; largest |mid - f64| 5.68e-14; smallest |mid| 0.001141
+  26 accurate_d13:X:101187    holds          decisions 6409; largest radius 1.29e-30; largest |mid - f64| 6.39e-14; smallest |mid| 0.193769
+  27 accurate_d13:X:109599    holds          decisions 6409; largest radius 1.29e-30; largest |mid - f64| 6.39e-14; smallest |mid| 1.20793
+  28 accurate_d13:Z:110693    holds          decisions 6409; largest radius 1.25e-30; largest |mid - f64| 5.68e-14; smallest |mid| 0.214473
+  29 accurate_d13:Z:53929     holds          decisions 6409; largest radius 1.29e-30; largest |mid - f64| 6.39e-14; smallest |mid| 0.390125
+  30 accurate_d13:X:110138    holds          decisions 6409; largest radius 1.24e-30; largest |mid - f64| 5.68e-14; smallest |mid| 0.250568
+  31 accurate_d13:Z:111010    holds          decisions 6409; largest radius 1.25e-30; largest |mid - f64| 5.68e-14; smallest |mid| 0.569354
+  32 accurate_d13:Z:104010    holds          decisions 6409; largest radius 1.25e-30; largest |mid - f64| 6.04e-14; smallest |mid| 0.0102152
+
+A5. THE DEPOSIT'S VERIFICATION SCRIPT (a test of the script, not a new result)
+  level0           pass      the level passed  [report: PASS; sets compared 0, not reproduced 0, not computed 0]
+  level1           pass      the level passed  [report: PASS; sets compared 1086, not reproduced 0, not computed 0]
+  level2_fast      pass      the level passed  [report: PASS; sets compared 502, not reproduced 0, not computed 0]
+  level2_accurate  pass      the level passed  [report: PASS; sets compared 50, not reproduced 0, not computed 0]
+
+RULE 3, FAST MODEL (part A's own ledger; part B's prior is 132857 whatever part A did)
+  prior 131291 + started in this run 1566 = 132857 of 500000; part A in all its runs: 1566 of its 1566 (A4 60 of 60, A5 1506 of 1506; unattributed 0)
+  counted apart (sets of the Accurate model, in no ledger): A4 36, A5 100
+
+Nothing was shut down or deleted.  No candidate was searched; NVIDIA's code was not downloaded or run.
+
+[session 2026-11-21T16:29:11Z] Nothing was shut down or deleted. The author decides what happens next (decision date 2026-11-29).

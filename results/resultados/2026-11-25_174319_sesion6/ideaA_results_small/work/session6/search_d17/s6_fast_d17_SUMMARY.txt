@@ -1,0 +1,23 @@
+SESSION 6: THE FAST MODEL'S SEARCH AT d' = 17 (PLAN_SESION_6.md sections 1 and 3) -- s6_fast_d17
+exit code 8; ended: True; stop reason: None; all families ended: True; nothing more is screened because: None; cut by its time limit (never continued): None
+numbers as the plan fixes them: True
+weights SHA-256: 22db7ad25b584d7588493d6ef815381c8d1263cfb29f212391a591b285ad0a05; margin 0.014380839148401492; start: fresh
+rule 3 (Fast model): prior 445792, started in this run 41485, left for the search 3543; double precision of the search: {"allowance": 5500, "left": 3543, "reserve": 256, "used": 1957, "used_in_this_run": 1957}
+path 1 basis X: [2447, 2418, 2811, 3154, 3497, 3840, 4183, 4526, 4869, 5212, 5555, 5898, 6241, 6584, 6927, 7270, 7554]; weight 64.03748875113983; comparison with the stored list: equal; rounds [1]
+path 1 basis Z: [9063, 8989, 8895, 8806, 8712, 8623, 8529, 8440, 8346, 8257, 8163, 8074, 7980, 7891, 7796, 7717, 7726]; weight 64.5631147661998; comparison with the stored list: equal; rounds [1]
+stop rule 2, basis X: decisions equal to 1 on the zero syndrome: my copy 0, the port 0
+stop rule 2, basis Z: decisions equal to 1 on the zero syndrome: my copy 0, the port 0
+family A7 basis X: 400 of 400 evaluated (budget used); hits 16 ({"0.003": 16, "0.006": 16})
+family A7 basis Z: 400 of 400 evaluated (budget used); hits 9 ({"0.003": 9, "0.006": 9})
+family A8 basis X: 300 of 300 evaluated (budget used); hits 94 ({"0.003": 94, "0.006": 94})
+family A8 basis Z: 300 of 300 evaluated (budget used); hits 76 ({"0.003": 76, "0.006": 76})
+family R7 basis X: 300 of 300 evaluated (budget used); hits 51 ({"0.003": 51, "0.006": 51})
+family R7 basis Z: 300 of 300 evaluated (budget used); hits 47 ({"0.003": 47, "0.006": 47})
+family A5 basis X: 6188 of 6188 evaluated (budget used); hits 0 ({"0.003": 0, "0.006": 0})
+family A5 basis Z: 6188 of 6188 evaluated (budget used); hits 0 ({"0.003": 0, "0.006": 0})
+family A6 basis X: 12376 of 12376 evaluated (budget used); hits 42 ({"0.003": 42, "0.006": 42})
+family A6 basis Z: 12376 of 12376 evaluated (budget used); hits 32 ({"0.003": 32, "0.006": 32})
+basis X: 19564 evaluated; HITS 203; PyMatching alone fails 0 (both fail 0); inside the margin 598
+basis Z: 19564 evaluated; HITS 164; PyMatching alone fails 0 (both fail 0); inside the margin 645
+screen: re-evaluated 1957 (screen hits 367, inside the margin 1243, 1 % sample 384); screened, not re-evaluated: {"allowance_ended": null, "by_cause": {}, "total": 0}; Delta_near largest 1.1866105618096867e-05, Delta_all largest 8.555532865628379e-05
+HITS IN ALL: 367 (by number of faults {"6": 74, "7": 123, "8": 170}); on the list of section 4: {"X": 128, "Z": 128} (each is only a candidate for a certified set: rule 4 asks for the demonstration)

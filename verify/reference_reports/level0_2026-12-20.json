@@ -1,0 +1,3602 @@
+{
+ "checks": [
+  {
+   "check": "every listed file is present (10008 listed)",
+   "detail": "",
+   "group": "manifest",
+   "status": "PASS"
+  },
+  {
+   "check": "no file outside the list",
+   "detail": "",
+   "group": "manifest",
+   "status": "PASS"
+  },
+  {
+   "check": "SHA-256 of every listed file",
+   "detail": "",
+   "group": "manifest",
+   "status": "PASS"
+  },
+  {
+   "check": "results/LARGE_FILES.zip holds the 6 large result files of results/LARGE_FILES.tsv, each with its listed SHA-256, and nothing else",
+   "detail": "",
+   "group": "manifest",
+   "status": "PASS"
+  },
+  {
+   "check": "large result files unpacked: 6 of 6, each with its listed SHA-256",
+   "detail": "",
+   "group": "manifest",
+   "status": "PASS"
+  },
+  {
+   "check": ".gitignore keeps the large result files out of the Git repository",
+   "detail": "",
+   "group": "manifest",
+   "status": "PASS"
+  },
+  {
+   "check": "data/MANIFEST.sha256: 19 data files",
+   "detail": "",
+   "group": "manifest",
+   "status": "PASS"
+  },
+  {
+   "check": "no weight file, archive, array or configuration dump outside results/LARGE_FILES.zip and the arrays of retraining/",
+   "detail": "",
+   "group": "exclusions",
+   "status": "PASS"
+  },
+  {
+   "check": "the 2795 array files of retraining/ hold the arrays of the study and nothing else",
+   "detail": "",
+   "group": "exclusions",
+   "status": "PASS"
+  },
+  {
+   "check": "no folder of vendor reference dumps (ref_*)",
+   "detail": "",
+   "group": "exclusions",
+   "status": "PASS"
+  },
+  {
+   "check": "no file named like a credential",
+   "detail": "",
+   "group": "exclusions",
+   "status": "PASS"
+  },
+  {
+   "check": "placeholders of identifiers that do not exist yet (DOI, arXiv, dates)",
+   "detail": "0 files: ",
+   "group": "exclusions",
+   "status": "INFO"
+  },
+  {
+   "check": "no absolute path of a personal machine",
+   "detail": "",
+   "group": "exclusions",
+   "status": "PASS"
+  },
+  {
+   "check": "no e-mail address other than the author's public one",
+   "detail": "",
+   "group": "exclusions",
+   "status": "PASS"
+  },
+  {
+   "check": "no string shaped like an access token",
+   "detail": "",
+   "group": "exclusions",
+   "status": "PASS"
+  },
+  {
+   "check": "no table of per-tensor statistics of the weight files",
+   "detail": "",
+   "group": "exclusions",
+   "status": "PASS"
+  },
+  {
+   "check": "no account name: the owner of every Kaggle dataset and notebook is written KAGGLE_ACCOUNT",
+   "detail": "an owner is written in 276 files",
+   "group": "exclusions",
+   "status": "PASS"
+  },
+  {
+   "check": "rules/SHA256SUMS lists the 15 files of rules/ with their SHA-256",
+   "detail": "",
+   "group": "rules and code",
+   "status": "PASS"
+  },
+  {
+   "check": "rules/PLAN_MEDIDA_F.md has the digest recorded on Kaggle by the run 2026-11-26_145359_medidaF",
+   "detail": "1ddfaa0d46b376f8",
+   "group": "rules and code",
+   "status": "PASS"
+  },
+  {
+   "check": "rules/PLAN_MEDIDA_G.md has the digest recorded on Kaggle by the run 2026-11-27_182404_medidaG_a",
+   "detail": "2f2e7074dc884308",
+   "group": "rules and code",
+   "status": "PASS"
+  },
+  {
+   "check": "rules/PLAN_MEDIDA_G.md has the digest recorded on Kaggle by the run 2026-11-27_222329_medidaG_b",
+   "detail": "2f2e7074dc884308",
+   "group": "rules and code",
+   "status": "PASS"
+  },
+  {
+   "check": "rules/PLAN_MEDIDA_G.md has the digest recorded on Kaggle by the run 2026-11-28_034748_medidaG_c",
+   "detail": "2f2e7074dc884308",
+   "group": "rules and code",
+   "status": "PASS"
+  },
+  {
+   "check": "rules/PLAN_MEDIDA_G.md has the digest recorded on Kaggle by the run 2026-11-27_114241_medidaG_t",
+   "detail": "2f2e7074dc884308",
+   "group": "rules and code",
+   "status": "PASS"
+  },
+  {
+   "check": "rules/PLAN_SESION_2.md has the digest recorded on Kaggle by the run 2026-11-18_144215_sesion2",
+   "detail": "7fafe3edc345f7c3",
+   "group": "rules and code",
+   "status": "PASS"
+  },
+  {
+   "check": "rules/PLAN_SESION_3.md has the digest recorded on Kaggle by the run 2026-11-19_211645_sesion3",
+   "detail": "26a42827b37f1e2b",
+   "group": "rules and code",
+   "status": "PASS"
+  },
+  {
+   "check": "rules/PLAN_SESION_3.md has the digest recorded on Kaggle by the run 2026-11-19_204218_sesion3",
+   "detail": "26a42827b37f1e2b",
+   "group": "rules and code",
+   "status": "PASS"
+  },
+  {
+   "check": "rules/PLAN_SESION_4.md has the digest recorded on Kaggle by the run 2026-11-20_225137_sesion4",
+   "detail": "0ef808920f5d2e30",
+   "group": "rules and code",
+   "status": "PASS"
+  },
+  {
+   "check": "rules/PLAN_SESION_4.md has the digest recorded on Kaggle by the run 2026-11-20_182753_sesion4",
+   "detail": "0ef808920f5d2e30",
+   "group": "rules and code",
+   "status": "PASS"
+  },
+  {
+   "check": "rules/PLAN_SESION_5.md has the digest recorded on Kaggle by the run 2026-11-21_175034_sesion5a",
+   "detail": "e14322188dc3b240",
+   "group": "rules and code",
+   "status": "PASS"
+  },
+  {
+   "check": "the run 2026-11-21_122622_sesion5a recorded the digest of an earlier text of rules/PLAN_SESION_5.md",
+   "detail": "recorded fdc0ebee66aadf5a; the deposited text is e14322188dc3b240",
+   "group": "rules and code",
+   "status": "INFO"
+  },
+  {
+   "check": "the run 2026-11-21_124207_sesion5a recorded the digest of an earlier text of rules/PLAN_SESION_5.md",
+   "detail": "recorded fdc0ebee66aadf5a; the deposited text is e14322188dc3b240",
+   "group": "rules and code",
+   "status": "INFO"
+  },
+  {
+   "check": "rules/PLAN_SESION_5.md has the digest recorded on Kaggle by the run 2026-11-21_233515_sesion5b",
+   "detail": "e14322188dc3b240",
+   "group": "rules and code",
+   "status": "PASS"
+  },
+  {
+   "check": "the run 2026-11-21_160601_sesion5b recorded the digest of an earlier text of rules/PLAN_SESION_5.md",
+   "detail": "recorded fdc0ebee66aadf5a; the deposited text is e14322188dc3b240",
+   "group": "rules and code",
+   "status": "INFO"
+  },
+  {
+   "check": "rules/PLAN_SESION_6.md has the digest recorded on Kaggle by the run 2026-11-25_174319_sesion6",
+   "detail": "e04c20057b0499c3",
+   "group": "rules and code",
+   "status": "PASS"
+  },
+  {
+   "check": "rules/PLAN_SESION_7.md has the digest recorded on Kaggle by the run 2026-11-26_043712_sesion7a",
+   "detail": "a295bb3e406f9fc7",
+   "group": "rules and code",
+   "status": "PASS"
+  },
+  {
+   "check": "rules/PLAN_SESION_7.md has the digest recorded on Kaggle by the run 2026-11-26_152851_sesion7b",
+   "detail": "a295bb3e406f9fc7",
+   "group": "rules and code",
+   "status": "PASS"
+  },
+  {
+   "check": "rules/REGLAS_DE_PARADA.md has the digest recorded on Kaggle by every run",
+   "detail": "19 session folders",
+   "group": "rules and code",
+   "status": "PASS"
+  },
+  {
+   "check": "the digest pinned in src/s5a_inputs.py is that of rules/PLAN_SESION_5.md",
+   "detail": "PLAN5_SHA256 = e14322188dc3b240",
+   "group": "rules and code",
+   "status": "PASS"
+  },
+  {
+   "check": "the digest pinned in src/s5b_core.py is that of rules/PLAN_SESION_5.md",
+   "detail": "PLAN5_SHA256 = e14322188dc3b240",
+   "group": "rules and code",
+   "status": "PASS"
+  },
+  {
+   "check": "the digest pinned in src/s6_core.py is that of rules/PLAN_SESION_6.md",
+   "detail": "PLAN6_SHA256 = e04c20057b0499c3",
+   "group": "rules and code",
+   "status": "PASS"
+  },
+  {
+   "check": "the digest pinned in src/s7_core.py is that of rules/PLAN_SESION_7.md",
+   "detail": "PLAN7_SHA256 = a295bb3e406f9fc7",
+   "group": "rules and code",
+   "status": "PASS"
+  },
+  {
+   "check": "the digest pinned in src/f_core.py is that of rules/PLAN_MEDIDA_F.md",
+   "detail": "PLAN_F_SHA256 = 1ddfaa0d46b376f8",
+   "group": "rules and code",
+   "status": "PASS"
+  },
+  {
+   "check": "the digest pinned in src/g_core.py is that of rules/PLAN_MEDIDA_G.md",
+   "detail": "PLAN_G_SHA256 = 2f2e7074dc884308",
+   "group": "rules and code",
+   "status": "PASS"
+  },
+  {
+   "check": "the digest pinned in src_pairs_d9/pq_core.py is that of rules/PLAN_ESTUDIO_PAREJAS_D9.md",
+   "detail": "PLAN_SHA256 = e0b713bf2db563de",
+   "group": "rules and code",
+   "status": "PASS"
+  },
+  {
+   "check": "the digest pinned in src_pairs_d9/pq_core.py is that of rules/PLAN_ESTUDIO_PAREJAS_D9_ENMIENDA_1.md",
+   "detail": "AMENDMENT_SHA256 = 665535cf72fd52a8",
+   "group": "rules and code",
+   "status": "PASS"
+  },
+  {
+   "check": "the digest pinned in src_pairs_d9/pq_core.py is that of rules/PLAN_ESTUDIO_PAREJAS_D9_ENMIENDA_3.md",
+   "detail": "AMENDMENT3_SHA256 = 07787ca406446dd0",
+   "group": "rules and code",
+   "status": "PASS"
+  },
+  {
+   "check": "rules/PLAN_ESTUDIO_PAREJAS_D9.md has the digest that the study of all pairs stored (pq_state.json), copied into data/pairs_d9_study.json",
+   "detail": "e0b713bf2db563de",
+   "group": "rules and code",
+   "status": "PASS"
+  },
+  {
+   "check": "rules/PLAN_VERIFICACION_NIVEL2.md has the digest printed by the run of level 2 on the sets of stages 4 to 6",
+   "detail": "verify/reference_reports/level2_stages_summary_2026-11-28.txt",
+   "group": "rules and code",
+   "status": "PASS"
+  },
+  {
+   "check": "rules/PLAN_ANALISIS_C.md: no run has recorded its digest and no program pins it",
+   "detail": "SHA-256 ae608a0ac759350004478727b06f7b44e951adeba5fdbffbd00b99c86ff83e23",
+   "group": "rules and code",
+   "status": "INFO"
+  },
+  {
+   "check": "rules/PLAN_ESTUDIO_PAREJAS_D9_ENMIENDA_2.md: no run has recorded its digest and no program pins it",
+   "detail": "SHA-256 70a8267fdce0ca1d7aa532a2b2d0bf96386fc8beaafcfe76f67888959f9eb2b5",
+   "group": "rules and code",
+   "status": "INFO"
+  },
+  {
+   "check": "files of rules/ deposited with the account name replaced (rule K1): the digests above are those of their stored texts, listed in results/FILTERED_FILES.tsv",
+   "detail": "PLAN_ANALISIS_C.md, PLAN_SESION_2.md",
+   "group": "rules and code",
+   "status": "INFO"
+  },
+  {
+   "check": "the digest pinned in src/session4.py is that of rules/PLAN_SESION_4.md",
+   "detail": "",
+   "group": "rules and code",
+   "status": "PASS"
+  },
+  {
+   "check": "the 17 digests printed in docs/RULES_AND_PLANS.md are those of the files",
+   "detail": "",
+   "group": "rules and code",
+   "status": "PASS"
+  },
+  {
+   "check": "docs/RULES_AND_PLANS.md also prints the digest of the stored text of the 2 files of rule K1",
+   "detail": "",
+   "group": "rules and code",
+   "status": "PASS"
+  },
+  {
+   "check": "the accepted block of rule 1 is the text pinned in src/rules_gate.py",
+   "detail": "accepted 2026-11-16",
+   "group": "rules and code",
+   "status": "PASS"
+  },
+  {
+   "check": "src/ and vm/ are the 99 files that ran in the last session (5 of them with the account name replaced, rule K1)",
+   "detail": "",
+   "group": "rules and code",
+   "status": "PASS"
+  },
+  {
+   "check": "the code hash of src/ and vm/ is the one the last run recorded",
+   "detail": "805f4f90b01425bc (recorded 805f4f90b01425bc)",
+   "group": "rules and code",
+   "status": "PASS"
+  },
+  {
+   "check": "results/FILTERED_FILES.tsv: the 238 files deposited with lines changed, each with its listed SHA-256",
+   "detail": "K1: 196, P1+K1: 1, R1: 13, R1+K1: 28",
+   "group": "stored results",
+   "status": "PASS"
+  },
+  {
+   "check": "the 196 files changed by rule K1 alone: with --account-name NAME they are compared byte for byte with their stored SHA-256",
+   "detail": "not done in this run: the name is not in the deposit",
+   "group": "stored results",
+   "status": "INFO"
+  },
+  {
+   "check": "2026-11-26_145359_medidaF: 15 files as stored, 4 filtered, 3 excluded, 0 deduplicated",
+   "detail": "",
+   "group": "stored results",
+   "status": "PASS"
+  },
+  {
+   "check": "2026-11-27_182404_medidaG_a: 33 files as stored, 5 filtered, 37 excluded, 0 deduplicated",
+   "detail": "",
+   "group": "stored results",
+   "status": "PASS"
+  },
+  {
+   "check": "2026-11-27_222329_medidaG_b: 27 files as stored, 5 filtered, 21 excluded, 0 deduplicated",
+   "detail": "",
+   "group": "stored results",
+   "status": "PASS"
+  },
+  {
+   "check": "2026-11-28_034748_medidaG_c: 27 files as stored, 5 filtered, 21 excluded, 0 deduplicated",
+   "detail": "",
+   "group": "stored results",
+   "status": "PASS"
+  },
+  {
+   "check": "2026-11-27_114241_medidaG_t: 47 files as stored, 5 filtered, 7 excluded, 0 deduplicated",
+   "detail": "",
+   "group": "stored results",
+   "status": "PASS"
+  },
+  {
+   "check": "2026-11-17_154931: 45 files as stored, 9 filtered, 136 excluded, 0 deduplicated",
+   "detail": "",
+   "group": "stored results",
+   "status": "PASS"
+  },
+  {
+   "check": "2026-11-18_144215_sesion2: 30 files as stored, 6 filtered, 46 excluded, 0 deduplicated",
+   "detail": "",
+   "group": "stored results",
+   "status": "PASS"
+  },
+  {
+   "check": "2026-11-19_211645_sesion3: 49 files as stored, 5 filtered, 88 excluded, 0 deduplicated",
+   "detail": "",
+   "group": "stored results",
+   "status": "PASS"
+  },
+  {
+   "check": "2026-11-19_204218_sesion3: 19 files as stored, 2 filtered, 4 excluded, 0 deduplicated",
+   "detail": "",
+   "group": "stored results",
+   "status": "PASS"
+  },
+  {
+   "check": "2026-11-20_225137_sesion4: 61 files as stored, 4 filtered, 46 excluded, 0 deduplicated",
+   "detail": "",
+   "group": "stored results",
+   "status": "PASS"
+  },
+  {
+   "check": "2026-11-20_182753_sesion4: 46 files as stored, 4 filtered, 46 excluded, 4 deduplicated",
+   "detail": "",
+   "group": "stored results",
+   "status": "PASS"
+  },
+  {
+   "check": "2026-11-21_175034_sesion5a: 83 files as stored, 5 filtered, 5 excluded, 0 deduplicated",
+   "detail": "",
+   "group": "stored results",
+   "status": "PASS"
+  },
+  {
+   "check": "2026-11-21_122622_sesion5a: 13 files as stored, 1 filtered, 0 excluded, 0 deduplicated",
+   "detail": "",
+   "group": "stored results",
+   "status": "PASS"
+  },
+  {
+   "check": "2026-11-21_124207_sesion5a: 27 files as stored, 2 filtered, 4 excluded, 0 deduplicated",
+   "detail": "",
+   "group": "stored results",
+   "status": "PASS"
+  },
+  {
+   "check": "2026-11-21_233515_sesion5b: 87 files as stored, 4 filtered, 46 excluded, 0 deduplicated",
+   "detail": "",
+   "group": "stored results",
+   "status": "PASS"
+  },
+  {
+   "check": "2026-11-21_160601_sesion5b: 21 files as stored, 2 filtered, 2 excluded, 0 deduplicated",
+   "detail": "",
+   "group": "stored results",
+   "status": "PASS"
+  },
+  {
+   "check": "2026-11-25_174319_sesion6: 61 files as stored, 4 filtered, 46 excluded, 0 deduplicated",
+   "detail": "",
+   "group": "stored results",
+   "status": "PASS"
+  },
+  {
+   "check": "2026-11-26_043712_sesion7a: 34 files as stored, 2 filtered, 3 excluded, 0 deduplicated",
+   "detail": "",
+   "group": "stored results",
+   "status": "PASS"
+  },
+  {
+   "check": "2026-11-26_152851_sesion7b: 36 files as stored, 4 filtered, 25 excluded, 0 deduplicated",
+   "detail": "",
+   "group": "stored results",
+   "status": "PASS"
+  },
+  {
+   "check": "files left out, by rule (results/EXCLUDED_FILES.tsv)",
+   "detail": "G1: 60, G2: 6, S1: 3, V1: 459, V2: 60, V3: 25, Z0: 47",
+   "group": "stored results",
+   "status": "INFO"
+  },
+  {
+   "check": "the 61 input files carried by later sessions are in results/",
+   "detail": "",
+   "group": "stored results",
+   "status": "PASS"
+  },
+  {
+   "check": "the ledgers of rule 3 chain from session to session and stay within the cap",
+   "detail": "Fast 131291, Accurate 500000 of 500000",
+   "group": "stored results",
+   "status": "PASS"
+  },
+  {
+   "check": "docs/WHAT_IS_NOT_INCLUDED.md: the 10 counts by rule are those of EXCLUDED_FILES.tsv and FILTERED_FILES.tsv",
+   "detail": "",
+   "group": "stored results",
+   "status": "PASS"
+  },
+  {
+   "check": "docs/WHAT_IS_NOT_INCLUDED.md: the table of the 10 kinds of file of the reference folders counts each of the 519 files of rules V1 and G1 once",
+   "detail": "",
+   "group": "stored results",
+   "status": "PASS"
+  },
+  {
+   "check": "the totals of the files left out as NVIDIA's (519 in the reference folders, 525 with rule G2) are those printed in docs/WHAT_IS_NOT_INCLUDED.md and README.md",
+   "detail": "",
+   "group": "stored results",
+   "status": "PASS"
+  },
+  {
+   "check": "data/candidates_fast_d21.csv is what tools/build_data.py writes",
+   "detail": "",
+   "group": "data from results",
+   "status": "PASS"
+  },
+  {
+   "check": "data/certified_accurate_d13.json is what tools/build_data.py writes",
+   "detail": "",
+   "group": "data from results",
+   "status": "PASS"
+  },
+  {
+   "check": "data/certified_fast_d11.json is what tools/build_data.py writes",
+   "detail": "",
+   "group": "data from results",
+   "status": "PASS"
+  },
+  {
+   "check": "data/certified_fast_d13.json is what tools/build_data.py writes",
+   "detail": "",
+   "group": "data from results",
+   "status": "PASS"
+  },
+  {
+   "check": "data/certified_fast_d13_search.json is what tools/build_data.py writes",
+   "detail": "",
+   "group": "data from results",
+   "status": "PASS"
+  },
+  {
+   "check": "data/certified_fast_d17.json is what tools/build_data.py writes",
+   "detail": "",
+   "group": "data from results",
+   "status": "PASS"
+  },
+  {
+   "check": "data/certified_fast_d21.json is what tools/build_data.py writes",
+   "detail": "",
+   "group": "data from results",
+   "status": "PASS"
+  },
+  {
+   "check": "data/certified_fast_d9.json is what tools/build_data.py writes",
+   "detail": "",
+   "group": "data from results",
+   "status": "PASS"
+  },
+  {
+   "check": "data/failing_fast_d17.csv is what tools/build_data.py writes",
+   "detail": "",
+   "group": "data from results",
+   "status": "PASS"
+  },
+  {
+   "check": "data/floor_fast_d9.csv is what tools/build_data.py writes",
+   "detail": "",
+   "group": "data from results",
+   "status": "PASS"
+  },
+  {
+   "check": "data/ledgers.json is what tools/build_data.py writes",
+   "detail": "",
+   "group": "data from results",
+   "status": "PASS"
+  },
+  {
+   "check": "data/pairs_d9_study.json is what tools/build_data.py writes",
+   "detail": "",
+   "group": "data from results",
+   "status": "PASS"
+  },
+  {
+   "check": "data/rates_measure_f.csv is what tools/build_data.py writes",
+   "detail": "",
+   "group": "data from results",
+   "status": "PASS"
+  },
+  {
+   "check": "data/rates_measure_g.csv is what tools/build_data.py writes",
+   "detail": "",
+   "group": "data from results",
+   "status": "PASS"
+  },
+  {
+   "check": "data/sessions.json is what tools/build_data.py writes",
+   "detail": "",
+   "group": "data from results",
+   "status": "PASS"
+  },
+  {
+   "check": "data/transferred_images.csv is what tools/build_data.py writes",
+   "detail": "",
+   "group": "data from results",
+   "status": "PASS"
+  },
+  {
+   "check": "data/two_proofs_only_fast_d9_time_translations.json is what tools/build_data.py writes",
+   "detail": "",
+   "group": "data from results",
+   "status": "PASS"
+  },
+  {
+   "check": "data/uncertified_accurate_d13.csv is what tools/build_data.py writes",
+   "detail": "",
+   "group": "data from results",
+   "status": "PASS"
+  },
+  {
+   "check": "certified_fast_d9.json: 490 sets (434 with the detectors of every member)",
+   "detail": "",
+   "group": "data consistency",
+   "status": "PASS"
+  },
+  {
+   "check": "certified_fast_d11.json: 11 sets (0 with the detectors of every member)",
+   "detail": "",
+   "group": "data consistency",
+   "status": "PASS"
+  },
+  {
+   "check": "certified_fast_d13.json: 1 sets (0 with the detectors of every member)",
+   "detail": "",
+   "group": "data consistency",
+   "status": "PASS"
+  },
+  {
+   "check": "certified_accurate_d13.json: 584 sets (0 with the detectors of every member)",
+   "detail": "",
+   "group": "data consistency",
+   "status": "PASS"
+  },
+  {
+   "check": "certified_fast_d13_search.json: 184 sets (0 with the detectors of every member)",
+   "detail": "",
+   "group": "data consistency",
+   "status": "PASS"
+  },
+  {
+   "check": "certified_fast_d17.json: 256 sets (0 with the detectors of every member)",
+   "detail": "",
+   "group": "data consistency",
+   "status": "PASS"
+  },
+  {
+   "check": "certified_fast_d21.json: 66 sets (0 with the detectors of every member)",
+   "detail": "",
+   "group": "data consistency",
+   "status": "PASS"
+  },
+  {
+   "check": "uncertified_accurate_d13.csv: 21441 sets, none of them certified",
+   "detail": "",
+   "group": "data consistency",
+   "status": "PASS"
+  },
+  {
+   "check": "no uncertified set carries the verdict 'demonstrated' at both p",
+   "detail": "",
+   "group": "data consistency",
+   "status": "PASS"
+  },
+  {
+   "check": "rates_measure_f.csv: in each of the 12 rows the four counts add up to the shots, and the errors and the rate of each decoder are those of the counts",
+   "detail": "",
+   "group": "data consistency",
+   "status": "PASS"
+  },
+  {
+   "check": "rates_measure_f.csv: the ratio, the exact two-sided sign test and its decision at 0.0125 are those of the counts",
+   "detail": "",
+   "group": "data consistency",
+   "status": "PASS"
+  },
+  {
+   "check": "rates_measure_f.csv: the 95% intervals of the two rates and of the ratio are the exact ones of the counts (each tail 0.025 to one part in a million)",
+   "detail": "largest relative difference of a tail: 6.3e-10",
+   "group": "data consistency",
+   "status": "PASS"
+  },
+  {
+   "check": "rates_measure_g.csv: in each of the 12 rows the four counts add up to the shots, and the errors and the rate of each decoder are those of the counts",
+   "detail": "",
+   "group": "data consistency",
+   "status": "PASS"
+  },
+  {
+   "check": "rates_measure_g.csv: the ratio, the exact two-sided sign test and its decision at 0.0125 are those of the counts",
+   "detail": "",
+   "group": "data consistency",
+   "status": "PASS"
+  },
+  {
+   "check": "rates_measure_g.csv: the 95% intervals of the two rates and of the ratio are the exact ones of the counts (each tail 0.025 to one part in a million)",
+   "detail": "largest relative difference of a tail: 2.9e-11",
+   "group": "data consistency",
+   "status": "PASS"
+  },
+  {
+   "check": "paper/main.tex",
+   "detail": "SHA-256 1248b6a3f4e66382b16a5e304301bf7f5e4e5aeae7003a95a275a8e21fabf326; with 10 figure and table files",
+   "group": "paper",
+   "status": "INFO"
+  },
+  {
+   "check": "paper/supplement_record.tex",
+   "detail": "SHA-256 1e1bc6b3d0678334839d0bd79e2c58ae65353a9c388ee7a206795e94393f4aef",
+   "group": "paper",
+   "status": "INFO"
+  },
+  {
+   "check": "app:repro: single mechanisms at d = 9",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app:repro: candidates by weight at d = 9",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app:repro: single mechanisms at d = 13",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app:repro: re-evaluated in double precision",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app:copy: shots compared",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app:copy: margins",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app:copy: decisions inside the margin",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app:copy: the empty syndrome",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:certified: failing sets by weight and basis at d = 9",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:certified: four-fault sets at d = 9",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:certified: path subsets at d = 9",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:certified: certified at both p at d = 9",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app:repro: smallest weight of a logical path at d = 9",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app:repro: weights of the raw syndrome of the example",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app:repro: weights of the residual of the example",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:example: margin of the example",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app:repro: decisions of the example",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:certified: images evaluated",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:certified: images",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:accurate: failing sets by weight",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:accurate: two or three faults",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:accurate: interval certificate examined",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app:repro: exact weights decided",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app:repro: submitted to the vendor's code",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:accurate: confirmed as shipped",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:accurate: certified sets",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:accurate: patterns",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:accurate: number of patterns",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:accurate: residual of one event",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app:repro: whole weight below half of W_min, Accurate",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app:repro: both proofs at both p",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app:repro: not reached",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app:repro: passed the interval certificate",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:accurate: six-fault path subsets",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:pmalone: the matcher alone at d = 9",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:pmalone: the matcher alone at d = 13",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:floor: the floor at p = 1e-4",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:floor: leading coefficient",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "fig:floor: leading term as plotted",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "record: budget of the Fast model before the search",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "record: evaluations of stages 1 and 2",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "record: budget of the Accurate model",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:summary, row 1",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:summary, row 2",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:summary, row 3",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:summary, row 4",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:summary, row 5",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:summary, row 6",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:summary: the certified images have four faults and are certified at both p",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:byweight, weight 1",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:byweight, weight 2",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:byweight, weight 3",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:byweight, weight 4",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:byweight, weight 5",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:byweight, weight 6",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:byweight: the weights add up to the candidates and to the failing sets",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "fig:sizes: smallest recorded failure of PyMatching alone",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "fig:floor: sampled rates of PyMatching alone (X and Z added)",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:three lists the 8 three-fault sets of the data",
+   "detail": "X:10072, X:10985, X:1847, X:2032, X:3111, Z:11602, Z:16744, Z:19028",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "abstract, introduction, sec:certified: smallest certified weights of the Fast model",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:certified: the search at d = 13",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:certified: the 184 failing sets of d = 13 all have four faults",
+   "detail": "{'4': 184}",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:certified: certified at d = 13",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:certified: placements at d = 13",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app:repro: the 184 of d = 13 by family",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app:repro: the patterns of the placements of d = 13",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app:repro: not certified at p = 0.003 (d = 13)",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app:repro: the sets of d = 13 not certified at p = 0.003 are not failing sets at that p",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:discussion: a single residual event",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:accurate: sets certified for both models at d = 13",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:certified: the search of stage 4 at d = 17: 100000 candidates, no failing set",
+   "detail": "hits 0",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:certified: the search of stage 4 at d = 21: 100000 candidates, no failing set",
+   "detail": "hits 0",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app:repro: candidates of stage 4 at d = 17 and 21 by weight",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:certified: no five-edge subset fails at d = 17",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:certified: no failing set of five faults at d = 17 in the data",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:certified: the samples of seven and eight at d = 17",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:certified: failing at d = 17",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:certified: every failing set of d = 17 fails at both p",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:certified: certified at d = 17",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:certified: every set of six and seven faults of d = 17 is certified",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app:repro: ratio to W_min of the six-fault sets of d = 17 (range, both p)",
+   "detail": "printed The ratio of the weight of the right class to $\\Wmin$ is $0.345$ to $0.369$ for the six-fault sets at $d=17$; data 0.3453 to 0.3693",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app:repro: raw gap of the eight-fault sets of d = 17 at p = 0.006 (range)",
+   "detail": "printed differ in weight by $1.39$ to $6.35$ at $p=0.006$; data 1.3911 to 6.3509",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app:repro: raw gap of the six-fault sets of d = 17 at p = 0.006 (range)",
+   "detail": "printed against differences of $16.9$ to $20.0$ for the sets of six; data 16.8752 to 19.9729",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app:repro: W_min at d = 13",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app:repro: W_min at d = 17",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app:repro: W_min at d = 13 of the Fast search equals that of the Accurate model's data",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app:repro: whole weight below half of W_min at d = 13 (Fast)",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app:repro: ratios to W_min of the sets certified at d = 13 (Fast search) lie in the printed range",
+   "detail": "printed 0.317 to 0.430; data 0.3172 to 0.4300 (the images of d = 11 are not in the data)",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app:repro: span of the six-fault sets of d = 17",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app:repro: six-fault sets of d = 17 with a single residual event",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:certified: every six-fault set of d = 17 contains the eighth or the ninth edge",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:discussion: four-fault path subsets of the Fast pipeline",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:certified: the widest margins over Table tab:margins (|z_v|/radius and gap/delta)",
+   "detail": "printed the exact logit of every decision lies at least 341 times th...; data 341.3 and 3396",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:path17, weight 5 (all)",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:path17, weight 6 (all)",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:path17, weight 7 (sample)",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:path17, weight 7 (adaptive)",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:path17, weight 8 (sample)",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:predict, family P21-CTRL",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:predict, family P21-CTRL: failing at one p is failing at both",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:predict, family P21-E1",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:predict, family P21-E1: failing at one p is failing at both",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:predict, family P21-E2",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:predict, family P21-E2: failing at one p is failing at both",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:predict, family P21-T",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:predict, family P21-T: failing at one p is failing at both",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:predict: the four families and 148 sets",
+   "detail": "4 rows, 148 sets",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:predict: 148 sets written before evaluation",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:predict: lengthening the last run",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:predict: one more after a gap",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:predict: seven-fault sets of family (iv)",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:predict: no decision of the 148 sets lies inside the margin of rule 1",
+   "detail": "smallest margin 0.0511, margin of rule 1 0.0144",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:predict: every failing set of d = 21 satisfies the two proofs at both p",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:predict: weight of the string left over the path, family~(i) (p = 0.006)",
+   "detail": "printed $0.42$ to $0.43$ of the path in family~(i); data 0.4236 to 0.4313",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:predict: weight of the string left over the path, family~(ii) (p = 0.006)",
+   "detail": "printed $0.47$ to $0.48$ in family~(ii); data 0.4720 to 0.4797",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:predict: weight of the string left over the path, family~(iii) (p = 0.006)",
+   "detail": "printed $0.52$ to $0.53$ in family~(iii); data 0.5203 to 0.5280",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:predict: weight of the string left over the path, family~(iv) (p = 0.006)",
+   "detail": "printed $0.52$ to $0.62$ in family~(iv); data 0.5203 to 0.6217",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:summary: the four families of d = 21",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:summary: the search at d = 13 (stage 4)",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:summary: the search at d = 17 (stage 4)",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:summary: the search at d = 21 (stage 4)",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:summary: the path search at d = 17 (stage 5)",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:margins, row Fast, 9",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:margins, row Fast, 9: smallest gap (in units of delta)",
+   "detail": "printed $0.12$ ($>10^{4}$), data 0.1185 (2.76e+04)",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:margins, row Fast, 13",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:margins, row Fast, 13: smallest gap (in units of delta)",
+   "detail": "printed $0.013$ ($3\\,400$), data 0.0134 (3396)",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:margins, row Fast, 17",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:margins, row Fast, 17: smallest gap (in units of delta)",
+   "detail": "printed $1.39$ ($>10^{5}$), data 1.3911 (2.882e+05)",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:margins, row Accurate, 13",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:margins, row Accurate, 13: smallest gap (in units of delta)",
+   "detail": "printed $0.41$ ($>10^{5}$), data 0.4073 (1.031e+05)",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:margins, row Fast, 21",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:margins, row Fast, 21: smallest gap (in units of delta)",
+   "detail": "printed $3.25$ ($5.4\\times10^{5}$), data 3.2533 (5.436e+05)",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:margins, row Fast, 21: median and smallest margin of families (iii) and (iv)",
+   "detail": "printed $1.32$; $0.64$ and $0.26$; $0.051$; data 1.3192; 0.6380 and 0.2636; 0.0511",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "record: budget of the Fast model",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "record: the search of stage 4 in the budget",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "record: stage 5 in the budget",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "record: stage 6 in the budget",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "record: what remains of the budget",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "record: what remained after stage 5",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:rates, row p = 0.003, both",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:rates, row p = 0.003, both: ratio and its interval",
+   "detail": "printed $0.991$ ($0.944$--$1.040$); data 0.9911 (0.9443 to 1.0403)",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:rates, row p = 0.003, X",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:rates, row p = 0.003, X: ratio and its interval",
+   "detail": "printed $0.945$ ($0.883$--$1.012$); data 0.9454 (0.8833 to 1.0119)",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:rates, row p = 0.003, Z",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:rates, row p = 0.003, Z: ratio and its interval",
+   "detail": "printed $1.042$ ($0.972$--$1.117$); data 1.0419 (0.9720 to 1.1167)",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:rates, row p = 0.002, both",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:rates, row p = 0.002, both: ratio and its interval",
+   "detail": "printed $1.108$ ($1.008$--$1.217$); data 1.1079 (1.0084 to 1.2171)",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:rates, row p = 0.002, X",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:rates, row p = 0.002, X: ratio and its interval",
+   "detail": "printed $1.062$ ($0.925$--$1.218$); data 1.0615 (0.9250 to 1.2181)",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:rates, row p = 0.002, Z",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:rates, row p = 0.002, Z: ratio and its interval",
+   "detail": "printed $1.153$ ($1.012$--$1.313$); data 1.1532 (1.0122 to 1.3132)",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:rates, row p = 0.0015, both",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:rates, row p = 0.0015, both: ratio and its interval",
+   "detail": "printed $1.402$ ($1.218$--$1.613$); data 1.4022 (1.2182 to 1.6130)",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:rates, row p = 0.0015, X",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:rates, row p = 0.0015, X: ratio and its interval",
+   "detail": "printed $1.250$ ($1.027$--$1.519$); data 1.2500 (1.0274 to 1.5193)",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:rates, row p = 0.0015, Z",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:rates, row p = 0.0015, Z: ratio and its interval",
+   "detail": "printed $1.578$ ($1.284$--$1.937$); data 1.5781 (1.2845 to 1.9371)",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:rates, row p = 0.001, both",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:rates, row p = 0.001, both: ratio and its interval",
+   "detail": "printed $2.057$ ($1.622$--$2.604$); data 2.0568 (1.6220 to 2.6044)",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:rates, row p = 0.001, X",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:rates, row p = 0.001, X: ratio and its interval",
+   "detail": "printed $1.975$ ($1.382$--$2.808$); data 1.9750 (1.3823 to 2.8077)",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:rates, row p = 0.001, Z",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:rates, row p = 0.001, Z: ratio and its interval",
+   "detail": "printed $2.125$ ($1.534$--$2.941$); data 2.1250 (1.5337 to 2.9409)",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:rates lists the 12 rows of data/rates_measure_f.csv",
+   "detail": "12 of 12",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:ratesmethod: exploratory counts at p = 0.0015",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:ratesmethod: exploratory counts at p = 0.001",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:rates: exploratory ratios side by side",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:ratesmethod: exploratory counts at p = 0.003 and 0.002",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:ratesmethod: not significant at p = 0.003 and 0.002, significant at 0.0015 and 0.001",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app:explor: the X basis at p = 0.003",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app:explor: 10^6 shots of the X basis at p = 0.003",
+   "detail": "1000000",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app:explor: the Z basis at p = 0.003",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app:explor: 9x10^5 shots of the Z basis at p = 0.003",
+   "detail": "900000",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "record: shots of the exploratory measurement",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app:repro: double-precision re-evaluations of F",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app:repro: the share of the planned shots reached by F",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "fig:rates: paper/data/measure_f_rates.csv agrees with data/rates_measure_f.csv (to 1e-5)",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:confirm, order 1 (Fast, d = 9, p = 0.0015)",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:confirm, order 1: ratio and its interval",
+   "detail": "printed $1.54$ ($1.32$--$1.80$); data 1.5402 (1.3161 to 1.8019)",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:confirm, order 1: the five pairs coincide and all reject at 0.0125 (G.01 confirmed)",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:confirm, order 2 (Fast, d = 9, p = 0.001)",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:confirm, order 2: ratio and its interval",
+   "detail": "printed $1.62$ ($1.24$--$2.10$); data 1.6184 (1.2425 to 2.1025)",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:confirm, order 2: the five pairs coincide and all reject at 0.0125 (G.01 confirmed)",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:confirm, order 3 (Fast, d = 11, p = 0.0015)",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:confirm, order 3: ratio and its interval",
+   "detail": "printed $1.65$ ($1.27$--$2.15$); data 1.6548 (1.2728 to 2.1535)",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:confirm, order 3: the five pairs coincide and all reject at 0.0125 (G.03 more)",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:confirm, order 4 (Accurate, d = 9, p = 0.0015)",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:confirm, order 4: ratio and its interval",
+   "detail": "printed $0.60$ ($0.49$--$0.73$); data 0.5991 (0.4923 to 0.7296)",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:confirm, order 4: the five pairs coincide and all reject at 0.0125 (G.03 fewer)",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:confirm has the four orders",
+   "detail": "4 rows",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:rates: shots not given to the vendor's code, order 1 (p = 0.0015)",
+   "detail": "5\\,995\\,275",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:rates: shots not given to the vendor's code, order 2 (p = 0.001)",
+   "detail": "13\\,995\\,424",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:rates: the sign tests of the confirmation",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:rates: the confirmation (text)",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "abstract: the confirmation (ratios rounded)",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "conclusion: the confirmation",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:rates: shots given to the vendor's code and not given, orders 1 and 2",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "introduction, sec:ratesmethod, conclusion: NVIDIA's program returned the same outcome on every shot given to it (the four orders in the data; the sentence in the text)",
+   "detail": "same ['4725', '4576', '9311', '3793'], different ['0', '0', '0', '0']; the sentence occurs 3 time(s)",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:rates: decisions of the vendor's module differing inside the margin (orders 1, 2)",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:rates: the Z basis at p = 0.001",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:rates: each basis alone rejects in three of the four cases (orders 1, 2)",
+   "detail": "3 of 4",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:rates: each basis alone shows the excess (n10 > n01) in the four cases",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:rates: the prediction at d = 11",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:rates: the sign test at d = 11",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:rates: the matcher's rate at d = 11",
+   "detail": "printed $1.05\\times10^{-5}$, data 1.05e-05",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:rates: shots given to the vendor's code and not given, and its module's decisions, at d = 11",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:rates: shots not given to the vendor at d = 11",
+   "detail": "7\\,990\\,689",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:rates: the Accurate model at d = 9: the direction",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:rates: the Accurate model at d = 9",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:rates: the sign test of the Accurate model",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:rates: the matcher's rate of the Accurate comparison",
+   "detail": "printed 3.9\\times10^{-5}; data 3.867e-05",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:rates: shots given to the vendor's code and its module's decisions, Accurate",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:rates: shots not given to the vendor, Accurate",
+   "detail": "5\\,996\\,207",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:rates: the matcher's rate of F at p = 0.0015",
+   "detail": "printed 4.2\\times10^{-5}; data 4.182e-05",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:ratesmethod: shots of the three runs",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:ratesmethod: shots of the three runs in the data",
+   "detail": "[20000000, 8000000, 6000000]",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:ratesmethod: double-precision passes and the vendor's module",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "fig:sizes: smallest certified sets of the Fast pipeline",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "fig:sizes: smallest certified set of the Accurate pipeline",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "fig:sizes: smallest certified path subsets at d = 17 and 21",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "fig:floor: the 61 points read from paper/data/floor.csv are those of data/floor_fast_d9.csv (to 1e-9)",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "fig:floor: the figure reads paper/data/floor.csv",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "pairs_d9_study.json: every pair of each basis evaluated, every block done",
+   "detail": "",
+   "group": "data consistency",
+   "status": "PASS"
+  },
+  {
+   "check": "pairs_d9_study.json: no failing pair in any run (hits empty, 0 at both p in both bases)",
+   "detail": "hits []",
+   "group": "data consistency",
+   "status": "PASS"
+  },
+  {
+   "check": "pairs_d9_study.json: the full runs screened every pair once and re-evaluated the counted pairs",
+   "detail": "",
+   "group": "data consistency",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:pairs: pairs per basis and in all",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:certified: all pairs of mechanisms",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:pairs: pairs re-evaluated in double precision",
+   "detail": "1563754",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:pairs: single mechanisms",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:pairs: no single mechanism and no pair fails at d = 9, and the smallest certified set has three faults at both p",
+   "detail": "{'0.003': 3, '0.006': 3}",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:pairs: the smallest failing weight at d = 9",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "introduction: every pair of mechanisms at d = 9",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "introduction: every single mechanism at d = 9",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:protocol: the pairs are about 280 times the cap of rule 3",
+   "detail": "printed 280; data 283.1",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:pairs: from its second run on, two cards at once",
+   "detail": "ideaa-pairs-d9-run2, ideaa-pairs-d9-run3, ideaa-pairs-d9-run4",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "record: the SHA-256 of the plan of the study of pairs",
+   "detail": "e0b713bf2db563de",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:mechanism: the candidates read are those of d = 13, 17 and 21, each with its stored outputs",
+   "detail": "57861 + 4867 = 62728",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:mechanism: candidates read",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:mechanism: only corrections of path edges",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:mechanism: the criterion has no exception, at either p",
+   "detail": "p=0.003; R heavier than half; pipeline wrong: 296; p=0.003; R lighter than half; pipeline right: 57565; p=0.006; R heavier than half; pipeline wrong: 296; p=0.006; R lighter than half; pipeline right: 57565",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:mechanism: the criterion on the stored candidates",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:mechanism: a correction off the path",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:mechanism: every accepted proposal off the path is a data correction in the round of the path's detectors",
+   "detail": "X data correction @round 1, Z data correction @round 1",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:mechanism, run of 1 edge",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:mechanism, run of 2",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:mechanism, run of 3",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:mechanism, run of 4 or more",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:mechanism, gap of 1 edge",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:mechanism, gap of 2",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:mechanism, gap of 3",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:mechanism, gap of 4 or more",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:mechanism: its eight rows",
+   "detail": "8 rows",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:mechanism (caption): the subsets of two to four edges",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:mechanism (caption): more often, and less often, than in the rows of the table",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:mechanism: no run and no gap of four edges or more was touched, in any of the four sets of candidates",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:mechanism: where that holds",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:mechanism: the strings left on the failing candidates are all counted, none shorter than nine edges",
+   "detail": "one run from a boundary 9: 122; one run from a boundary 10: 45; one run from a boundary 11: 22; one run from a boundary 12: 2; one run from a boundary 13: 1; other 9: 58; other 10: 34; other 11: 11; other 13: 1",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:mechanism: the string left on the failing candidates",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:mechanism: the list of the candidates of the path search agrees with its summary and with data/",
+   "detail": "39128 candidates, 367 failing, 367 of them in data/failing_fast_d17.csv",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:mechanism: what the account covers",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "fig:mechanism: the set of the figure (17 edges; 6 faults, 5 events; 3 corrections; a string of 9, 1 event)",
+   "detail": "faults 0 1 4 5 7 8; corrections 2 3 6; string 0 1 2 3 4 5 6 7 8",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "fig:mechanism: the weights of the matcher alone",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "fig:mechanism: the corrected edges",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "fig:mechanism: the string left",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "fig:mechanism: the matcher's completion",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:mechanism: the example, the matcher alone",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app:repro: every variant of the three models is scored on all candidates and all failing sets of the path search",
+   "detail": "60, 100 and 36 variants",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app:repro: one variant of the cost has the fewest wrong outcomes",
+   "detail": "weights c=3.25: 327 wrong outcomes; next 329",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app:repro: the cost with the fewest wrong outcomes",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app:repro: the local rules with the fewest wrong outcomes predict no failure",
+   "detail": "5 variants with 367 wrong outcomes",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app:repro: the local rules",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app:repro: the greedy pairings with the fewest wrong outcomes have the same counts",
+   "detail": "2 variants with 583 wrong outcomes",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app:repro: the best greedy pairing",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "fig:pathfrac: the heights of the bars (per cent of the path subsets that fail; certified ones in the dark bar)",
+   "detail": "PfAccFive printed 2.53619, data 2.53619; PfAccFiveCert printed 0.438589, data 0.438589; PfAccSix printed 24.0886, data 24.0886; PfFastFour printed 20.6349, data 20.6349",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "fig:pathfrac: the label of the bar, Fast, 2 faults",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "fig:pathfrac: the label of the bar, Fast, 3 faults",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "fig:pathfrac: the label of the bar, Fast, 4 faults",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "fig:pathfrac: the label of the bar, Accurate, 3 faults",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "fig:pathfrac: the label of the bar, Accurate, 4 faults",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "fig:pathfrac: the label of the bar, Accurate, 5 faults",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "fig:pathfrac: the label of the bar, Accurate, 6 faults",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "floor: between p = 1e-5 (k = 0) and 1e-4 (k = 20) the bound divided by p^3 falls at every grid value",
+   "detail": "the bound grows by a factor of 666.63; divided by p^3, from 0.5020 to 0.3346",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:floor: the growth of the bound",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app:floor: the growth of the bound",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app:floor: the bound divided by p^3",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "fig:floor (caption): the growth of the bound",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "fig:floor (caption): the grid value at which the line ends",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app:floor: the floor at the grid value next to p = 0.003",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app:floor: whole orders of magnitude between that floor and the sampled rate of PyMatching alone",
+   "detail": "11.55",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app:floor: the sampled rate of PyMatching alone at p = 0.003",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app:floor: the leading terms of the three- and four-fault sets",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "three-fault sets: all but one hold a mechanism likelier than p; the rarest mechanisms are the two-qubit Pauli terms",
+   "detail": "7 of 8 sets; probabilities at p = 0.003: 1.199e-03, 2.000e-04, 3.592e-03, 3.790e-03, 3.999e-04",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec: the mechanisms of the three-fault sets",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app: the example Z:11602: its three probabilities in paper/data/tab_three.csv are those of data/",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app: the example Z:11602, the first fault",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app: the example Z:11602, the second fault",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app: the example Z:11602, the third fault",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "guarantee: the eight three-fault sets, at both p, in the part of the graph that carries the observable",
+   "detail": "0.34834 to 0.49232",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:guarantee: the three-fault sets",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "guarantee: the example Z:11602 is below half of W_min in that part of the graph, at both p",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:guarantee: the example Z:11602",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app: the example Z:11602, its weights at both p",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "guarantee: every certified set of the Accurate model, at both p",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app: guarantee, the sets of the Accurate model",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "guarantee: at d = 17 the eight heaviest edges of a path weigh less than half of it, and no certified set weighs more",
+   "detail": "p = 0.003: 0.48636; p = 0.006: 0.48923",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app: guarantee, the path subsets at d = 17",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "guarantee: the certified sets at d = 21 are all the failing sets found there",
+   "detail": "66 sets",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app: guarantee, the ratios at d = 17 and 21",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app: the eight-fault sets at d = 17, the difference between the two classes",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app: the eight-fault sets at d = 17, how much likelier the right class is",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "searches at d = 13, 17 and 21: no candidate of three faults fails; the images of the three-fault sets are among them",
+   "detail": "24 images, 3109 other placements",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec: the three-fault candidates at d = 13, 17 and 21",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "searches at d = 13, 17 and 21: PyMatching alone fails on no candidate, at either p",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app: PyMatching alone on the candidates of two to four faults",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "placements at d = 13: the failing ones lie within five half-spacings of an edge, and at every shift in time",
+   "detail": "the farthest failing placement: 5; shifts [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec: the placements at d = 13, near an edge",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app: the placements at d = 13, near an edge",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app: the placements at d = 13, the failing share",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app: the placements at d = 13, tried and listed",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "placements at d = 17 and 21: none fails",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app: the placements at d = 17 and 21",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "path subsets at d = 17: no subset of five edges fails",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec: the path subsets of five and of six edges at d = 17",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "path search at d = 17: the seventeen mechanisms of each path, at p = 0.006, flip one or two detectors, all of round 1",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app: path search at d = 17, the probabilities of the mechanisms of the paths",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "path search at d = 17: the screen against double precision on the re-evaluated candidates",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app: path search at d = 17, the screen against double precision",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "path search at d = 17: the candidates that the screen alone decided",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app: path search at d = 17, decided by the screen alone",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec: Accurate model at d = 13, the single mechanisms that the screen alone decided",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app: Accurate model at d = 13, the placements",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app: Accurate model at d = 13, the path subsets and the mutation search",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "Accurate model at d = 13: the screen against double precision on the re-evaluated candidates",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app: Accurate model at d = 13, the screen against double precision",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "Accurate model at d = 13: the failing placements are the certified sets of that family",
+   "detail": "331 sets of 11 patterns",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app: Accurate model at d = 13, the failing placements",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "Accurate model at d = 13: the interval certificate examined every failing set of weight four and none of weight six",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec: Accurate model at d = 13, what the interval certificate examined",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "Accurate model at d = 13: two path subsets that the vendor's code did not confirm; one, of five faults, has both proofs",
+   "detail": "X:96870, X:98108",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec: Accurate model at d = 13, the margin of that set",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sizes of the detector error models: d (d^2 - 1) detectors per basis; the two sessions agree at d = 13",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:setting: the mechanisms per basis",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app: sizes at d = 9",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app: sizes at d = 11",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app: sizes at d = 13",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app: sizes at d = 17 and 21",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "decisions of the pre-decoder per shot: one number at each distance",
+   "detail": "d = 9: [2097]; d = 11: [3861]; d = 13: [6409]; d = 17: [14433]; d = 21: [27321]",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app: the decisions per shot",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "networks: the parameter counts in src/model.py are those of 3x3x3 convolutions with 128 channels, 4 in and 4 out",
+   "detail": "{'1': (4, 912772), '4': (6, 1797764)}",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:setting: the network of model 1",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:setting: the network of model 4",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app:proofs: the bracket of the minimum of the activation in src/certify_interval.py; one precision in its proof",
+   "detail": "[('HI', '-0.70'), ('LO', '-0.80')]; 113 bits",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app:proofs: the bracket of the minimum of the activation",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app:proofs: the precision of the interval arithmetic",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "Note added: the entry of the preprint in paper/refs.bib (identifier and date of its first version)",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "Note added: the identifier and the date of the preprint",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "exploratory measurement: on the re-evaluated shots two decisions differ, both inside the margin; no outcome changes",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app: exploratory measurement, the screen against double precision",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app: exploratory measurement, the re-evaluations",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "the values quoted from NVIDIA's tables (paper/data/external_reference_values.csv): X basis, the two values of p, one row per model, p and distance, from the preprint that the paper cites",
+   "detail": "24 values; the Fast model at p = 0.003 is below one at d = 13, 17, 21",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "NVIDIA's tables: the Accurate model improves on the matcher wherever it is reported",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec: what NVIDIA's tables say of the Accurate model",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec: the two values of p of NVIDIA's tables",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec:intro: the improvement factors below one",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec: the improvement factors below one and the failing sets",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app: exploratory measurement at p = 0.003, X basis: the interval of the ratio contains the inverse of the factor of NVIDIA's table at d = 9",
+   "detail": "1/1.10 = 0.9091",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app: exploratory measurement at p = 0.003, the factor of NVIDIA's table",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app: exploratory measurement at p = 0.003, the factor of NVIDIA's table in the convention of the paper",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app: exploratory measurement at p = 0.003, the X basis",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "power: the plan of the confirmatory measurement states the estimates made by hand that the text quotes",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "power: the exact values recomputed here from the counts of the exploratory measurement are those that the plan records",
+   "detail": "0.5451, 0.2234, 0.7141, 0.1512, 0.8431, 0.4470, 0.5912",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec: the power of the test at d = 11",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec: the power of the test with the Accurate model",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "the distances at which the Fast model has certified sets",
+   "detail": "[9, 11, 13, 17, 21]",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec: half the distance at the five distances",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "searches at d = 13, 17 and 21: four families, the same images at each distance, path subsets of two to four edges",
+   "detail": "490 images at each distance",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "searches at d = 17 and 21: no candidate has more than four faults",
+   "detail": "at most 4",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app: searches at d = 17 and 21, the candidates against half the distance",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app: searches at d = 13, 17 and 21, the path subsets",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app: searches at d = 13, 17 and 21, the placements and the mutation search",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "searches at d = 13, 17 and 21: the patterns whose valid placements were all tried",
+   "detail": "15 cases, 43 to 151 placements",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app: searches at d = 13, 17 and 21, patterns with fewer valid placements",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app: searches at d = 13, 17 and 21, the candidates re-evaluated",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "searches at d = 17 and 21: no candidate fails; the same number of placements at both distances",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app: searches at d = 17 and 21, no candidate fails",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "searches at d = 17 and 21: the decisions inside the margin in double precision are among those of the screen",
+   "detail": "3691 and 3548; the screen had 3691 and 3550",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app: searches at d = 17 and 21, decisions inside the calibrated margin",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "placements at d = 13: the failing placements of a pattern sit at one position or at two, four apart, along the axis of the chain",
+   "detail": "27 patterns with failing placements, 19 with more than one",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app: placements at d = 13, positions along the axis of the chain",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app: placements at d = 13, shifts in time and positions along the other axis",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "path search at d = 17: the candidates re-evaluated in double precision are those of three groups, which overlap",
+   "detail": "39128 candidates, 1957 re-evaluated",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app: path search at d = 17, the candidates re-evaluated",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app: path search at d = 17, the three groups",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "path search at d = 17: every five-edge subset with a decision inside the margin was re-evaluated",
+   "detail": "361 of the 12376 five-edge subsets",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app: path search at d = 17, the five-edge subsets inside the margin",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "path search at d = 17: the seven-edge and eight-edge subsets of a path of seventeen edges, and their intervals",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app: path search at d = 17, the interval for the seven-edge subsets",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app: path search at d = 17, the interval for the eight-edge subsets",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "the vendor's code at d = 17 and 21: the sets compared at d = 17 are distinct; at d = 21 each failing set is repeated",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app: the vendor's code at d = 17 and 21",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "d = 21, family (iv): sets of seven or eight faults, each written from a failing set at d = 17",
+   "detail": "25 sets, 6 of seven faults, 14 written from sets certified at d = 17",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec: d = 21, family (iv)",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec: d = 21, the smallest certified sets",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "fig:mechanism: the set drawn",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "d = 9: every failing subset of the logical paths is certified and has four faults, so none of two or three fails",
+   "detail": "240 subsets of two or three faults; 52 failing subsets",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec: d = 9, the subsets of two or three faults of the paths",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec: the fraction of failing path subsets with fewer faults",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec: the pairs at d = 9 evaluated again",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app: the pairs at d = 9 evaluated again",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "PyMatching alone fails: the evaluations recorded at d = 9 are four-fault sets of the mutation search, none a path subset, the pipeline wrong on all",
+   "detail": "26 at d = 9, 9 at d = 13",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec: PyMatching alone fails, the recorded evaluations",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec: PyMatching alone fails, what the recorded evaluations are",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app: PyMatching alone fails, the exact class weights",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "guarantee: at d = 9 and 13 the smallest weight of a logical path is that of a path of d edges, twice the stored half",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app: guarantee, the smallest weight of a logical path at d = 9 and 13",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "guarantee: the four-fault sets at d = 9 that are not path subsets, at each p at which they are certified",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app: guarantee, the other four-fault sets at d = 9",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "guarantee: the sets of the Accurate model with the two proofs at both p that are not certified, the same sets at both p",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app: guarantee, the sets of the Accurate model that are not certified",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "Accurate model at d = 13: the failing sets given to the vendor's code, the same number in each basis, fewer than were found",
+   "detail": "{'X': 2000, 'Z': 2000}",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec: Accurate model at d = 13, the sets given to the vendor's code",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app: Accurate model at d = 13, the sets submitted",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "Accurate model at d = 13: the failing path subsets are the certified ones, two that the vendor's code did not confirm and the rest",
+   "detail": "21148 failing path subsets, 253 certified",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "fig:pathfrac: the failing path subsets that are not certified",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec: the errors of the 16-bit arithmetic",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "tab:margins caption: the largest differences of the calibration",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "calibration: decisions inside the margin, fewer than one per 10 000 in each model (the limit of the rules)",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app: calibration, the decisions inside the margin",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "session 1: the logical errors on the test shots, per model, p, basis and decoder, on the same shots",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app: session 1, the errors on the test shots at p = 0.006",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app: session 1, the errors on the test shots at p = 0.003",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "exploratory measurement: every p was cut by its time limit, at the end of a block of 10^5 shots",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app: exploratory measurement, the time limits",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "the level of the sign test, 0.05 / 4 = 0.0125: that of the exploratory measurement, kept by the plan of the confirmation",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec: the level of the sign test",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec: what the plan fixed",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "the technical test of the confirmation: its shots per basis and in all, as the plan fixes them",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec: the technical test of the confirmation",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "second evaluation of the network: every decision on the side of the interval certificate, no ball contains zero, the ball of every decision logit below 2e-30",
+   "detail": "32 sets, 142564 decisions, largest radius 1.33e-30",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec: the second evaluation of the network",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app: the second evaluation of the network, its arithmetic",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app: the second evaluation of the network, its decisions",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "versions: the same in the stored records of the searches and of the measurement, and those that this script asks for",
+   "detail": "python 3.13.16, torch 2.11.0+cu130",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec: versions, Python and PyTorch",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec: versions, CUDA and NumPy",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec: versions, the other packages",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec: the version of Stim",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec: the version of PyMatching",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app: the version of PyMatching whose source was read",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "versions of the analyses without a graphics card: the record of their self-check and that of the session's probe",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec: versions of the analyses without a graphics card",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app: the second evaluation of the network, its library",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "the constants of the activation and of its enclosure are in src/model.py and src/certify_interval.py",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "the bounds of the enclosure between the two ends of the bracket, looked at in double precision on 20 001 points (a look, not the proof)",
+   "detail": "smallest value -0.17004, largest slope 0.0236",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "sec: the activation of the networks",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app: the enclosure of the activation, its two constants",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "app: the enclosure of the activation, the bound from below",
+   "detail": "",
+   "group": "paper",
+   "status": "PASS"
+  },
+  {
+   "check": "paper/data/make_numbers.py ran",
+   "detail": "",
+   "group": "paper scripts",
+   "status": "PASS"
+  },
+  {
+   "check": "paper/data/numbers_for_text.md is regenerated byte for byte, apart from a note appended by hand at its end",
+   "detail": "6 lines appended: ## Session 5, part A (2026-11-21) The numbers of part A of session 5 are in `session5a_numbers.md` and `guarantee_table.csv`, written by `make_session5a_numbers",
+   "group": "paper scripts",
+   "status": "PASS"
+  },
+  {
+   "check": "paper/data/floor.csv is regenerated byte for byte",
+   "detail": "",
+   "group": "paper scripts",
+   "status": "PASS"
+  },
+  {
+   "check": "paper/data/pm_sampled.csv is regenerated byte for byte",
+   "detail": "",
+   "group": "paper scripts",
+   "status": "PASS"
+  },
+  {
+   "check": "paper/data/radius_ratios.csv is regenerated byte for byte",
+   "detail": "",
+   "group": "paper scripts",
+   "status": "PASS"
+  },
+  {
+   "check": "paper/data/pm_alone_failures.csv is regenerated byte for byte",
+   "detail": "",
+   "group": "paper scripts",
+   "status": "PASS"
+  },
+  {
+   "check": "paper/data/make_tab_three.py ran",
+   "detail": "",
+   "group": "paper scripts",
+   "status": "PASS"
+  },
+  {
+   "check": "paper/data/tab_three.csv is regenerated byte for byte",
+   "detail": "",
+   "group": "paper scripts",
+   "status": "PASS"
+  },
+  {
+   "check": "paper/tables/tab_three.tex is regenerated byte for byte",
+   "detail": "",
+   "group": "paper scripts",
+   "status": "PASS"
+  },
+  {
+   "check": "paper/figs/make_fig_case_data.py ran",
+   "detail": "",
+   "group": "paper scripts",
+   "status": "PASS"
+  },
+  {
+   "check": "paper/figs/fig_case_data.csv is regenerated byte for byte",
+   "detail": "",
+   "group": "paper scripts",
+   "status": "PASS"
+  },
+  {
+   "check": "paper/figs/fig_case_params.tex is regenerated byte for byte",
+   "detail": "",
+   "group": "paper scripts",
+   "status": "PASS"
+  },
+  {
+   "check": "paper/figs/fig_case_source.json is regenerated byte for byte",
+   "detail": "",
+   "group": "paper scripts",
+   "status": "PASS"
+  },
+  {
+   "check": "paper/figs/make_fig_case3d_pairs.py ran",
+   "detail": "",
+   "group": "paper scripts",
+   "status": "PASS"
+  },
+  {
+   "check": "paper/figs/fig_case3d_pairs.csv is regenerated byte for byte",
+   "detail": "",
+   "group": "paper scripts",
+   "status": "PASS"
+  },
+  {
+   "check": "the manifest of the registration has the registered SHA-256",
+   "detail": "",
+   "group": "fine-tuning study",
+   "status": "PASS"
+  },
+  {
+   "check": "the 528 registered files each have one row with the registered digest, and no row names another file",
+   "detail": "",
+   "group": "fine-tuning study",
+   "status": "PASS"
+  },
+  {
+   "check": "every registered file is in the deposit with the digest of its row (510 identical to the registered file, 18 changed by a rule)",
+   "detail": "",
+   "group": "fine-tuning study",
+   "status": "PASS"
+  },
+  {
+   "check": "the 90 files changed by a rule are listed with the digest of the stored file, which for a registered file is the registered digest",
+   "detail": "",
+   "group": "fine-tuning study",
+   "status": "PASS"
+  },
+  {
+   "check": "17 registered files were changed by rule K1 alone; with --account-name NAME they are compared with the registration byte for byte",
+   "detail": "",
+   "group": "fine-tuning study",
+   "status": "INFO"
+  },
+  {
+   "check": "no weight file is in retraining/",
+   "detail": "",
+   "group": "fine-tuning study",
+   "status": "PASS"
+  }
+ ],
+ "deposit_check": "level 0",
+ "packages": {},
+ "platform": "win32",
+ "python": "3.11.4",
+ "seconds": 17.7,
+ "sets": [],
+ "started_utc": "2026-12-20T18:43:31Z",
+ "summary": {
+  "FAIL": 0,
+  "INFO": 12,
+  "PASS": 585,
+  "SKIP": 0,
+  "sets_compared": 0,
+  "sets_failed": 0
+ },
+ "verdict": "PASS"
+}

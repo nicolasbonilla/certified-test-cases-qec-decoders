@@ -1,0 +1,376 @@
+[measure G-A 2026-11-27T10:44:45Z] Measurement G, run G-A (PLAN_MEDIDA_G.md).  Output: /kaggle/working/ideaA_work/measure_g_a
+[measure G-A 2026-11-27T10:44:45Z] machine: 4 logical CPUs; Linux 6.18.55+; Kaggle: 1; session cap: 540 min, of which 0 already used
+               total        used        free      shared  buff/cache   available
+Mem:              31           1          25           0           5          30
+Swap:              0           0           0
+        | RULES GATE: file /kaggle/working/ideaA_code/REGLAS_DE_PARADA.md
+        | RULES GATE: SHA-256 e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a (11544 bytes)
+        | RULES GATE: text of the 'Segundo cambio' block without its last line (lines 37-109): SHA-256 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d; pinned in rules_gate.py: 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d; identical: yes
+        | RULES GATE: ACCEPTED: line 111 of the rules file is the last line of the 'Segundo cambio' block and reads '> **Aceptación:** ACEPTADO por el autor el 16-11-2026'; the text of the block without that line is the pinned text (SHA-256 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d) (date 2026-11-16)
+[measure G-A 2026-11-27T10:44:45Z] stop rules file: /kaggle/working/ideaA_code/REGLAS_DE_PARADA.md; SHA-256 e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a; rules_gate.py found the author's acceptance
+[measure G-A 2026-11-27T10:44:46Z] plan of the measurement: /kaggle/working/ideaA_code/PLAN_MEDIDA_G.md; SHA-256 of its final text 2f2e7074dc8843084355978d5f2a7900e11001a5f7dcbd7c762207154a208d02; pinned in src/g_core.py: 2f2e7074dc8843084355978d5f2a7900e11001a5f7dcbd7c762207154a208d02
+        | the one-run rule: no ledger of a run G-A that was already made was found
+[measure G-A 2026-11-27T10:44:48Z] python: /usr/bin/python3; code hash: 805f4f90b01425bcbcc544be6eb88aee76f2a6eaf954c071dc75bad8214ed488; graphics card: Tesla T4 (CUDA compute capability 7.5); REQUIRE_GPU=1
+[measure G-A 2026-11-27T10:44:48Z] free disk space in the output folder: 19 GB
+[measure G-A 2026-11-27T10:44:48Z] START 00_weights_fast (time limit 3 min); log: /kaggle/working/ideaA_work/measure_g_a/logs/00_weights_fast.log
+[measure G-A 2026-11-27T10:44:48Z] END   00_weights_fast: exit code 0 after 0 min 0 s (limit 3 min; ran out of it: 0)
+        |     receptive_field    = 9
+        | tensors     : 8, 912772 elements in total
+        |     key                    dtype shape                    elements          min          max       max|v|
+        |     net.0.bias             F16   (128,)                        128   [three statistics of the weight file removed in the public deposit]
+        |     net.0.weight           F16   (128, 4, 3, 3, 3)           13824   [three statistics of the weight file removed in the public deposit]
+        |     net.3.bias             F16   (128,)                        128   [three statistics of the weight file removed in the public deposit]
+        |     net.3.weight           F16   (128, 128, 3, 3, 3)        442368   [three statistics of the weight file removed in the public deposit]
+        |     net.6.bias             F16   (128,)                        128   [three statistics of the weight file removed in the public deposit]
+        |     net.6.weight           F16   (128, 128, 3, 3, 3)        442368   [three statistics of the weight file removed in the public deposit]
+        |     net.9.bias             F16   (4,)                            4   [three statistics of the weight file removed in the public deposit]
+        |     net.9.weight           F16   (4, 128, 3, 3, 3)           13824   [three statistics of the weight file removed in the public deposit]
+        | RESULT: OK
+[measure G-A 2026-11-27T10:44:48Z] START 00_model_fast (time limit 3 min); log: /kaggle/working/ideaA_work/measure_g_a/logs/00_model_fast.log
+[measure G-A 2026-11-27T10:44:48Z] END   00_model_fast: exit code 0 after 0 min 0 s (limit 3 min; ran out of it: 0)
+        | parameters       : 912772
+        | all values fp16  : True
+        |     layer         in   out       max|w|       max|b|     max_o sum|w|
+        |     net.0          4   128   [three statistics of the weight file removed in the public deposit]
+        |     net.3        128   128   [three statistics of the weight file removed in the public deposit]
+        |     net.6        128   128   [three statistics of the weight file removed in the public deposit]
+        |     net.9        128     4   [three statistics of the weight file removed in the public deposit]
+        | weights-only bound on |fp16 logit - exact logit| (the margin of the ORIGINAL stop rule 1,
+        | most favourable rounding model)           : 7.14148e+07
+        | weights-only bound on |logit|              : 1.76875e+10
+        | (compare_reference.py reports how many decisions such a margin would swallow)
+        | RESULT: OK
+[measure G-A 2026-11-27T10:44:48Z] START 01_selfcheck_base (time limit 6 min); log: /kaggle/working/ideaA_work/measure_g_a/logs/01_selfcheck_base.log
+[measure G-A 2026-11-27T10:45:12Z] END   01_selfcheck_base: exit code 0 after 0 min 24 s (limit 6 min; ran out of it: 0)
+        | INFO block of shots at d = T = 13 with 128 channels: 8 on the processor, 64 with the card's budget
+        | pass  test_screen_torch.test_stop_rule_2_on_the_port_and_the_block_size   0.04s
+        | INFO cpu: float32 port against double precision, 6 layers of 16 channels at d = T = 5: largest |difference| 1.54e-07 (logits up to 0.383)
+        | INFO cuda: float32 port against double precision, 6 layers of 16 channels at d = T = 5: largest |difference| 2.16e-07 (logits up to 0.383)
+        | pass  test_screen_torch.test_the_32_bit_port_against_my_copy    0.12s
+        | pass  test_screen_torch.test_the_port_in_double_precision_is_my_copy   0.09s
+        | INFO torch 2.11.0+cu130, cuda 13.0, cudnn 92700; devices ['cpu', 'cuda']; settings {'torch': '2.11.0+cu130', 'cuda_runtime': '13.0', 'cublas_workspace_config': ':4096:8', 'allow_tf32_matmul': False, 'allow_tf32_cudnn': False, 'float32_matmul_precision': 'highest', 'deterministic_algorithms': True, 'cudnn_benchmark': False, 'cudnn_deterministic': True, 'cudnn_version': 92700, 'cuda_available': True, 'errors_while_setting': {}}
+        | pass  test_screen_torch.test_the_switches_of_the_plan           0.00s
+        | pass  test_screen_torch.test_weights_must_convert_exactly_and_other_refusals   0.01s
+        | ------------------------------------------------------------------------------
+        | tests passed: 49   failed: 0   total time: 22.8s
+        | RESULT: OK
+[measure G-A 2026-11-27T10:45:12Z] START 01_selfcheck_g (time limit 8 min); log: /kaggle/working/ideaA_work/measure_g_a/logs/01_selfcheck_g.log
+[measure G-A 2026-11-27T10:46:18Z] END   01_selfcheck_g: exit code 0 after 1 min 6 s (limit 8 min; ran out of it: 0)
+        | [g_vendor 2026-11-27T10:46:13Z] order 1: the order has NO vendor's outcomes (no check failed)
+        | [g_vendor 2026-11-27T10:46:15Z] order 1: the order HAS THE VENDOR'S OUTCOMES
+        | [g_vendor 2026-11-27T10:46:17Z] DEFECT: the dump was made from another file (SHA-256 0000000000000000000000000000000000000000000000000000000000000000, this order's da80679e76e4d1bbe8dc20f8aa7dbee36596ea87e28f665a5171636c5bf8ec0f)
+        | [g_vendor 2026-11-27T10:46:17Z] order 1: DEFECT
+        | [2026-11-27T10:46:17Z +    64.9s] END: exit code 10 (stopped early): REFUSED: the ledger /tmp/measure_g_test_s2xik95u/g_ledger.json is that of a run G-A that was already made (a block of the table was drawn; rows were handed to NVIDIA's code; 1600 screened shots, 512 rows handed to NVIDIA's code).  PLAN_MEDIDA_G.md section 2: 'One run of G-A, one of G-B and one of G-C'; section 5: a later start refuses.  Nothing is run
+        | pass  test_measure_g.test_real_a_small_run_the_file_and_the_comparison_at_d9                     62.37s
+        | INFO versions: stim 1.16.0, pymatching 2.4.0, numpy 2.1.3, torch 2.11.0+cu130
+        | INFO the released fast weight file: 4 convolutions, SHA-256 as pinned; NO forward pass was made with it
+        | pass  test_measure_g.test_real_the_pins_of_the_earlier_sessions                                   0.05s
+        | ------------------------------------------------------------------------------
+        | tests passed: 19   failed: 0   total time: 64.9s
+        | RESULT: OK
+        | INFO power order1_F_ratio               order 1: m = 485, q = 0.6041, exact power 0.9812 (the plan says about 0.97)
+        | INFO power order1_lower_end_of_F        order 1: m = 438, q = 0.5625, exact power 0.5336 (the plan says about 0.55)
+        | INFO power order2_F_ratio               order 2: m = 206, q = 0.7031, exact power 0.9997 (the plan says above 0.99)
+        | INFO power order2_lower_end_of_F        order 2: m = 171, q = 0.6435, exact power 0.8850 (the plan says about 0.9)
+        | INFO power order3_rate_1e-5_ratio_1.5   order 3: m = 162, q = 0.6232, exact power 0.7141 (the plan says about 0.7)
+        | INFO power order3_rate_4e-6_ratio_1.5   order 3: m =  65, q = 0.6232, exact power 0.2234 (the plan says about 0.25)
+        | INFO power order3_rate_7e-6_ratio_1.3   order 3: m = 102, q = 0.5820, exact power 0.1512 (the plan says about 0.2)
+        | INFO power order3_rate_7e-6_ratio_1.5   order 3: m = 114, q = 0.6232, exact power 0.5451 (the plan says about 0.45)
+        | INFO power order4_ratio_0.8             order 4: m = 333, q = 0.4248, exact power 0.5912 (the plan says about one half)
+        | INFO power order4_ratio_1.2             order 4: m = 434, q = 0.5578, exact power 0.4470 (the plan says about one half)
+        | INFO power order4_ratio_1.3             order 4: m = 459, q = 0.5820, exact power 0.8431 (the plan says about 0.8)
+        | INFO SHA-256 of PLAN_MEDIDA_G.md (the copy next to src/ and vm/): 2f2e7074dc8843084355978d5f2a7900e11001a5f7dcbd7c762207154a208d02
+        | INFO pinned in src/g_core.py (PLAN_G_SHA256):              2f2e7074dc8843084355978d5f2a7900e11001a5f7dcbd7c762207154a208d02
+        | INFO the plan of the project is not on this machine: only the copy is checked against the pin
+        | INFO notebook_g_a is not on this machine (the notebooks are not part of the code dataset)
+        | INFO notebook_g_b is not on this machine (the notebooks are not part of the code dataset)
+        | INFO notebook_g_c is not on this machine (the notebooks are not part of the code dataset)
+        | INFO notebook_g_t is not on this machine (the notebooks are not part of the code dataset)
+        | INFO notebook_g_selfcheck is not on this machine (the notebooks are not part of the code dataset)
+        | INFO a run like G-A at d = 9: 927 shots of E stored and checked against pipeline.run_pipeline in double precision; 24 s
+        | INFO versions: stim 1.16.0, pymatching 2.4.0, numpy 2.1.3, torch 2.11.0+cu130
+        | INFO the released fast weight file: 4 convolutions, SHA-256 as pinned; NO forward pass was made with it
+[measure G-A 2026-11-27T10:46:18Z] START 02a_setup_nvidia (time limit 10 min); log: /kaggle/working/ideaA_work/measure_g_a/logs/02a_setup_nvidia.log
+[measure G-A 2026-11-27T10:46:57Z] END   02a_setup_nvidia: exit code 0 after 0 min 39 s (limit 10 min; ran out of it: 0)
+        | weight files (nothing is downloaded):
+        |   /kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-nvidia-ising-weights/ising_decoder_surface_code_1_fast_r9_v1.0.77_fp16.safetensors: present, sha256 matches the published value
+        |   /kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-nvidia-ising-weights/ising_decoder_surface_code_1_accurate_r13_v1.0.86_fp16.safetensors: present, sha256 matches the published value
+        | wrote /kaggle/working/ideaA_work/setup_env.sh:
+        | # written by vm/setup.sh (mode hosted); read by vm/run_session1.sh.
+        | # Values already set in the environment win over these.
+        | : "${IDEA_A_PYTHON:=/usr/bin/python3}"
+        | : "${IDEA_A_NVIDIA_DIR:=/tmp/ideaA_nvidia/Ising-Decoding}"
+        | export IDEA_A_PYTHON IDEA_A_NVIDIA_DIR
+        | 
+        | ===== [setup 2026-11-27T10:46:57Z] done =====
+        | SETUP OK (part: nvidia)
+[measure G-A 2026-11-27T10:46:57Z] START 02b_add_configs (time limit 14 min); log: /kaggle/working/ideaA_work/measure_g_a/logs/02b_add_configs.log
+[measure G-A 2026-11-27T10:47:00Z] END   02b_add_configs: exit code 0 after 0 min 3 s (limit 14 min; ran out of it: 0)
+        | [g_dump 2026-11-27T10:47:00Z] order 1 (fast, d = 9, p = 0.0015): conf/config_ideaA_g_order1.yaml added; SHA-256 d65248fa70483f2ccef9aeff2e8b6f2b9c812b9ca03f5e6415ef559d68e1d381; every check passed
+        | [g_dump 2026-11-27T10:47:00Z] order 2 (fast, d = 9, p = 0.001): conf/config_ideaA_g_order2.yaml added; SHA-256 8e00bbfdf18e9a31b4fef73748379ff5949242055c94f7cd2f4b831e89e74f8b; every check passed
+[measure G-A 2026-11-27T10:47:00Z] NVIDIA's repository is at the pinned commit; one configuration file was added per order, every check passed; git status: ?? conf/config_ideaA_g_order1.yaml ?? conf/config_ideaA_g_order2.yaml 
+[measure G-A 2026-11-27T10:47:00Z] START 03_measure (time limit 410 min); log: /kaggle/working/ideaA_work/measure_g_a/logs/03_measure.log
+[measure G-A 2026-11-27T16:37:13Z] END   03_measure: exit code 0 after 350 min 13 s (limit 410 min; ran out of it: 0)
+        | [2026-11-27T16:21:26Z + 20066.2s] order 2 p=0.001 X block 65 (seed 21100065): 100000 shots screened in 105.0 s (952 shots/s; 953 over the run); by the screen: both right 99996, pipeline wrong only 2, matcher wrong only 1, both wrong 1; inside the margin 351 (both right: 351); to double precision: 3 of D + 1 of W + 36 of S
+        | [2026-11-27T16:23:12Z + 20171.4s] order 2 p=0.001 Z block 65 (seed 21150065): 100000 shots screened in 105.2 s (950 shots/s; 953 over the run); by the screen: both right 100000, pipeline wrong only 0, matcher wrong only 0, both wrong 0; inside the margin 335 (both right: 335); to double precision: 0 of D + 0 of W + 31 of S
+        | [2026-11-27T16:24:56Z + 20276.2s] order 2 p=0.001 X block 66 (seed 21100066): 100000 shots screened in 104.7 s (955 shots/s; 953 over the run); by the screen: both right 99999, pipeline wrong only 1, matcher wrong only 0, both wrong 0; inside the margin 339 (both right: 339); to double precision: 1 of D + 0 of W + 34 of S
+        | [2026-11-27T16:26:41Z + 20380.7s] order 2 p=0.001 Z block 66 (seed 21150066): 100000 shots screened in 104.5 s (957 shots/s; 953 over the run); by the screen: both right 99998, pipeline wrong only 0, matcher wrong only 2, both wrong 0; inside the margin 281 (both right: 281); to double precision: 2 of D + 0 of W + 26 of S
+        | [2026-11-27T16:28:26Z + 20485.8s] order 2 p=0.001 X block 67 (seed 21100067): 100000 shots screened in 105.0 s (952 shots/s; 953 over the run); by the screen: both right 99999, pipeline wrong only 1, matcher wrong only 0, both wrong 0; inside the margin 283 (both right: 283); to double precision: 1 of D + 0 of W + 24 of S
+        | [2026-11-27T16:30:12Z + 20591.4s] order 2 p=0.001 Z block 67 (seed 21150067): 100000 shots screened in 105.6 s (947 shots/s; 953 over the run); by the screen: both right 99999, pipeline wrong only 1, matcher wrong only 0, both wrong 0; inside the margin 325 (both right: 325); to double precision: 1 of D + 0 of W + 25 of S
+        | [2026-11-27T16:31:57Z + 20696.6s] order 2 p=0.001 X block 68 (seed 21100068): 100000 shots screened in 105.2 s (951 shots/s; 953 over the run); by the screen: both right 99997, pipeline wrong only 1, matcher wrong only 2, both wrong 0; inside the margin 300 (both right: 300); to double precision: 3 of D + 0 of W + 23 of S
+        | [2026-11-27T16:33:41Z + 20801.1s] order 2 p=0.001 Z block 68 (seed 21150068): 100000 shots screened in 104.5 s (957 shots/s; 953 over the run); by the screen: both right 99997, pipeline wrong only 2, matcher wrong only 1, both wrong 0; inside the margin 312 (both right: 311); to double precision: 3 of D + 0 of W + 31 of S
+        | [2026-11-27T16:35:26Z + 20906.2s] order 2 p=0.001 X block 69 (seed 21100069): 100000 shots screened in 105.0 s (952 shots/s; 953 over the run); by the screen: both right 99999, pipeline wrong only 1, matcher wrong only 0, both wrong 0; inside the margin 283 (both right: 283); to double precision: 1 of D + 0 of W + 33 of S
+        | [2026-11-27T16:37:11Z + 21010.3s] order 2 p=0.001 Z block 69 (seed 21150069): 100000 shots screened in 104.1 s (960 shots/s; 953 over the run); by the screen: both right 99995, pipeline wrong only 3, matcher wrong only 2, both wrong 0; inside the margin 283 (both right: 283); to double precision: 5 of D + 0 of W + 29 of S
+        | [2026-11-27T16:37:12Z + 21011.4s] p = 0.001: complete; shots made: X 7000000, Z 7000000; 244.9 min
+        | [2026-11-27T16:37:12Z + 21011.6s] END: exit code 0 (every order of the run ran to its number of shots)
+        | [2026-11-27T15:30:44Z + 17024.2s] order 2 p=0.001 Z block 50 (seed 21150050): 100000 shots screened in 104.5 s (957 shots/s; 953 over the run); by the screen: both right 99999, pipeline wrong only 0, matcher wrong only 0, both wrong 1; inside the margin 339 (both right: 338); to double precision: 0 of D + 1 of W + 41 of S
+        | [2026-11-27T15:32:28Z + 17127.8s] order 2 p=0.001 X block 51 (seed 21100051): 100000 shots screened in 103.6 s (965 shots/s; 953 over the run); by the screen: both right 99998, pipeline wrong only 2, matcher wrong only 0, both wrong 0; inside the margin 332 (both right: 332); to double precision: 2 of D + 0 of W + 27 of S
+        | [2026-11-27T15:34:13Z + 17232.8s] order 2 p=0.001 Z block 51 (seed 21150051): 100000 shots screened in 104.9 s (953 shots/s; 953 over the run); by the screen: both right 99998, pipeline wrong only 1, matcher wrong only 1, both wrong 0; inside the margin 285 (both right: 285); to double precision: 2 of D + 0 of W + 26 of S
+        | [2026-11-27T15:35:58Z + 17337.5s] order 2 p=0.001 X block 52 (seed 21100052): 100000 shots screened in 104.7 s (955 shots/s; 953 over the run); by the screen: both right 99998, pipeline wrong only 2, matcher wrong only 0, both wrong 0; inside the margin 326 (both right: 326); to double precision: 2 of D + 0 of W + 22 of S
+        | [2026-11-27T15:37:42Z + 17442.2s] order 2 p=0.001 Z block 52 (seed 21150052): 100000 shots screened in 104.8 s (955 shots/s; 953 over the run); by the screen: both right 99999, pipeline wrong only 1, matcher wrong only 0, both wrong 0; inside the margin 318 (both right: 318); to double precision: 1 of D + 0 of W + 31 of S
+        | [2026-11-27T15:39:26Z + 17545.7s] order 2 p=0.001 X block 53 (seed 21100053): 100000 shots screened in 103.5 s (966 shots/s; 953 over the run); by the screen: both right 100000, pipeline wrong only 0, matcher wrong only 0, both wrong 0; inside the margin 280 (both right: 280); to double precision: 0 of D + 0 of W + 25 of S
+        | [2026-11-27T15:41:11Z + 17651.0s] order 2 p=0.001 Z block 53 (seed 21150053): 100000 shots screened in 105.2 s (950 shots/s; 953 over the run); by the screen: both right 99999, pipeline wrong only 1, matcher wrong only 0, both wrong 0; inside the margin 337 (both right: 337); to double precision: 1 of D + 0 of W + 45 of S
+        | [2026-11-27T15:42:56Z + 17756.0s] order 2 p=0.001 X block 54 (seed 21100054): 100000 shots screened in 105.0 s (952 shots/s; 953 over the run); by the screen: both right 99998, pipeline wrong only 2, matcher wrong only 0, both wrong 0; inside the margin 288 (both right: 288); to double precision: 2 of D + 0 of W + 25 of S
+        | [2026-11-27T15:44:40Z + 17860.0s] order 2 p=0.001 Z block 54 (seed 21150054): 100000 shots screened in 104.0 s (962 shots/s; 953 over the run); by the screen: both right 99999, pipeline wrong only 1, matcher wrong only 0, both wrong 0; inside the margin 339 (both right: 339); to double precision: 1 of D + 0 of W + 34 of S
+        | [2026-11-27T15:46:25Z + 17964.5s] order 2 p=0.001 X block 55 (seed 21100055): 100000 shots screened in 104.5 s (957 shots/s; 953 over the run); by the screen: both right 100000, pipeline wrong only 0, matcher wrong only 0, both wrong 0; inside the margin 306 (both right: 306); to double precision: 0 of D + 0 of W + 23 of S
+        | [2026-11-27T15:48:10Z + 18069.7s] order 2 p=0.001 Z block 55 (seed 21150055): 100000 shots screened in 105.2 s (951 shots/s; 953 over the run); by the screen: both right 99999, pipeline wrong only 0, matcher wrong only 1, both wrong 0; inside the margin 326 (both right: 326); to double precision: 1 of D + 0 of W + 36 of S
+        | [2026-11-27T15:49:55Z + 18174.5s] order 2 p=0.001 X block 56 (seed 21100056): 100000 shots screened in 104.7 s (955 shots/s; 953 over the run); by the screen: both right 99997, pipeline wrong only 1, matcher wrong only 2, both wrong 0; inside the margin 318 (both right: 318); to double precision: 3 of D + 0 of W + 40 of S
+        | [2026-11-27T15:51:40Z + 18279.7s] order 2 p=0.001 Z block 56 (seed 21150056): 100000 shots screened in 105.2 s (951 shots/s; 953 over the run); by the screen: both right 99999, pipeline wrong only 0, matcher wrong only 1, both wrong 0; inside the margin 328 (both right: 328); to double precision: 1 of D + 0 of W + 36 of S
+        | [2026-11-27T15:53:25Z + 18384.3s] order 2 p=0.001 X block 57 (seed 21100057): 100000 shots screened in 104.6 s (956 shots/s; 953 over the run); by the screen: both right 99999, pipeline wrong only 0, matcher wrong only 1, both wrong 0; inside the margin 287 (both right: 287); to double precision: 1 of D + 0 of W + 32 of S
+        | [2026-11-27T15:55:10Z + 18489.7s] order 2 p=0.001 Z block 57 (seed 21150057): 100000 shots screened in 105.3 s (950 shots/s; 953 over the run); by the screen: both right 99999, pipeline wrong only 1, matcher wrong only 0, both wrong 0; inside the margin 361 (both right: 361); to double precision: 1 of D + 0 of W + 44 of S
+        | [2026-11-27T15:56:55Z + 18595.2s] order 2 p=0.001 X block 58 (seed 21100058): 100000 shots screened in 105.5 s (947 shots/s; 953 over the run); by the screen: both right 100000, pipeline wrong only 0, matcher wrong only 0, both wrong 0; inside the margin 336 (both right: 336); to double precision: 0 of D + 0 of W + 29 of S
+        | [2026-11-27T15:58:40Z + 18699.9s] order 2 p=0.001 Z block 58 (seed 21150058): 100000 shots screened in 104.7 s (955 shots/s; 953 over the run); by the screen: both right 99997, pipeline wrong only 0, matcher wrong only 2, both wrong 1; inside the margin 316 (both right: 315); to double precision: 2 of D + 1 of W + 37 of S
+        | [2026-11-27T16:00:25Z + 18804.7s] order 2 p=0.001 X block 59 (seed 21100059): 100000 shots screened in 104.8 s (954 shots/s; 953 over the run); by the screen: both right 99996, pipeline wrong only 1, matcher wrong only 2, both wrong 1; inside the margin 299 (both right: 299); to double precision: 3 of D + 1 of W + 32 of S
+        | [2026-11-27T16:02:10Z + 18909.4s] order 2 p=0.001 Z block 59 (seed 21150059): 100000 shots screened in 104.7 s (955 shots/s; 953 over the run); by the screen: both right 99998, pipeline wrong only 1, matcher wrong only 0, both wrong 1; inside the margin 328 (both right: 328); to double precision: 1 of D + 1 of W + 29 of S
+        | [2026-11-27T16:03:55Z + 19014.6s] order 2 p=0.001 X block 60 (seed 21100060): 100000 shots screened in 105.2 s (951 shots/s; 953 over the run); by the screen: both right 99997, pipeline wrong only 3, matcher wrong only 0, both wrong 0; inside the margin 325 (both right: 325); to double precision: 3 of D + 0 of W + 23 of S
+        | [2026-11-27T16:05:40Z + 19119.5s] order 2 p=0.001 Z block 60 (seed 21150060): 100000 shots screened in 104.8 s (954 shots/s; 953 over the run); by the screen: both right 99997, pipeline wrong only 2, matcher wrong only 1, both wrong 0; inside the margin 317 (both right: 317); to double precision: 3 of D + 0 of W + 35 of S
+        | [2026-11-27T16:07:25Z + 19224.4s] order 2 p=0.001 X block 61 (seed 21100061): 100000 shots screened in 104.9 s (953 shots/s; 953 over the run); by the screen: both right 99998, pipeline wrong only 0, matcher wrong only 1, both wrong 1; inside the margin 334 (both right: 334); to double precision: 1 of D + 1 of W + 39 of S
+        | [2026-11-27T16:09:09Z + 19328.7s] order 2 p=0.001 Z block 61 (seed 21150061): 100000 shots screened in 104.2 s (959 shots/s; 953 over the run); by the screen: both right 100000, pipeline wrong only 0, matcher wrong only 0, both wrong 0; inside the margin 300 (both right: 300); to double precision: 0 of D + 0 of W + 35 of S
+        | [2026-11-27T16:10:54Z + 19434.0s] order 2 p=0.001 X block 62 (seed 21100062): 100000 shots screened in 105.3 s (950 shots/s; 953 over the run); by the screen: both right 99999, pipeline wrong only 0, matcher wrong only 0, both wrong 1; inside the margin 304 (both right: 304); to double precision: 0 of D + 1 of W + 28 of S
+        | [2026-11-27T16:12:40Z + 19539.8s] order 2 p=0.001 Z block 62 (seed 21150062): 100000 shots screened in 105.8 s (946 shots/s; 953 over the run); by the screen: both right 99997, pipeline wrong only 2, matcher wrong only 1, both wrong 0; inside the margin 327 (both right: 327); to double precision: 3 of D + 0 of W + 36 of S
+        | [2026-11-27T16:14:26Z + 19645.6s] order 2 p=0.001 X block 63 (seed 21100063): 100000 shots screened in 105.8 s (945 shots/s; 953 over the run); by the screen: both right 99998, pipeline wrong only 0, matcher wrong only 2, both wrong 0; inside the margin 310 (both right: 310); to double precision: 2 of D + 0 of W + 32 of S
+        | [2026-11-27T16:16:12Z + 19751.4s] order 2 p=0.001 Z block 63 (seed 21150063): 100000 shots screened in 105.7 s (946 shots/s; 953 over the run); by the screen: both right 99999, pipeline wrong only 1, matcher wrong only 0, both wrong 0; inside the margin 341 (both right: 341); to double precision: 1 of D + 0 of W + 28 of S
+        | [2026-11-27T16:17:56Z + 19855.4s] order 2 p=0.001 X block 64 (seed 21100064): 100000 shots screened in 103.9 s (962 shots/s; 953 over the run); by the screen: both right 100000, pipeline wrong only 0, matcher wrong only 0, both wrong 0; inside the margin 287 (both right: 287); to double precision: 0 of D + 0 of W + 23 of S
+        | [2026-11-27T16:19:41Z + 19961.2s] order 2 p=0.001 Z block 64 (seed 21150064): 100000 shots screened in 105.8 s (945 shots/s; 953 over the run); by the screen: both right 100000, pipeline wrong only 0, matcher wrong only 0, both wrong 0; inside the margin 335 (both right: 335); to double precision: 0 of D + 0 of W + 36 of S
+        | [2026-11-27T16:21:26Z + 20066.2s] order 2 p=0.001 X block 65 (seed 21100065): 100000 shots screened in 105.0 s (952 shots/s; 953 over the run); by the screen: both right 99996, pipeline wrong only 2, matcher wrong only 1, both wrong 1; inside the margin 351 (both right: 351); to double precision: 3 of D + 1 of W + 36 of S
+        | [2026-11-27T16:23:12Z + 20171.4s] order 2 p=0.001 Z block 65 (seed 21150065): 100000 shots screened in 105.2 s (950 shots/s; 953 over the run); by the screen: both right 100000, pipeline wrong only 0, matcher wrong only 0, both wrong 0; inside the margin 335 (both right: 335); to double precision: 0 of D + 0 of W + 31 of S
+        | [2026-11-27T16:24:56Z + 20276.2s] order 2 p=0.001 X block 66 (seed 21100066): 100000 shots screened in 104.7 s (955 shots/s; 953 over the run); by the screen: both right 99999, pipeline wrong only 1, matcher wrong only 0, both wrong 0; inside the margin 339 (both right: 339); to double precision: 1 of D + 0 of W + 34 of S
+        | [2026-11-27T16:26:41Z + 20380.7s] order 2 p=0.001 Z block 66 (seed 21150066): 100000 shots screened in 104.5 s (957 shots/s; 953 over the run); by the screen: both right 99998, pipeline wrong only 0, matcher wrong only 2, both wrong 0; inside the margin 281 (both right: 281); to double precision: 2 of D + 0 of W + 26 of S
+        | [2026-11-27T16:28:26Z + 20485.8s] order 2 p=0.001 X block 67 (seed 21100067): 100000 shots screened in 105.0 s (952 shots/s; 953 over the run); by the screen: both right 99999, pipeline wrong only 1, matcher wrong only 0, both wrong 0; inside the margin 283 (both right: 283); to double precision: 1 of D + 0 of W + 24 of S
+        | [2026-11-27T16:30:12Z + 20591.4s] order 2 p=0.001 Z block 67 (seed 21150067): 100000 shots screened in 105.6 s (947 shots/s; 953 over the run); by the screen: both right 99999, pipeline wrong only 1, matcher wrong only 0, both wrong 0; inside the margin 325 (both right: 325); to double precision: 1 of D + 0 of W + 25 of S
+        | [2026-11-27T16:31:57Z + 20696.6s] order 2 p=0.001 X block 68 (seed 21100068): 100000 shots screened in 105.2 s (951 shots/s; 953 over the run); by the screen: both right 99997, pipeline wrong only 1, matcher wrong only 2, both wrong 0; inside the margin 300 (both right: 300); to double precision: 3 of D + 0 of W + 23 of S
+        | [2026-11-27T16:33:41Z + 20801.1s] order 2 p=0.001 Z block 68 (seed 21150068): 100000 shots screened in 104.5 s (957 shots/s; 953 over the run); by the screen: both right 99997, pipeline wrong only 2, matcher wrong only 1, both wrong 0; inside the margin 312 (both right: 311); to double precision: 3 of D + 0 of W + 31 of S
+        | [2026-11-27T16:35:26Z + 20906.2s] order 2 p=0.001 X block 69 (seed 21100069): 100000 shots screened in 105.0 s (952 shots/s; 953 over the run); by the screen: both right 99999, pipeline wrong only 1, matcher wrong only 0, both wrong 0; inside the margin 283 (both right: 283); to double precision: 1 of D + 0 of W + 33 of S
+        | [2026-11-27T16:37:11Z + 21010.3s] order 2 p=0.001 Z block 69 (seed 21150069): 100000 shots screened in 104.1 s (960 shots/s; 953 over the run); by the screen: both right 99995, pipeline wrong only 3, matcher wrong only 2, both wrong 0; inside the margin 283 (both right: 283); to double precision: 5 of D + 0 of W + 29 of S
+        | [2026-11-27T16:37:12Z + 21011.6s] END: exit code 0 (every order of the run ran to its number of shots)
+[measure G-A 2026-11-27T16:37:13Z] end of the measurement after 353 min (its checkpoint stands for exit code 0); orders that go to NVIDIA's code: 1 2
+[measure G-A 2026-11-27T16:37:13Z] START 04a_file_k1 (time limit 5 min); log: /kaggle/working/ideaA_work/measure_g_a/logs/04a_file_k1.log
+[measure G-A 2026-11-27T16:37:14Z] END   04a_file_k1: exit code 0 after 0 min 1 s (limit 5 min; ran out of it: 0)
+        | [g_vendor 2026-11-27T16:37:14Z] order 1: 2376 rows per basis for NVIDIA's code (shots of E: X 2350, Z 2375); 23760 passes to reserve and 4 warm-up rows
+[measure G-A 2026-11-27T16:37:15Z] START 04b_reserve_k1 (time limit 2 min); log: /kaggle/working/ideaA_work/measure_g_a/logs/04b_reserve_k1.log
+[measure G-A 2026-11-27T16:37:15Z] END   04b_reserve_k1: exit code 0 after 0 min 0 s (limit 2 min; ran out of it: 0)
+        | [g_vendor 2026-11-27T16:37:15Z] order 1: 23764 passes of NVIDIA's module reserved in g_ledger.json before the dump
+[measure G-A 2026-11-27T16:37:15Z] order 1: 2376 rows per basis go to NVIDIA's code (model fast, d = 9, p = 0.0015, configuration config_ideaA_g_order1); dump limit 29 min, each run of the unmodified program at most 6 min
+[measure G-A 2026-11-27T16:37:15Z] START 04c_dump_k1 (time limit 29 min); log: /kaggle/working/ideaA_work/measure_g_a/logs/04c_dump_k1.log
+[measure G-A 2026-11-27T16:39:14Z] END   04c_dump_k1: exit code 0 after 1 min 59 s (limit 29 min; ran out of it: 0)
+        | [2026-11-27T16:37:56Z +    41.0s]   basis X: variant asshipped_nocompile on cuda
+        | [2026-11-27T16:37:57Z +    41.5s]   basis Z: building NVIDIA's circuit, sampling 2376 test shots and 0 calibration shots
+        | [2026-11-27T16:37:57Z +    41.7s]   basis Z: variant fp64 on cuda
+        | [2026-11-27T16:38:16Z +    61.0s]   basis Z: variant asshipped on cuda
+        | [2026-11-27T16:38:16Z +    61.1s]     asshipped Z: after the warm-up NVIDIA's module runs torch._dynamo.eval_frame.OptimizedModule; wrapped by torch.compile: CONFIRMED; graphs compiled during the warm-up (PyTorch's own counters, information): 0
+        | [2026-11-27T16:38:17Z +    61.5s]   basis Z: variant asshipped_nocompile on cuda
+        | [2026-11-27T16:38:17Z +    62.0s]     NVIDIA's launcher (torch.compile=1), 2376 shots per basis
+        | [2026-11-27T16:38:50Z +    94.5s]     NVIDIA's launcher (torch.compile=0), 2376 shots per basis
+        | [2026-11-27T16:39:12Z +   116.8s] case fast_d9_T9_p0.0015: done in 1.9 min
+        | [2026-11-27T16:39:12Z +   116.8s] cases written: 1 of 1; problems recorded: 0
+        | [2026-11-27T16:39:12Z +   116.8s] deployed 16-bit tier (graphics card): complete
+        | [2026-11-27T16:39:12Z +   116.8s] RESULT: OK (exact tier complete)
+[measure G-A 2026-11-27T16:39:14Z] START 04a_file_k2 (time limit 5 min); log: /kaggle/working/ideaA_work/measure_g_a/logs/04a_file_k2.log
+[measure G-A 2026-11-27T16:39:15Z] END   04a_file_k2: exit code 0 after 0 min 1 s (limit 5 min; ran out of it: 0)
+        | [g_vendor 2026-11-27T16:39:15Z] order 2: 2385 rows per basis for NVIDIA's code (shots of E: X 2192, Z 2384); 23850 passes to reserve and 4 warm-up rows
+[measure G-A 2026-11-27T16:39:16Z] START 04b_reserve_k2 (time limit 2 min); log: /kaggle/working/ideaA_work/measure_g_a/logs/04b_reserve_k2.log
+[measure G-A 2026-11-27T16:39:16Z] END   04b_reserve_k2: exit code 0 after 0 min 0 s (limit 2 min; ran out of it: 0)
+        | [g_vendor 2026-11-27T16:39:16Z] order 2: 23854 passes of NVIDIA's module reserved in g_ledger.json before the dump
+[measure G-A 2026-11-27T16:39:16Z] order 2: 2385 rows per basis go to NVIDIA's code (model fast, d = 9, p = 0.001, configuration config_ideaA_g_order2); dump limit 57 min, each run of the unmodified program at most 13 min
+[measure G-A 2026-11-27T16:39:16Z] START 04c_dump_k2 (time limit 57 min); log: /kaggle/working/ideaA_work/measure_g_a/logs/04c_dump_k2.log
+[measure G-A 2026-11-27T16:41:06Z] END   04c_dump_k2: exit code 0 after 1 min 50 s (limit 57 min; ran out of it: 0)
+        | [2026-11-27T16:39:49Z +    33.5s]   basis X: variant asshipped_nocompile on cuda
+        | [2026-11-27T16:39:50Z +    34.1s]   basis Z: building NVIDIA's circuit, sampling 2385 test shots and 0 calibration shots
+        | [2026-11-27T16:39:50Z +    34.2s]   basis Z: variant fp64 on cuda
+        | [2026-11-27T16:40:10Z +    54.2s]   basis Z: variant asshipped on cuda
+        | [2026-11-27T16:40:10Z +    54.3s]     asshipped Z: after the warm-up NVIDIA's module runs torch._dynamo.eval_frame.OptimizedModule; wrapped by torch.compile: CONFIRMED; graphs compiled during the warm-up (PyTorch's own counters, information): 0
+        | [2026-11-27T16:40:11Z +    54.7s]   basis Z: variant asshipped_nocompile on cuda
+        | [2026-11-27T16:40:11Z +    55.2s]     NVIDIA's launcher (torch.compile=1), 2385 shots per basis
+        | [2026-11-27T16:40:42Z +    86.3s]     NVIDIA's launcher (torch.compile=0), 2385 shots per basis
+        | [2026-11-27T16:41:04Z +   108.5s] case fast_d9_T9_p0.0010: done in 1.7 min
+        | [2026-11-27T16:41:04Z +   108.5s] cases written: 1 of 1; problems recorded: 0
+        | [2026-11-27T16:41:04Z +   108.5s] deployed 16-bit tier (graphics card): complete
+        | [2026-11-27T16:41:04Z +   108.5s] RESULT: OK (exact tier complete)
+[measure G-A 2026-11-27T16:41:07Z] START 04d_compare_k1 (time limit 7 min); log: /kaggle/working/ideaA_work/measure_g_a/logs/04d_compare_k1.log
+[measure G-A 2026-11-27T16:41:08Z] END   04d_compare_k1: exit code 0 after 0 min 1 s (limit 7 min; ran out of it: 0)
+        | [g_vendor 2026-11-27T16:41:08Z] order 1: the order HAS THE VENDOR'S OUTCOMES
+[measure G-A 2026-11-27T16:41:09Z] order 1: the comparison finished every check on every row: the order HAS THE VENDOR'S OUTCOMES
+[measure G-A 2026-11-27T16:41:09Z] START 04d_compare_k2 (time limit 14 min); log: /kaggle/working/ideaA_work/measure_g_a/logs/04d_compare_k2.log
+[measure G-A 2026-11-27T16:41:10Z] END   04d_compare_k2: exit code 0 after 0 min 1 s (limit 14 min; ran out of it: 0)
+        | [g_vendor 2026-11-27T16:41:10Z] order 2: the order HAS THE VENDOR'S OUTCOMES
+[measure G-A 2026-11-27T16:41:11Z] order 2: the comparison finished every check on every row: the order HAS THE VENDOR'S OUTCOMES
+[measure G-A 2026-11-27T16:41:11Z] end of the steps after 357 min
+MEASUREMENT G (PLAN_MEDIDA_G.md) -- SUMMARY OF RUN G-A
+status            : THE STEPS OF RUN G-A ENDED
+reason            : the outcome of every order is decided mechanically in the summary (PLAN_MEDIDA_G.md sections 4 and 5)
+exit code (run)   : 0 (every order of the run ran to its number of shots)
+plan              : PLAN_MEDIDA_G.md; SHA-256 of the final text found 2f2e7074dc8843084355978d5f2a7900e11001a5f7dcbd7c762207154a208d02; pinned in src/g_core.py 2f2e7074dc8843084355978d5f2a7900e11001a5f7dcbd7c762207154a208d02; equal: yes
+                    SHA-256 of its first text: 140d4ba1d68c3e4a94abf162bc622a6a49ba503033a7faacfa81c4121aad6a73
+rules file        : SHA-256 e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a
+code              : hash of src/ and vm/ 805f4f90b01425bcbcc544be6eb88aee76f2a6eaf954c071dc75bad8214ed488
+versions          : Python 3.13.16; numpy 2.1.3; stim 1.16.0; pymatching 2.4.0; torch 2.11.0+cu130
+against session 1 : PyTorch 2.11.0+cu130 then, 2.11.0+cu130 now (the same); card T4 then, Tesla T4 now (the same); CUDA now 13.0
+graphics card     : Tesla T4 (CUDA compute capability 7.5)
+numbers as planned: yes
+minutes           : 357 of 540
+
+Measurement G was decided and planned AFTER the results of measurement F were seen, and because of them, by the same author with the same programs; everything was fixed before any of its shots.  F is exploratory; G1 (orders 1 and 2) is a confirmation of its two sentences F.01, G2 (order 3) a prediction at a second distance, G3 (order 4) a pre-specified comparison for the Accurate model without a predicted direction.  Neither F nor G is a stage of the audit or part of the rules written in advance.  G adds no candidate to the searches: its passes, NVIDIA's module included, are counted in ledgers of its own, one per run, given side by side with the others and never added.  Gate: reports/48.
+
+PART fast, d = 9 (orders 1, 2; weights 22db7ad25b584d7588493d6ef815381c8d1263cfb29f212391a591b285ad0a05; margin of rule 1b 0.014380839148401492)
+  stop rule 2 (my copy and the screen, before the shots): no decision equals 1 (4 cases)
+  port check: passed; 400 inputs; largest difference over all decisions 4.741e-05 (limit 0.01), near the threshold 7.551e-06 (limit 0.001); decisions differing outside the margin 0, inside 0
+
+NVIDIA'S SET-UP (plan section 2: ONE configuration file added per order; no file of NVIDIA's code changed)
+  order 1: conf/config_ideaA_g_order1.yaml, SHA-256 d65248fa70483f2ccef9aeff2e8b6f2b9c812b9ca03f5e6415ef559d68e1d381; commit 12bbeb13c5cfc1a064171ac91b07aea61f2eaae8; checks passed: (i) the rule reproduces both shipped configurations to within 1e-12; (ii) at the order's p the rule agrees with circuit.noise_from_single_p to 10 decimals; (iii) NVIDIA's loader reads back exactly the 25 numbers; (iii) the driver's configuration choice takes the added file (the launcher is used); (iv) NVIDIA's circuit built from the file is my circuit at that p, both bases
+  order 2: conf/config_ideaA_g_order2.yaml, SHA-256 8e00bbfdf18e9a31b4fef73748379ff5949242055c94f7cd2f4b831e89e74f8b; commit 12bbeb13c5cfc1a064171ac91b07aea61f2eaae8; checks passed: (i) the rule reproduces both shipped configurations to within 1e-12; (ii) at the order's p the rule agrees with circuit.noise_from_single_p to 10 decimals; (iii) NVIDIA's loader reads back exactly the 25 numbers; (iii) the driver's configuration choice takes the added file (the launcher is used); (iv) NVIDIA's circuit built from the file is my circuit at that p, both bases
+
+WHAT EACH OUTCOME IS CALLED (plan section 4; decided mechanically; the exact two-sided sign test rejects when its p-value is strictly below 0.05 / 4 = 0.0125)
+  G.01, order 1: CONFIRMED: at p = 0.0015, d = 9, the Fast pipeline, in our implementation, made 345 logical errors and PyMatching alone 224 on the same 6000000 shots; ratio 1.54 (95 % conditional interval 1.32 to 1.8); sign test of the five pairs: (a) n10 = 302 against n01 = 181, p-value 4.066e-08, rejects (more); (b) n10 = 302 against n01 = 181, p-value 4.066e-08, rejects (more); (c) n10 = 302 against n01 = 181, p-value 4.066e-08, rejects (more); (d) n10 = 302 against n01 = 181, p-value 4.066e-08, rejects (more); (e) n10 = 302 against n01 = 181, p-value 4.066e-08, rejects (more)
+      for the vendor's code: on the 4725 of these shots that were given to it (all those on which our implementation's pipeline and the matcher differed, all those on which the matcher was wrong, and one in ten of the others with a decision inside the margin), NVIDIA's unmodified program was wrong on 302 shots on which PyMatching alone was right and right on 181 of the 224 shots on which PyMatching alone was wrong; it was not run on the other 5995275 shots, so that its count of errors on the 6000000 shots is a lower bound
+      G.04, order 1: on 4725 of the 4725 shots (their first rows) that were handed to it in its own offline file format, NVIDIA's unmodified program, started through its launcher, returned the same logical outcome as our implementation; on 0 it did not (listed in g_vendor_k1.json; copies of a shot are listed apart); decisions of NVIDIA's module that differ from ours, all inside the margin: asshipped 120, asshipped_nocompile 122.  Not 'validated'
+  G.01, order 2: CONFIRMED: at p = 0.001, d = 9, the Fast pipeline, in our implementation, made 123 logical errors and PyMatching alone 76 on the same 14000000 shots; ratio 1.62 (95 % conditional interval 1.24 to 2.1); sign test of the five pairs: (a) n10 = 104 against n01 = 57, p-value 0.0002635, rejects (more); (b) n10 = 104 against n01 = 57, p-value 0.0002635, rejects (more); (c) n10 = 104 against n01 = 57, p-value 0.0002635, rejects (more); (d) n10 = 104 against n01 = 57, p-value 0.0002635, rejects (more); (e) n10 = 104 against n01 = 57, p-value 0.0002635, rejects (more)
+      for the vendor's code: on the 4576 of these shots that were given to it (all those on which our implementation's pipeline and the matcher differed, all those on which the matcher was wrong, and one in ten of the others with a decision inside the margin), NVIDIA's unmodified program was wrong on 104 shots on which PyMatching alone was right and right on 57 of the 76 shots on which PyMatching alone was wrong; it was not run on the other 13995424 shots, so that its count of errors on the 14000000 shots is a lower bound
+      G.04, order 2: on 4576 of the 4576 shots (their first rows) that were handed to it in its own offline file format, NVIDIA's unmodified program, started through its launcher, returned the same logical outcome as our implementation; on 0 it did not (listed in g_vendor_k2.json; copies of a shot are listed apart); decisions of NVIDIA's module that differ from ours, all inside the margin: asshipped 119, asshipped_nocompile 135.  Not 'validated'
+
+THE COUNTS (my double precision on every shot of D and W, the screen elsewhere)
+
+order 1 (G1; Fast model, d = 9, p = 0.0015): complete; 6000000 shots made of the 6000000 FIXED in advance; 104.9 min of 115; 953.5 shots per second while screening
+                                                   two bases together                 basis X                 basis Z
+  shots made                                                  6000000                 3000000                 3000000
+  both right                                                  5999474                 2999731                 2999743
+  pipeline wrong only (n10_64)                                    302                     155                     147
+  matcher wrong only (n01_64)                                     181                      89                      92
+  both wrong                                                       43                      25                      18
+  logical errors, pipeline (our impl.)                            345                     180                     165
+    rate                                                     5.75e-05                   6e-05                 5.5e-05
+    exact 95 % interval                         5.159e-05 to 6.39e-05  5.155e-05 to 6.943e-05  4.693e-05 to 6.406e-05
+  logical errors, PyMatching alone                                224                     114                     110
+    rate                                                    3.733e-05                 3.8e-05               3.667e-05
+    exact 95 % interval                         3.26e-05 to 4.256e-05  3.135e-05 to 4.565e-05  3.014e-05 to 4.419e-05
+  sign test n10 against n01, p-value                        4.066e-08               2.852e-05               0.0004534
+  ratio of the two rates                                         1.54                   1.579                     1.5
+    its 95 % CONDITIONAL interval                      1.316 to 1.802          1.269 to 1.962          1.191 to 1.889
+  by the screen alone: n10 / n01                            302 / 181                155 / 89                147 / 92
+  shots of D / of W / of S re-evaluated               483 / 43 / 4199         244 / 25 / 2081         239 / 18 / 2118
+  N_in (both right, decision in margin)                         42482                   20813                   21669
+  c_64 (shots of S with P64 wrong)                                  0                       0                       0
+  (the columns per basis, their sign tests included, are descriptive, not a sentence; the ratio's interval is conditional on the number of discordant shots and on the number of shots on which both are wrong (their own sampling variation is not in it))
+  the five pairs (two bases together; N_in = 42482, s = 4199, r(c_64) = 0, r(c_V) = 0):
+    (a) n10 = 302 against n01 = 181, p-value 4.066e-08, rejects (more)
+    (b) n10 = 302 against n01 = 181, p-value 4.066e-08, rejects (more)
+    (c) n10 = 302 against n01 = 181, p-value 4.066e-08, rejects (more)
+    (d) n10 = 302 against n01 = 181, p-value 4.066e-08, rejects (more)
+    (e) n10 = 302 against n01 = 181, p-value 4.066e-08, rejects (more)
+  basis X alone (descriptive, not a sentence; N_in = 20813, s = 2081): (a) n10 = 155 against n01 = 89, p-value 2.852e-05, rejects (more); (b) n10 = 155 against n01 = 89, p-value 2.852e-05, rejects (more); (c) n10 = 155 against n01 = 89, p-value 2.852e-05, rejects (more); (d) n10 = 155 against n01 = 89, p-value 2.852e-05, rejects (more); (e) n10 = 155 against n01 = 89, p-value 2.852e-05, rejects (more)
+  basis Z alone (descriptive, not a sentence; N_in = 21669, s = 2118): (a) n10 = 147 against n01 = 92, p-value 0.0004534, rejects (more); (b) n10 = 147 against n01 = 92, p-value 0.0004534, rejects (more); (c) n10 = 147 against n01 = 92, p-value 0.0004534, rejects (more); (d) n10 = 147 against n01 = 92, p-value 0.0004534, rejects (more); (e) n10 = 147 against n01 = 92, p-value 0.0004534, rejects (more)
+    with asshipped in place of the vendor's outcome (a description): (c) n10 = 302 against n01 = 181, p-value 4.066e-08, rejects (more); (d) n10 = 302 against n01 = 181, p-value 4.066e-08, rejects (more)
+    with asshipped_nocompile in place of the vendor's outcome (a description): (c) n10 = 302 against n01 = 181, p-value 4.066e-08, rejects (more); (d) n10 = 302 against n01 = 181, p-value 4.066e-08, rejects (more)
+    with runner_compile0 in place of the vendor's outcome (a description): (c) n10 = 302 against n01 = 181, p-value 4.066e-08, rejects (more); (d) n10 = 302 against n01 = 181, p-value 4.066e-08, rejects (more)
+  NVIDIA's code: THE ORDER HAS THE VENDOR'S OUTCOMES; shots given to it: 4725 of the 6000000
+    shots on which the four as-shipped runs do not agree: 0 listed; copies of a shot that disagree inside a run (the first row decides): 0 listed
+  the screen against my double precision on the 4725 shots re-evaluated: largest difference over all decisions 4.962e-05, near the threshold 1.432e-05; decisions that differ inside the margin 1, outside 0
+  basis X: 30 blocks closed; seeds 21000000 to 21000029
+  basis Z: 30 blocks closed; seeds 21050000 to 21050029
+  G.06 (a description; no pooled estimate, no fitted curve): the ratio here 1.54 (95 % conditional interval 1.32 to 1.8); in measurement F (exploratory) at the same p: 1.402 (95 % conditional interval 1.218 to 1.613), 322 against 211 discordant shots in 6600000 shots
+
+order 2 (G1; Fast model, d = 9, p = 0.001): complete; 14000000 shots made of the 14000000 FIXED in advance; 244.9 min of 265; 953.1 shots per second while screening
+                                                   two bases together                 basis X                 basis Z
+  shots made                                                 14000000                 7000000                 7000000
+  both right                                                 13999820                 6999911                 6999909
+  pipeline wrong only (n10_64)                                    104                      53                      51
+  matcher wrong only (n01_64)                                      57                      25                      32
+  both wrong                                                       19                      11                       8
+  logical errors, pipeline (our impl.)                            123                      64                      59
+    rate                                                    8.786e-06               9.143e-06               8.429e-06
+    exact 95 % interval                        7.302e-06 to 1.048e-05  7.041e-06 to 1.168e-05  6.416e-06 to 1.087e-05
+  logical errors, PyMatching alone                                 76                      36                      40
+    rate                                                    5.429e-06               5.143e-06               5.714e-06
+    exact 95 % interval                        4.277e-06 to 6.795e-06   3.602e-06 to 7.12e-06  4.082e-06 to 7.781e-06
+  sign test n10 against n01, p-value                        0.0002635                0.002031                 0.04752
+  ratio of the two rates                                        1.618                   1.778                   1.475
+    its 95 % CONDITIONAL interval                      1.242 to 2.102          1.222 to 2.558          1.004 to 2.163
+  by the screen alone: n10 / n01                             104 / 57                 53 / 25                 51 / 32
+  shots of D / of W / of S re-evaluated               161 / 19 / 4396          78 / 11 / 2103           83 / 8 / 2293
+  N_in (both right, decision in margin)                         44221                   21831                   22390
+  c_64 (shots of S with P64 wrong)                                  0                       0                       0
+  (the columns per basis, their sign tests included, are descriptive, not a sentence; the ratio's interval is conditional on the number of discordant shots and on the number of shots on which both are wrong (their own sampling variation is not in it))
+  the five pairs (two bases together; N_in = 44221, s = 4396, r(c_64) = 0, r(c_V) = 0):
+    (a) n10 = 104 against n01 = 57, p-value 0.0002635, rejects (more)
+    (b) n10 = 104 against n01 = 57, p-value 0.0002635, rejects (more)
+    (c) n10 = 104 against n01 = 57, p-value 0.0002635, rejects (more)
+    (d) n10 = 104 against n01 = 57, p-value 0.0002635, rejects (more)
+    (e) n10 = 104 against n01 = 57, p-value 0.0002635, rejects (more)
+  basis X alone (descriptive, not a sentence; N_in = 21831, s = 2103): (a) n10 = 53 against n01 = 25, p-value 0.002031, rejects (more); (b) n10 = 53 against n01 = 25, p-value 0.002031, rejects (more); (c) n10 = 53 against n01 = 25, p-value 0.002031, rejects (more); (d) n10 = 53 against n01 = 25, p-value 0.002031, rejects (more); (e) n10 = 53 against n01 = 25, p-value 0.002031, rejects (more)
+  basis Z alone (descriptive, not a sentence; N_in = 22390, s = 2293): (a) n10 = 51 against n01 = 32, p-value 0.04752, does not reject; (b) n10 = 51 against n01 = 32, p-value 0.04752, does not reject; (c) n10 = 51 against n01 = 32, p-value 0.04752, does not reject; (d) n10 = 51 against n01 = 32, p-value 0.04752, does not reject; (e) n10 = 51 against n01 = 32, p-value 0.04752, does not reject
+    with asshipped in place of the vendor's outcome (a description): (c) n10 = 104 against n01 = 57, p-value 0.0002635, rejects (more); (d) n10 = 104 against n01 = 57, p-value 0.0002635, rejects (more)
+    with asshipped_nocompile in place of the vendor's outcome (a description): (c) n10 = 104 against n01 = 57, p-value 0.0002635, rejects (more); (d) n10 = 104 against n01 = 57, p-value 0.0002635, rejects (more)
+    with runner_compile0 in place of the vendor's outcome (a description): (c) n10 = 104 against n01 = 57, p-value 0.0002635, rejects (more); (d) n10 = 104 against n01 = 57, p-value 0.0002635, rejects (more)
+  NVIDIA's code: THE ORDER HAS THE VENDOR'S OUTCOMES; shots given to it: 4576 of the 14000000
+    shots on which the four as-shipped runs do not agree: 0 listed; copies of a shot that disagree inside a run (the first row decides): 0 listed
+  the screen against my double precision on the 4576 shots re-evaluated: largest difference over all decisions 5.516e-05, near the threshold 1.24e-05; decisions that differ inside the margin 0, outside 0
+  basis X: 70 blocks closed; seeds 21100000 to 21100069
+  basis Z: 70 blocks closed; seeds 21150000 to 21150069
+  G.06 (a description; no pooled estimate, no fitted curve): the ratio here 1.62 (95 % conditional interval 1.24 to 2.1); in measurement F (exploratory) at the same p: 2.057 (95 % conditional interval 1.622 to 2.604), 161 against 68 discordant shots in 15600000 shots
+
+THE LEDGER OF THIS RUN (g_ledger.json; given side by side with those of rule 3, of F and of the other runs of G, never added)
+  screened shots: 20000000 of the cap 20000000; screen passes apart (stop rule 2 and the port checks): 404; double-precision passes: 9705 of the cap 40000 (of which the shots of E: 9301)
+  passes of NVIDIA's module: 47618 of the cap 410000 (reserved before the dumps, 5 per row and basis and the warm-up rows: 47618; counted AFTER they were made, rows that the driver repeated by itself: 0)
+  spent (a later start of this run refuses): yes -- a block of the table was drawn; rows were handed to NVIDIA's code
+
+EVERY START KNOWN TO THIS LEDGER (the result's report lists every start of the notebook)
+  code_hash: 805f4f90b01425bcbcc544be6eb88aee76f2a6eaf954c071dc75bad8214ed488; pid: 437; run: A; utc: 2026-11-27T10:47:00Z   <- THIS START
+
+SAID WITH THE RESULT (plan sections 2 and 4)
+  - n01 is exact for each arithmetic over all N shots (every shot on which the matcher is wrong is re-evaluated); n10 is a lower bound (a shot on which only that arithmetic errs and the screen does not is seen only through the 1-in-10 sample): a rejection with n10 > n01 in (a) or (c) cannot be produced by the shots that were not re-evaluated; a rejection with n10 < n01 can, and rests on the sample through (b) and (d)
+  - NVIDIA's unmodified program was run only on the shots given to it; its count of errors on the N shots is a lower bound; whether it really compiled cannot be checked from outside
+  - the configuration with which NVIDIA's program ran is its shipped configuration of p = 0.003 with the 25 noise parameters set by the vendor's own single-strength rule at the measured p (it ships none below p = 0.003)
+  - the interval of the ratio is conditional on the number of discordant shots and on the number of shots on which both are wrong, per order, not adjusted for the four tests; the tests per basis are descriptive
+  - the margin of rule 1b used at d = 11 is that of d = 9, and for the Accurate model at d = 9 that measured at d = 13; a cut depends on the clock and on the number of passes waiting, never on which decoder erred
+  - one run of each of G-A, G-B and G-C: nothing is resumed, repeated or extended; no further sampled measurement is added to the paper after G
+
+NOT SAID, WHATEVER THE OUTCOME (plan section 4)
+  - anything about the Accurate model beyond order 4, other noise models, other distances than those measured for each model, or values of p other than those measured
+  - that the certified failing sets cause the excess
+  - any extrapolation or fitted law in p or d, or that the excess grows or persists with the distance
+  - that a number published by the vendor is contradicted (its tables stop at p = 0.003)
+  - that G meets, decides or redefines criterion (b) of rule 5; that G or F is a stage of the audit; that every forward pass of the Fast network was counted against the cap
+  - 'the vendor's deployed arithmetic' beyond what was run (its code as shipped, its released 16-bit runner, one type of graphics card, the rows passed); 'the shots that decide' without saying who chose them; 'the vendor's pipeline made ... errors in N shots' as an equality
+  - NO SHOT BECOMES A CASE: the detection events kept for the shots re-evaluated exist only as the input of NVIDIA's code and for the deposit; no certificate is computed on any of them, none is turned into a fault set, no statistic of their syndromes is reported
+
+FLAGS
+  - none
+
+STEPS (name, exit code, seconds)
+  00_weights_fast  0  0
+  00_model_fast  0  0
+  01_selfcheck_base  0  24
+  01_selfcheck_g  0  66
+  02a_setup_nvidia  0  39
+  02b_add_configs  0  3
+  03_measure  0  21013
+  04a_file_k1  0  1
+  04b_reserve_k1  0  0
+  04c_dump_k1  0  119
+  04a_file_k2  0  1
+  04b_reserve_k2  0  0
+  04c_dump_k2  0  110
+  04d_compare_k1  0  1
+  04d_compare_k2  0  1
+
+Per block (seed, SHA-256 of its shots, the counts by the screen and after the re-evaluation, what was stored for its shots of E): g_results.json, 'orders' -> order -> 'blocks'.
+[measure G-A 2026-11-27T16:41:11Z] exit code of run G-A: 0.  Nothing was shut down or deleted.  Nothing is resumed or repeated.

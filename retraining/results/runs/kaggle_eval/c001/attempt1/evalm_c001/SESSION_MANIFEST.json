@@ -1,0 +1,37 @@
+{
+ "accelerated_program_used": false,
+ "deadline": {
+  "deadline_h": 10.75,
+  "grace_s": 300,
+  "quota_h_at_push": null
+ },
+ "end_utc": "2026-12-07T15:36:42Z",
+ "lists_table": null,
+ "mode": "cpu",
+ "models_table": {
+  "A1_1101": {
+   "file": "A1_1101__ema_fp16.safetensors",
+   "kind": "finetuned",
+   "sha256": "465152e97e1b704b8a8dfc2f7f21d1ad0d8bfa36e478f3614616b9e98bcc3ef6"
+  }
+ },
+ "script_sha256_runtime": "5f105d5ddb7b8b6a1632a896ecf913cad902a86c6876ffdd84ffc29798cfd539",
+ "session": "c001",
+ "start_utc": "2026-12-07T04:44:42Z",
+ "status": "STOPPED: FileNotFoundError: [Errno 2] No such file or directory: 'nvidia-smi'",
+ "task_table": {
+  "p0": [
+   {
+    "collections": null,
+    "id": "e1__A1_1101",
+    "kind": "e1",
+    "label": "A1_1101"
+   }
+  ],
+  "p1": []
+ },
+ "tasks": {},
+ "venue": "kaggle-cpu",
+ "weight_like_files_removed_from_output": 0,
+ "what": "evaluation of fine-tuned models with the frozen programs (preregistration 2026-12-05)"
+}

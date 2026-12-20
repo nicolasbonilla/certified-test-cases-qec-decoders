@@ -1,0 +1,15 @@
+[PASS] weights            ising_decoder_surface_code_1_accurate_r13_v1.0.86_fp16.safetensors is the audited file -- SHA-256 a78bc059543aca37a56ca6c7c4ebb791df7830f274a3bfc773e6605ce07e925b
+[PASS] environment        numpy 2.1.3
+[PASS] environment        stim 1.16.0
+[PASS] environment        pymatching 2.4.0
+[PASS] environment        gmpy2 2.2.1
+[PASS] environment        mpmath 1.3.0
+    accurate_d13: 25 of 50 sets done
+    accurate_d13: 50 of 50 sets done
+[PASS] interval           accurate_d13: tanh enclosed by gmpy2 2.2.1 (MPFR 4.2.1), correctly rounded
+[PASS] sets               accurate_d13: decisions, residual, logical frame, margin and interval certificate of 50 sets equal the stored ones
+[INFO] decisions          largest relative difference of the smallest |logit| -- 1.3e-13 (tolerance 1e-09)
+[INFO] interval           largest relative difference of the certified margin (not a pass criterion) -- 2.05e-11
+
+LEVEL 2: PASS  (8 checks passed, 0 failed, 2 informative, 0 skipped; 50 sets compared, 0 failed; 338.1 s)
+report: /kaggle/temp/ideaA_work/session5a/a5/level2_accurate_report.json

@@ -1,0 +1,103 @@
+diff --git a/code/data/generator_torch.py b/code/data/generator_torch.py
+index c7397c2..198c9ae 100644
+--- a/code/data/generator_torch.py
++++ b/code/data/generator_torch.py
+@@ -261,6 +261,8 @@ class QCDataGeneratorTorch:
+             )
+ 
+         seed = int(base_seed) + int(self.global_rank) * 1_000_000 + int(seed_offset)
++
++        self._patch_key = '%d/%d/%d' % (int(base_seed), int(self.global_rank), int(seed_offset))  # PATCH P2h (review 71 N-9)
+         torch.manual_seed(seed)
+         if torch.cuda.is_available():
+             torch.cuda.manual_seed_all(seed)
+@@ -293,12 +295,28 @@ class QCDataGeneratorTorch:
+             sim = self.sim_X if (int(step) % 2 == 0) else self.sim_Z
+         else:
+             sim = self.sim
+-        trainX, trainY = sim.generate_batch(batch_size=int(batch_size))
+-
++        import hashlib as _p2h  # PATCH P2h
++        _p2s = int.from_bytes(_p2h.sha256(('%s/%d' % (self._patch_key, int(step))).encode()).digest()[:8], 'little') % (2**62)
++        trainX, trainY = sim.generate_batch(batch_size=int(batch_size), seed=_p2s)  # PATCH P2h
+         if return_timing:
+             timing = {"generator_total_s": time.perf_counter() - t0}
+             return trainX, trainY, timing
+         return trainX, trainY
+ 
+ 
++
++# ---- TEST-ONLY PATCH T1 (seed test, review 71 N-9): hash every batch this generator returns ----
++import hashlib as _t1h, os as _t1os
++_t1_orig = QCDataGeneratorTorch.generate_batch
++def _t1_generate_batch(self, step, batch_size, *a, **k):
++    out = _t1_orig(self, step, batch_size, *a, **k)
++    path = _t1os.environ.get("PREDECODER_HASH_LOG")
++    if path:
++        h = _t1h.sha256()
++        h.update(out[0].detach().float().cpu().numpy().tobytes()); h.update(out[1].detach().float().cpu().numpy().tobytes())
++        with open("%s.rank%d" % (path, int(self.global_rank)), "a") as f:
++            f.write("%s %d %d %d %s\n" % (self.mode, int(self.global_rank), int(step), int(batch_size), h.hexdigest()[:20]))
++    return out
++QCDataGeneratorTorch.generate_batch = _t1_generate_batch
++
+ __all__ = ["QCDataGeneratorTorch"]
+diff --git a/code/training/train.py b/code/training/train.py
+index b3b47cc..507f0fb 100644
+--- a/code/training/train.py
++++ b/code/training/train.py
+@@ -881,7 +881,7 @@ def main(cfg: DictConfig) -> None:
+     # Generate random base seed on rank 0, broadcast to all
+     import random
+     if dist.rank == 0:
+-        base_seed = random.randint(0, 2**31 - 1)
++        base_seed = int(os.environ["PREDECODER_BASE_SEED"])  # PATCH P1 (review 68 A-2)
+     else:
+         base_seed = 0
+ 
+@@ -893,6 +893,14 @@ def main(cfg: DictConfig) -> None:
+     if dist.rank == 0:
+         print(f"🎲 Random base seed for this session: {base_seed}")
+ 
++    # PATCH P1 (review 68 A-2): seed host, numpy and torch per rank
++    _patch_s = int(base_seed) + 7919 * int(dist.rank)
++    random.seed(_patch_s)
++    np.random.seed(_patch_s % (2**32))
++    torch.manual_seed(_patch_s)
++    if torch.cuda.is_available():
++        torch.cuda.manual_seed_all(_patch_s)
++
+     # Get p settings
+     p_error_value = getattr(cfg.data, 'p_error', None)
+     p_min_value = getattr(cfg.data, 'p_min', 0.001)
+diff --git a/code/workflows/config_validator.py b/code/workflows/config_validator.py
+index a5ac02f..4dd6ab6 100644
+--- a/code/workflows/config_validator.py
++++ b/code/workflows/config_validator.py
+@@ -524,7 +524,7 @@ def apply_public_defaults_and_model(cfg: DictConfig, model_spec: PublicModelSpec
+     requested_n_rounds = int(merged.n_rounds)
+ 
+     # Enforce public invariants (hidden from user)
+-    merged.enable_fp16 = False
++    merged.enable_fp16 = (os.environ.get("FEAS_FP16", "0") == "1")
+     merged.enable_bf16 = False
+     merged.enable_matmul_tf32 = True
+     merged.enable_cudnn_tf32 = True
+@@ -571,6 +571,8 @@ def apply_public_defaults_and_model(cfg: DictConfig, model_spec: PublicModelSpec
+         if lr is None:
+             raise ValueError(f"No public LR mapping for model_id={model_spec.model_id!r}")
+     merged.optimizer.lr = float(lr)
++    if os.environ.get("FEAS_LR"):
++        merged.optimizer.lr = float(os.environ["FEAS_LR"])
+ 
+     # Public release: production-like batch schedule defaults.
+     # Target behavior: per-GPU batch size is 512 in the first epoch, 2048 thereafter.
+@@ -585,7 +587,7 @@ def apply_public_defaults_and_model(cfg: DictConfig, model_spec: PublicModelSpec
+         merged.batch_schedule.initial = 256
+         merged.batch_schedule.final = 1024
+     else:
+-        merged.batch_schedule.initial = 512
++        merged.batch_schedule.initial = 2048  # PATCH P3 (review 68 A-8)
+         merged.batch_schedule.final = 2048
+     # "First epoch only" initial, then final for all later epochs.
+     merged.batch_schedule.start_epoch = 0

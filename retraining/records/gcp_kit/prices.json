@@ -1,0 +1,51 @@
+{
+  "_comment": "Price PARAMETERS for cost_guard.py. Not guesses: each number has a source and a date. cost_guard refuses to launch if 'retrieved' is older than max_age_days, if the machine/region/provisioning entry is missing or null, or if the budget period has ended. Refresh before every batch of launches: best source is the Cloud console, Billing > Pricing (shows SKU prices in the billing account's own currency, EUR). Spot prices can change up to once a day.",
+  "retrieved": "2026-12-06",
+  "_refresh_log": "2026-12-06: re-read https://gcloud-compute.com/g2-standard-4.html, g2-standard-8.html, g2-standard-16.html ('Last Update: Sun Dec 6 02:50:49 2026 (GMT)'); every g2 price used here is unchanged (g2-standard-8 europe-west4: 0.8972 standard, 0.5383 Spot), so only the date was renewed. Earlier read: 2026-11-29 snapshot.",
+  "max_age_days": 14,
+  "currency_of_prices": "USD",
+  "usd_to_eur": 1.00,
+  "_usd_to_eur_note": "1.00 is deliberately conservative (real rate is lower). If you copy EUR prices from Billing > Pricing, set currency_of_prices to EUR and this factor is ignored.",
+  "spot_safety_factor": 1.25,
+  "_spot_safety_note": "Spot prices may rise between refreshes: the HARD bound per attempt multiplies spot prices by this factor.",
+  "preemption_overhead": 0.15,
+  "_preemption_note": "PLANNING estimate only: extra hours lost to preemptions (work since last checkpoint + reboot + data pull). The hard bound uses max-run-duration instead.",
+  "fixed_per_attempt_usd": 0.05,
+  "_fixed_note": "Boot, image pull, GCS operations per attempt (upper bound).",
+  "sources": {
+    "machines": "https://gcloud-compute.com/g2-standard-8.html , https://gcloud-compute.com/g2-standard-16.html , https://gcloud-compute.com/g2-standard-32.html (both read 2026-12-04, page last updated 2026-11-29; the page states no currency, USD assumed as for the others) , https://gcloud-compute.com/g2-standard-24.html , https://gcloud-compute.com/g2-standard-4.html , https://gcloud-compute.com/n1-standard-8.html (third-party mirror of the Google SKU catalogue, 'last updated Sun Nov 29 02:50:50 2026 GMT', accuracy not guaranteed by the site). Cross-check: https://cloud.google.com/products/compute/pricing/accelerator-optimized and https://cloud.google.com/spot-vms/pricing (dynamic pages, could not be machine-read on 2026-12-01).",
+    "gpu_t4": "NOT VERIFIED: fill from https://cloud.google.com/compute/gpus-pricing or Billing > Pricing before using n1 + T4.",
+    "disk": "NOT VERIFIED: deliberately high upper bound; real pd-balanced is about a half of it. Check https://cloud.google.com/compute/disks-image-pricing",
+    "nat": "https://cloud.google.com/nat/pricing (values from search snippets of that page, 2026-12-01; confirm on the page)"
+  },
+  "machine_hourly": {
+    "europe-west4": {
+      "g2-standard-4":  {"standard": 0.7429, "spot": 0.4457, "gpus": 1, "gpu_type": "nvidia-l4"},
+      "g2-standard-8":  {"standard": 0.8972, "spot": 0.5383, "gpus": 1, "gpu_type": "nvidia-l4"},
+      "g2-standard-16": {"standard": 1.2058, "spot": 0.7234, "gpus": 1, "gpu_type": "nvidia-l4", "_added": "2026-12-04, same page snapshot (gcloud-compute.com, last updated 2026-11-29): 16 vCPU, 64 GB, 1 L4"},
+      "g2-standard-32": {"standard": 1.8229, "spot": 1.0937, "gpus": 1, "gpu_type": "nvidia-l4", "_added": "2026-12-04, same page snapshot (gcloud-compute.com, last updated 2026-11-29): 32 vCPU, 128 GB, 1 L4"},
+      "g2-standard-24": {"standard": 2.1030, "spot": 1.2617, "gpus": 2, "gpu_type": "nvidia-l4"},
+      "n1-standard-8":  {"standard": 0.4183, "spot": 0.2504, "gpus": 0, "gpu_type": null}
+    },
+    "europe-west1": {
+      "g2-standard-4":  {"standard": 0.7783, "spot": 0.4658, "gpus": 1, "gpu_type": "nvidia-l4"},
+      "g2-standard-8":  {"standard": 0.9399, "spot": 0.5625, "gpus": 1, "gpu_type": "nvidia-l4"},
+      "g2-standard-24": {"standard": 2.2031, "spot": 1.3184, "gpus": 2, "gpu_type": "nvidia-l4"},
+      "n1-standard-8":  {"standard": 0.4180, "spot": 0.2354, "gpus": 0, "gpu_type": null}
+    },
+    "us-central1": {
+      "g2-standard-4":  {"standard": 0.7068, "spot": 0.4230, "gpus": 1, "gpu_type": "nvidia-l4"},
+      "g2-standard-8":  {"standard": 0.8536, "spot": 0.5108, "gpus": 1, "gpu_type": "nvidia-l4"},
+      "g2-standard-24": {"standard": 2.0008, "spot": 1.1973, "gpus": 2, "gpu_type": "nvidia-l4"},
+      "n1-standard-8":  {"standard": 0.3800, "spot": 0.2041, "gpus": 0, "gpu_type": null}
+    }
+  },
+  "_machine_note": "G2 prices INCLUDE the attached L4 GPU(s). N1 prices do NOT include GPUs: add accelerator_hourly.",
+  "accelerator_hourly": {
+    "europe-west4": {"nvidia-tesla-t4": {"standard": null, "spot": null}},
+    "europe-west1": {"nvidia-tesla-t4": {"standard": null, "spot": null}},
+    "us-central1":  {"nvidia-tesla-t4": {"standard": null, "spot": null}}
+  },
+  "disk_gb_month": {"pd-balanced": 0.20, "pd-ssd": 0.40},
+  "nat": {"per_vm_hour": 0.0014, "per_gib_processed": 0.045, "per_external_ip_hour": 0.005}
+}

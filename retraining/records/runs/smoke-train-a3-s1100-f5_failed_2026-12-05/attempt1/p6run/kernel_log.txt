@@ -1,0 +1,15 @@
+[   0.00 min] GPUs ['0, Tesla T4, 580.178.04', '1, Tesla T4, 580.178.04']; python 3.13.16
+[   0.37 min] EXCEPTION:
+Traceback (most recent call last):
+  File "/kaggle/src/script.py", line 219, in <module>
+    main()
+    ~~~~^^
+  File "/kaggle/src/script.py", line 182, in main
+    unpack_code()
+    ~~~~~~~~~~~^^
+  File "/kaggle/src/script.py", line 108, in unpack_code
+    raise RuntimeError("code package %s is not the registered one %s" % (STATUS["code_manifest_sha256"],
+                                                                        P6_EXPECTED_CODE_MANIFEST))
+RuntimeError: code package 6649f8ad45457b5f6e7f84eacd4f04d45bb3000fe92f8601aa451443b40c8666 is not the registered one 18394d30aa56c0ac8755103b42f1fa7284ad65caaeaa1b1b57fc4e6270b72762
+
+[   0.37 min] END

@@ -1,0 +1,372 @@
+{
+  "checked_utc": "2026-11-25T15:55:51Z",
+  "code_sha256_for_r42": {
+    "confirm_hits.py": "0a1b0fa2c7944d921bdb46a641d1d2f2d34f0d358aabeea600a31e0fc2b76734",
+    "my_copy": {
+      "_util.py": "ef4b951b24ea23730c0650612410b35677b0049efc1c4b8de9737598d9977ae7",
+      "circuit.py": "323500578fd9c5cbc632aec328e2c898239b8f2a4431b38714e85ec8fb4581cc",
+      "encode.py": "1431a21a663d809f48299caffade43b31f02124f687081dd2439766f53b0819a",
+      "model.py": "cea492bf3a6ebf7ff68e69a1bb3f77487af6547980968297fe91cf287a3e6543",
+      "pipeline.py": "8f392081baf5cfd7f0b0bf4bcac74b33253772edd1058d13667b4120abd920cd",
+      "st_reader.py": "3b475e4a4766341ba339cc668114085a98a8d7015a88befa8777e4dc77d48682"
+    },
+    "reference_dump.py": "3348ee8cc01fe8df32c58c8bea684e13d334e6d8d1855fb382a706751ad782b0"
+  },
+  "earlier_runs_declared": 0,
+  "inputs_say": {
+    "d17": {
+      "X": {
+        "circuit_sha256": {
+          "0.003": "4f03e697284c60746bba2b27d7f1d02bc06a9704f98e6837fd97a9dc31f6b451",
+          "0.006": "e778f3e05345f9d5f951f877eda23667ca32b3246788bfaa6a069321af5f479a"
+        },
+        "num_detectors": 4896,
+        "num_mechanisms": 94839,
+        "w_min": 64.03748875113983
+      },
+      "Z": {
+        "circuit_sha256": {
+          "0.003": "aae2f9c252a42cbda7b09e2d4100f320f737a1a5d0dca508bc123ced2bbe2929",
+          "0.006": "ac7334d422179022d90024c00edfbfb33054b29afcbb9d8802606edf7696915e"
+        },
+        "num_detectors": 4896,
+        "num_mechanisms": 94838,
+        "w_min": 64.5631147661998
+      },
+      "versions": {
+        "machine": "x86_64",
+        "mpmath": "1.3.0",
+        "numpy": "2.1.3",
+        "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+        "pymatching": "2.4.0",
+        "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+        "stim": "1.16.0"
+      }
+    },
+    "ledger_5b": {
+      "evaluations_started": 312935,
+      "prior_evaluations": 132857,
+      "total": 445792
+    },
+    "paths": {
+      "X": {
+        "edges": [
+          800,
+          802,
+          855,
+          908,
+          963,
+          1016,
+          1071,
+          1124,
+          1179,
+          1232,
+          1287,
+          1340,
+          1395,
+          1448,
+          1503,
+          1556,
+          1596
+        ],
+        "mechanisms": [
+          2447,
+          2418,
+          2811,
+          3154,
+          3497,
+          3840,
+          4183,
+          4526,
+          4869,
+          5212,
+          5555,
+          5898,
+          6241,
+          6584,
+          6927,
+          7270,
+          7554
+        ],
+        "weight": 64.03748875113983
+      },
+      "Z": {
+        "edges": [
+          2520,
+          2482,
+          2427,
+          2374,
+          2319,
+          2266,
+          2211,
+          2158,
+          2103,
+          2050,
+          1995,
+          1942,
+          1887,
+          1834,
+          1779,
+          1732,
+          1731
+        ],
+        "mechanisms": [
+          9063,
+          8989,
+          8895,
+          8806,
+          8712,
+          8623,
+          8529,
+          8440,
+          8346,
+          8257,
+          8163,
+          8074,
+          7980,
+          7891,
+          7796,
+          7717,
+          7726
+        ],
+        "weight": 64.5631147661998
+      }
+    },
+    "session1": {
+      "margin": 0.014380839148401492,
+      "rule1": "PASS"
+    }
+  },
+  "inputs_sha256": {
+    "compare_fast_d9_summary.json": "cca2a5a4c20ae082ad5f8e79b165b16d475931e0a2128425267d0de9b52c0433",
+    "s5b_fast_d17_X_paths.json": "205e0322e1758126c139e0512c5f4c69015bdd5673ad6bc25aa53f03347f21ad",
+    "s5b_fast_d17_Z_paths.json": "87f965f789bf82c4764d5234ef15420b140f18e302277fb2b451a17c3fc470b4",
+    "s5b_fast_d17_summary.json": "532b100ff9a2e00b083412b39d5a0673098ed6b6bee0b05aa2ba8c5ecf58809b",
+    "s5b_rule3_ledger_fast.json": "5a6ea5a692c225cb952b9808d013842f2238a26762ba9feaf28ea903982db115"
+  },
+  "ledger": {
+    "by_use": {},
+    "by_use_in_prior": {},
+    "cap": 500000,
+    "counted_by_session_6": 0,
+    "created_utc": "2026-11-25T15:55:50Z",
+    "evaluations_started": 0,
+    "left_for_the_search": 45028,
+    "left_of_the_rows_of_the_search": 45028,
+    "meaning": "passes started in this output folder, counted before each pass; never reset; the program starts no pass that its guards refuse (PLAN_SESION_6.md section 2)",
+    "meaning_by_use": "every forward pass of my copy of the Fast network and every row of NVIDIA's module on the hits (5 per row, basis and p), by use; written with the count, before the pass",
+    "ordinary_passes": 0,
+    "prior_evaluations": 445792,
+    "records": {},
+    "rows": {
+      "above_planned": 0,
+      "cap": 500000,
+      "counted_by_the_session": 0,
+      "counted_in_earlier_runs": 0,
+      "counted_in_this_run": 0,
+      "ordinary_guard": 50916,
+      "ordinary_passes": 0,
+      "planned_total": 50916,
+      "repeat_guard": 54208,
+      "repeat_r42_passes": 0,
+      "reserve_1_used": 0,
+      "reserve_2_touched": false,
+      "reserve_2_used": 0,
+      "rows": [
+        {
+          "beyond_this_row": 0,
+          "earlier_runs": 0,
+          "keys": [
+            "port_check_screen",
+            "port_check_f64"
+          ],
+          "planned": 400,
+          "this_run": 0,
+          "use": "port check of the screen (100 inputs per basis, screen and double precision)"
+        },
+        {
+          "beyond_this_row": 0,
+          "earlier_runs": 0,
+          "keys": [
+            "search_screen"
+          ],
+          "planned": 39128,
+          "this_run": 0,
+          "use": "candidates, screened once each"
+        },
+        {
+          "beyond_this_row": 0,
+          "earlier_runs": 0,
+          "keys": [
+            "search_f64"
+          ],
+          "planned": 5500,
+          "this_run": 0,
+          "use": "double-precision evaluations of the search: at most"
+        },
+        {
+          "beyond_this_row": 0,
+          "earlier_runs": 0,
+          "keys": [
+            "rule4_reevaluation"
+          ],
+          "planned": 256,
+          "this_run": 0,
+          "use": "rule 4: one double-precision re-evaluation per hit of the list (128 per basis)"
+        },
+        {
+          "beyond_this_row": 0,
+          "earlier_runs": 0,
+          "keys": [
+            "r43_passes"
+          ],
+          "planned": 512,
+          "this_run": 0,
+          "use": "R4.3: two interval passes per such hit"
+        },
+        {
+          "beyond_this_row": 0,
+          "earlier_runs": 0,
+          "keys": [
+            "nvidia_rows"
+          ],
+          "planned": 5120,
+          "this_run": 0,
+          "use": "NVIDIA's module on those hits: 5 per row, basis and p; 256 rows per basis with hits"
+        },
+        {
+          "beyond_this_row": 0,
+          "earlier_runs": 0,
+          "keys": [
+            "rule4_reevaluation_again",
+            "r43_passes_again"
+          ],
+          "planned": 0,
+          "this_run": 0,
+          "use": "passes that no row foresees, taken from what the rows of the search left unused (section 7 d)"
+        },
+        {
+          "beyond_this_row": 0,
+          "earlier_runs": 0,
+          "keys": [
+            "nvidia_rows_repeat_r42"
+          ],
+          "planned": 0,
+          "this_run": 0,
+          "use": "the repeat of R4.2 (a use of its own; guard 54,208)"
+        }
+      ],
+      "search_side_counted": 0,
+      "search_side_rows": 45028,
+      "total_of_rule_3": 445792
+    },
+    "session6_runs_in_prior": 0,
+    "table": {
+      "cap": 500000,
+      "f64_allowance": 5500,
+      "guard_ordinary": 50916,
+      "guard_repeat_r42": 54208,
+      "prior_base": 445792,
+      "reserve_1": 2692,
+      "reserve_2": 600,
+      "row_caps": {
+        "nvidia_rows": 5120,
+        "r43_passes": 512,
+        "rule4_reevaluation": 256
+      },
+      "search_side": 45028
+    },
+    "total_counted": 445792,
+    "updated_utc": "2026-11-25T15:55:50Z",
+    "weights_sha256": "22db7ad25b584d7588493d6ef815381c8d1263cfb29f212391a591b285ad0a05",
+    "writes": 0
+  },
+  "mode": "session",
+  "plan_sha256": "e04c20057b0499c3351efa42045316a8ced31b2cb1abbcb8bdb2b96d59b4a2d6",
+  "plan_sha256_pinned": "e04c20057b0499c3351efa42045316a8ced31b2cb1abbcb8bdb2b96d59b4a2d6",
+  "planned_total": 50916,
+  "planned_use": [
+    [
+      "port check of the screen (100 inputs per basis, screen and double precision)",
+      400,
+      [
+        "port_check_screen",
+        "port_check_f64"
+      ]
+    ],
+    [
+      "candidates, screened once each",
+      39128,
+      [
+        "search_screen"
+      ]
+    ],
+    [
+      "double-precision evaluations of the search: at most",
+      5500,
+      [
+        "search_f64"
+      ]
+    ],
+    [
+      "rule 4: one double-precision re-evaluation per hit of the list (128 per basis)",
+      256,
+      [
+        "rule4_reevaluation"
+      ]
+    ],
+    [
+      "R4.3: two interval passes per such hit",
+      512,
+      [
+        "r43_passes"
+      ]
+    ],
+    [
+      "NVIDIA's module on those hits: 5 per row, basis and p; 256 rows per basis with hits",
+      5120,
+      [
+        "nvidia_rows"
+      ]
+    ]
+  ],
+  "prior_info": {
+    "by_use_in_prior": {},
+    "earlier_files": [],
+    "earlier_ledger": null,
+    "earlier_passes": 0,
+    "earlier_runs": 0,
+    "earlier_runs_declared": 0,
+    "prior": 445792,
+    "prior_base": 445792,
+    "records": {}
+  },
+  "prior_of_rule3": 445792,
+  "radius_module": {
+    "file": "s5a_radius.py",
+    "functions": [
+      "w_min_and_verdict",
+      "w_min_of",
+      "carrier_mask",
+      "cross_type_components"
+    ],
+    "module": "s5a_radius",
+    "sha256": "46f2a0d2ed5e6e62fb3aae28419a48bd0f9af93b714a229eb72dbd846ab54d22"
+  },
+  "reserve_1": 2692,
+  "reserve_2": 600,
+  "rules_sha256": "e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a",
+  "rules_sha256_is_the_known_one": true,
+  "session6_prior_files_sha256": {},
+  "versions": {
+    "gmpy2": "2.2.1",
+    "machine": "x86_64",
+    "mpmath": "1.3.0",
+    "numpy": "2.1.3",
+    "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+    "pymatching": "2.4.0",
+    "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+    "stim": "1.16.0",
+    "torch": "2.11.0+cu130"
+  }
+}

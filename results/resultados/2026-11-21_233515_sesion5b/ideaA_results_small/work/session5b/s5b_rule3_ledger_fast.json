@@ -1,0 +1,30 @@
+{
+  "by_use": {
+    "nvidia_rows_d13": 5120,
+    "port_check_f64_d13": 600,
+    "port_check_f64_d17": 600,
+    "port_check_f64_d21": 600,
+    "port_check_screen_d13": 600,
+    "port_check_screen_d17": 600,
+    "port_check_screen_d21": 600,
+    "r43_passes_d13": 368,
+    "rule4_reevaluation_d13": 184,
+    "search_f64_d13": 4470,
+    "search_f64_d17": 4660,
+    "search_f64_d21": 4533,
+    "search_screen_d13": 90000,
+    "search_screen_d17": 100000,
+    "search_screen_d21": 100000
+  },
+  "by_use_in_prior": {},
+  "cap": 500000,
+  "created_utc": "2026-11-21T19:42:37Z",
+  "evaluations_started": 312935,
+  "meaning": "candidate evaluations started in this output folder, counted before each evaluation; never reset; the program starts no evaluation that would take evaluations_started above cap - prior_evaluations",
+  "meaning_by_use": "every forward pass of my copy of the Fast network and every row of NVIDIA's module on the hits (5 per row, basis and p), by use and distance (PLAN_SESION_5.md section 2); written with the count, before the pass",
+  "prior_evaluations": 132857,
+  "session5b_runs_in_prior": 0,
+  "updated_utc": "2026-11-21T22:30:18Z",
+  "weights_sha256": "22db7ad25b584d7588493d6ef815381c8d1263cfb29f212391a591b285ad0a05",
+  "writes": 3037
+}

@@ -1,0 +1,20 @@
+IDEA A, SESSION 7, PART A ON KAGGLE -- STATUS
+status            : PART A FINISHED: AT LEAST ONE HIT WITH THE TWO PROOFS, R4.3 and R4.4 (read SESSION7A_SUMMARY.txt); part B may run
+reason            : -
+session exit code : 21   (0 = PART A FINISHED: all steps ran; none of the 148 candidates is a hit; 10 = PART A STOPPED: a refused start, a failed self-check, or a step that could not run; 11 = PART A STOPPED BY RULE 2: a correction on the zero syndrome; everything stops; 13 = PART A STOPPED: A DEFECT (path 1 is not a chain, the two paths, or a certificate module; read the DEFECT files); 14 = PART A ENDED WITH SOMETHING NOT DECIDED: the candidates step, R4.3 or R4.4 did not complete (read the flags in SESSION7A_SUMMARY.txt); 20 = PART A FINISHED: hits, none with the two proofs (read SESSION7A_SUMMARY.txt); 21 = PART A FINISHED: AT LEAST ONE HIT WITH THE TWO PROOFS, R4.3 and R4.4 (read SESSION7A_SUMMARY.txt); part B may run; None = the run script did not run)
+set-up exit code  : 0
+minutes           : 22.5
+machine           : no graphics card visible to PyTorch (none is needed in part A)
+Python / PyTorch  : 3.13.18 / 2.11.0+cpu
+rules file SHA-256: e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a
+rules accepted    : yes   (> **Aceptación:** ACEPTADO por el autor el 16-11-2026)
+plan file SHA-256 : a295bb3e406f9fc7173ba363591e71b8500560e17c02cc50c369a0080745d1ac   (PLAN_SESION_7.md of the code dataset; pinned in src/s7_core.py: a295bb3e406f9fc7173ba363591e71b8500560e17c02cc50c369a0080745d1ac; equal: yes)
+rule 3, Fast model: prior 493165 before session 7 (src/s7_core.py; checked there against the pinned ledger of session 6); session 7 may count 3,543 in all and never passes 496,708
+earlier runs      : declared in SESSION7_EARLIER_RUNS.txt: earlier_runs_of_session7: 0
+session7_prior/   : not in the code dataset
+for part B        : /kaggle/working/ideaA_session7_prior.tar.gz (0.08 MB): s7_rule3_ledger_fast.json, s7_hits.json, s7_candidates_results.json, s7_gate.json, r43_results.json, r44_results.json, session7a_summary.json, SESSION7A_SUMMARY.txt
+outputs           : written to /kaggle/temp/ideaA_work
+
+Kaggle's own status 'complete' only says that the notebook ended.  What the run found is in
+SESSION7A_SUMMARY.txt (in this folder, when the run script ran).
+Nothing was shut down or deleted.

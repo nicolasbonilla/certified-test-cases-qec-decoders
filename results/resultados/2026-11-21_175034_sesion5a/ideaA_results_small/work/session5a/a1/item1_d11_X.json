@@ -1,0 +1,232 @@
+{
+ "circuit": {
+  "T": 11,
+  "basis": "X",
+  "d": 11,
+  "detectors": 1320,
+  "p": 0.006
+ },
+ "memory_limit_bytes": 12884901888,
+ "parts": {
+  "matcher_model": {
+   "call": "circuit.dem_for_matching(c).shortest_graphlike_error(ignore_ungraphlike_errors=False)",
+   "check": {
+    "detectors_left": [],
+    "elements": 11,
+    "n_detectors_left": 0,
+    "observable_flipped": true,
+    "observables_left": [
+     0
+    ],
+    "ok": true,
+    "zero_syndrome": true
+   },
+   "error_instructions_returned": 11,
+   "seconds": 0.044429779052734375,
+   "solution": [
+    {
+     "detectors": [
+      0,
+      6
+     ],
+     "observables": []
+    },
+    {
+     "detectors": [
+      0
+     ],
+     "observables": [
+      0
+     ]
+    },
+    {
+     "detectors": [
+      6,
+      12
+     ],
+     "observables": []
+    },
+    {
+     "detectors": [
+      12,
+      18
+     ],
+     "observables": []
+    },
+    {
+     "detectors": [
+      18,
+      24
+     ],
+     "observables": []
+    },
+    {
+     "detectors": [
+      24,
+      30
+     ],
+     "observables": []
+    },
+    {
+     "detectors": [
+      30,
+      36
+     ],
+     "observables": []
+    },
+    {
+     "detectors": [
+      36,
+      42
+     ],
+     "observables": []
+    },
+    {
+     "detectors": [
+      42,
+      48
+     ],
+     "observables": []
+    },
+    {
+     "detectors": [
+      48,
+      54
+     ],
+     "observables": []
+    },
+    {
+     "detectors": [
+      54
+     ],
+     "observables": []
+    }
+   ],
+   "status": "decided",
+   "value": 11,
+   "value_before_the_check": 11
+  },
+  "plain_model": {
+   "call": "circuit.dem_plain(c).shortest_graphlike_error(ignore_ungraphlike_errors=True)",
+   "check": {
+    "detectors_left": [],
+    "elements": 11,
+    "n_detectors_left": 0,
+    "observable_flipped": true,
+    "observables_left": [
+     0
+    ],
+    "ok": true,
+    "zero_syndrome": true
+   },
+   "seconds": 0.6078643798828125,
+   "solution": [
+    {
+     "detectors": [
+      0,
+      6
+     ],
+     "mechanism": 0,
+     "observables": []
+    },
+    {
+     "detectors": [
+      0
+     ],
+     "mechanism": 8,
+     "observables": [
+      0
+     ]
+    },
+    {
+     "detectors": [
+      6,
+      12
+     ],
+     "mechanism": 94,
+     "observables": []
+    },
+    {
+     "detectors": [
+      12,
+      18
+     ],
+     "mechanism": 191,
+     "observables": []
+    },
+    {
+     "detectors": [
+      18,
+      24
+     ],
+     "mechanism": 285,
+     "observables": []
+    },
+    {
+     "detectors": [
+      24,
+      30
+     ],
+     "mechanism": 382,
+     "observables": []
+    },
+    {
+     "detectors": [
+      30,
+      36
+     ],
+     "mechanism": 476,
+     "observables": []
+    },
+    {
+     "detectors": [
+      36,
+      42
+     ],
+     "mechanism": 573,
+     "observables": []
+    },
+    {
+     "detectors": [
+      42,
+      48
+     ],
+     "mechanism": 667,
+     "observables": []
+    },
+    {
+     "detectors": [
+      48,
+      54
+     ],
+     "mechanism": 764,
+     "observables": []
+    },
+    {
+     "detectors": [
+      54
+     ],
+     "mechanism": 858,
+     "observables": []
+    }
+   ],
+   "status": "decided",
+   "value": 11,
+   "value_before_the_check": 11
+  }
+ },
+ "pid": 472,
+ "seconds_of_the_process": 0.7445499897003174,
+ "started_utc": "2026-11-21T12:09:34Z",
+ "status": "decided",
+ "task": {
+  "basis": "X",
+  "d": 11,
+  "kind": "graphlike",
+  "with_plain": true
+ },
+ "versions": {
+  "python": "3.13.18",
+  "stim": "1.16.0"
+ }
+}

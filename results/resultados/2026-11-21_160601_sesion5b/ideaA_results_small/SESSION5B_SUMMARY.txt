@@ -1,0 +1,148 @@
+IDEA A -- SESSION 5, PART B SUMMARY (PLAN_SESION_5.md sections 2-7: the Fast model's search at d' = 13, 17, 21; rule 4 on the hits of the list)
+written (UTC): 2026-11-21T15:01:50Z
+status       : STOPPED
+reason       : self-checks of part B failed (/kaggle/temp/ideaA_work/session5b/logs/01_selfcheck_5b.log): nothing of the plan is run
+minutes used : 3 of 540; graphics card: Tesla T4 (CUDA compute capability 7.5)
+REGLAS_DE_PARADA.md SHA-256: e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a
+PLAN_SESION_5.md    SHA-256: fdc0ebee66aadf5a99e6b78f228a8eafed9c2da8bf541b674c7b247626aaae9e (pinned in src/s5b_core.py: fdc0ebee66aadf5a99e6b78f228a8eafed9c2da8bf541b674c7b247626aaae9e)
+code: hash of src/ and vm/ fb465c41fb174f9c9725f27c1138357aefc1224555012e21d0bb6f0bfabead61
+earlier runs of part B declared by the run script: 0
+input compare_fast_d9_summary.json: SHA-256 cca2a5a4c20ae082ad5f8e79b165b16d475931e0a2128425267d0de9b52c0433
+input s3_rule3_ledger_fast.json: SHA-256 8e51bbe50ba2acad89f8c07e705b1856a8297c6023e40d63074bb9aa44dcbde5
+input section1_results.json: SHA-256 843b3f74f5682663cb951c5c3c0b5b91cb5b5186b22c093ea2ee9ebacb9eebb3
+input transfer_results.json: SHA-256 e32e5a511cfef57564027a13add4e06b54c59b9394253075f24680487483847d
+
+STEPS AND TIMES (name, exit code, seconds; 124 = the step's time limit fired, 137 = killed after it, 125 = not started: the session cap; several rows 06_r43 = R4.3 started again inside its limit after its memory guard)
+  00_gmpy2    0    2
+  00_weights_fast    0    0
+  00_model_fast    0    0
+  01_selfcheck    0    86
+  01_selfcheck_5b    1    47
+
+WHAT THE PLAN LETS THE RESULT SAY (section 5, read in advance; evaluated mechanically)
+  NOT DECIDED: the session stopped (exit 10: stopped early (a refused start, a failed self-check, a port check or a search could not run)): no sentence of PLAN_SESION_5.md section 5 is evaluated
+  hits in all 0; on the list 0; CERTIFIED FAILING SETS 0; smallest weight of a certified set: None
+INCOMPLETE: d' = 13: the port check did not run; d' = 13: the search did not run; d' = 17: the port check did not run; d' = 17: the search did not run; d' = 21: the port check did not run; d' = 21: the search did not run
+
+DISTANCE d' = 13 (T = 13)
+  search: exit code None; ended False; cut: None; the allowance of the distance ended: None; cut by its time limit (not continued by a later run): None; numbers as planned None; start: None; None s
+  circuits (SHA-256 per p) and mechanisms: {"X": null, "Z": null}; {"X": null, "Z": null}
+  seeds: null
+  family T' basis X: None evaluated of budget None (None); by weight null; hits by weight null
+  family T' basis Z: None evaluated of budget None (None); by weight null; hits by weight null
+  family A' basis X: None evaluated of budget None (None); by weight null; hits by weight null
+  family A' basis Z: None evaluated of budget None (None); by weight null; hits by weight null
+  family D' basis X: None evaluated of budget None (None); by weight null; hits by weight null
+  family D' basis Z: None evaluated of budget None (None); by weight null; hits by weight null
+  family B' basis X: None evaluated of budget None (None); by weight null; hits by weight null
+  family B' basis Z: None evaluated of budget None (None); by weight null; hits by weight null
+  hits 0 (on the list 0; beyond the list {"X": 0, "Z": 0}); PyMatching alone fails {"X": null, "Z": null} (both fail {"X": null, "Z": null}): every one is in <tag>_pm_fail.json with its members
+  CERTIFIED 0 (at both p 0): by weight {} (p: {}); by family and weight {}; smallest weight None
+  family A', fraction of candidates that are hits, by weight, over completed batches: {"X": null, "Z": null}
+  family D', fraction of candidates that are hits, by weight, over completed batches: {"X": null, "Z": null}
+  family D', candidates and hits by time shift: {"X": null, "Z": null}
+  family D', candidates and hits by distance from the nearest boundary: {"X": null, "Z": null}
+  smallest margin: {"of_a_candidate": {"X": null, "Z": null}, "of_a_hit": {"X": null, "Z": null}, "r43_smallest_abs_centre_of_a_certified_set": null, "r43_smallest_margin_over_radius_of_a_certified_set": null}
+  the certificates disagree on 0 (hit, p)
+  not decided: 0 hits; steps not decided {}; by reason {}; failing steps {}
+  A2 (the matcher's guarantee, right class): certified sets {}; every decided (hit, p) {}
+  screen: re-evaluated None (screen hits None, inside the margin None, the 1 % sample None); screened, not re-evaluated null; allowance null
+      Delta_near (limit 1e-3): none; Delta_all (limit 0.01): none
+  port check: not run
+  checks after the search (two paths: 200 per basis and every hit of the list; D': 500 per basis and every D' hit of the list): null
+  R4.2: NVIDIA's code ran: False; rows None per basis (None), reserved in the ledger before the dump: None; comparison: exit code None; None; confirmed as shipped None of None
+
+DISTANCE d' = 17 (T = 17)
+  search: exit code None; ended False; cut: None; the allowance of the distance ended: None; cut by its time limit (not continued by a later run): None; numbers as planned None; start: None; None s
+  circuits (SHA-256 per p) and mechanisms: {"X": null, "Z": null}; {"X": null, "Z": null}
+  seeds: null
+  family T' basis X: None evaluated of budget None (None); by weight null; hits by weight null
+  family T' basis Z: None evaluated of budget None (None); by weight null; hits by weight null
+  family A' basis X: None evaluated of budget None (None); by weight null; hits by weight null
+  family A' basis Z: None evaluated of budget None (None); by weight null; hits by weight null
+  family D' basis X: None evaluated of budget None (None); by weight null; hits by weight null
+  family D' basis Z: None evaluated of budget None (None); by weight null; hits by weight null
+  family B' basis X: None evaluated of budget None (None); by weight null; hits by weight null
+  family B' basis Z: None evaluated of budget None (None); by weight null; hits by weight null
+  hits 0 (on the list 0; beyond the list {"X": 0, "Z": 0}); PyMatching alone fails {"X": null, "Z": null} (both fail {"X": null, "Z": null}): every one is in <tag>_pm_fail.json with its members
+  CERTIFIED 0 (at both p 0): by weight {} (p: {}); by family and weight {}; smallest weight None
+  family A', fraction of candidates that are hits, by weight, over completed batches: {"X": null, "Z": null}
+  family D', fraction of candidates that are hits, by weight, over completed batches: {"X": null, "Z": null}
+  family D', candidates and hits by time shift: {"X": null, "Z": null}
+  family D', candidates and hits by distance from the nearest boundary: {"X": null, "Z": null}
+  smallest margin: {"of_a_candidate": {"X": null, "Z": null}, "of_a_hit": {"X": null, "Z": null}, "r43_smallest_abs_centre_of_a_certified_set": null, "r43_smallest_margin_over_radius_of_a_certified_set": null}
+  the certificates disagree on 0 (hit, p)
+  not decided: 0 hits; steps not decided {}; by reason {}; failing steps {}
+  A2 (the matcher's guarantee, right class): certified sets {}; every decided (hit, p) {}
+  screen: re-evaluated None (screen hits None, inside the margin None, the 1 % sample None); screened, not re-evaluated null; allowance null
+      Delta_near (limit 1e-3): none; Delta_all (limit 0.01): none
+  port check: not run
+  checks after the search (two paths: 200 per basis and every hit of the list; D': 500 per basis and every D' hit of the list): null
+  R4.2: NVIDIA's code ran: False; rows None per basis (None), reserved in the ledger before the dump: None; comparison: exit code None; None; confirmed as shipped None of None
+
+DISTANCE d' = 21 (T = 21)
+  search: exit code None; ended False; cut: None; the allowance of the distance ended: None; cut by its time limit (not continued by a later run): None; numbers as planned None; start: None; None s
+  circuits (SHA-256 per p) and mechanisms: {"X": null, "Z": null}; {"X": null, "Z": null}
+  seeds: null
+  family T' basis X: None evaluated of budget None (None); by weight null; hits by weight null
+  family T' basis Z: None evaluated of budget None (None); by weight null; hits by weight null
+  family A' basis X: None evaluated of budget None (None); by weight null; hits by weight null
+  family A' basis Z: None evaluated of budget None (None); by weight null; hits by weight null
+  family D' basis X: None evaluated of budget None (None); by weight null; hits by weight null
+  family D' basis Z: None evaluated of budget None (None); by weight null; hits by weight null
+  family B' basis X: None evaluated of budget None (None); by weight null; hits by weight null
+  family B' basis Z: None evaluated of budget None (None); by weight null; hits by weight null
+  hits 0 (on the list 0; beyond the list {"X": 0, "Z": 0}); PyMatching alone fails {"X": null, "Z": null} (both fail {"X": null, "Z": null}): every one is in <tag>_pm_fail.json with its members
+  CERTIFIED 0 (at both p 0): by weight {} (p: {}); by family and weight {}; smallest weight None
+  family A', fraction of candidates that are hits, by weight, over completed batches: {"X": null, "Z": null}
+  family D', fraction of candidates that are hits, by weight, over completed batches: {"X": null, "Z": null}
+  family D', candidates and hits by time shift: {"X": null, "Z": null}
+  family D', candidates and hits by distance from the nearest boundary: {"X": null, "Z": null}
+  smallest margin: {"of_a_candidate": {"X": null, "Z": null}, "of_a_hit": {"X": null, "Z": null}, "r43_smallest_abs_centre_of_a_certified_set": null, "r43_smallest_margin_over_radius_of_a_certified_set": null}
+  the certificates disagree on 0 (hit, p)
+  not decided: 0 hits; steps not decided {}; by reason {}; failing steps {}
+  A2 (the matcher's guarantee, right class): certified sets {}; every decided (hit, p) {}
+  screen: re-evaluated None (screen hits None, inside the margin None, the 1 % sample None); screened, not re-evaluated null; allowance null
+      Delta_near (limit 1e-3): none; Delta_all (limit 0.01): none
+  port check: not run
+  checks after the search (two paths: 200 per basis and every hit of the list; D': 500 per basis and every D' hit of the list): null
+  R4.2: NVIDIA's code ran: False; rows None per basis (None), reserved in the ledger before the dump: None; comparison: exit code None; None; confirmed as shipped None of None
+
+RULE 4 (plan section 4): R4.2, then R4.3 and R4.4 by distance 21, 17, 13 in rotation, 25 hits at a time
+  R4.3: None hits; certified None, failed None, not decided None (not reached None); 0 s of certificates of the None min; per distance null; seconds per certificate null
+        rigorous library: None None; gmpy2 pinned None (installed version is the pin: None); the fallback: None; starts of the step (memory guard): 0
+        checks on every hit made in the R4.3 step: null
+  R4.4: max events None; None (hit, p): holds None, does not hold None, not decided None (more events None, not reached None)
+  A2 inside R4.4, after its certificates (None): verdicts null; not reached inside R4.4's limit: None; errors: None
+
+RULE 3 LEDGER OF THE FAST MODEL (cap 500,000; every forward pass of my copy and NVIDIA's rows on the hits)
+  prior 132857 (session 3: 131291; reserved for part A: 1566; earlier runs of part B: 0) + started in this run 0 = 132857 of 500000; left 367143
+  planned for part B 362000 (the plan's total 363566 minus part A's 1566); counted in this run 0, in earlier runs 0; beyond a planned ROW 0 (the total is enforced: the 5143 passes not planned cannot be used)
+    port_check_screen      d' = 13   planned     600; this run       0; earlier runs       0
+    port_check_f64         d' = 13   planned     600; this run       0; earlier runs       0
+    search_screen          d' = 13   planned   90000; this run       0; earlier runs       0
+    search_f64             d' = 13   planned   15000; this run       0; earlier runs       0
+    rule4_reevaluation     d' = 13   planned     600; this run       0; earlier runs       0
+    r43_passes             d' = 13   planned    1200; this run       0; earlier runs       0
+    nvidia_rows            d' = 13   planned    6000; this run       0; earlier runs       0
+    port_check_screen      d' = 17   planned     600; this run       0; earlier runs       0
+    port_check_f64         d' = 17   planned     600; this run       0; earlier runs       0
+    search_screen          d' = 17   planned  100000; this run       0; earlier runs       0
+    search_f64             d' = 17   planned   15000; this run       0; earlier runs       0
+    rule4_reevaluation     d' = 17   planned     600; this run       0; earlier runs       0
+    r43_passes             d' = 17   planned    1200; this run       0; earlier runs       0
+    nvidia_rows            d' = 17   planned    6000; this run       0; earlier runs       0
+    port_check_screen      d' = 21   planned     600; this run       0; earlier runs       0
+    port_check_f64         d' = 21   planned     600; this run       0; earlier runs       0
+    search_screen          d' = 21   planned  100000; this run       0; earlier runs       0
+    search_f64             d' = 21   planned   15000; this run       0; earlier runs       0
+    rule4_reevaluation     d' = 21   planned     600; this run       0; earlier runs       0
+    r43_passes             d' = 21   planned    1200; this run       0; earlier runs       0
+    nvidia_rows            d' = 21   planned    6000; this run       0; earlier runs       0
+  counted apart (stop rule 2, confirm_hits.py's own pass, what NVIDIA's records say ran): null
+
+FLAGS
+  STOP: self-checks of part B failed (/kaggle/temp/ideaA_work/session5b/logs/01_selfcheck_5b.log): nothing of the plan is run
+
+Exit code of this summary: 10 (stopped early (a refused start, a failed self-check, a port check or a search could not run)).  0 no hit; 14 incomplete; 20 hits, none certified; 21 a certified failing set; 11 a real difference or stop rule 2; 13 a defect; 15 the 32-bit screen disagrees with my copy
+Nothing was shut down or deleted by the session.  Nothing was published.

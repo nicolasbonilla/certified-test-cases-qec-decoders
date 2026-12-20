@@ -1,0 +1,82 @@
+[   0.00 min] E2 role a0, session 5 (frozen e2_ler.py; Kaggle T4 x2; outputs sealed)
+[   0.00 min] step gpus: rc=0; GPU0 Tesla T4; GPU1 Tesla T4
+[   0.92 min] step code: package manifest 0ac2c6dbd6ec56202c0b03085307a2e0e3f78d34f60e0e758a8e8a489a153a0d = registered; 673 files verified; e2_ler.py f21a8d93d0fa9b99d965af925592f1581af56fc853388e244e0ad28069054be3; eval_common.py a35c4d59c06a0e46e83098223f2ba5bf5bed2f648fbb092f3da95aedd326a0ed
+[   0.93 min] step weights: A0 ising_decoder_surface_code_1_fast_r9_v1.0.77_fp16.safetensors sha256 22db7ad25b584d7588493d6ef815381c8d1263cfb29f212391a591b285ad0a05
+[   1.44 min] step pins: pip rc=0; versions {"cudnn": 92700, "numpy": "2.1.3", "pymatching": "2.4.0", "python": "3.13.16", "scipy": "1.16.3", "stim": "1.16.0", "torch": "2.11.0+cu130", "torch_cuda": "13.0"}
+[   1.48 min] step gpu probe: process gpu0 (CUDA_VISIBLE_DEVICES=0) sees Tesla T4
+[   1.52 min] step gpu probe: process gpu1 (CUDA_VISIBLE_DEVICES=1) sees Tesla T4
+[   1.52 min] step registered lists: 36 registered lists in e2_ler.POINTS; this session runs 9 whole lists; session table names every registered list: True; re-run entries: []
+[   1.53 min] step stim check: rc=0; 10 re-drawn reference chunks identical: True
+list s1101_d11_p0.003: process gpu1, exit code 0, status ok
+list s1101_d13_p0.003: process gpu1, exit code 0, status ok
+list s1102_d11_p0.003: process gpu1, exit code 0, status ok
+list s1102_d13_p0.003: process gpu1, exit code 0, status ok
+list s1103_d11_p0.003: process gpu1, exit code 0, status ok
+list s1103_d13_p0.003: process gpu1, exit code 0, status ok
+list s1106_d9_p0.001: process gpu0, exit code 0, status ok
+list s1106_d9_p0.003: process gpu0, exit code 0, status ok
+list s1106_d9_p0.006: process gpu0, exit code 0, status ok
+[ 418.85 min] sha256 cf559c748450a322a0688a6b8097aee82a891786804c91357cc334e82b5f1051  SEALED_DO_NOT_OPEN/s1101_d11_p0.003/A0__s1101_d11_p0.003.npz
+[ 418.85 min] sha256 4ce6e94de4ff9f3f07b25b55768493396a76c06a42ed842ff822d2e58350788c  SEALED_DO_NOT_OPEN/s1101_d11_p0.003/e2_stdout.txt
+[ 418.85 min] sha256 1f11fa628b44899de61f06e65a02bb8910c9de1db492761649a8b1a425ac8199  SEALED_DO_NOT_OPEN/s1101_d11_p0.003/lists.json
+[ 418.85 min] sha256 2d8742828029cde19cf62ef7f1626dda1ac457f43f9ce9f1748ca938037ff63b  SEALED_DO_NOT_OPEN/s1101_d11_p0.003/summary_A0.json
+[ 418.85 min] sha256 fd9c395f7000c0e2f3d61f9fec79c2fe05566a8bd100fc2755a298762fd0e473  SEALED_DO_NOT_OPEN/s1101_d11_p0.003/timing.json
+[ 418.85 min] sha256 096f321acc9d934bbd7e8f3d1610d8ddad51b1b7afc1f1afb4a02d24b0e8960c  SEALED_DO_NOT_OPEN/s1101_d13_p0.003/A0__s1101_d13_p0.003.npz
+[ 418.85 min] sha256 791fc9f12fc051c2ce3da6a356852bd44762dc6bafb1a9ba04c3cf152e1a4d3c  SEALED_DO_NOT_OPEN/s1101_d13_p0.003/e2_stdout.txt
+[ 418.85 min] sha256 eac5f95650d22aa7b9abfd09b92caea5b7d53a94783fca76f3ba4be0e1a6c4e1  SEALED_DO_NOT_OPEN/s1101_d13_p0.003/lists.json
+[ 418.85 min] sha256 b0ee9498e2c22b29a7062c1bc8b650b5841601982480076c25bd81b8eef168fb  SEALED_DO_NOT_OPEN/s1101_d13_p0.003/summary_A0.json
+[ 418.85 min] sha256 2d66b196f73731fe7e79d46e0d9a48d2fc3f53d3257968346c0025ba97205461  SEALED_DO_NOT_OPEN/s1101_d13_p0.003/timing.json
+[ 418.85 min] sha256 fd81f6f16ffb7b2f863138c8a9d72177ab53495d509cdd2a9e6ca59b913367bc  SEALED_DO_NOT_OPEN/s1102_d11_p0.003/A0__s1102_d11_p0.003.npz
+[ 418.85 min] sha256 95951abb8f64533bc05a03148376904d8b5e8e6094e4f6713924084d22bb3690  SEALED_DO_NOT_OPEN/s1102_d11_p0.003/e2_stdout.txt
+[ 418.85 min] sha256 ffc2e06470c8790fb2d106e6f9389d2c8b82ce60ae1fbc6a3b0a259e352ffed0  SEALED_DO_NOT_OPEN/s1102_d11_p0.003/lists.json
+[ 418.85 min] sha256 2e1319246d6d1ba0fbf11eee667c307a5398ab14e048aaf9489b93ac723cefd7  SEALED_DO_NOT_OPEN/s1102_d11_p0.003/summary_A0.json
+[ 418.85 min] sha256 173e006f061839049eb6c9db7b65a0e5dd9279b3a51768e2ddb63045506f22a0  SEALED_DO_NOT_OPEN/s1102_d11_p0.003/timing.json
+[ 418.85 min] sha256 d5a44c7106a8ff947c9f20332d0e5df3d06499fb5a4ab99b1e2560ba449f0e43  SEALED_DO_NOT_OPEN/s1102_d13_p0.003/A0__s1102_d13_p0.003.npz
+[ 418.85 min] sha256 1804ff4ccdfcff1318e017cdc5ac9f2032e88704dd143175eb8e1666addc49c1  SEALED_DO_NOT_OPEN/s1102_d13_p0.003/e2_stdout.txt
+[ 418.85 min] sha256 aaa5e29c60e2ae45ef58d51b9242e251970dbf246fa71b4cdfc12b66dfd409bc  SEALED_DO_NOT_OPEN/s1102_d13_p0.003/lists.json
+[ 418.85 min] sha256 c7bf32f7b262b9dddda82e5c17aab3f11911a95fdb4f682a56681bc92a7be275  SEALED_DO_NOT_OPEN/s1102_d13_p0.003/summary_A0.json
+[ 418.85 min] sha256 8f5b809c7aebc5e1f4c3bf123764c8e5342c567630bcf101e8cf25b87b125bd2  SEALED_DO_NOT_OPEN/s1102_d13_p0.003/timing.json
+[ 418.85 min] sha256 251f779d9d903c02e214a5969c0be1ec07796618def5d39e389236665ba267d7  SEALED_DO_NOT_OPEN/s1103_d11_p0.003/A0__s1103_d11_p0.003.npz
+[ 418.85 min] sha256 616f5c8d93ac930e6a0bc6c9dbfbd705f47d34b993ebc6dee08a18fb5f71df88  SEALED_DO_NOT_OPEN/s1103_d11_p0.003/e2_stdout.txt
+[ 418.85 min] sha256 6fbc6754607efd3768718d19dc0ae4dfd82def64c4da27859ef7a65a0c8aff3a  SEALED_DO_NOT_OPEN/s1103_d11_p0.003/lists.json
+[ 418.85 min] sha256 760ff88f70a58fa07cef39bdf86c1e42cf68f96dc8a5f446b0710203f6dcc735  SEALED_DO_NOT_OPEN/s1103_d11_p0.003/summary_A0.json
+[ 418.85 min] sha256 2af5bf379bf5ca32822c898df57c13ac1fb27e600f5907927890a9bc00a15e39  SEALED_DO_NOT_OPEN/s1103_d11_p0.003/timing.json
+[ 418.85 min] sha256 7dde909cf00e6bfa604ea85f4a439ad29c7f45fd98004e16476e5b3a6b1ca4c8  SEALED_DO_NOT_OPEN/s1103_d13_p0.003/A0__s1103_d13_p0.003.npz
+[ 418.85 min] sha256 cf36a2d9b2b572af0e6a65e02d021efe0716dbcd24ef7ac1e4f2c135087f570f  SEALED_DO_NOT_OPEN/s1103_d13_p0.003/e2_stdout.txt
+[ 418.85 min] sha256 94a0c963b5cd53d265bc25ba72a116a20357761efed5ed7d21aa6b9b1d9adb07  SEALED_DO_NOT_OPEN/s1103_d13_p0.003/lists.json
+[ 418.85 min] sha256 b15885cc56aa22c12576dfeaf6584f14252dde8acbbb56702d84edcfaba5a49e  SEALED_DO_NOT_OPEN/s1103_d13_p0.003/summary_A0.json
+[ 418.85 min] sha256 e9751c1efca02032d5f3178b48bb803bb962f7cdff3b979d12982528c65a377e  SEALED_DO_NOT_OPEN/s1103_d13_p0.003/timing.json
+[ 418.85 min] sha256 8e510587f07a5de587aa0fdcc0bfe81583f86e3c356ed59ee33e157e5e34fb28  SEALED_DO_NOT_OPEN/s1106_d9_p0.001/A0__s1106_d9_p0.001.npz
+[ 418.85 min] sha256 48d75d71feb29357449eb1242f40573c2e7f03ac64cd7412bcfb24d8fa25721d  SEALED_DO_NOT_OPEN/s1106_d9_p0.001/e2_stdout.txt
+[ 418.85 min] sha256 e2a1e2f2db7e89540eff98638c12ec485562a43ba8fcd38796392758cdea6a56  SEALED_DO_NOT_OPEN/s1106_d9_p0.001/lists.json
+[ 418.85 min] sha256 aed355981a2361e121b1dbd59edee8c37cfff0e14271565d6294e2b34db5e205  SEALED_DO_NOT_OPEN/s1106_d9_p0.001/summary_A0.json
+[ 418.85 min] sha256 a0e2a18c6f4fec3ab7243d73964f53a054b19e07dbeaa02abde748fad0bc686a  SEALED_DO_NOT_OPEN/s1106_d9_p0.001/timing.json
+[ 418.85 min] sha256 738cb7eaa0aad323cfcc1c28960a2fe6cd887dd4aceb41a7a004a1518cd2026c  SEALED_DO_NOT_OPEN/s1106_d9_p0.003/A0__s1106_d9_p0.003.npz
+[ 418.85 min] sha256 ee456f1bcc2d0649ba1b9be82054fe1ba414330c727267e48f7e460014536cad  SEALED_DO_NOT_OPEN/s1106_d9_p0.003/e2_stdout.txt
+[ 418.85 min] sha256 22f1942208841861ee0d605642ae86fc23c6a7392aeb55fd6f6a6a93d0254689  SEALED_DO_NOT_OPEN/s1106_d9_p0.003/lists.json
+[ 418.85 min] sha256 3a09b6b54d23c6262cd412d592f31b180bbba1d4410ad9e6e50d2ab4d4889421  SEALED_DO_NOT_OPEN/s1106_d9_p0.003/summary_A0.json
+[ 418.85 min] sha256 e2282e959da0d3332ab9eff626a112ab7f0c602aff348edf2abd2607fd9dff32  SEALED_DO_NOT_OPEN/s1106_d9_p0.003/timing.json
+[ 418.85 min] sha256 3f5ebe7a3f179e53da7dd094f90f7c71a0b5878979243b855761d8734af27a82  SEALED_DO_NOT_OPEN/s1106_d9_p0.006/A0__s1106_d9_p0.006.npz
+[ 418.85 min] sha256 06cbee92114a88ea009e2969635f05717dbe1c80156cd97be9e9d5250e8ef270  SEALED_DO_NOT_OPEN/s1106_d9_p0.006/e2_stdout.txt
+[ 418.85 min] sha256 99ebfd0bf12fb4d1159cf38c418caf23d2872853466dfa9abe17a9850c1dfc15  SEALED_DO_NOT_OPEN/s1106_d9_p0.006/lists.json
+[ 418.85 min] sha256 866cc7968bf4e1fd540291c8dd9bbd2b616c06b20250b2a78262fab1bc0099e7  SEALED_DO_NOT_OPEN/s1106_d9_p0.006/summary_A0.json
+[ 418.85 min] sha256 757baa93f93b7f22da7e118a20bbdbc4338d0357ea330a78951165916dff8ef6  SEALED_DO_NOT_OPEN/s1106_d9_p0.006/timing.json
+[ 418.85 min] sha256 7e8e220a818562764bccbff8618b159fd8a9680a318065dc0beac21a1751eb9c  SESSION_MANIFEST.json
+[ 418.85 min] sha256 babb3454829e42d2d4b6574cfbc38ffa506477d3cfc61dc45064266b7118e0c8  diagnostics/gpu_probe_0.txt
+[ 418.85 min] sha256 1ff7bb3967663976dffe36a1b8c82d97b287d98cfde80473a2a588f6248c0912  diagnostics/gpu_probe_1.txt
+[ 418.85 min] sha256 b4aa274848582421acb1acae8c2893c9f5facb11bc4b2f5c7203982a376afd40  diagnostics/nvidia_smi.txt
+[ 418.85 min] sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  diagnostics/pip_install.txt
+[ 418.85 min] sha256 a617cec329d97a91d399df46583b8b8639033e756ee571b4c9cf99840a18f4f4  diagnostics/registered_lists.txt
+[ 418.85 min] sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  diagnostics/s1101_d11_p0.003.stderr.txt
+[ 418.85 min] sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  diagnostics/s1101_d13_p0.003.stderr.txt
+[ 418.85 min] sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  diagnostics/s1102_d11_p0.003.stderr.txt
+[ 418.85 min] sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  diagnostics/s1102_d13_p0.003.stderr.txt
+[ 418.85 min] sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  diagnostics/s1103_d11_p0.003.stderr.txt
+[ 418.85 min] sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  diagnostics/s1103_d13_p0.003.stderr.txt
+[ 418.85 min] sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  diagnostics/s1106_d9_p0.001.stderr.txt
+[ 418.85 min] sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  diagnostics/s1106_d9_p0.003.stderr.txt
+[ 418.85 min] sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  diagnostics/s1106_d9_p0.006.stderr.txt
+[ 418.85 min] sha256 4d7603acb1f8db69c96cf4c5f4e5e0e01639608d488ef6ecdf8aef467bbd6012  diagnostics/stim_check.txt
+[ 418.85 min] sha256 b890c849b3208f2587f4ef465bdcef269122db2162244a105c3ed90aeac27c25  diagnostics/versions_probe.txt
+[ 418.85 min] session status: DONE
+[ 418.85 min] END

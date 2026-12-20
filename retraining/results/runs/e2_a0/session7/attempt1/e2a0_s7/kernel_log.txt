@@ -1,0 +1,33 @@
+[   0.00 min] E2 role a0, session 7 (frozen e2_ler.py; Kaggle T4 x2; outputs sealed)
+[   0.00 min] step gpus: rc=0; GPU0 Tesla T4; GPU1 Tesla T4
+[   0.62 min] step code: package manifest 0ac2c6dbd6ec56202c0b03085307a2e0e3f78d34f60e0e758a8e8a489a153a0d = registered; 673 files verified; e2_ler.py f21a8d93d0fa9b99d965af925592f1581af56fc853388e244e0ad28069054be3; eval_common.py a35c4d59c06a0e46e83098223f2ba5bf5bed2f648fbb092f3da95aedd326a0ed
+[   0.63 min] step weights: A0 ising_decoder_surface_code_1_fast_r9_v1.0.77_fp16.safetensors sha256 22db7ad25b584d7588493d6ef815381c8d1263cfb29f212391a591b285ad0a05
+[   0.86 min] step pins: pip rc=0; versions {"cudnn": 92700, "numpy": "2.1.3", "pymatching": "2.4.0", "python": "3.13.16", "scipy": "1.16.3", "stim": "1.16.0", "torch": "2.11.0+cu130", "torch_cuda": "13.0"}
+[   0.90 min] step gpu probe: process gpu0 (CUDA_VISIBLE_DEVICES=0) sees Tesla T4
+[   0.93 min] step gpu probe: process gpu1 (CUDA_VISIBLE_DEVICES=1) sees Tesla T4
+[   0.94 min] step registered lists: 36 registered lists in e2_ler.POINTS; this session runs 2 whole lists; session table names every registered list: True; re-run entries: []
+[   0.95 min] step stim check: rc=0; 10 re-drawn reference chunks identical: True
+list s1102_d21_p0.003: process gpu0, exit code 0, status ok
+list s1103_d21_p0.003: process gpu1, exit code 0, status ok
+[ 592.55 min] sha256 66d0d3b7a0bab030f9f705d67f6a95fb09962b02e6325cb960207275625276cf  SEALED_DO_NOT_OPEN/s1102_d21_p0.003/A0__s1102_d21_p0.003.npz
+[ 592.55 min] sha256 779f92fcc3de293d4aba1bb47d842f0054417f436c8eae7981aa064084e98ffc  SEALED_DO_NOT_OPEN/s1102_d21_p0.003/e2_stdout.txt
+[ 592.55 min] sha256 9c8564d9112072d5c469732fb573cef2c26118b6b3bb822994626cac34ca8538  SEALED_DO_NOT_OPEN/s1102_d21_p0.003/lists.json
+[ 592.55 min] sha256 8629865723844e978c7f4280da4af20832869208bd0bf71638053ceaf0ff64a7  SEALED_DO_NOT_OPEN/s1102_d21_p0.003/summary_A0.json
+[ 592.55 min] sha256 2e68cbd453d943f3786ef28551c7977a88288680a38ce1eaadc5a75d7fc404fa  SEALED_DO_NOT_OPEN/s1102_d21_p0.003/timing.json
+[ 592.55 min] sha256 f965959c9ce220df0b6e295f0e1cb83b9aaeeeb00102d8e98d7796681f55bdcf  SEALED_DO_NOT_OPEN/s1103_d21_p0.003/A0__s1103_d21_p0.003.npz
+[ 592.55 min] sha256 7db5c7299936f94510233f76bdb79ade1196a2ec297464a23361389caa243a17  SEALED_DO_NOT_OPEN/s1103_d21_p0.003/e2_stdout.txt
+[ 592.55 min] sha256 9f44ef29a16ef371172b3b4209f60f7f946402b7127ea13e1556564e9e5c6a45  SEALED_DO_NOT_OPEN/s1103_d21_p0.003/lists.json
+[ 592.55 min] sha256 173d515b0993ea195ab93e2df8e8a10093f92ff1577e74108a3bee6de21e32aa  SEALED_DO_NOT_OPEN/s1103_d21_p0.003/summary_A0.json
+[ 592.55 min] sha256 d68711d0f3b1235b8380515ff9a7e9d65a0ea5808cb0a19b33b0f2b44ff4579f  SEALED_DO_NOT_OPEN/s1103_d21_p0.003/timing.json
+[ 592.55 min] sha256 676c15362454609d434f61e90577e0edc29c1f9c566dda7ffdfa337601528289  SESSION_MANIFEST.json
+[ 592.55 min] sha256 0dcfb99570c1780f8c0208f3999e8db1b2e2106c7193e0087344649c65f7d594  diagnostics/gpu_probe_0.txt
+[ 592.55 min] sha256 a0b777b633686b3bdfbe87f23efce849912e75442c4f99c5d022f1107ddfe282  diagnostics/gpu_probe_1.txt
+[ 592.55 min] sha256 f01cb55ef83a622f40715ea592291f53b77a95b7609b8548022d388516b5ae32  diagnostics/nvidia_smi.txt
+[ 592.55 min] sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  diagnostics/pip_install.txt
+[ 592.55 min] sha256 a617cec329d97a91d399df46583b8b8639033e756ee571b4c9cf99840a18f4f4  diagnostics/registered_lists.txt
+[ 592.55 min] sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  diagnostics/s1102_d21_p0.003.stderr.txt
+[ 592.55 min] sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  diagnostics/s1103_d21_p0.003.stderr.txt
+[ 592.55 min] sha256 4d7603acb1f8db69c96cf4c5f4e5e0e01639608d488ef6ecdf8aef467bbd6012  diagnostics/stim_check.txt
+[ 592.55 min] sha256 b890c849b3208f2587f4ef465bdcef269122db2162244a105c3ed90aeac27c25  diagnostics/versions_probe.txt
+[ 592.55 min] session status: DONE
+[ 592.55 min] END

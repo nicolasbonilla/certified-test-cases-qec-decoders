@@ -1,0 +1,94 @@
+[entry 2026-11-21T10:58:09Z +   0.0 min] Idea A, session 5, part A: entry file of the private Kaggle notebook (no graphics card)
+[entry 2026-11-21T10:58:09Z +   0.0 min] ===== the machine (part A needs no graphics card) =====
+[entry 2026-11-21T10:58:09Z +   0.0 min] Python 3.13.18; Linux-6.18.55+-x86_64-with-glibc2.39; 4 logical CPUs
+[entry 2026-11-21T10:58:09Z +   0.0 min] memory: MemTotal:       32869296 kB
+[entry 2026-11-21T10:58:09Z +   0.0 min] memory: MemAvailable:   31850316 kB
+[entry 2026-11-21T10:58:15Z +   0.1 min] PyTorch 2.11.0+cpu (only vm/setup.sh looks at it; part A does not use it); a graphics card is visible: False
+[entry 2026-11-21T10:58:15Z +   0.1 min] free disk space in /kaggle/working: 19.5 GB
+[entry 2026-11-21T10:58:15Z +   0.1 min] free disk space in /tmp: 2514.6 GB
+[entry 2026-11-21T10:58:15Z +   0.1 min] ===== the code dataset under /kaggle/input =====
+[entry 2026-11-21T10:58:17Z +   0.1 min] code found in /kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-decoder-audit-code (folders)
+[entry 2026-11-21T10:59:01Z +   0.9 min] code copied to /kaggle/working/ideaA_code (588 files); PLAN_SESION_5.md SHA-256 fdc0ebee66aadf5a99e6b78f228a8eafed9c2da8bf541b674c7b247626aaae9e (pinned in src/s5a_inputs.py: fdc0ebee66aadf5a99e6b78f228a8eafed9c2da8bf541b674c7b247626aaae9e)
+[entry 2026-11-21T10:59:01Z +   0.9 min] ===== the author's acceptance of stop rule 1 (REGLAS_DE_PARADA.md of the code dataset) =====
+[entry 2026-11-21T10:59:01Z +   0.9 min] RULES GATE: file /kaggle/working/ideaA_code/REGLAS_DE_PARADA.md
+[entry 2026-11-21T10:59:01Z +   0.9 min] RULES GATE: SHA-256 e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a (11544 bytes)
+[entry 2026-11-21T10:59:01Z +   0.9 min] RULES GATE: text of the 'Segundo cambio' block without its last line (lines 37-109): SHA-256 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d; pinned in rules_gate.py: 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d; identical: yes
+[entry 2026-11-21T10:59:01Z +   0.9 min] RULES GATE: ACCEPTED: line 111 of the rules file is the last line of the 'Segundo cambio' block and reads '> **Aceptación:** ACEPTADO por el autor el 16-11-2026'; the text of the block without that line is the pinned text (SHA-256 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d) (date 2026-11-16)
+[entry 2026-11-21T10:59:01Z +   0.9 min] ===== the weights dataset under /kaggle/input =====
+[entry 2026-11-21T10:59:01Z +   0.9 min] weight file (fast): /kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-nvidia-ising-weights/ising_decoder_surface_code_1_fast_r9_v1.0.77_fp16.safetensors, 1826360 bytes
+[entry 2026-11-21T10:59:01Z +   0.9 min] weight file (accurate): /kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-nvidia-ising-weights/ising_decoder_surface_code_1_accurate_r13_v1.0.86_fp16.safetensors, 3596688 bytes
+[entry 2026-11-21T10:59:01Z +   0.9 min] work folder candidate /kaggle/temp/ideaA_work: 2514.6 GB free
+[entry 2026-11-21T10:59:01Z +   0.9 min] START vm/setup.sh (Kaggle mode, part base): bash /kaggle/working/ideaA_code/vm/setup.sh  (stopped at the latest 15 min after the start of this file)
+[entry 2026-11-21T10:59:21Z +   1.2 min] END   vm/setup.sh (Kaggle mode, part base): exit code 0
+[entry 2026-11-21T10:59:21Z +   1.2 min] START vm/run_session5a.sh: bash /kaggle/working/ideaA_code/vm/run_session5a.sh  (stopped at the latest 550 min after the start of this file)
+[entry 2026-11-21T10:59:26Z +   1.3 min] END   vm/run_session5a.sh: exit code 10
+[entry 2026-11-21T10:59:26Z +   1.3 min] [collect] collected work: 14 small files copied (54090 bytes), 0 other files listed with their SHA-256 (0 bytes)
+[entry 2026-11-21T10:59:26Z +   1.3 min] [collect] small results in /kaggle/working/ideaA_results_small: 14 files, 54090 bytes; 0 other files (0 bytes) listed in LARGE_FILES_NOT_COPIED.tsv
+[entry 2026-11-21T10:59:26Z +   1.3 min] ===== SESSION5A_SUMMARY.txt =====
+[entry 2026-11-21T10:59:26Z +   1.3 min] IDEA A -- SESSION 5, PART A -- SUMMARY (no graphics card; no new fault set evaluated by either network)
+[entry 2026-11-21T10:59:26Z +   1.3 min] status       : STOPPED
+[entry 2026-11-21T10:59:26Z +   1.3 min] reason       : the inputs of PLAN_SESION_5.md section 0 are missing or are not the pinned files (the plan, session5_inputs/, the deposit's copy and its manifest, a weight file), or the declared earlier run has no ledger (session5a.py check-inputs exit code 2; /kaggle/temp/ideaA_work/session5a/logs/00_inputs.log); kaggle/PASOS_KAGGLE_S5A.md, paso 1
+[entry 2026-11-21T10:59:26Z +   1.3 min] exit code    : 14  (0 every analysis ran to its end; 14 something is incomplete; 13 a defect)
+[entry 2026-11-21T10:59:26Z +   1.3 min] plan SHA-256 : fdc0ebee66aadf5a99e6b78f228a8eafed9c2da8bf541b674c7b247626aaae9e  (pinned in src/s5a_inputs.py: fdc0ebee66aadf5a99e6b78f228a8eafed9c2da8bf541b674c7b247626aaae9e)
+[entry 2026-11-21T10:59:26Z +   1.3 min] rules SHA-256: e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a
+[entry 2026-11-21T10:59:26Z +   1.3 min] code hash    : fb465c41fb174f9c9725f27c1138357aefc1224555012e21d0bb6f0bfabead61;  minutes: 1 of 550;  earlier runs of part A declared: 0
+[entry 2026-11-21T10:59:26Z +   1.3 min] 
+[entry 2026-11-21T10:59:26Z +   1.3 min] INCOMPLETE:
+[entry 2026-11-21T10:59:26Z +   1.3 min]   - step 00 did not write inputs_check.json: the inputs were not checked
+[entry 2026-11-21T10:59:26Z +   1.3 min]   - A1 did not run
+[entry 2026-11-21T10:59:26Z +   1.3 min]   - A2 did not run
+[entry 2026-11-21T10:59:26Z +   1.3 min]   - A3 did not run
+[entry 2026-11-21T10:59:26Z +   1.3 min]   - A4 did not run
+[entry 2026-11-21T10:59:26Z +   1.3 min]   - A5 did not run
+[entry 2026-11-21T10:59:26Z +   1.3 min] 
+[entry 2026-11-21T10:59:26Z +   1.3 min] STEPS (name, exit code, seconds):
+[entry 2026-11-21T10:59:26Z +   1.3 min] 
+[entry 2026-11-21T10:59:26Z +   1.3 min] FLAGS:
+[entry 2026-11-21T10:59:26Z +   1.3 min]   - STOP: the inputs of PLAN_SESION_5.md section 0 are missing or are not the pinned files (the plan, session5_inputs/, the deposit's copy and its manifest, a weight file), or the declared earlier run has no ledger (session5a.py check-inputs exit code 2; /kaggle/temp/ideaA_work/session5a/logs/00_inputs.log); kaggle/PASOS_KAGGLE_S5A.md, paso 1
+[entry 2026-11-21T10:59:26Z +   1.3 min] 
+[entry 2026-11-21T10:59:26Z +   1.3 min] INPUTS (plan section 0): 0 files of sessions 2-4 pinned; the deposit's copy None files, manifest None
+[entry 2026-11-21T10:59:26Z +   1.3 min]   certified sets: Fast d=9 None (None three-fault, None at both p), d=11 None, d=13 None; Accurate d=13 None; two proofs only: None translations at d=9, None Accurate sets (None more at one p only)
+[entry 2026-11-21T10:59:26Z +   1.3 min] 
+[entry 2026-11-21T10:59:26Z +   1.3 min] A1. FAULT DISTANCE OF THE CIRCUITS (p = 0.006, T = d; each call in its own process, 12 GB and its time limit)
+[entry 2026-11-21T10:59:26Z +   1.3 min]   not run
+[entry 2026-11-21T10:59:26Z +   1.3 min] 
+[entry 2026-11-21T10:59:26Z +   1.3 min] A2. THE MATCHER'S GUARANTEE (exact W_min(p); verdict of the RIGHT class on the observable-carrying part)
+[entry 2026-11-21T10:59:26Z +   1.3 min]   not run
+[entry 2026-11-21T10:59:26Z +   1.3 min] 
+[entry 2026-11-21T10:59:26Z +   1.3 min] A3. THE RECORDED FAILURES OF PYMATCHING ALONE (no network evaluated)
+[entry 2026-11-21T10:59:26Z +   1.3 min]   not run
+[entry 2026-11-21T10:59:26Z +   1.3 min] 
+[entry 2026-11-21T10:59:26Z +   1.3 min] A4. INDEPENDENT RE-EVALUATION IN BALL ARITHMETIC (Arb through python-flint, 128 bits)
+[entry 2026-11-21T10:59:26Z +   1.3 min]   not run
+[entry 2026-11-21T10:59:26Z +   1.3 min] 
+[entry 2026-11-21T10:59:26Z +   1.3 min] A5. THE DEPOSIT'S VERIFICATION SCRIPT (a test of the script, not a new result)
+[entry 2026-11-21T10:59:26Z +   1.3 min]   not run
+[entry 2026-11-21T10:59:26Z +   1.3 min] 
+[entry 2026-11-21T10:59:26Z +   1.3 min] RULE 3, FAST MODEL (part A's own ledger; part B's prior is 132857 whatever part A did)
+[entry 2026-11-21T10:59:26Z +   1.3 min]   no pass of the Fast network was made or counted (no ledger file): prior 131291, part A used 0 of 1566
+[entry 2026-11-21T10:59:26Z +   1.3 min] 
+[entry 2026-11-21T10:59:26Z +   1.3 min] Nothing was shut down or deleted.  No candidate was searched; NVIDIA's code was not downloaded or run.
+[entry 2026-11-21T10:59:26Z +   1.3 min] ===== STATUS =====
+[entry 2026-11-21T10:59:26Z +   1.3 min] IDEA A, SESSION 5 PART A ON KAGGLE -- STATUS
+[entry 2026-11-21T10:59:26Z +   1.3 min] status            : SESSION STOPPED: a refused start, a failed self-check, or a step that could not run (on Kaggle a new push does NOT resume)
+[entry 2026-11-21T10:59:26Z +   1.3 min] reason            : -
+[entry 2026-11-21T10:59:26Z +   1.3 min] session exit code : 10   (0 = SESSION FINISHED: all steps ran and every analysis ran to its end (read SESSION5A_SUMMARY.txt; a call of A1 that is 'not decided' is an outcome, not an unfinished step); 10 = SESSION STOPPED: a refused start, a failed self-check, or a step that could not run (on Kaggle a new push does NOT resume); 13 = SESSION STOPPED: A DEFECT (A2/A3: a stored syndrome not reproduced or the lemma of W_min violated; A4: a ball disjoint from R4.3's interval or on the other side of zero; A5: a set the deposit's script does not reproduce); nothing is claimed for the sets concerned until it is understood (read the DEFECT files); 14 = SESSION ENDED WITH SOMETHING INCOMPLETE: an analysis is 'not done', sets or grid values were not reached, or a level of the deposit's script could not run (read the flags in SESSION5A_SUMMARY.txt); None = the session did not run)
+[entry 2026-11-21T10:59:26Z +   1.3 min] set-up exit code  : 0
+[entry 2026-11-21T10:59:26Z +   1.3 min] minutes           : 1.3
+[entry 2026-11-21T10:59:26Z +   1.3 min] graphics card     : not used (part A runs without one); NVIDIA's code: not downloaded, not run
+[entry 2026-11-21T10:59:26Z +   1.3 min] Python            : 3.13.18
+[entry 2026-11-21T10:59:26Z +   1.3 min] rules file SHA-256: e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a
+[entry 2026-11-21T10:59:26Z +   1.3 min] rules accepted    : yes   (> **Aceptación:** ACEPTADO por el autor el 16-11-2026)
+[entry 2026-11-21T10:59:26Z +   1.3 min] rule text (block) : SHA-256 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d; identical to the text pinned in the code: yes
+[entry 2026-11-21T10:59:26Z +   1.3 min] plan file SHA-256 : fdc0ebee66aadf5a99e6b78f228a8eafed9c2da8bf541b674c7b247626aaae9e   (PLAN_SESION_5.md of the code dataset; pinned in src/s5a_inputs.py: fdc0ebee66aadf5a99e6b78f228a8eafed9c2da8bf541b674c7b247626aaae9e; equal: yes)
+[entry 2026-11-21T10:59:26Z +   1.3 min] deposit's copy    : manifest RELEASE_CANDIDATE.sha256 SHA-256 7d4a084b9d3632616539172de35346b9937b460781ea53fbbf3be8d93bbbd08e (pinned in src/s5a_inputs.py: 7d4a084b9d3632616539172de35346b9937b460781ea53fbbf3be8d93bbbd08e; equal: yes)
+[entry 2026-11-21T10:59:26Z +   1.3 min] rule 3, Fast model: prior 131291 of 500000; part A may use at most 1566 passes in all its runs (its own ledger file); part B's prior is 132857 whatever part A did (src/s5a_inputs.py)
+[entry 2026-11-21T10:59:26Z +   1.3 min] earlier runs      : declared in SESSION5A_EARLIER_RUNS.txt: earlier_runs_of_session5a: 0
+[entry 2026-11-21T10:59:26Z +   1.3 min] earlier part A    : none (no session5a_prior/ in the code dataset: nothing is added to the prior)
+[entry 2026-11-21T10:59:26Z +   1.3 min] for a later run   : not written (no pass of the Fast network was counted: no ledger of part A)
+[entry 2026-11-21T10:59:26Z +   1.3 min] large outputs     : written to /kaggle/temp/ideaA_work; in the notebook output: None
+[entry 2026-11-21T10:59:26Z +   1.3 min] 
+[entry 2026-11-21T10:59:26Z +   1.3 min] Kaggle's own status 'complete' only says that the notebook ended.  What the session found is in
+[entry 2026-11-21T10:59:26Z +   1.3 min] SESSION5A_SUMMARY.txt (in this folder, when the session ran).
+[entry 2026-11-21T10:59:26Z +   1.3 min] Nothing was shut down or deleted.
+[entry 2026-11-21T10:59:26Z +   1.3 min] large outputs: wrote /kaggle/working/ideaA_large_outputs/session5a.tar (0.00 GB)

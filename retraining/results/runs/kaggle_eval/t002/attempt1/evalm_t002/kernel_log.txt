@@ -1,0 +1,38 @@
+[   0.00 min] evaluation session t002, mode t4 (frozen programs; outputs sealed)
+[   0.00 min] step machine: 4 CPU(s); GPUs: Tesla T4; Tesla T4
+[   0.63 min] step code: package manifest 0ac2c6dbd6ec56202c0b03085307a2e0e3f78d34f60e0e758a8e8a489a153a0d = registered; 673 files verified
+[   1.07 min] step pins: pip rc=0; versions {"gmpy2": "IMPORT-ERROR ModuleNotFoundError", "mpmath": "1.3.0", "numpy": "2.1.3", "pymatching": "2.4.0", "python": "3.13.16", "scipy": "1.16.3", "stim": "1.16.0", "torch": "2.11.0+cu130"}
+[   1.07 min] step eval shim: sitecustomize.py 975f8812ef83a4678d3fae73b8366673950f1de05af549d515b73e4534bdc0e6
+[   1.07 min] step inputs: 4 model file(s) and the lists file verified by SHA-256
+[   1.08 min] step weight-load self-check (A3_1101, shim on): PASS
+[   1.11 min] step gpu probe: process p0 sees Tesla T4
+[   1.15 min] step gpu probe: process p1 sees Tesla T4
+[   1.16 min] step stim check: 10 re-drawn reference chunks identical: True
+task e2__A3_1101_T4d__s1101_d9_p0.003: process p0, exit codes [0], status ok
+task e3a__A0: process p0, exit codes [0], status ok
+task e2__A3_1102_T4d__s1102_d9_p0.003: process p1, exit codes [0], status ok
+task e3a__A3_1101: process p1, exit codes [0], status ok
+sha256 92a6166ca2445c86cd910bdd928ab4702c61b842db6115e187aad7ee86c53e52  SEALED_DO_NOT_OPEN/e2__A3_1101_T4d__s1101_d9_p0.003/A3_1101_T4d__s1101_d9_p0.003.npz
+sha256 d89fabdac25aaba74c7cf81b822371f4c1b27f3b6962dbb8e72466f13e08aac6  SEALED_DO_NOT_OPEN/e2__A3_1101_T4d__s1101_d9_p0.003/stdout.txt
+sha256 3733f6ce41cb9b8975fd233e8ac1a84c56ce4923485ee945b678da809e15485c  SEALED_DO_NOT_OPEN/e2__A3_1101_T4d__s1101_d9_p0.003/summary_A3_1101_T4d.json
+sha256 2daa54e0e4bdf303a9d885db2b7ea2fbab623534e2742bd09ff14640f57a9d96  SEALED_DO_NOT_OPEN/e2__A3_1102_T4d__s1102_d9_p0.003/A3_1102_T4d__s1102_d9_p0.003.npz
+sha256 3e959505661bd8b7ca45c81e5ba46eecf33441ab1757bb0d969807897ce75a4e  SEALED_DO_NOT_OPEN/e2__A3_1102_T4d__s1102_d9_p0.003/stdout.txt
+sha256 7dfe039645b7e1a8d472e244df97b177623c01e8d75e8a9e04c5989a0bc87457  SEALED_DO_NOT_OPEN/e2__A3_1102_T4d__s1102_d9_p0.003/summary_A3_1102_T4d.json
+sha256 e732a3a264ea774198a3cd94839f8692f3797393ef0febb551bf8fb238e8c9f4  SEALED_DO_NOT_OPEN/e3a__A0/e3a_A0.json
+sha256 bce71ac340a39fae4b0bf3696517cec622533eece4abd5a36f459dbcfaf460dd  SEALED_DO_NOT_OPEN/e3a__A0/stdout.txt
+sha256 42a66e815251f107fc3aaaafb59d3b24b9b199eda792480aa318797abb66d8a6  SEALED_DO_NOT_OPEN/e3a__A3_1101/e3a_A3_1101.json
+sha256 57c81b0661fb3994a3a07ba4c350bb30e9d8d51288f30fe2218470f6fc7b2a87  SEALED_DO_NOT_OPEN/e3a__A3_1101/stdout.txt
+sha256 550a6e335edbad077f5306d6584eb49bb789b0d91a03dec764bca14f588e772e  SESSION_MANIFEST.json
+sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  diagnostics/e2__A3_1101_T4d__s1101_d9_p0.003.stderr.txt
+sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  diagnostics/e2__A3_1102_T4d__s1102_d9_p0.003.stderr.txt
+sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  diagnostics/e3a__A0.stderr.txt
+sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  diagnostics/e3a__A3_1101.stderr.txt
+sha256 7cbf9d00825fa189af0106a2bcf321355e519eab6c78a2b330e943e5004f52af  diagnostics/gpu_probe_0.txt
+sha256 d2bddd43a859fcc8a5daf677f9ade57812b752846255b676a6217a5937c1839c  diagnostics/gpu_probe_1.txt
+sha256 3adcd94bfb0ef4b2218d04b80b4a760387b38be26f960c935f1c9bc7554121b0  diagnostics/nvidia_smi.txt
+sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  diagnostics/pip_install.txt
+sha256 4d7603acb1f8db69c96cf4c5f4e5e0e01639608d488ef6ecdf8aef467bbd6012  diagnostics/stim_check.txt
+sha256 48a1e49bf553d44bd0125f6fd3702e0f1af58f01168c807b0fde6f6c43459dde  diagnostics/versions_probe.txt
+sha256 b7dd96e17624da415c251d4569b56ebfcc27fbbf8c4ef4d9c3a2557f43f63fd6  diagnostics/weight_load_selfcheck.txt
+session status: DONE
+END

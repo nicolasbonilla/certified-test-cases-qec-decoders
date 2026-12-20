@@ -1,0 +1,111 @@
+[{"stream_name":"stdout","time":4.494588299,"data":"[mechanism_c7 +    3.6s] code: /kaggle/input/notebooks/KAGGLE_ACCOUNT/ideaa-session-7a/ideaA_code -\u003e /kaggle/temp/ideaA_code\n"}
+,{"stream_name":"stdout","time":21.460989367,"data":"[mechanism_c7 +   20.6s] vm/setup.sh (part base): exit code 0\n"}
+,{"stream_name":"stdout","time":23.538340069,"data":"[mechanism_c7 +   22.7s] gmpy2 install: exit code 0\n"}
+,{"stream_name":"stdout","time":24.36410155,"data":"[mechanism_c7 +   23.5s] ANALYSIS C ON SESSION 7, PART A: what the Fast pre-decoder did on the 148 sets evaluated at d = T = 21\n"}
+,{"stream_name":"stdout","time":24.36413819,"data":"[mechanism_c7 +   23.5s] Decided after the result of part A was seen.  No network is evaluated: no weight file read, no forward pass, nothing counted in rule 3.\n"}
+,{"stream_name":"stdout","time":24.36414272,"data":"[mechanism_c7 +   23.5s] versions: python 3.13.18; numpy 2.1.3; stim 1.16.0; pymatching 2.4.0\n"}
+,{"stream_name":"stdout","time":24.371314171,"data":"[mechanism_c7 +   23.5s] stored results of part A: file /kaggle/input/notebooks/KAGGLE_ACCOUNT/ideaa-session-7a/ideaA_results_small/work/session7a/candidates/s7_candidates_results.json\n"}
+,{"stream_name":"stdout","time":25.667300847,"data":"[mechanism_c7 +   24.8s] stored results: 148 candidates; complete True; precision double precision (pipeline.run_network, mode f64); one pass per candidate; no single-precision screen; plan SHA-256 a295bb3e406f9fc7173ba363591e71b8500560e17c02cc50c369a0080745d1ac; candidates file SHA-256 424a9d40fb9c79a62fb017f2634ba24c6a30ce2dd627dceeb1695b2b3facc6e9; SHA-256 of the results file 6a53cd4744aa391b6b2db7997dd223599cdc04ca16cb7fc801369cb8810a3bce\n"}
+,{"stream_name":"stdout","time":33.117043455,"data":"[mechanism_c7 +   32.3s] built the state of d = 21, basis X in 7 s\n"}
+,{"stream_name":"stdout","time":33.559185588,"data":"[mechanism_c7 +   32.7s] \n"}
+,{"stream_name":"stdout","time":33.559220218,"data":"[mechanism_c7 +   32.7s] BASIS X: path 1 has 21 edges; observable on edge(s) [0]; weight 79.521619 (p=0.006), 94.095208 (p=0.003)\n"}
+,{"stream_name":"stdout","time":33.559225158,"data":"[mechanism_c7 +   32.7s]    edge weights at p=0.006: 2.986 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 2.986\n"}
+,{"stream_name":"stdout","time":41.447199329,"data":"[mechanism_c7 +   40.6s] built the state of d = 21, basis Z in 8 s\n"}
+,{"stream_name":"stdout","time":41.952083798,"data":"[mechanism_c7 +   41.1s] \n"}
+,{"stream_name":"stdout","time":41.952137608,"data":"[mechanism_c7 +   41.1s] BASIS Z: path 1 has 21 edges; observable on edge(s) [20]; weight 80.047245 (p=0.006), 94.621006 (p=0.003)\n"}
+,{"stream_name":"stdout","time":41.952144578,"data":"[mechanism_c7 +   41.1s]    edge weights at p=0.006: 2.940 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 3.871 4.489 2.940\n"}
+,{"stream_name":"stdout","time":42.319154964,"data":"[mechanism_c7 +   41.5s] \n"}
+,{"stream_name":"stdout","time":42.319196154,"data":"[mechanism_c7 +   41.5s] TOTALS over the 148 candidates (bookkeeping):\n"}
+,{"stream_name":"stdout","time":42.319201564,"data":"[mechanism_c7 +   41.5s]      148  candidates\n"}
+,{"stream_name":"stdout","time":42.319205994,"data":"[mechanism_c7 +   41.5s]        0  lemma fails (p=0.003)\n"}
+,{"stream_name":"stdout","time":42.319210214,"data":"[mechanism_c7 +   41.5s]        0  lemma fails (p=0.006)\n"}
+,{"stream_name":"stdout","time":42.319214294,"data":"[mechanism_c7 +   41.5s]      148  lemma holds (p=0.003)\n"}
+,{"stream_name":"stdout","time":42.319218634,"data":"[mechanism_c7 +   41.5s]      148  lemma holds (p=0.006)\n"}
+,{"stream_name":"stdout","time":42.319222854,"data":"[mechanism_c7 +   41.5s]      148  only corrections of path edges, residual = ends of F xor C\n"}
+,{"stream_name":"stdout","time":42.319249114,"data":"[mechanism_c7 +   41.5s]      148  stored events and frame equal to those computed again from the stored bits\n"}
+,{"stream_name":"stdout","time":42.319253484,"data":"[mechanism_c7 +   41.5s] \n"}
+,{"stream_name":"stdout","time":42.319256994,"data":"[mechanism_c7 +   41.5s] FAMILY P21-CTRL\n"}
+,{"stream_name":"stdout","time":42.319259784,"data":"[mechanism_c7 +   41.5s]        0  PyMatching alone wrong at some p\n"}
+,{"stream_name":"stdout","time":42.319262594,"data":"[mechanism_c7 +   41.5s]       41  candidates\n"}
+,{"stream_name":"stdout","time":42.319265594,"data":"[mechanism_c7 +   41.5s]       41  corrections: 3 filling, 0 undoing a fault\n"}
+,{"stream_name":"stdout","time":42.319268524,"data":"[mechanism_c7 +   41.5s]        0  decisions accepted outside the mask\n"}
+,{"stream_name":"stdout","time":42.319271464,"data":"[mechanism_c7 +   41.5s]       41  only corrections of path edges\n"}
+,{"stream_name":"stdout","time":42.319275124,"data":"[mechanism_c7 +   41.5s]       41  p=0.003: string lighter than half, pipeline right\n"}
+,{"stream_name":"stdout","time":42.319278064,"data":"[mechanism_c7 +   41.5s]       41  p=0.006: string lighter than half, pipeline right\n"}
+,{"stream_name":"stdout","time":42.319281524,"data":"[mechanism_c7 +   41.5s]       41  stored record reproduced\n"}
+,{"stream_name":"stdout","time":42.319284114,"data":"[mechanism_c7 +   41.5s]       41  string left:  9 edges, one run from a boundary\n"}
+,{"stream_name":"stdout","time":42.319286374,"data":"[mechanism_c7 +   41.5s]        0  with another accepted proposal\n"}
+,{"stream_name":"stdout","time":42.319288594,"data":"[mechanism_c7 +   41.5s] \n"}
+,{"stream_name":"stdout","time":42.319290464,"data":"[mechanism_c7 +   41.5s] FAMILY P21-E1\n"}
+,{"stream_name":"stdout","time":42.319292334,"data":"[mechanism_c7 +   41.5s]        0  PyMatching alone wrong at some p\n"}
+,{"stream_name":"stdout","time":42.319294214,"data":"[mechanism_c7 +   41.5s]       41  candidates\n"}
+,{"stream_name":"stdout","time":42.319296104,"data":"[mechanism_c7 +   41.5s]       41  corrections: 4 filling, 1 undoing a fault\n"}
+,{"stream_name":"stdout","time":42.319298064,"data":"[mechanism_c7 +   41.5s]        0  decisions accepted outside the mask\n"}
+,{"stream_name":"stdout","time":42.319299944,"data":"[mechanism_c7 +   41.5s]       41  only corrections of path edges\n"}
+,{"stream_name":"stdout","time":42.319301804,"data":"[mechanism_c7 +   41.5s]       41  p=0.003: string lighter than half, pipeline right\n"}
+,{"stream_name":"stdout","time":42.319303714,"data":"[mechanism_c7 +   41.5s]       41  p=0.006: string lighter than half, pipeline right\n"}
+,{"stream_name":"stdout","time":42.319305694,"data":"[mechanism_c7 +   41.5s]       41  stored record reproduced\n"}
+,{"stream_name":"stdout","time":42.319320484,"data":"[mechanism_c7 +   41.5s]       41  string left: 10 edges, one run from a boundary\n"}
+,{"stream_name":"stdout","time":42.319322714,"data":"[mechanism_c7 +   41.5s]        0  with another accepted proposal\n"}
+,{"stream_name":"stdout","time":42.319324934,"data":"[mechanism_c7 +   41.5s] \n"}
+,{"stream_name":"stdout","time":42.319326874,"data":"[mechanism_c7 +   41.5s] FAMILY P21-E2\n"}
+,{"stream_name":"stdout","time":42.319328724,"data":"[mechanism_c7 +   41.5s]        0  PyMatching alone wrong at some p\n"}
+,{"stream_name":"stdout","time":42.319330604,"data":"[mechanism_c7 +   41.5s]       41  candidates\n"}
+,{"stream_name":"stdout","time":42.319332474,"data":"[mechanism_c7 +   41.5s]       41  corrections: 3 filling, 0 undoing a fault\n"}
+,{"stream_name":"stdout","time":42.319338614,"data":"[mechanism_c7 +   41.5s]        0  decisions accepted outside the mask\n"}
+,{"stream_name":"stdout","time":42.319340594,"data":"[mechanism_c7 +   41.5s]       41  only corrections of path edges\n"}
+,{"stream_name":"stdout","time":42.319342464,"data":"[mechanism_c7 +   41.5s]       41  p=0.003: string heavier than half, pipeline wrong\n"}
+,{"stream_name":"stdout","time":42.319344384,"data":"[mechanism_c7 +   41.5s]       41  p=0.006: string heavier than half, pipeline wrong\n"}
+,{"stream_name":"stdout","time":42.319346314,"data":"[mechanism_c7 +   41.5s]       41  stored record reproduced\n"}
+,{"stream_name":"stdout","time":42.319348184,"data":"[mechanism_c7 +   41.5s]       41  string left: 11 edges, one run from a boundary\n"}
+,{"stream_name":"stdout","time":42.319350144,"data":"[mechanism_c7 +   41.5s]        0  with another accepted proposal\n"}
+,{"stream_name":"stdout","time":42.319352004,"data":"[mechanism_c7 +   41.5s] \n"}
+,{"stream_name":"stdout","time":42.319354384,"data":"[mechanism_c7 +   41.5s] FAMILY P21-T\n"}
+,{"stream_name":"stdout","time":42.319357544,"data":"[mechanism_c7 +   41.5s]        0  PyMatching alone wrong at some p\n"}
+,{"stream_name":"stdout","time":42.319360864,"data":"[mechanism_c7 +   41.5s]       25  candidates\n"}
+,{"stream_name":"stdout","time":42.319363884,"data":"[mechanism_c7 +   41.5s]        1  corrections: 3 filling, 0 undoing a fault\n"}
+,{"stream_name":"stdout","time":42.319367224,"data":"[mechanism_c7 +   41.5s]        7  corrections: 4 filling, 0 undoing a fault\n"}
+,{"stream_name":"stdout","time":42.319370534,"data":"[mechanism_c7 +   41.5s]       14  corrections: 4 filling, 1 undoing a fault\n"}
+,{"stream_name":"stdout","time":42.319373944,"data":"[mechanism_c7 +   41.5s]        1  corrections: 5 filling, 0 undoing a fault\n"}
+,{"stream_name":"stdout","time":42.319377274,"data":"[mechanism_c7 +   41.5s]        1  corrections: 5 filling, 1 undoing a fault\n"}
+,{"stream_name":"stdout","time":42.319380524,"data":"[mechanism_c7 +   41.5s]        1  corrections: 5 filling, 2 undoing a fault\n"}
+,{"stream_name":"stdout","time":42.319383814,"data":"[mechanism_c7 +   41.5s]        0  decisions accepted outside the mask\n"}
+,{"stream_name":"stdout","time":42.319387134,"data":"[mechanism_c7 +   41.5s]       25  only corrections of path edges\n"}
+,{"stream_name":"stdout","time":42.319391604,"data":"[mechanism_c7 +   41.5s]       25  p=0.003: string heavier than half, pipeline wrong\n"}
+,{"stream_name":"stdout","time":42.319398334,"data":"[mechanism_c7 +   41.5s]       25  p=0.006: string heavier than half, pipeline wrong\n"}
+,{"stream_name":"stdout","time":42.319401694,"data":"[mechanism_c7 +   41.5s]       25  stored record reproduced\n"}
+,{"stream_name":"stdout","time":42.319404364,"data":"[mechanism_c7 +   41.5s]       22  string left: 11 edges, one run from a boundary\n"}
+,{"stream_name":"stdout","time":42.319407674,"data":"[mechanism_c7 +   41.5s]        2  string left: 12 edges, one run from a boundary\n"}
+,{"stream_name":"stdout","time":42.319411994,"data":"[mechanism_c7 +   41.5s]        1  string left: 13 edges, one run from a boundary\n"}
+,{"stream_name":"stdout","time":42.319414804,"data":"[mechanism_c7 +   41.5s]        0  with another accepted proposal\n"}
+,{"stream_name":"stdout","time":42.319417784,"data":"[mechanism_c7 +   41.5s] \n"}
+,{"stream_name":"stdout","time":42.319420974,"data":"[mechanism_c7 +   41.5s] WEIGHT OF THE STRING LEFT over the weight of the path (candidates with corrections of path edges only):\n"}
+,{"stream_name":"stdout","time":42.319497844,"data":"[mechanism_c7 +   41.5s]    P21-CTRL  p=0.006: 0.4236 to 0.4313 (41 candidates)\n"}
+,{"stream_name":"stdout","time":42.319541034,"data":"[mechanism_c7 +   41.5s]    P21-CTRL  p=0.003: 0.4244 to 0.4309 (41 candidates)\n"}
+,{"stream_name":"stdout","time":42.319631634,"data":"[mechanism_c7 +   41.5s]    P21-E1    p=0.006: 0.4720 to 0.4797 (41 candidates)\n"}
+,{"stream_name":"stdout","time":42.319726874,"data":"[mechanism_c7 +   41.5s]    P21-E1    p=0.003: 0.4726 to 0.4791 (41 candidates)\n"}
+,{"stream_name":"stdout","time":42.319796214,"data":"[mechanism_c7 +   41.5s]    P21-E2    p=0.006: 0.5203 to 0.5280 (41 candidates)\n"}
+,{"stream_name":"stdout","time":42.319895504,"data":"[mechanism_c7 +   41.5s]    P21-E2    p=0.003: 0.5209 to 0.5274 (41 candidates)\n"}
+,{"stream_name":"stdout","time":42.319937254,"data":"[mechanism_c7 +   41.5s]    P21-T     p=0.006: 0.5203 to 0.6217 (25 candidates)\n"}
+,{"stream_name":"stdout","time":42.320029524,"data":"[mechanism_c7 +   41.5s]    P21-T     p=0.003: 0.5209 to 0.6213 (25 candidates)\n"}
+,{"stream_name":"stdout","time":42.321233874,"data":"[mechanism_c7 +   41.5s] \n"}
+,{"stream_name":"stdout","time":42.321248114,"data":"[mechanism_c7 +   41.5s] EXAMPLES (first candidate of each family and basis): faults | filling | undoing | string left\n"}
+,{"stream_name":"stdout","time":42.321252344,"data":"[mechanism_c7 +   41.5s]    s7:P21-CTRL:X:7848     F: 0 1 4 5 7 8                fill: 2 3 6        undo:        left: 0 1 2 3 4 5 6 7 8 (9 edges)\n"}
+,{"stream_name":"stdout","time":42.321256384,"data":"[mechanism_c7 +   41.5s]    s7:P21-E1:X:7848       F: 0 1 4 5 7 8 10             fill: 2 3 6 9      undo: 10     left: 0 1 2 3 4 5 6 7 8 9 (10 edges)\n"}
+,{"stream_name":"stdout","time":42.321260254,"data":"[mechanism_c7 +   41.5s]    s7:P21-E2:X:7848       F: 0 1 4 5 7 8 9 10           fill: 2 3 6        undo:        left: 0 1 2 3 4 5 6 7 8 9 10 (11 edges)\n"}
+,{"stream_name":"stdout","time":42.321272054,"data":"[mechanism_c7 +   41.5s]    s7:P21-T:X:189         F: 10 11 12 15 16 17 19       fill: 13 14 18 20  undo:        left: 10 11 12 13 14 15 16 17 18 19 20 (11 edges)\n"}
+,{"stream_name":"stdout","time":42.321275814,"data":"[mechanism_c7 +   41.5s]    s7:P21-CTRL:Z:7848     F: 0 1 4 5 7 8                fill: 2 3 6        undo:        left: 0 1 2 3 4 5 6 7 8 (9 edges)\n"}
+,{"stream_name":"stdout","time":42.321279184,"data":"[mechanism_c7 +   41.5s]    s7:P21-E1:Z:7848       F: 0 1 4 5 7 8 10             fill: 2 3 6 9      undo: 10     left: 0 1 2 3 4 5 6 7 8 9 (10 edges)\n"}
+,{"stream_name":"stdout","time":42.321282704,"data":"[mechanism_c7 +   41.5s]    s7:P21-E2:Z:7848       F: 0 1 4 5 7 8 9 10           fill: 2 3 6        undo:        left: 0 1 2 3 4 5 6 7 8 9 10 (11 edges)\n"}
+,{"stream_name":"stdout","time":42.321324824,"data":"[mechanism_c7 +   41.5s]    s7:P21-T:Z:110         F: 0 2 3 6 8 9 10             fill: 1 4 5 7      undo:        left: 0 1 2 3 4 5 6 7 8 9 10 (11 edges)\n"}
+,{"stream_name":"stdout","time":42.498317201,"data":"[mechanism_c7 +   41.6s] ANALYSIS C ON SESSION 7, PART A (no network evaluated; nothing counted in rule 3)\n"}
+,{"stream_name":"stdout","time":42.498352762,"data":"result : FINISHED\n"}
+,{"stream_name":"stdout","time":42.498357851,"data":"reason : 148 candidates read\n"}
+,{"stream_name":"stdout","time":42.498361142,"data":"minutes: 0.7\n"}
+,{"stream_name":"stderr","time":44.961879248,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":44.961916638,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":45.200472985,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":45.200513576,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":45.931357813,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":46.940645862,"data":"[NbConvertApp] Writing 391505 bytes to __results__.html\n"}
+]

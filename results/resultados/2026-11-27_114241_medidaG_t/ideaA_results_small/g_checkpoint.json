@@ -1,0 +1,1194 @@
+{
+ "changed_shots": [],
+ "changed_shots_not_listed": 0,
+ "clocks": {
+  "backlog_wait_s": 150.0,
+  "deadline_epoch": 1795778190.0,
+  "launches_of_the_screen_that_fell_back_to_the_synchronous_path": 0,
+  "passes_of_one_block": 64,
+  "passes_timed": 128,
+  "seconds_of_those_passes": 7.687741041183472,
+  "seconds_per_double_precision_pass": 0.06006047688424587,
+  "seconds_to_screen_one_block": 0.11693596839904785,
+  "step_end_epoch": 1795778670.0,
+  "step_end_reserve_s": 120.0,
+  "what": "f_core.must_wait_for_backlog and f_core.may_start_block: the clock and the NUMBER of passes waiting, never which decoder erred"
+ },
+ "code": {
+  "files_sha256": {
+   "_util.py": "ef4b951b24ea23730c0650612410b35677b0049efc1c4b8de9737598d9977ae7",
+   "circuit.py": "323500578fd9c5cbc632aec328e2c898239b8f2a4431b38714e85ec8fb4581cc",
+   "encode.py": "1431a21a663d809f48299caffade43b31f02124f687081dd2439766f53b0819a",
+   "f_core.py": "dbd84c9ed74b0b3779e2f6f38a3dae7c3ea2bff71f3c754e1d996aae4ebf968d",
+   "f_ledger.py": "5e6bdb521b999b764a940fee6704f60012cfe2ec26f4ff81356f54336f57798d",
+   "f_measure.py": "385766ef59ca30abf82f54c6d7696ead0a06619fe7c844738ed096aa7e4f2433",
+   "f_reeval.py": "b5735d9b196c877c7a01b11d97c8a3dc0530e606269c8552e32651d0bac00b1e",
+   "f_stats.py": "3ac06391c0b26ebe2894e5af2845e917e27f5409ce989724b263dcb3fd012efd",
+   "g_core.py": "7dcc767a12b3ffed37171caba07fd5ff73d1ca1b28cdef3ae27530bd1bee5ec5",
+   "g_dump.py": "4573f6527b988a8f8bf413f8b05891cc06744f100a5552cc4b89faac28154891",
+   "g_ledger.py": "b640efbb9a2de4207532f149e7fdff127cccd04087c34bca6952302fbfd9fd90",
+   "g_measure.py": "e53e5e2798e342a093e02281b5ad9156529e86e3fab9550e36b144592477751f",
+   "g_stats.py": "1eb181894a4d2bec3cab0182b7ae635b25e8b60c19c7605f25aa83c88b50f4f8",
+   "g_summary.py": "700ecce7c358ba2bf3cc89d2e4b871023d97265c16f7c022e12ab2b9e354f853",
+   "g_vendor.py": "e56be32ce08dd2b8df3f29351d3603f9f0e90ece8c8fdbb3b9220ae931a6ac77",
+   "model.py": "cea492bf3a6ebf7ff68e69a1bb3f77487af6547980968297fe91cf287a3e6543",
+   "pipeline.py": "8f392081baf5cfd7f0b0bf4bcac74b33253772edd1058d13667b4120abd920cd",
+   "reference_dump.py": "3348ee8cc01fe8df32c58c8bea684e13d334e6d8d1855fb382a706751ad782b0",
+   "screen_torch.py": "7346476cc0da77a226d268b0270477af53f1999b6a6f256fe20cc7bf1119dffa",
+   "st_reader.py": "3b475e4a4766341ba339cc668114085a98a8d7015a88befa8777e4dc77d48682"
+  },
+  "hash_of_src_and_vm": "805f4f90b01425bcbcc544be6eb88aee76f2a6eaf954c071dc75bad8214ed488"
+ },
+ "config": {
+  "alpha": 0.0125,
+  "bases": [
+   "X",
+   "Z"
+  ],
+  "block_shots": 64,
+  "caps": {
+   "f64": 2000,
+   "nvidia": 12000,
+   "screen_apart": 808,
+   "screened": 512
+  },
+  "check_plan": true,
+  "check_versions": true,
+  "conf": 0.95,
+  "delta_all_limit": 0.01,
+  "delta_near_limit": 0.001,
+  "e_is_every_shot": true,
+  "margins": {
+   "accurate": 0.014029439426623824,
+   "fast": 0.014380839148401492
+  },
+  "near_threshold": 1.0,
+  "nvidia_min_rows": 256,
+  "orders": [
+   {
+    "T": 9,
+    "d": 9,
+    "limit_min": 5.0,
+    "model": "fast",
+    "order": 1,
+    "p": 0.0015,
+    "role": "G1",
+    "run": "T",
+    "shots_per_basis": 64
+   },
+   {
+    "T": 9,
+    "d": 9,
+    "limit_min": 5.0,
+    "model": "fast",
+    "order": 2,
+    "p": 0.001,
+    "role": "G1",
+    "run": "T",
+    "shots_per_basis": 64
+   },
+   {
+    "T": 11,
+    "d": 11,
+    "limit_min": 5.0,
+    "model": "fast",
+    "order": 3,
+    "p": 0.0015,
+    "role": "G2",
+    "run": "T",
+    "shots_per_basis": 64
+   },
+   {
+    "T": 9,
+    "d": 9,
+    "limit_min": 5.0,
+    "model": "accurate",
+    "order": 4,
+    "p": 0.0015,
+    "role": "G3",
+    "run": "T",
+    "shots_per_basis": 64
+   }
+  ],
+  "port_check_seed_base": 40266900,
+  "port_check_shots": 100,
+  "pymatching_version": "2.4.0",
+  "run": "T",
+  "sample_denominator": 10,
+  "seed_base": 40277000,
+  "stim_version": "1.16.0",
+  "technical": true,
+  "weights_sha256": {
+   "accurate": "a78bc059543aca37a56ca6c7c4ebb791df7830f274a3bfc773e6605ce07e925b",
+   "fast": "22db7ad25b584d7588493d6ef815381c8d1263cfb29f212391a591b285ad0a05"
+  }
+ },
+ "differences_from_plan": [],
+ "double_precision": {
+  "fallback": null,
+  "mode": "worker",
+  "passes": 128,
+  "process": {
+   "pid": 490,
+   "threads": {
+    "MKL_NUM_THREADS": "2",
+    "OMP_NUM_THREADS": "2",
+    "OPENBLAS_NUM_THREADS": "2"
+   },
+   "weights_sha256": "a78bc059543aca37a56ca6c7c4ebb791df7830f274a3bfc773e6605ce07e925b"
+  },
+  "seconds_computing": 7.687741041183472,
+  "threads_of_the_process": 2,
+  "what": "pipeline.run_network(net, dets, d, T, basis, mode='f64') -- my copy in double precision",
+  "workers_asked": 1
+ },
+ "e_dir": "g_E",
+ "exit_code": 0,
+ "flags": [],
+ "format": 1,
+ "ledger_file": "g_ledger.json",
+ "networks": {
+  "accurate": {
+   "kind": "file",
+   "path": "/kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-nvidia-ising-weights/ising_decoder_surface_code_1_accurate_r13_v1.0.86_fp16.safetensors",
+   "sha256": "a78bc059543aca37a56ca6c7c4ebb791df7830f274a3bfc773e6605ce07e925b"
+  },
+  "fast": {
+   "kind": "file",
+   "path": "/kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-nvidia-ising-weights/ising_decoder_surface_code_1_fast_r9_v1.0.77_fp16.safetensors",
+   "sha256": "22db7ad25b584d7588493d6ef815381c8d1263cfb29f212391a591b285ad0a05"
+  }
+ },
+ "numbers_as_planned": true,
+ "order_of_ps": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "parts": [
+  {
+   "T": 9,
+   "d": 9,
+   "double_precision": {
+    "fallback": null,
+    "mode": "worker",
+    "passes": 256,
+    "process": {
+     "pid": 479,
+     "threads": {
+      "MKL_NUM_THREADS": "2",
+      "OMP_NUM_THREADS": "2",
+      "OPENBLAS_NUM_THREADS": "2"
+     },
+     "weights_sha256": "22db7ad25b584d7588493d6ef815381c8d1263cfb29f212391a591b285ad0a05"
+    },
+    "seconds_computing": 8.90064549446106,
+    "threads_of_the_process": 2,
+    "what": "pipeline.run_network(net, dets, d, T, basis, mode='f64') -- my copy in double precision",
+    "workers_asked": 1
+   },
+   "margin": 0.014380839148401492,
+   "model": "fast",
+   "orders": [
+    1,
+    2
+   ],
+   "port_check": {
+    "decisions_differing_inside_the_margin": 0,
+    "decisions_differing_outside_the_margin": 0,
+    "file": "g_port_check_fast_d9.json",
+    "inputs": 400,
+    "inputs_violating_a_limit": 0,
+    "largest_difference_near_the_threshold": 7.5800048995322555e-06,
+    "largest_difference_over_all_decisions": 4.588005987216093e-05,
+    "limits": {
+     "delta_all": 0.01,
+     "delta_near": 0.001,
+     "margin": 0.014380839148401492,
+     "near": 1.0
+    },
+    "non_finite_screen_logits": 0,
+    "passed": true,
+    "seconds_per_double_precision_pass": 0.03331169724464417
+   },
+   "rule2": {
+    "cases": [
+     {
+      "basis": "X",
+      "my_copy_f64": {
+       "largest_decision_logit": -4.6952834305319815,
+       "n_decisions_on": 0,
+       "pre_L": 0,
+       "residual_weight": 0,
+       "smallest_abs_decision_logit": 4.6952834305319815
+      },
+      "order": 1,
+      "p": 0.0015,
+      "port": {
+       "largest_decision_logit": -4.695282936096191,
+       "n_decisions_on": 0,
+       "non_finite": 0,
+       "non_finite_decisions": 0,
+       "smallest_abs_decision_logit": 4.695282936096191
+      }
+     },
+     {
+      "basis": "Z",
+      "my_copy_f64": {
+       "largest_decision_logit": -4.7544271347371305,
+       "n_decisions_on": 0,
+       "pre_L": 0,
+       "residual_weight": 0,
+       "smallest_abs_decision_logit": 4.7544271347371305
+      },
+      "order": 1,
+      "p": 0.0015,
+      "port": {
+       "largest_decision_logit": -4.754426956176758,
+       "n_decisions_on": 0,
+       "non_finite": 0,
+       "non_finite_decisions": 0,
+       "smallest_abs_decision_logit": 4.754426956176758
+      }
+     },
+     {
+      "basis": "X",
+      "my_copy_f64": {
+       "largest_decision_logit": -4.6952834305319815,
+       "n_decisions_on": 0,
+       "pre_L": 0,
+       "residual_weight": 0,
+       "smallest_abs_decision_logit": 4.6952834305319815
+      },
+      "order": 2,
+      "p": 0.001,
+      "port": {
+       "largest_decision_logit": -4.695282936096191,
+       "n_decisions_on": 0,
+       "non_finite": 0,
+       "non_finite_decisions": 0,
+       "smallest_abs_decision_logit": 4.695282936096191
+      }
+     },
+     {
+      "basis": "Z",
+      "my_copy_f64": {
+       "largest_decision_logit": -4.7544271347371305,
+       "n_decisions_on": 0,
+       "pre_L": 0,
+       "residual_weight": 0,
+       "smallest_abs_decision_logit": 4.7544271347371305
+      },
+      "order": 2,
+      "p": 0.001,
+      "port": {
+       "largest_decision_logit": -4.754426956176758,
+       "n_decisions_on": 0,
+       "non_finite": 0,
+       "non_finite_decisions": 0,
+       "smallest_abs_decision_logit": 4.754426956176758
+      }
+     }
+    ],
+    "fires": false,
+    "port_non_finite": 0,
+    "what": "the zero syndrome through my copy in double precision and through the screen, per order and basis, before the shots (plan section 2); on NVIDIA's module it is checked when its code runs, through the zero-syndrome row of the file handed to it"
+   },
+   "screen": {
+    "block_shots_fixed": null,
+    "calls": 12,
+    "cols_bytes": 2000000000.0,
+    "cpu_fallback": false,
+    "device": "cuda",
+    "dtype": "float32",
+    "gpu_capability": [
+     7,
+     5
+    ],
+    "gpu_name": "Tesla T4",
+    "layers": 4,
+    "max_block_shots": 64,
+    "on_gpu": true,
+    "seconds_launching_and_waiting": 0.7207400798797607,
+    "settings": {
+     "allow_tf32_cudnn": false,
+     "allow_tf32_matmul": false,
+     "cublas_workspace_config": ":4096:8",
+     "cuda_available": true,
+     "cuda_runtime": "13.0",
+     "cudnn_benchmark": false,
+     "cudnn_deterministic": true,
+     "cudnn_version": 92700,
+     "deterministic_algorithms": true,
+     "errors_while_setting": {},
+     "float32_matmul_precision": "highest",
+     "torch": "2.11.0+cu130"
+    },
+    "shots": 660,
+    "tf32_probe_exact": true,
+    "weights_sha256": "22db7ad25b584d7588493d6ef815381c8d1263cfb29f212391a591b285ad0a05",
+    "what": "PyTorch port of src/model.py (im2col + torch.matmul per block, bias added after, GELU tanh), written from model.py, not from NVIDIA's code; its decisions decide nothing by themselves"
+   },
+   "weights_sha256": "22db7ad25b584d7588493d6ef815381c8d1263cfb29f212391a591b285ad0a05"
+  },
+  {
+   "T": 11,
+   "d": 11,
+   "double_precision": {
+    "fallback": null,
+    "mode": "worker",
+    "passes": 128,
+    "process": {
+     "pid": 486,
+     "threads": {
+      "MKL_NUM_THREADS": "2",
+      "OMP_NUM_THREADS": "2",
+      "OPENBLAS_NUM_THREADS": "2"
+     },
+     "weights_sha256": "22db7ad25b584d7588493d6ef815381c8d1263cfb29f212391a591b285ad0a05"
+    },
+    "seconds_computing": 8.507938146591187,
+    "threads_of_the_process": 2,
+    "what": "pipeline.run_network(net, dets, d, T, basis, mode='f64') -- my copy in double precision",
+    "workers_asked": 1
+   },
+   "margin": 0.014380839148401492,
+   "model": "fast",
+   "orders": [
+    3
+   ],
+   "port_check": {
+    "decisions_differing_inside_the_margin": 0,
+    "decisions_differing_outside_the_margin": 0,
+    "file": "g_port_check_fast_d11.json",
+    "inputs": 200,
+    "inputs_violating_a_limit": 0,
+    "largest_difference_near_the_threshold": 9.113254582526764e-06,
+    "largest_difference_over_all_decisions": 8.815651050397832e-05,
+    "limits": {
+     "delta_all": 0.01,
+     "delta_near": 0.001,
+     "margin": 0.014380839148401492,
+     "near": 1.0
+    },
+    "non_finite_screen_logits": 0,
+    "passed": true,
+    "seconds_per_double_precision_pass": 0.06680238366127014
+   },
+   "rule2": {
+    "cases": [
+     {
+      "basis": "X",
+      "my_copy_f64": {
+       "largest_decision_logit": -4.6952834305319815,
+       "n_decisions_on": 0,
+       "pre_L": 0,
+       "residual_weight": 0,
+       "smallest_abs_decision_logit": 4.6952834305319815
+      },
+      "order": 3,
+      "p": 0.0015,
+      "port": {
+       "largest_decision_logit": -4.695283889770508,
+       "n_decisions_on": 0,
+       "non_finite": 0,
+       "non_finite_decisions": 0,
+       "smallest_abs_decision_logit": 4.695283889770508
+      }
+     },
+     {
+      "basis": "Z",
+      "my_copy_f64": {
+       "largest_decision_logit": -4.7544271347371305,
+       "n_decisions_on": 0,
+       "pre_L": 0,
+       "residual_weight": 0,
+       "smallest_abs_decision_logit": 4.7544271347371305
+      },
+      "order": 3,
+      "p": 0.0015,
+      "port": {
+       "largest_decision_logit": -4.754427433013916,
+       "n_decisions_on": 0,
+       "non_finite": 0,
+       "non_finite_decisions": 0,
+       "smallest_abs_decision_logit": 4.754427433013916
+      }
+     }
+    ],
+    "fires": false,
+    "port_non_finite": 0,
+    "what": "the zero syndrome through my copy in double precision and through the screen, per order and basis, before the shots (plan section 2); on NVIDIA's module it is checked when its code runs, through the zero-syndrome row of the file handed to it"
+   },
+   "screen": {
+    "block_shots_fixed": null,
+    "calls": 6,
+    "cols_bytes": 2000000000.0,
+    "cpu_fallback": false,
+    "device": "cuda",
+    "dtype": "float32",
+    "gpu_capability": [
+     7,
+     5
+    ],
+    "gpu_name": "Tesla T4",
+    "layers": 4,
+    "max_block_shots": 64,
+    "on_gpu": true,
+    "seconds_launching_and_waiting": 0.611126184463501,
+    "settings": {
+     "allow_tf32_cudnn": false,
+     "allow_tf32_matmul": false,
+     "cublas_workspace_config": ":4096:8",
+     "cuda_available": true,
+     "cuda_runtime": "13.0",
+     "cudnn_benchmark": false,
+     "cudnn_deterministic": true,
+     "cudnn_version": 92700,
+     "deterministic_algorithms": true,
+     "errors_while_setting": {},
+     "float32_matmul_precision": "highest",
+     "torch": "2.11.0+cu130"
+    },
+    "shots": 330,
+    "tf32_probe_exact": true,
+    "weights_sha256": "22db7ad25b584d7588493d6ef815381c8d1263cfb29f212391a591b285ad0a05",
+    "what": "PyTorch port of src/model.py (im2col + torch.matmul per block, bias added after, GELU tanh), written from model.py, not from NVIDIA's code; its decisions decide nothing by themselves"
+   },
+   "weights_sha256": "22db7ad25b584d7588493d6ef815381c8d1263cfb29f212391a591b285ad0a05"
+  },
+  {
+   "T": 9,
+   "d": 9,
+   "double_precision": {
+    "fallback": null,
+    "mode": "worker",
+    "passes": 128,
+    "process": {
+     "pid": 490,
+     "threads": {
+      "MKL_NUM_THREADS": "2",
+      "OMP_NUM_THREADS": "2",
+      "OPENBLAS_NUM_THREADS": "2"
+     },
+     "weights_sha256": "a78bc059543aca37a56ca6c7c4ebb791df7830f274a3bfc773e6605ce07e925b"
+    },
+    "seconds_computing": 7.687741041183472,
+    "threads_of_the_process": 2,
+    "what": "pipeline.run_network(net, dets, d, T, basis, mode='f64') -- my copy in double precision",
+    "workers_asked": 1
+   },
+   "margin": 0.014029439426623824,
+   "model": "accurate",
+   "orders": [
+    4
+   ],
+   "port_check": {
+    "decisions_differing_inside_the_margin": 0,
+    "decisions_differing_outside_the_margin": 0,
+    "file": "g_port_check_accurate_d9.json",
+    "inputs": 200,
+    "inputs_violating_a_limit": 0,
+    "largest_difference_near_the_threshold": 6.773382649760684e-06,
+    "largest_difference_over_all_decisions": 3.786717766729453e-05,
+    "limits": {
+     "delta_all": 0.01,
+     "delta_near": 0.001,
+     "margin": 0.014029439426623824,
+     "near": 1.0
+    },
+    "non_finite_screen_logits": 0,
+    "passed": true,
+    "seconds_per_double_precision_pass": 0.0600612485408783
+   },
+   "rule2": {
+    "cases": [
+     {
+      "basis": "X",
+      "my_copy_f64": {
+       "largest_decision_logit": -4.779088786130734,
+       "n_decisions_on": 0,
+       "pre_L": 0,
+       "residual_weight": 0,
+       "smallest_abs_decision_logit": 4.779088786130734
+      },
+      "order": 4,
+      "p": 0.0015,
+      "port": {
+       "largest_decision_logit": -4.77908992767334,
+       "n_decisions_on": 0,
+       "non_finite": 0,
+       "non_finite_decisions": 0,
+       "smallest_abs_decision_logit": 4.77908992767334
+      }
+     },
+     {
+      "basis": "Z",
+      "my_copy_f64": {
+       "largest_decision_logit": -4.948582453197249,
+       "n_decisions_on": 0,
+       "pre_L": 0,
+       "residual_weight": 0,
+       "smallest_abs_decision_logit": 4.948582453197249
+      },
+      "order": 4,
+      "p": 0.0015,
+      "port": {
+       "largest_decision_logit": -4.948582649230957,
+       "n_decisions_on": 0,
+       "non_finite": 0,
+       "non_finite_decisions": 0,
+       "smallest_abs_decision_logit": 4.948582649230957
+      }
+     }
+    ],
+    "fires": false,
+    "port_non_finite": 0,
+    "what": "the zero syndrome through my copy in double precision and through the screen, per order and basis, before the shots (plan section 2); on NVIDIA's module it is checked when its code runs, through the zero-syndrome row of the file handed to it"
+   },
+   "screen": {
+    "block_shots_fixed": null,
+    "calls": 6,
+    "cols_bytes": 2000000000.0,
+    "cpu_fallback": false,
+    "device": "cuda",
+    "dtype": "float32",
+    "gpu_capability": [
+     7,
+     5
+    ],
+    "gpu_name": "Tesla T4",
+    "layers": 6,
+    "max_block_shots": 64,
+    "on_gpu": true,
+    "seconds_launching_and_waiting": 0.5616252422332764,
+    "settings": {
+     "allow_tf32_cudnn": false,
+     "allow_tf32_matmul": false,
+     "cublas_workspace_config": ":4096:8",
+     "cuda_available": true,
+     "cuda_runtime": "13.0",
+     "cudnn_benchmark": false,
+     "cudnn_deterministic": true,
+     "cudnn_version": 92700,
+     "deterministic_algorithms": true,
+     "errors_while_setting": {},
+     "float32_matmul_precision": "highest",
+     "torch": "2.11.0+cu130"
+    },
+    "shots": 330,
+    "tf32_probe_exact": true,
+    "weights_sha256": "a78bc059543aca37a56ca6c7c4ebb791df7830f274a3bfc773e6605ce07e925b",
+    "what": "PyTorch port of src/model.py (im2col + torch.matmul per block, bias added after, GELU tanh), written from model.py, not from NVIDIA's code; its decisions decide nothing by themselves"
+   },
+   "weights_sha256": "a78bc059543aca37a56ca6c7c4ebb791df7830f274a3bfc773e6605ce07e925b"
+  }
+ ],
+ "plan": "PLAN_MEDIDA_G.md",
+ "plan_first_text_sha256": "140d4ba1d68c3e4a94abf162bc622a6a49ba503033a7faacfa81c4121aad6a73",
+ "plan_sha256_found": "2f2e7074dc8843084355978d5f2a7900e11001a5f7dcbd7c762207154a208d02",
+ "plan_sha256_pinned": "2f2e7074dc8843084355978d5f2a7900e11001a5f7dcbd7c762207154a208d02",
+ "ps": {
+  "1": {
+   "T": 9,
+   "blocks": [
+    {
+     "agreement_with_the_screen": {
+      "decisions_differing_inside_the_margin": 0,
+      "decisions_differing_outside_the_margin": 0,
+      "delta_all_max": 3.683385316932686e-05,
+      "delta_near_max": 6.487304153646178e-06,
+      "shots": 64,
+      "shots_with_a_differing_decision": 0
+     },
+     "basis": "X",
+     "basis_index": 0,
+     "block": 0,
+     "changed": null,
+     "closed_utc": "2026-11-27T10:34:54Z",
+     "counts": null,
+     "counts_by_the_screen": null,
+     "e_part": {
+      "file": "E_k1_X_b00000.npz",
+      "rows": 64,
+      "sha256": "0f77f2e0fab80a5593f52ae771b9085e9ebfc1f6484ab5b5b893e725ea6e89bd"
+     },
+     "groups": null,
+     "in_margin_both_right": null,
+     "order": 1,
+     "p": 0.0015,
+     "reevaluated": {
+      "technical": 64
+     },
+     "screen_in_margin_shots": 0,
+     "seconds": {
+      "screened": 0.0767061710357666,
+      "until_closed": 2.390817165374756
+     },
+     "seed": 40377000,
+     "shots": 64,
+     "shots_per_second": 834.3526881319372,
+     "shots_sha256": "ba7a50fe6d41fbe5812a7b926ad66c25752c909487f583e49398c2f3cf40ec16",
+     "started_utc": "2026-11-27T10:34:51Z",
+     "status": "complete",
+     "zero_syndrome_shots": 0
+    },
+    {
+     "agreement_with_the_screen": {
+      "decisions_differing_inside_the_margin": 0,
+      "decisions_differing_outside_the_margin": 0,
+      "delta_all_max": 4.5467931812481766e-05,
+      "delta_near_max": 3.778346368221719e-06,
+      "shots": 64,
+      "shots_with_a_differing_decision": 0
+     },
+     "basis": "Z",
+     "basis_index": 1,
+     "block": 0,
+     "changed": null,
+     "closed_utc": "2026-11-27T10:34:56Z",
+     "counts": null,
+     "counts_by_the_screen": null,
+     "e_part": {
+      "file": "E_k1_Z_b00000.npz",
+      "rows": 64,
+      "sha256": "75e73580047bd82e006c329d58f9cd77e8e4e8a3af24962e579ef8a0cc8fd17e"
+     },
+     "groups": null,
+     "in_margin_both_right": null,
+     "order": 1,
+     "p": 0.0015,
+     "reevaluated": {
+      "technical": 64
+     },
+     "screen_in_margin_shots": 0,
+     "seconds": {
+      "screened": 0.08617758750915527,
+      "until_closed": 4.460689544677734
+     },
+     "seed": 40427000,
+     "shots": 64,
+     "shots_per_second": 742.6524906281556,
+     "shots_sha256": "20e64229ac29719ef847b1ad09b58a8d8136e65a6cd5bfa7af6f3d7c991ddbac",
+     "started_utc": "2026-11-27T10:34:52Z",
+     "status": "complete",
+     "zero_syndrome_shots": 0
+    }
+   ],
+   "blocks_not_counted": [],
+   "blocks_per_basis": 1,
+   "circuit_sha256": {
+    "X": "5400f9855d81b9a6cf9cf983f020006c8ed96673b51c07f808a3987bf6087e26",
+    "Z": "8d5b49c1bc53fe7c3cb678cbcd73588e4f55665f518d1deb4038d1adea5df3bf"
+   },
+   "cut_by": null,
+   "d": 9,
+   "ended_utc": "2026-11-27T10:34:56Z",
+   "in_margin_both_right_screened": null,
+   "limit_min": 5.0,
+   "margin": 0.014380839148401492,
+   "matcher": {
+    "X": {
+     "decomposed_model_sha256": "f33453737bb41e9a1da20fbeba74e269cf6033c8161af2298bfd603409a24abb",
+     "detectors": 720,
+     "edges": 3296
+    },
+    "Z": {
+     "decomposed_model_sha256": "b4bddef8ab4d33b894e9f682043b25f5c38462a2c519755c8b1581dacfdea3ea",
+     "detectors": 720,
+     "edges": 3296
+    }
+   },
+   "max_shots_per_basis": 64,
+   "model": "fast",
+   "order": 1,
+   "p": 0.0015,
+   "rest": null,
+   "role": "G1",
+   "run": "T",
+   "sample_rule": "of the shots on which both are right and the screen has a decision inside the margin (N_in), those fixed by the SHA-256 of the shot's identity, 1 in 10; every shot of D and of W; in the technical test every shot",
+   "seconds": 4.543654918670654,
+   "shots_made": {
+    "X": 64,
+    "Z": 64
+   },
+   "started_utc": "2026-11-27T10:34:51Z",
+   "status": "complete",
+   "zero_row": {
+    "X": {
+     "file": "zero_k1_X.npz",
+     "sha256": "a5739dab8f373a722658ed8c89809e2695e6820df23cd3fa811c2c108f92da7a"
+    },
+    "Z": {
+     "file": "zero_k1_Z.npz",
+     "sha256": "3b6604a938ebd08ee478c4201dbb90f5abd9c0f89bbf3c8e99e99697e0d80605"
+    }
+   }
+  },
+  "2": {
+   "T": 9,
+   "blocks": [
+    {
+     "agreement_with_the_screen": {
+      "decisions_differing_inside_the_margin": 0,
+      "decisions_differing_outside_the_margin": 0,
+      "delta_all_max": 3.682706931229518e-05,
+      "delta_near_max": 3.809073208405067e-06,
+      "shots": 64,
+      "shots_with_a_differing_decision": 0
+     },
+     "basis": "X",
+     "basis_index": 0,
+     "block": 0,
+     "changed": null,
+     "closed_utc": "2026-11-27T10:34:58Z",
+     "counts": null,
+     "counts_by_the_screen": null,
+     "e_part": {
+      "file": "E_k2_X_b00000.npz",
+      "rows": 64,
+      "sha256": "a0d40b19f92afbca3d7aed82fdca8fdf09671c08a6f22d229d8ee47a0f92708f"
+     },
+     "groups": null,
+     "in_margin_both_right": null,
+     "order": 2,
+     "p": 0.001,
+     "reevaluated": {
+      "technical": 64
+     },
+     "screen_in_margin_shots": 0,
+     "seconds": {
+      "screened": 0.0708158016204834,
+      "until_closed": 2.3458352088928223
+     },
+     "seed": 40477000,
+     "shots": 64,
+     "shots_per_second": 903.7530965615457,
+     "shots_sha256": "58431a84864320842dc3bf3565bb35a995e263b04f7cae41c1d436b421c00896",
+     "started_utc": "2026-11-27T10:34:56Z",
+     "status": "complete",
+     "zero_syndrome_shots": 1
+    },
+    {
+     "agreement_with_the_screen": {
+      "decisions_differing_inside_the_margin": 0,
+      "decisions_differing_outside_the_margin": 0,
+      "delta_all_max": 4.563170671900707e-05,
+      "delta_near_max": 3.5095244759197897e-06,
+      "shots": 64,
+      "shots_with_a_differing_decision": 0
+     },
+     "basis": "Z",
+     "basis_index": 1,
+     "block": 0,
+     "changed": null,
+     "closed_utc": "2026-11-27T10:35:01Z",
+     "counts": null,
+     "counts_by_the_screen": null,
+     "e_part": {
+      "file": "E_k2_Z_b00000.npz",
+      "rows": 64,
+      "sha256": "e9c9cdd792d725b3dad39e49f85905380796f48f4ed89ba344cb5bbd6a134f37"
+     },
+     "groups": null,
+     "in_margin_both_right": null,
+     "order": 2,
+     "p": 0.001,
+     "reevaluated": {
+      "technical": 64
+     },
+     "screen_in_margin_shots": 0,
+     "seconds": {
+      "screened": 0.07987356185913086,
+      "until_closed": 4.470175504684448
+     },
+     "seed": 40527000,
+     "shots": 64,
+     "shots_per_second": 801.2663828974312,
+     "shots_sha256": "294787319ab71d89eb44ff24dff7d3f273d62ac17bac3598ad8a116a5a3ff08a",
+     "started_utc": "2026-11-27T10:34:56Z",
+     "status": "complete",
+     "zero_syndrome_shots": 2
+    }
+   ],
+   "blocks_not_counted": [],
+   "blocks_per_basis": 1,
+   "circuit_sha256": {
+    "X": "78ea78c6051a4d5942ba76da28a16d6c3bd2163db53f9866bab12bbc9a1dab77",
+    "Z": "5e06f5edd522a0e954fb266c5e20c7a49ded42510f2c99f6d0f8b01b65e0b926"
+   },
+   "cut_by": null,
+   "d": 9,
+   "ended_utc": "2026-11-27T10:35:01Z",
+   "in_margin_both_right_screened": null,
+   "limit_min": 5.0,
+   "margin": 0.014380839148401492,
+   "matcher": {
+    "X": {
+     "decomposed_model_sha256": "15fe5cc6ddbfcd976dd4feb30c8dda8c945fb7d799a71136e7771644049a6ca9",
+     "detectors": 720,
+     "edges": 3296
+    },
+    "Z": {
+     "decomposed_model_sha256": "b761cf24abb94f6d915a3d4cbd9225191a395f6e19cb2afc6cf215d86994f70d",
+     "detectors": 720,
+     "edges": 3296
+    }
+   },
+   "max_shots_per_basis": 64,
+   "model": "fast",
+   "order": 2,
+   "p": 0.001,
+   "rest": null,
+   "role": "G1",
+   "run": "T",
+   "sample_rule": "of the shots on which both are right and the screen has a decision inside the margin (N_in), those fixed by the SHA-256 of the shot's identity, 1 in 10; every shot of D and of W; in the technical test every shot",
+   "seconds": 4.544165134429932,
+   "shots_made": {
+    "X": 64,
+    "Z": 64
+   },
+   "started_utc": "2026-11-27T10:34:56Z",
+   "status": "complete",
+   "zero_row": {
+    "X": {
+     "file": "zero_k2_X.npz",
+     "sha256": "a5739dab8f373a722658ed8c89809e2695e6820df23cd3fa811c2c108f92da7a"
+    },
+    "Z": {
+     "file": "zero_k2_Z.npz",
+     "sha256": "3b6604a938ebd08ee478c4201dbb90f5abd9c0f89bbf3c8e99e99697e0d80605"
+    }
+   }
+  },
+  "3": {
+   "T": 11,
+   "blocks": [
+    {
+     "agreement_with_the_screen": {
+      "decisions_differing_inside_the_margin": 0,
+      "decisions_differing_outside_the_margin": 0,
+      "delta_all_max": 8.062530241303989e-05,
+      "delta_near_max": 6.534565498927947e-06,
+      "shots": 64,
+      "shots_with_a_differing_decision": 0
+     },
+     "basis": "X",
+     "basis_index": 0,
+     "block": 0,
+     "changed": null,
+     "closed_utc": "2026-11-27T10:35:20Z",
+     "counts": null,
+     "counts_by_the_screen": null,
+     "e_part": {
+      "file": "E_k3_X_b00000.npz",
+      "rows": 64,
+      "sha256": "d1eed5774671fe669b72ea861120c54d510a53a1135420524dbed721f2887544"
+     },
+     "groups": null,
+     "in_margin_both_right": null,
+     "order": 3,
+     "p": 0.0015,
+     "reevaluated": {
+      "technical": 64
+     },
+     "screen_in_margin_shots": 0,
+     "seconds": {
+      "screened": 0.1363224983215332,
+      "until_closed": 4.520078182220459
+     },
+     "seed": 40577000,
+     "shots": 64,
+     "shots_per_second": 469.47496405947766,
+     "shots_sha256": "b1129ed6739e08e22bb39c90b3e6670ef41e5400ac3dde4370c015969dab49c0",
+     "started_utc": "2026-11-27T10:35:15Z",
+     "status": "complete",
+     "zero_syndrome_shots": 0
+    },
+    {
+     "agreement_with_the_screen": {
+      "decisions_differing_inside_the_margin": 0,
+      "decisions_differing_outside_the_margin": 0,
+      "delta_all_max": 9.860184561816254e-05,
+      "delta_near_max": 5.888789358809987e-06,
+      "shots": 64,
+      "shots_with_a_differing_decision": 0
+     },
+     "basis": "Z",
+     "basis_index": 1,
+     "block": 0,
+     "changed": null,
+     "closed_utc": "2026-11-27T10:35:24Z",
+     "counts": null,
+     "counts_by_the_screen": null,
+     "e_part": {
+      "file": "E_k3_Z_b00000.npz",
+      "rows": 64,
+      "sha256": "49fd8afca305549773b87e09e0e60d7550a5037884108ed7c20b72483c45a27b"
+     },
+     "groups": null,
+     "in_margin_both_right": null,
+     "order": 3,
+     "p": 0.0015,
+     "reevaluated": {
+      "technical": 64
+     },
+     "screen_in_margin_shots": 1,
+     "seconds": {
+      "screened": 0.14539861679077148,
+      "until_closed": 8.534237623214722
+     },
+     "seed": 40627000,
+     "shots": 64,
+     "shots_per_second": 440.1692492858853,
+     "shots_sha256": "3e3a38cb276049f316030fa23cf34b65cd59f59f1e9206e8d12d5e4d811feb37",
+     "started_utc": "2026-11-27T10:35:15Z",
+     "status": "complete",
+     "zero_syndrome_shots": 0
+    }
+   ],
+   "blocks_not_counted": [],
+   "blocks_per_basis": 1,
+   "circuit_sha256": {
+    "X": "ffab7479b570305f96d802a25ab06f8f50b3f77951b1ed0e25a41efbd00afa66",
+    "Z": "f4b0e2739be4408a35a6696bd859705889997e46bcf60cd7204bca2c1afc0ba9"
+   },
+   "cut_by": null,
+   "d": 11,
+   "ended_utc": "2026-11-27T10:35:24Z",
+   "in_margin_both_right_screened": null,
+   "limit_min": 5.0,
+   "margin": 0.014380839148401492,
+   "matcher": {
+    "X": {
+     "decomposed_model_sha256": "badbcff121f8955153817cd4c406f5d0007688731b6d86d00e262d0bdd944a5f",
+     "detectors": 1320,
+     "edges": 6350
+    },
+    "Z": {
+     "decomposed_model_sha256": "9620190f1c11a2cadec983d9abc2f32c1589270a443bf7f7681f97c3c216bbbd",
+     "detectors": 1320,
+     "edges": 6350
+    }
+   },
+   "max_shots_per_basis": 64,
+   "model": "fast",
+   "order": 3,
+   "p": 0.0015,
+   "rest": null,
+   "role": "G2",
+   "run": "T",
+   "sample_rule": "of the shots on which both are right and the screen has a decision inside the margin (N_in), those fixed by the SHA-256 of the shot's identity, 1 in 10; every shot of D and of W; in the technical test every shot",
+   "seconds": 8.673930644989014,
+   "shots_made": {
+    "X": 64,
+    "Z": 64
+   },
+   "started_utc": "2026-11-27T10:35:15Z",
+   "status": "complete",
+   "zero_row": {
+    "X": {
+     "file": "zero_k3_X.npz",
+     "sha256": "becf20074de8ab3fe94c4882e95db31203c3323f79e5ee8c3a9ee30ea7021761"
+    },
+    "Z": {
+     "file": "zero_k3_Z.npz",
+     "sha256": "34823aa7e2bcda82c2edf2c2364fb26acdf9919ce0669664e9898767719a16d6"
+    }
+   }
+  },
+  "4": {
+   "T": 9,
+   "blocks": [
+    {
+     "agreement_with_the_screen": {
+      "decisions_differing_inside_the_margin": 0,
+      "decisions_differing_outside_the_margin": 0,
+      "delta_all_max": 3.146845952528565e-05,
+      "delta_near_max": 3.8035085414556136e-06,
+      "shots": 64,
+      "shots_with_a_differing_decision": 0
+     },
+     "basis": "X",
+     "basis_index": 0,
+     "block": 0,
+     "changed": null,
+     "closed_utc": "2026-11-27T10:35:41Z",
+     "counts": null,
+     "counts_by_the_screen": null,
+     "e_part": {
+      "file": "E_k4_X_b00000.npz",
+      "rows": 64,
+      "sha256": "6b626132742bd336aedfdc44a715384c5a3594e4ee442f7ee3e023bd2bf3da52"
+     },
+     "groups": null,
+     "in_margin_both_right": null,
+     "order": 4,
+     "p": 0.0015,
+     "reevaluated": {
+      "technical": 64
+     },
+     "screen_in_margin_shots": 0,
+     "seconds": {
+      "screened": 0.11693596839904785,
+      "until_closed": 4.059222459793091
+     },
+     "seed": 40677000,
+     "shots": 64,
+     "shots_per_second": 547.308077028942,
+     "shots_sha256": "30ed634e03d4265aff4ca4b48972cf2ce7c56e595c17e208635f373e75e5a6d7",
+     "started_utc": "2026-11-27T10:35:37Z",
+     "status": "complete",
+     "zero_syndrome_shots": 0
+    },
+    {
+     "agreement_with_the_screen": {
+      "decisions_differing_inside_the_margin": 0,
+      "decisions_differing_outside_the_margin": 0,
+      "delta_all_max": 3.3465297217816214e-05,
+      "delta_near_max": 4.4231589985122e-06,
+      "shots": 64,
+      "shots_with_a_differing_decision": 0
+     },
+     "basis": "Z",
+     "basis_index": 1,
+     "block": 0,
+     "changed": null,
+     "closed_utc": "2026-11-27T10:35:45Z",
+     "counts": null,
+     "counts_by_the_screen": null,
+     "e_part": {
+      "file": "E_k4_Z_b00000.npz",
+      "rows": 64,
+      "sha256": "900114eed8c9f09749c8c956daad00b65b8b5130834ca3f299a08c69ad84e5f4"
+     },
+     "groups": null,
+     "in_margin_both_right": null,
+     "order": 4,
+     "p": 0.0015,
+     "reevaluated": {
+      "technical": 64
+     },
+     "screen_in_margin_shots": 0,
+     "seconds": {
+      "screened": 0.11434149742126465,
+      "until_closed": 7.706855773925781
+     },
+     "seed": 40727000,
+     "shots": 64,
+     "shots_per_second": 559.7267959873474,
+     "shots_sha256": "72cb5e422fa144c03d794f308077fc8bfc2d12aafdf2d9e804d784131ab16b76",
+     "started_utc": "2026-11-27T10:35:37Z",
+     "status": "complete",
+     "zero_syndrome_shots": 0
+    }
+   ],
+   "blocks_not_counted": [],
+   "blocks_per_basis": 1,
+   "circuit_sha256": {
+    "X": "5400f9855d81b9a6cf9cf983f020006c8ed96673b51c07f808a3987bf6087e26",
+    "Z": "8d5b49c1bc53fe7c3cb678cbcd73588e4f55665f518d1deb4038d1adea5df3bf"
+   },
+   "cut_by": null,
+   "d": 9,
+   "ended_utc": "2026-11-27T10:35:45Z",
+   "in_margin_both_right_screened": null,
+   "limit_min": 5.0,
+   "margin": 0.014029439426623824,
+   "matcher": {
+    "X": {
+     "decomposed_model_sha256": "f33453737bb41e9a1da20fbeba74e269cf6033c8161af2298bfd603409a24abb",
+     "detectors": 720,
+     "edges": 3296
+    },
+    "Z": {
+     "decomposed_model_sha256": "b4bddef8ab4d33b894e9f682043b25f5c38462a2c519755c8b1581dacfdea3ea",
+     "detectors": 720,
+     "edges": 3296
+    }
+   },
+   "max_shots_per_basis": 64,
+   "model": "accurate",
+   "order": 4,
+   "p": 0.0015,
+   "rest": null,
+   "role": "G3",
+   "run": "T",
+   "sample_rule": "of the shots on which both are right and the screen has a decision inside the margin (N_in), those fixed by the SHA-256 of the shot's identity, 1 in 10; every shot of D and of W; in the technical test every shot",
+   "seconds": 7.8279948234558105,
+   "shots_made": {
+    "X": 64,
+    "Z": 64
+   },
+   "started_utc": "2026-11-27T10:35:37Z",
+   "status": "complete",
+   "zero_row": {
+    "X": {
+     "file": "zero_k4_X.npz",
+     "sha256": "3057bfbd1ae31672633126940f0e12d2246aa402b4a1126906ab9a71064c7b36"
+    },
+    "Z": {
+     "file": "zero_k4_Z.npz",
+     "sha256": "393667b323f56a58f3a8faa4a261e60e1653b61fa480bebedc093b63cacd8a6a"
+    }
+   }
+  }
+ },
+ "run": "T",
+ "run_options": {
+  "backlog_wait_s": 150.0,
+  "changed_list_max": 2000,
+  "code_hash": "805f4f90b01425bcbcc544be6eb88aee76f2a6eaf954c071dc75bad8214ed488",
+  "deadline_epoch": 1795778190.0,
+  "device": "auto",
+  "drain_after_stop_s": 90.0,
+  "f64_threads": 2,
+  "f64_workers": 1,
+  "out": "/kaggle/working/ideaA_work/measure_g_t",
+  "plan_path": "/kaggle/working/ideaA_code/PLAN_MEDIDA_G.md",
+  "post_threads": 2,
+  "prior_ledgers": [],
+  "require_gpu": true,
+  "screen_block_shots": null,
+  "start_info": {
+   "pid": 473,
+   "run": "T"
+  },
+  "step_end_epoch": 1795778670.0,
+  "step_end_reserve_s": 120.0,
+  "sub_batch": 2048,
+  "trace": false
+ },
+ "started_utc": "2026-11-27T10:34:30Z",
+ "state": "finished",
+ "stop": null,
+ "technical_test": true,
+ "throughput": {
+  "seconds_screening_blocks": 0.2312774658203125,
+  "shots_per_second": 553.4477799036748,
+  "shots_screened_by_the_last_part": 128
+ },
+ "timing": {
+  "bookkeeping": 0.0003535747528076172,
+  "compare_and_match_f64": 0.00993490219116211,
+  "encode": 0.0006411075592041016,
+  "matching": 0.001651763916015625,
+  "postprocess": 0.009374856948852539,
+  "sampling": 0.00939321517944336,
+  "screen_launch": 0.014106035232543945,
+  "screen_wait": 0.19569897651672363
+ },
+ "updated_utc": "2026-11-27T10:35:45Z",
+ "versions": {
+  "logical_cpus": 4,
+  "machine": "x86_64",
+  "numpy": "2.1.3",
+  "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+  "pymatching": "2.4.0",
+  "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+  "stim": "1.16.0",
+  "torch": "2.11.0+cu130"
+ },
+ "what": "checkpoint of run G-T of measurement G (PLAN_MEDIDA_G.md), written after every block; g_summary.py makes g_results.json and G_SUMMARY.txt from it and from what the vendor step left"
+}

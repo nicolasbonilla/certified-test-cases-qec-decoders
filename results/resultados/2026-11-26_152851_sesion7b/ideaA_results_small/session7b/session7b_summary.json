@@ -1,0 +1,6681 @@
+{
+  "candidates": {
+    "complete": true,
+    "evaluated": 148,
+    "not_evaluated_family": {
+      "T17-SHIFT": 41
+    },
+    "planned": 148
+  },
+  "candidates_file_sha256": "424a9d40fb9c79a62fb017f2634ba24c6a30ce2dd627dceeb1695b2b3facc6e9",
+  "code_hash": "544e8549b1b143e878224e482199fe90fc5bfbc518f8283fc9e3daecc54aed20",
+  "counted_after_being_made": {
+    "any": false,
+    "record": null,
+    "rows_counted_after_being_made": 0,
+    "rows_that_could_not_be_counted": 0
+  },
+  "counted_apart": "nothing: every forward pass of this session was counted in the ledger before it was made (plan section 3)",
+  "declared_earlier_runs": "1",
+  "distance": 21,
+  "exit_code": 21,
+  "exit_meaning": "AT LEAST ONE FAILING SET CERTIFIED AT p = 0.006 (R4.2, R4.3 and R4.4 hold)",
+  "flags": [
+    "NVIDIA's repository was cloned at the pinned commit; NVIDIA's code runs on the hit rows only (no zero-syndrome row, no calibration row), at p = 0.006 only, with the machine's own cuBLAS setting (CUBLAS_WORKSPACE_CONFIG not set)"
+  ],
+  "gate": {
+    "bases": {
+      "X": {
+        "circuit_sha256": {
+          "0.003": "eb9f10052adff3aa7cd12470b18466c84b48c5cf0cbe8f0cbcfb8314f0963701",
+          "0.006": "da496b30871ffb849554a2a43b76b2f75e76d060135764015cb4436f7570bec6"
+        },
+        "num_mechanisms": 185029,
+        "path_1": [
+          3811,
+          3782,
+          4271,
+          4694,
+          5117,
+          5540,
+          5963,
+          6386,
+          6809,
+          7232,
+          7655,
+          8078,
+          8501,
+          8924,
+          9347,
+          9770,
+          10193,
+          10616,
+          11039,
+          11462,
+          11810
+        ],
+        "path_1_computed_again (information)": "equal",
+        "path_1_ends (information)": {
+          "position_0": "X check at (2, 2), round 1",
+          "position_20": "X check at (40, 40), round 1"
+        },
+        "path_1_rounds": [
+          1
+        ]
+      },
+      "Z": {
+        "circuit_sha256": {
+          "0.003": "4baaa2ea75cf25a21283a3d8e4c6c5ef70f28d5bce9c8634db0a0bb1797bae13",
+          "0.006": "44302019e530f6c769d4030b3fd4ab98f847652a1a5097dd829729fbb427a47b"
+        },
+        "num_mechanisms": 185028,
+        "path_1": [
+          14133,
+          14043,
+          13929,
+          13820,
+          13706,
+          13597,
+          13483,
+          13374,
+          13260,
+          13151,
+          13037,
+          12928,
+          12814,
+          12705,
+          12591,
+          12482,
+          12368,
+          12259,
+          12144,
+          12045,
+          12054
+        ],
+        "path_1_computed_again (information)": "equal",
+        "path_1_ends (information)": {
+          "position_0": "Z check at (38, 40), round 1",
+          "position_20": "Z check at (4, 2), round 1"
+        },
+        "path_1_rounds": [
+          1
+        ]
+      }
+    },
+    "passed": true,
+    "rule2": {
+      "counted": "in the ledger of rule 3 (use rule2_zero_syndrome), before each pass",
+      "decisions_on": {
+        "X": 0,
+        "Z": 0
+      },
+      "fires": false,
+      "my_copy_f64": {
+        "X": {
+          "largest_decision_logit": -4.695283430531981,
+          "largest_logit_any_voxel": -4.695283430531981,
+          "n_decisions_on": 0,
+          "n_never_read_cells_on": 0,
+          "n_read_only_cells_on": 0,
+          "pre_L": 0,
+          "read_voxels_on": [],
+          "residual_weight": 0,
+          "smallest_abs_decision_logit": 4.695283430531981
+        },
+        "Z": {
+          "largest_decision_logit": -4.754427134737131,
+          "largest_logit_any_voxel": -4.754427134737131,
+          "n_decisions_on": 0,
+          "n_never_read_cells_on": 0,
+          "n_read_only_cells_on": 0,
+          "pre_L": 0,
+          "read_voxels_on": [],
+          "residual_weight": 0,
+          "smallest_abs_decision_logit": 4.754427134737131
+        }
+      }
+    }
+  },
+  "hits": [
+    {
+      "basis": "X",
+      "candidate": "s7:P21-T:X:189",
+      "certified_at_p0.006": true,
+      "family": "P21-T",
+      "file_index": 164,
+      "id": "d21:X:164",
+      "margin_f64": 0.9823665489909852,
+      "members": [
+        7655,
+        8078,
+        8501,
+        9770,
+        10193,
+        10616,
+        11462
+      ],
+      "n_faults": 7,
+      "not_decided_at": [],
+      "per_p": {
+        "0.003": {
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.3": null,
+            "R4.4": null
+          },
+          "two_proofs": true
+        },
+        "0.006": {
+          "R4.2": true,
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "certified": true,
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.2": null,
+            "R4.3": null,
+            "R4.4": null
+          },
+          "r42_information": {
+            "confirmed_as_shipped": true,
+            "note": null
+          },
+          "two_proofs": true
+        }
+      },
+      "positions_on_path_1": [
+        10,
+        11,
+        12,
+        15,
+        16,
+        17,
+        19
+      ],
+      "prediction": "fails",
+      "r42_does_not_hold": false,
+      "r43_min_margin_over_radius": 24986259.343163975,
+      "record": 164,
+      "residual_weight": 1,
+      "source": "d17:X:189",
+      "symptom_weight": 6,
+      "two_proofs_at": [
+        "0.006",
+        "0.003"
+      ]
+    },
+    {
+      "basis": "X",
+      "candidate": "s7:P21-T:X:870",
+      "certified_at_p0.006": true,
+      "family": "P21-T",
+      "file_index": 173,
+      "id": "d21:X:173",
+      "margin_f64": 0.6380433891683617,
+      "members": [
+        7655,
+        8078,
+        8501,
+        9770,
+        10193,
+        10616,
+        11810
+      ],
+      "n_faults": 7,
+      "not_decided_at": [],
+      "per_p": {
+        "0.003": {
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.3": null,
+            "R4.4": null
+          },
+          "two_proofs": true
+        },
+        "0.006": {
+          "R4.2": true,
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "certified": true,
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.2": null,
+            "R4.3": null,
+            "R4.4": null
+          },
+          "r42_information": {
+            "confirmed_as_shipped": true,
+            "note": null
+          },
+          "two_proofs": true
+        }
+      },
+      "positions_on_path_1": [
+        10,
+        11,
+        12,
+        15,
+        16,
+        17,
+        20
+      ],
+      "prediction": "fails",
+      "r42_does_not_hold": false,
+      "r43_min_margin_over_radius": 24986259.343163975,
+      "record": 173,
+      "residual_weight": 1,
+      "source": "d17:X:870",
+      "symptom_weight": 5,
+      "two_proofs_at": [
+        "0.006",
+        "0.003"
+      ]
+    },
+    {
+      "basis": "Z",
+      "candidate": "s7:P21-T:Z:110",
+      "certified_at_p0.006": true,
+      "family": "P21-T",
+      "file_index": 174,
+      "id": "d21:Z:174",
+      "margin_f64": 1.315678375624375,
+      "members": [
+        13037,
+        13151,
+        13260,
+        13483,
+        13820,
+        13929,
+        14133
+      ],
+      "n_faults": 7,
+      "not_decided_at": [],
+      "per_p": {
+        "0.003": {
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.3": null,
+            "R4.4": null
+          },
+          "two_proofs": true
+        },
+        "0.006": {
+          "R4.2": true,
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "certified": true,
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.2": null,
+            "R4.3": null,
+            "R4.4": null
+          },
+          "r42_information": {
+            "confirmed_as_shipped": true,
+            "note": null
+          },
+          "two_proofs": true
+        }
+      },
+      "positions_on_path_1": [
+        0,
+        2,
+        3,
+        6,
+        8,
+        9,
+        10
+      ],
+      "prediction": "fails",
+      "r42_does_not_hold": false,
+      "r43_min_margin_over_radius": 28617781.52058678,
+      "record": 174,
+      "residual_weight": 1,
+      "source": "d17:Z:110",
+      "symptom_weight": 7,
+      "two_proofs_at": [
+        "0.006",
+        "0.003"
+      ]
+    },
+    {
+      "basis": "Z",
+      "candidate": "s7:P21-T:Z:211",
+      "certified_at_p0.006": true,
+      "family": "P21-T",
+      "file_index": 175,
+      "id": "d21:Z:175",
+      "margin_f64": 1.1015744986571052,
+      "members": [
+        12054,
+        12259,
+        12368,
+        12591,
+        12814,
+        12928,
+        13037
+      ],
+      "n_faults": 7,
+      "not_decided_at": [],
+      "per_p": {
+        "0.003": {
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.3": null,
+            "R4.4": null
+          },
+          "two_proofs": true
+        },
+        "0.006": {
+          "R4.2": true,
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "certified": true,
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.2": null,
+            "R4.3": null,
+            "R4.4": null
+          },
+          "r42_information": {
+            "confirmed_as_shipped": true,
+            "note": null
+          },
+          "two_proofs": true
+        }
+      },
+      "positions_on_path_1": [
+        10,
+        11,
+        12,
+        14,
+        16,
+        17,
+        20
+      ],
+      "prediction": "fails",
+      "r42_does_not_hold": false,
+      "r43_min_margin_over_radius": 26638712.18762806,
+      "record": 175,
+      "residual_weight": 1,
+      "source": "d17:Z:211",
+      "symptom_weight": 7,
+      "two_proofs_at": [
+        "0.006",
+        "0.003"
+      ]
+    },
+    {
+      "basis": "Z",
+      "candidate": "s7:P21-T:Z:779",
+      "certified_at_p0.006": true,
+      "family": "P21-T",
+      "file_index": 187,
+      "id": "d21:Z:187",
+      "margin_f64": 0.30888330958188503,
+      "members": [
+        12045,
+        12144,
+        12368,
+        12591,
+        12705,
+        12928,
+        13037
+      ],
+      "n_faults": 7,
+      "not_decided_at": [],
+      "per_p": {
+        "0.003": {
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.3": null,
+            "R4.4": null
+          },
+          "two_proofs": true
+        },
+        "0.006": {
+          "R4.2": true,
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "certified": true,
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.2": null,
+            "R4.3": null,
+            "R4.4": null
+          },
+          "r42_information": {
+            "confirmed_as_shipped": true,
+            "note": null
+          },
+          "two_proofs": true
+        }
+      },
+      "positions_on_path_1": [
+        10,
+        11,
+        13,
+        14,
+        16,
+        18,
+        19
+      ],
+      "prediction": "fails",
+      "r42_does_not_hold": false,
+      "r43_min_margin_over_radius": 7779515.025327352,
+      "record": 187,
+      "residual_weight": 1,
+      "source": "d17:Z:779",
+      "symptom_weight": 8,
+      "two_proofs_at": [
+        "0.006",
+        "0.003"
+      ]
+    },
+    {
+      "basis": "Z",
+      "candidate": "s7:P21-T:Z:933",
+      "certified_at_p0.006": true,
+      "family": "P21-T",
+      "file_index": 188,
+      "id": "d21:Z:188",
+      "margin_f64": 0.30888330958188503,
+      "members": [
+        12045,
+        12259,
+        12368,
+        12591,
+        12705,
+        12928,
+        13037
+      ],
+      "n_faults": 7,
+      "not_decided_at": [],
+      "per_p": {
+        "0.003": {
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.3": null,
+            "R4.4": null
+          },
+          "two_proofs": true
+        },
+        "0.006": {
+          "R4.2": true,
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "certified": true,
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.2": null,
+            "R4.3": null,
+            "R4.4": null
+          },
+          "r42_information": {
+            "confirmed_as_shipped": true,
+            "note": null
+          },
+          "two_proofs": true
+        }
+      },
+      "positions_on_path_1": [
+        10,
+        11,
+        13,
+        14,
+        16,
+        17,
+        19
+      ],
+      "prediction": "fails",
+      "r42_does_not_hold": false,
+      "r43_min_margin_over_radius": 7779515.025327352,
+      "record": 188,
+      "residual_weight": 1,
+      "source": "d17:Z:933",
+      "symptom_weight": 8,
+      "two_proofs_at": [
+        "0.006",
+        "0.003"
+      ]
+    },
+    {
+      "basis": "X",
+      "candidate": "s7:P21-E2:X:7848",
+      "certified_at_p0.006": true,
+      "family": "P21-E2",
+      "file_index": 2,
+      "id": "d21:X:2",
+      "margin_f64": 1.317454507063075,
+      "members": [
+        3782,
+        3811,
+        5117,
+        5540,
+        6386,
+        6809,
+        7232,
+        7655
+      ],
+      "n_faults": 8,
+      "not_decided_at": [],
+      "per_p": {
+        "0.003": {
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.3": null,
+            "R4.4": null
+          },
+          "two_proofs": true
+        },
+        "0.006": {
+          "R4.2": true,
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "certified": true,
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.2": null,
+            "R4.3": null,
+            "R4.4": null
+          },
+          "r42_information": {
+            "confirmed_as_shipped": true,
+            "note": null
+          },
+          "two_proofs": true
+        }
+      },
+      "positions_on_path_1": [
+        0,
+        1,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10
+      ],
+      "prediction": "fails",
+      "r42_does_not_hold": false,
+      "r43_min_margin_over_radius": 42518366.95261147,
+      "record": 2,
+      "residual_weight": 1,
+      "source": "d17:X:7848",
+      "symptom_weight": 5,
+      "two_proofs_at": [
+        "0.006",
+        "0.003"
+      ]
+    },
+    {
+      "basis": "X",
+      "candidate": "s7:P21-E2:X:8849",
+      "certified_at_p0.006": true,
+      "family": "P21-E2",
+      "file_index": 6,
+      "id": "d21:X:6",
+      "margin_f64": 1.317454507063075,
+      "members": [
+        3811,
+        4271,
+        5117,
+        5540,
+        6386,
+        6809,
+        7232,
+        7655
+      ],
+      "n_faults": 8,
+      "not_decided_at": [],
+      "per_p": {
+        "0.003": {
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.3": null,
+            "R4.4": null
+          },
+          "two_proofs": true
+        },
+        "0.006": {
+          "R4.2": true,
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "certified": true,
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.2": null,
+            "R4.3": null,
+            "R4.4": null
+          },
+          "r42_information": {
+            "confirmed_as_shipped": true,
+            "note": null
+          },
+          "two_proofs": true
+        }
+      },
+      "positions_on_path_1": [
+        0,
+        2,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10
+      ],
+      "prediction": "fails",
+      "r42_does_not_hold": false,
+      "r43_min_margin_over_radius": 42518366.95261147,
+      "record": 6,
+      "residual_weight": 1,
+      "source": "d17:X:8849",
+      "symptom_weight": 7,
+      "two_proofs_at": [
+        "0.006",
+        "0.003"
+      ]
+    },
+    {
+      "basis": "X",
+      "candidate": "s7:P21-E2:X:8894",
+      "certified_at_p0.006": true,
+      "family": "P21-E2",
+      "file_index": 10,
+      "id": "d21:X:10",
+      "margin_f64": 0.31958943440501586,
+      "members": [
+        3811,
+        4271,
+        5117,
+        5963,
+        6386,
+        6809,
+        7232,
+        7655
+      ],
+      "n_faults": 8,
+      "not_decided_at": [],
+      "per_p": {
+        "0.003": {
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.3": null,
+            "R4.4": null
+          },
+          "two_proofs": true
+        },
+        "0.006": {
+          "R4.2": true,
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "certified": true,
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.2": null,
+            "R4.3": null,
+            "R4.4": null
+          },
+          "r42_information": {
+            "confirmed_as_shipped": true,
+            "note": null
+          },
+          "two_proofs": true
+        }
+      },
+      "positions_on_path_1": [
+        0,
+        2,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "prediction": "fails",
+      "r42_does_not_hold": false,
+      "r43_min_margin_over_radius": 16012437.736679778,
+      "record": 10,
+      "residual_weight": 1,
+      "source": "d17:X:8894",
+      "symptom_weight": 7,
+      "two_proofs_at": [
+        "0.006",
+        "0.003"
+      ]
+    },
+    {
+      "basis": "X",
+      "candidate": "s7:P21-E2:X:9564",
+      "certified_at_p0.006": true,
+      "family": "P21-E2",
+      "file_index": 14,
+      "id": "d21:X:14",
+      "margin_f64": 1.317454507063075,
+      "members": [
+        3811,
+        4694,
+        5117,
+        5540,
+        6386,
+        6809,
+        7232,
+        7655
+      ],
+      "n_faults": 8,
+      "not_decided_at": [],
+      "per_p": {
+        "0.003": {
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.3": null,
+            "R4.4": null
+          },
+          "two_proofs": true
+        },
+        "0.006": {
+          "R4.2": true,
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "certified": true,
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.2": null,
+            "R4.3": null,
+            "R4.4": null
+          },
+          "r42_information": {
+            "confirmed_as_shipped": true,
+            "note": null
+          },
+          "two_proofs": true
+        }
+      },
+      "positions_on_path_1": [
+        0,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10
+      ],
+      "prediction": "fails",
+      "r42_does_not_hold": false,
+      "r43_min_margin_over_radius": 42518366.95261147,
+      "record": 14,
+      "residual_weight": 1,
+      "source": "d17:X:9564",
+      "symptom_weight": 5,
+      "two_proofs_at": [
+        "0.006",
+        "0.003"
+      ]
+    },
+    {
+      "basis": "X",
+      "candidate": "s7:P21-E2:X:9609",
+      "certified_at_p0.006": true,
+      "family": "P21-E2",
+      "file_index": 18,
+      "id": "d21:X:18",
+      "margin_f64": 1.3192371410621802,
+      "members": [
+        3811,
+        4694,
+        5117,
+        5963,
+        6386,
+        6809,
+        7232,
+        7655
+      ],
+      "n_faults": 8,
+      "not_decided_at": [],
+      "per_p": {
+        "0.003": {
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.3": null,
+            "R4.4": null
+          },
+          "two_proofs": true
+        },
+        "0.006": {
+          "R4.2": true,
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "certified": true,
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.2": null,
+            "R4.3": null,
+            "R4.4": null
+          },
+          "r42_information": {
+            "confirmed_as_shipped": true,
+            "note": null
+          },
+          "two_proofs": true
+        }
+      },
+      "positions_on_path_1": [
+        0,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "prediction": "fails",
+      "r42_does_not_hold": false,
+      "r43_min_margin_over_radius": 42554419.04926975,
+      "record": 18,
+      "residual_weight": 1,
+      "source": "d17:X:9609",
+      "symptom_weight": 5,
+      "two_proofs_at": [
+        "0.006",
+        "0.003"
+      ]
+    },
+    {
+      "basis": "X",
+      "candidate": "s7:P21-E2:X:11852",
+      "certified_at_p0.006": true,
+      "family": "P21-E2",
+      "file_index": 22,
+      "id": "d21:X:22",
+      "margin_f64": 1.317454507063075,
+      "members": [
+        3782,
+        4271,
+        5117,
+        5540,
+        6386,
+        6809,
+        7232,
+        7655
+      ],
+      "n_faults": 8,
+      "not_decided_at": [],
+      "per_p": {
+        "0.003": {
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.3": null,
+            "R4.4": null
+          },
+          "two_proofs": true
+        },
+        "0.006": {
+          "R4.2": true,
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "certified": true,
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.2": null,
+            "R4.3": null,
+            "R4.4": null
+          },
+          "r42_information": {
+            "confirmed_as_shipped": true,
+            "note": null
+          },
+          "two_proofs": true
+        }
+      },
+      "positions_on_path_1": [
+        1,
+        2,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10
+      ],
+      "prediction": "fails",
+      "r42_does_not_hold": false,
+      "r43_min_margin_over_radius": 42518366.95261147,
+      "record": 22,
+      "residual_weight": 1,
+      "source": "d17:X:11852",
+      "symptom_weight": 6,
+      "two_proofs_at": [
+        "0.006",
+        "0.003"
+      ]
+    },
+    {
+      "basis": "X",
+      "candidate": "s7:P21-E2:X:11897",
+      "certified_at_p0.006": true,
+      "family": "P21-E2",
+      "file_index": 26,
+      "id": "d21:X:26",
+      "margin_f64": 1.3192371410621802,
+      "members": [
+        3782,
+        4271,
+        5117,
+        5963,
+        6386,
+        6809,
+        7232,
+        7655
+      ],
+      "n_faults": 8,
+      "not_decided_at": [],
+      "per_p": {
+        "0.003": {
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.3": null,
+            "R4.4": null
+          },
+          "two_proofs": true
+        },
+        "0.006": {
+          "R4.2": true,
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "certified": true,
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.2": null,
+            "R4.3": null,
+            "R4.4": null
+          },
+          "r42_information": {
+            "confirmed_as_shipped": true,
+            "note": null
+          },
+          "two_proofs": true
+        }
+      },
+      "positions_on_path_1": [
+        1,
+        2,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "prediction": "fails",
+      "r42_does_not_hold": false,
+      "r43_min_margin_over_radius": 42554419.04926975,
+      "record": 26,
+      "residual_weight": 1,
+      "source": "d17:X:11897",
+      "symptom_weight": 6,
+      "two_proofs_at": [
+        "0.006",
+        "0.003"
+      ]
+    },
+    {
+      "basis": "X",
+      "candidate": "s7:P21-E2:X:12567",
+      "certified_at_p0.006": true,
+      "family": "P21-E2",
+      "file_index": 30,
+      "id": "d21:X:30",
+      "margin_f64": 1.317454507063075,
+      "members": [
+        3782,
+        4694,
+        5117,
+        5540,
+        6386,
+        6809,
+        7232,
+        7655
+      ],
+      "n_faults": 8,
+      "not_decided_at": [],
+      "per_p": {
+        "0.003": {
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.3": null,
+            "R4.4": null
+          },
+          "two_proofs": true
+        },
+        "0.006": {
+          "R4.2": true,
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "certified": true,
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.2": null,
+            "R4.3": null,
+            "R4.4": null
+          },
+          "r42_information": {
+            "confirmed_as_shipped": true,
+            "note": null
+          },
+          "two_proofs": true
+        }
+      },
+      "positions_on_path_1": [
+        1,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10
+      ],
+      "prediction": "fails",
+      "r42_does_not_hold": false,
+      "r43_min_margin_over_radius": 42518366.95261147,
+      "record": 30,
+      "residual_weight": 1,
+      "source": "d17:X:12567",
+      "symptom_weight": 6,
+      "two_proofs_at": [
+        "0.006",
+        "0.003"
+      ]
+    },
+    {
+      "basis": "X",
+      "candidate": "s7:P21-E2:X:12612",
+      "certified_at_p0.006": true,
+      "family": "P21-E2",
+      "file_index": 34,
+      "id": "d21:X:34",
+      "margin_f64": 1.3192371410621802,
+      "members": [
+        3782,
+        4694,
+        5117,
+        5963,
+        6386,
+        6809,
+        7232,
+        7655
+      ],
+      "n_faults": 8,
+      "not_decided_at": [],
+      "per_p": {
+        "0.003": {
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.3": null,
+            "R4.4": null
+          },
+          "two_proofs": true
+        },
+        "0.006": {
+          "R4.2": true,
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "certified": true,
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.2": null,
+            "R4.3": null,
+            "R4.4": null
+          },
+          "r42_information": {
+            "confirmed_as_shipped": true,
+            "note": null
+          },
+          "two_proofs": true
+        }
+      },
+      "positions_on_path_1": [
+        1,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "prediction": "fails",
+      "r42_does_not_hold": false,
+      "r43_min_margin_over_radius": 42554419.04926975,
+      "record": 34,
+      "residual_weight": 1,
+      "source": "d17:X:12612",
+      "symptom_weight": 6,
+      "two_proofs_at": [
+        "0.006",
+        "0.003"
+      ]
+    },
+    {
+      "basis": "X",
+      "candidate": "s7:P21-E2:X:19491",
+      "certified_at_p0.006": true,
+      "family": "P21-E2",
+      "file_index": 38,
+      "id": "d21:X:38",
+      "margin_f64": 1.3192371410621802,
+      "members": [
+        7655,
+        8078,
+        8501,
+        8924,
+        9347,
+        10193,
+        10616,
+        11462
+      ],
+      "n_faults": 8,
+      "not_decided_at": [],
+      "per_p": {
+        "0.003": {
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.3": null,
+            "R4.4": null
+          },
+          "two_proofs": true
+        },
+        "0.006": {
+          "R4.2": true,
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "certified": true,
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.2": null,
+            "R4.3": null,
+            "R4.4": null
+          },
+          "r42_information": {
+            "confirmed_as_shipped": true,
+            "note": null
+          },
+          "two_proofs": true
+        }
+      },
+      "positions_on_path_1": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        16,
+        17,
+        19
+      ],
+      "prediction": "fails",
+      "r42_does_not_hold": false,
+      "r43_min_margin_over_radius": 42554419.04926975,
+      "record": 38,
+      "residual_weight": 1,
+      "source": "d17:X:19491",
+      "symptom_weight": 6,
+      "two_proofs_at": [
+        "0.006",
+        "0.003"
+      ]
+    },
+    {
+      "basis": "X",
+      "candidate": "s7:P21-E2:X:19492",
+      "certified_at_p0.006": true,
+      "family": "P21-E2",
+      "file_index": 42,
+      "id": "d21:X:42",
+      "margin_f64": 0.6380433891683617,
+      "members": [
+        7655,
+        8078,
+        8501,
+        8924,
+        9347,
+        10193,
+        10616,
+        11810
+      ],
+      "n_faults": 8,
+      "not_decided_at": [],
+      "per_p": {
+        "0.003": {
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.3": null,
+            "R4.4": null
+          },
+          "two_proofs": true
+        },
+        "0.006": {
+          "R4.2": true,
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "certified": true,
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.2": null,
+            "R4.3": null,
+            "R4.4": null
+          },
+          "r42_information": {
+            "confirmed_as_shipped": true,
+            "note": null
+          },
+          "two_proofs": true
+        }
+      },
+      "positions_on_path_1": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        16,
+        17,
+        20
+      ],
+      "prediction": "fails",
+      "r42_does_not_hold": false,
+      "r43_min_margin_over_radius": 35930877.6579992,
+      "record": 42,
+      "residual_weight": 1,
+      "source": "d17:X:19492",
+      "symptom_weight": 5,
+      "two_proofs_at": [
+        "0.006",
+        "0.003"
+      ]
+    },
+    {
+      "basis": "X",
+      "candidate": "s7:P21-E2:X:19493",
+      "certified_at_p0.006": true,
+      "family": "P21-E2",
+      "file_index": 46,
+      "id": "d21:X:46",
+      "margin_f64": 1.3192371410621802,
+      "members": [
+        7655,
+        8078,
+        8501,
+        8924,
+        9347,
+        10193,
+        11039,
+        11462
+      ],
+      "n_faults": 8,
+      "not_decided_at": [],
+      "per_p": {
+        "0.003": {
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.3": null,
+            "R4.4": null
+          },
+          "two_proofs": true
+        },
+        "0.006": {
+          "R4.2": true,
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "certified": true,
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.2": null,
+            "R4.3": null,
+            "R4.4": null
+          },
+          "r42_information": {
+            "confirmed_as_shipped": true,
+            "note": null
+          },
+          "two_proofs": true
+        }
+      },
+      "positions_on_path_1": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        16,
+        18,
+        19
+      ],
+      "prediction": "fails",
+      "r42_does_not_hold": false,
+      "r43_min_margin_over_radius": 42554419.04926975,
+      "record": 46,
+      "residual_weight": 1,
+      "source": "d17:X:19493",
+      "symptom_weight": 6,
+      "two_proofs_at": [
+        "0.006",
+        "0.003"
+      ]
+    },
+    {
+      "basis": "X",
+      "candidate": "s7:P21-E2:X:19494",
+      "certified_at_p0.006": true,
+      "family": "P21-E2",
+      "file_index": 50,
+      "id": "d21:X:50",
+      "margin_f64": 1.0921772517639798,
+      "members": [
+        7655,
+        8078,
+        8501,
+        8924,
+        9347,
+        10193,
+        11039,
+        11810
+      ],
+      "n_faults": 8,
+      "not_decided_at": [],
+      "per_p": {
+        "0.003": {
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.3": null,
+            "R4.4": null
+          },
+          "two_proofs": true
+        },
+        "0.006": {
+          "R4.2": true,
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "certified": true,
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.2": null,
+            "R4.3": null,
+            "R4.4": null
+          },
+          "r42_information": {
+            "confirmed_as_shipped": true,
+            "note": null
+          },
+          "two_proofs": true
+        }
+      },
+      "positions_on_path_1": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        16,
+        18,
+        20
+      ],
+      "prediction": "fails",
+      "r42_does_not_hold": false,
+      "r43_min_margin_over_radius": 33098562.641632296,
+      "record": 50,
+      "residual_weight": 1,
+      "source": "d17:X:19494",
+      "symptom_weight": 7,
+      "two_proofs_at": [
+        "0.006",
+        "0.003"
+      ]
+    },
+    {
+      "basis": "X",
+      "candidate": "s7:P21-E2:X:19495",
+      "certified_at_p0.006": true,
+      "family": "P21-E2",
+      "file_index": 54,
+      "id": "d21:X:54",
+      "margin_f64": 1.3192371410621802,
+      "members": [
+        7655,
+        8078,
+        8501,
+        8924,
+        9347,
+        10193,
+        11462,
+        11810
+      ],
+      "n_faults": 8,
+      "not_decided_at": [],
+      "per_p": {
+        "0.003": {
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.3": null,
+            "R4.4": null
+          },
+          "two_proofs": true
+        },
+        "0.006": {
+          "R4.2": true,
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "certified": true,
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.2": null,
+            "R4.3": null,
+            "R4.4": null
+          },
+          "r42_information": {
+            "confirmed_as_shipped": true,
+            "note": null
+          },
+          "two_proofs": true
+        }
+      },
+      "positions_on_path_1": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        16,
+        19,
+        20
+      ],
+      "prediction": "fails",
+      "r42_does_not_hold": false,
+      "r43_min_margin_over_radius": 36553802.83351049,
+      "record": 54,
+      "residual_weight": 1,
+      "source": "d17:X:19495",
+      "symptom_weight": 5,
+      "two_proofs_at": [
+        "0.006",
+        "0.003"
+      ]
+    },
+    {
+      "basis": "X",
+      "candidate": "s7:P21-E2:X:19496",
+      "certified_at_p0.006": true,
+      "family": "P21-E2",
+      "file_index": 58,
+      "id": "d21:X:58",
+      "margin_f64": 1.3192371410621802,
+      "members": [
+        7655,
+        8078,
+        8501,
+        8924,
+        9347,
+        10616,
+        11039,
+        11462
+      ],
+      "n_faults": 8,
+      "not_decided_at": [],
+      "per_p": {
+        "0.003": {
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.3": null,
+            "R4.4": null
+          },
+          "two_proofs": true
+        },
+        "0.006": {
+          "R4.2": true,
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "certified": true,
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.2": null,
+            "R4.3": null,
+            "R4.4": null
+          },
+          "r42_information": {
+            "confirmed_as_shipped": true,
+            "note": null
+          },
+          "two_proofs": true
+        }
+      },
+      "positions_on_path_1": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        17,
+        18,
+        19
+      ],
+      "prediction": "fails",
+      "r42_does_not_hold": false,
+      "r43_min_margin_over_radius": 42554419.04926975,
+      "record": 58,
+      "residual_weight": 1,
+      "source": "d17:X:19496",
+      "symptom_weight": 4,
+      "two_proofs_at": [
+        "0.006",
+        "0.003"
+      ]
+    },
+    {
+      "basis": "X",
+      "candidate": "s7:P21-E2:X:19497",
+      "certified_at_p0.006": true,
+      "family": "P21-E2",
+      "file_index": 62,
+      "id": "d21:X:62",
+      "margin_f64": 1.3192371410621802,
+      "members": [
+        7655,
+        8078,
+        8501,
+        8924,
+        9347,
+        10616,
+        11039,
+        11810
+      ],
+      "n_faults": 8,
+      "not_decided_at": [],
+      "per_p": {
+        "0.003": {
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.3": null,
+            "R4.4": null
+          },
+          "two_proofs": true
+        },
+        "0.006": {
+          "R4.2": true,
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "certified": true,
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.2": null,
+            "R4.3": null,
+            "R4.4": null
+          },
+          "r42_information": {
+            "confirmed_as_shipped": true,
+            "note": null
+          },
+          "two_proofs": true
+        }
+      },
+      "positions_on_path_1": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        17,
+        18,
+        20
+      ],
+      "prediction": "fails",
+      "r42_does_not_hold": false,
+      "r43_min_margin_over_radius": 42124994.40942903,
+      "record": 62,
+      "residual_weight": 1,
+      "source": "d17:X:19497",
+      "symptom_weight": 5,
+      "two_proofs_at": [
+        "0.006",
+        "0.003"
+      ]
+    },
+    {
+      "basis": "X",
+      "candidate": "s7:P21-E2:X:19501",
+      "certified_at_p0.006": true,
+      "family": "P21-E2",
+      "file_index": 66,
+      "id": "d21:X:66",
+      "margin_f64": 1.319850791805767,
+      "members": [
+        7655,
+        8078,
+        8501,
+        8924,
+        9770,
+        10193,
+        10616,
+        11462
+      ],
+      "n_faults": 8,
+      "not_decided_at": [],
+      "per_p": {
+        "0.003": {
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.3": null,
+            "R4.4": null
+          },
+          "two_proofs": true
+        },
+        "0.006": {
+          "R4.2": true,
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "certified": true,
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.2": null,
+            "R4.3": null,
+            "R4.4": null
+          },
+          "r42_information": {
+            "confirmed_as_shipped": true,
+            "note": null
+          },
+          "two_proofs": true
+        }
+      },
+      "positions_on_path_1": [
+        10,
+        11,
+        12,
+        13,
+        15,
+        16,
+        17,
+        19
+      ],
+      "prediction": "fails",
+      "r42_does_not_hold": false,
+      "r43_min_margin_over_radius": 42576891.1506752,
+      "record": 66,
+      "residual_weight": 1,
+      "source": "d17:X:19501",
+      "symptom_weight": 6,
+      "two_proofs_at": [
+        "0.006",
+        "0.003"
+      ]
+    },
+    {
+      "basis": "X",
+      "candidate": "s7:P21-E2:X:19502",
+      "certified_at_p0.006": true,
+      "family": "P21-E2",
+      "file_index": 70,
+      "id": "d21:X:70",
+      "margin_f64": 0.6380433891683617,
+      "members": [
+        7655,
+        8078,
+        8501,
+        8924,
+        9770,
+        10193,
+        10616,
+        11810
+      ],
+      "n_faults": 8,
+      "not_decided_at": [],
+      "per_p": {
+        "0.003": {
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.3": null,
+            "R4.4": null
+          },
+          "two_proofs": true
+        },
+        "0.006": {
+          "R4.2": true,
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "certified": true,
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.2": null,
+            "R4.3": null,
+            "R4.4": null
+          },
+          "r42_information": {
+            "confirmed_as_shipped": true,
+            "note": null
+          },
+          "two_proofs": true
+        }
+      },
+      "positions_on_path_1": [
+        10,
+        11,
+        12,
+        13,
+        15,
+        16,
+        17,
+        20
+      ],
+      "prediction": "fails",
+      "r42_does_not_hold": false,
+      "r43_min_margin_over_radius": 35930877.6579992,
+      "record": 70,
+      "residual_weight": 1,
+      "source": "d17:X:19502",
+      "symptom_weight": 5,
+      "two_proofs_at": [
+        "0.006",
+        "0.003"
+      ]
+    },
+    {
+      "basis": "X",
+      "candidate": "s7:P21-E2:X:19503",
+      "certified_at_p0.006": true,
+      "family": "P21-E2",
+      "file_index": 74,
+      "id": "d21:X:74",
+      "margin_f64": 1.319850791805767,
+      "members": [
+        7655,
+        8078,
+        8501,
+        8924,
+        9770,
+        10193,
+        11039,
+        11462
+      ],
+      "n_faults": 8,
+      "not_decided_at": [],
+      "per_p": {
+        "0.003": {
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.3": null,
+            "R4.4": null
+          },
+          "two_proofs": true
+        },
+        "0.006": {
+          "R4.2": true,
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "certified": true,
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.2": null,
+            "R4.3": null,
+            "R4.4": null
+          },
+          "r42_information": {
+            "confirmed_as_shipped": true,
+            "note": null
+          },
+          "two_proofs": true
+        }
+      },
+      "positions_on_path_1": [
+        10,
+        11,
+        12,
+        13,
+        15,
+        16,
+        18,
+        19
+      ],
+      "prediction": "fails",
+      "r42_does_not_hold": false,
+      "r43_min_margin_over_radius": 42576891.1506752,
+      "record": 74,
+      "residual_weight": 1,
+      "source": "d17:X:19503",
+      "symptom_weight": 6,
+      "two_proofs_at": [
+        "0.006",
+        "0.003"
+      ]
+    },
+    {
+      "basis": "X",
+      "candidate": "s7:P21-E2:X:19504",
+      "certified_at_p0.006": true,
+      "family": "P21-E2",
+      "file_index": 78,
+      "id": "d21:X:78",
+      "margin_f64": 1.319850791805767,
+      "members": [
+        7655,
+        8078,
+        8501,
+        8924,
+        9770,
+        10193,
+        11039,
+        11810
+      ],
+      "n_faults": 8,
+      "not_decided_at": [],
+      "per_p": {
+        "0.003": {
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.3": null,
+            "R4.4": null
+          },
+          "two_proofs": true
+        },
+        "0.006": {
+          "R4.2": true,
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "certified": true,
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.2": null,
+            "R4.3": null,
+            "R4.4": null
+          },
+          "r42_information": {
+            "confirmed_as_shipped": true,
+            "note": null
+          },
+          "two_proofs": true
+        }
+      },
+      "positions_on_path_1": [
+        10,
+        11,
+        12,
+        13,
+        15,
+        16,
+        18,
+        20
+      ],
+      "prediction": "fails",
+      "r42_does_not_hold": false,
+      "r43_min_margin_over_radius": 42576891.1506752,
+      "record": 78,
+      "residual_weight": 1,
+      "source": "d17:X:19504",
+      "symptom_weight": 7,
+      "two_proofs_at": [
+        "0.006",
+        "0.003"
+      ]
+    },
+    {
+      "basis": "X",
+      "candidate": "s7:P21-E2:X:19505",
+      "certified_at_p0.006": true,
+      "family": "P21-E2",
+      "file_index": 82,
+      "id": "d21:X:82",
+      "margin_f64": 1.319850791805767,
+      "members": [
+        7655,
+        8078,
+        8501,
+        8924,
+        9770,
+        10193,
+        11462,
+        11810
+      ],
+      "n_faults": 8,
+      "not_decided_at": [],
+      "per_p": {
+        "0.003": {
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.3": null,
+            "R4.4": null
+          },
+          "two_proofs": true
+        },
+        "0.006": {
+          "R4.2": true,
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "certified": true,
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.2": null,
+            "R4.3": null,
+            "R4.4": null
+          },
+          "r42_information": {
+            "confirmed_as_shipped": true,
+            "note": null
+          },
+          "two_proofs": true
+        }
+      },
+      "positions_on_path_1": [
+        10,
+        11,
+        12,
+        13,
+        15,
+        16,
+        19,
+        20
+      ],
+      "prediction": "fails",
+      "r42_does_not_hold": false,
+      "r43_min_margin_over_radius": 42576891.1506752,
+      "record": 82,
+      "residual_weight": 1,
+      "source": "d17:X:19505",
+      "symptom_weight": 5,
+      "two_proofs_at": [
+        "0.006",
+        "0.003"
+      ]
+    },
+    {
+      "basis": "X",
+      "candidate": "s7:P21-T:X:480",
+      "certified_at_p0.006": true,
+      "family": "P21-T",
+      "file_index": 165,
+      "id": "d21:X:165",
+      "margin_f64": 0.6380433891683617,
+      "members": [
+        5963,
+        7655,
+        8078,
+        8501,
+        9770,
+        10193,
+        10616,
+        11810
+      ],
+      "n_faults": 8,
+      "not_decided_at": [],
+      "per_p": {
+        "0.003": {
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.3": null,
+            "R4.4": null
+          },
+          "two_proofs": true
+        },
+        "0.006": {
+          "R4.2": true,
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "certified": true,
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.2": null,
+            "R4.3": null,
+            "R4.4": null
+          },
+          "r42_information": {
+            "confirmed_as_shipped": true,
+            "note": null
+          },
+          "two_proofs": true
+        }
+      },
+      "positions_on_path_1": [
+        6,
+        10,
+        11,
+        12,
+        15,
+        16,
+        17,
+        20
+      ],
+      "prediction": "fails",
+      "r42_does_not_hold": false,
+      "r43_min_margin_over_radius": 25918111.332184438,
+      "record": 165,
+      "residual_weight": 1,
+      "source": "d17:X:480",
+      "symptom_weight": 7,
+      "two_proofs_at": [
+        "0.006",
+        "0.003"
+      ]
+    },
+    {
+      "basis": "X",
+      "candidate": "s7:P21-T:X:551",
+      "certified_at_p0.006": true,
+      "family": "P21-T",
+      "file_index": 166,
+      "id": "d21:X:166",
+      "margin_f64": 0.6380433891683617,
+      "members": [
+        5117,
+        7655,
+        8078,
+        8924,
+        9347,
+        10193,
+        10616,
+        11810
+      ],
+      "n_faults": 8,
+      "not_decided_at": [],
+      "per_p": {
+        "0.003": {
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.3": null,
+            "R4.4": null
+          },
+          "two_proofs": true
+        },
+        "0.006": {
+          "R4.2": true,
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "certified": true,
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.2": null,
+            "R4.3": null,
+            "R4.4": null
+          },
+          "r42_information": {
+            "confirmed_as_shipped": true,
+            "note": null
+          },
+          "two_proofs": true
+        }
+      },
+      "positions_on_path_1": [
+        4,
+        10,
+        11,
+        13,
+        14,
+        16,
+        17,
+        20
+      ],
+      "prediction": "fails",
+      "r42_does_not_hold": false,
+      "r43_min_margin_over_radius": 35930877.6579992,
+      "record": 166,
+      "residual_weight": 1,
+      "source": "d17:X:551",
+      "symptom_weight": 9,
+      "two_proofs_at": [
+        "0.006",
+        "0.003"
+      ]
+    },
+    {
+      "basis": "X",
+      "candidate": "s7:P21-T:X:568",
+      "certified_at_p0.006": true,
+      "family": "P21-T",
+      "file_index": 167,
+      "id": "d21:X:167",
+      "margin_f64": 0.2008788952508529,
+      "members": [
+        3811,
+        4694,
+        5117,
+        5540,
+        5963,
+        6809,
+        7232,
+        8078
+      ],
+      "n_faults": 8,
+      "not_decided_at": [],
+      "per_p": {
+        "0.003": {
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.3": null,
+            "R4.4": null
+          },
+          "two_proofs": true
+        },
+        "0.006": {
+          "R4.2": true,
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "certified": true,
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.2": null,
+            "R4.3": null,
+            "R4.4": null
+          },
+          "r42_information": {
+            "confirmed_as_shipped": true,
+            "note": null
+          },
+          "two_proofs": true
+        }
+      },
+      "positions_on_path_1": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        11
+      ],
+      "prediction": "fails",
+      "r42_does_not_hold": false,
+      "r43_min_margin_over_radius": 4545033.459922183,
+      "record": 167,
+      "residual_weight": 1,
+      "source": "d17:X:568",
+      "symptom_weight": 7,
+      "two_proofs_at": [
+        "0.006",
+        "0.003"
+      ]
+    },
+    {
+      "basis": "X",
+      "candidate": "s7:P21-T:X:585",
+      "certified_at_p0.006": true,
+      "family": "P21-T",
+      "file_index": 168,
+      "id": "d21:X:168",
+      "margin_f64": 0.9381514507565734,
+      "members": [
+        3782,
+        3811,
+        4694,
+        5963,
+        6386,
+        6809,
+        7232,
+        8078
+      ],
+      "n_faults": 8,
+      "not_decided_at": [],
+      "per_p": {
+        "0.003": {
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.3": null,
+            "R4.4": null
+          },
+          "two_proofs": true
+        },
+        "0.006": {
+          "R4.2": true,
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "certified": true,
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.2": null,
+            "R4.3": null,
+            "R4.4": null
+          },
+          "r42_information": {
+            "confirmed_as_shipped": true,
+            "note": null
+          },
+          "two_proofs": true
+        }
+      },
+      "positions_on_path_1": [
+        0,
+        1,
+        3,
+        6,
+        7,
+        8,
+        9,
+        11
+      ],
+      "prediction": "fails",
+      "r42_does_not_hold": false,
+      "r43_min_margin_over_radius": 23728113.90668681,
+      "record": 168,
+      "residual_weight": 1,
+      "source": "d17:X:585",
+      "symptom_weight": 7,
+      "two_proofs_at": [
+        "0.006",
+        "0.003"
+      ]
+    },
+    {
+      "basis": "X",
+      "candidate": "s7:P21-T:X:590",
+      "certified_at_p0.006": true,
+      "family": "P21-T",
+      "file_index": 169,
+      "id": "d21:X:169",
+      "margin_f64": 0.6380433891683617,
+      "members": [
+        7232,
+        7655,
+        8078,
+        8924,
+        9770,
+        10193,
+        10616,
+        11810
+      ],
+      "n_faults": 8,
+      "not_decided_at": [],
+      "per_p": {
+        "0.003": {
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.3": null,
+            "R4.4": null
+          },
+          "two_proofs": true
+        },
+        "0.006": {
+          "R4.2": true,
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "certified": true,
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.2": null,
+            "R4.3": null,
+            "R4.4": null
+          },
+          "r42_information": {
+            "confirmed_as_shipped": true,
+            "note": null
+          },
+          "two_proofs": true
+        }
+      },
+      "positions_on_path_1": [
+        9,
+        10,
+        11,
+        13,
+        15,
+        16,
+        17,
+        20
+      ],
+      "prediction": "fails",
+      "r42_does_not_hold": false,
+      "r43_min_margin_over_radius": 35930877.6579992,
+      "record": 169,
+      "residual_weight": 1,
+      "source": "d17:X:590",
+      "symptom_weight": 7,
+      "two_proofs_at": [
+        "0.006",
+        "0.003"
+      ]
+    },
+    {
+      "basis": "X",
+      "candidate": "s7:P21-T:X:602",
+      "certified_at_p0.006": true,
+      "family": "P21-T",
+      "file_index": 170,
+      "id": "d21:X:170",
+      "margin_f64": 1.76860474939709,
+      "members": [
+        6809,
+        7232,
+        8078,
+        8501,
+        9770,
+        10193,
+        10616,
+        11462
+      ],
+      "n_faults": 8,
+      "not_decided_at": [],
+      "per_p": {
+        "0.003": {
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.3": null,
+            "R4.4": null
+          },
+          "two_proofs": true
+        },
+        "0.006": {
+          "R4.2": true,
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "certified": true,
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.2": null,
+            "R4.3": null,
+            "R4.4": null
+          },
+          "r42_information": {
+            "confirmed_as_shipped": true,
+            "note": null
+          },
+          "two_proofs": true
+        }
+      },
+      "positions_on_path_1": [
+        8,
+        9,
+        11,
+        12,
+        15,
+        16,
+        17,
+        19
+      ],
+      "prediction": "fails",
+      "r42_does_not_hold": false,
+      "r43_min_margin_over_radius": 42298408.88919489,
+      "record": 170,
+      "residual_weight": 1,
+      "source": "d17:X:602",
+      "symptom_weight": 8,
+      "two_proofs_at": [
+        "0.006",
+        "0.003"
+      ]
+    },
+    {
+      "basis": "X",
+      "candidate": "s7:P21-T:X:621",
+      "certified_at_p0.006": true,
+      "family": "P21-T",
+      "file_index": 171,
+      "id": "d21:X:171",
+      "margin_f64": 1.684368851999133,
+      "members": [
+        7232,
+        8078,
+        8501,
+        9347,
+        9770,
+        10193,
+        11039,
+        11462
+      ],
+      "n_faults": 8,
+      "not_decided_at": [],
+      "per_p": {
+        "0.003": {
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.3": null,
+            "R4.4": null
+          },
+          "two_proofs": true
+        },
+        "0.006": {
+          "R4.2": true,
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "certified": true,
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.2": null,
+            "R4.3": null,
+            "R4.4": null
+          },
+          "r42_information": {
+            "confirmed_as_shipped": true,
+            "note": null
+          },
+          "two_proofs": true
+        }
+      },
+      "positions_on_path_1": [
+        9,
+        11,
+        12,
+        14,
+        15,
+        16,
+        18,
+        19
+      ],
+      "prediction": "fails",
+      "r42_does_not_hold": false,
+      "r43_min_margin_over_radius": 40886694.79642965,
+      "record": 171,
+      "residual_weight": 1,
+      "source": "d17:X:621",
+      "symptom_weight": 8,
+      "two_proofs_at": [
+        "0.006",
+        "0.003"
+      ]
+    },
+    {
+      "basis": "X",
+      "candidate": "s7:P21-T:X:636",
+      "certified_at_p0.006": true,
+      "family": "P21-T",
+      "file_index": 172,
+      "id": "d21:X:172",
+      "margin_f64": 0.4148629808468718,
+      "members": [
+        6809,
+        7655,
+        8501,
+        9347,
+        9770,
+        10193,
+        10616,
+        11810
+      ],
+      "n_faults": 8,
+      "not_decided_at": [],
+      "per_p": {
+        "0.003": {
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.3": null,
+            "R4.4": null
+          },
+          "two_proofs": true
+        },
+        "0.006": {
+          "R4.2": true,
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "certified": true,
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.2": null,
+            "R4.3": null,
+            "R4.4": null
+          },
+          "r42_information": {
+            "confirmed_as_shipped": true,
+            "note": null
+          },
+          "two_proofs": true
+        }
+      },
+      "positions_on_path_1": [
+        8,
+        10,
+        12,
+        14,
+        15,
+        16,
+        17,
+        20
+      ],
+      "prediction": "fails",
+      "r42_does_not_hold": false,
+      "r43_min_margin_over_radius": 9982817.548006605,
+      "record": 172,
+      "residual_weight": 1,
+      "source": "d17:X:636",
+      "symptom_weight": 9,
+      "two_proofs_at": [
+        "0.006",
+        "0.003"
+      ]
+    },
+    {
+      "basis": "Z",
+      "candidate": "s7:P21-E2:Z:7848",
+      "certified_at_p0.006": true,
+      "family": "P21-E2",
+      "file_index": 86,
+      "id": "d21:Z:86",
+      "margin_f64": 1.4660567547655052,
+      "members": [
+        13037,
+        13151,
+        13260,
+        13374,
+        13597,
+        13706,
+        14043,
+        14133
+      ],
+      "n_faults": 8,
+      "not_decided_at": [],
+      "per_p": {
+        "0.003": {
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.3": null,
+            "R4.4": null
+          },
+          "two_proofs": true
+        },
+        "0.006": {
+          "R4.2": true,
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "certified": true,
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.2": null,
+            "R4.3": null,
+            "R4.4": null
+          },
+          "r42_information": {
+            "confirmed_as_shipped": true,
+            "note": null
+          },
+          "two_proofs": true
+        }
+      },
+      "positions_on_path_1": [
+        0,
+        1,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10
+      ],
+      "prediction": "fails",
+      "r42_does_not_hold": false,
+      "r43_min_margin_over_radius": 46927660.59532424,
+      "record": 86,
+      "residual_weight": 1,
+      "source": "d17:Z:7848",
+      "symptom_weight": 5,
+      "two_proofs_at": [
+        "0.006",
+        "0.003"
+      ]
+    },
+    {
+      "basis": "Z",
+      "candidate": "s7:P21-E2:Z:7893",
+      "certified_at_p0.006": true,
+      "family": "P21-E2",
+      "file_index": 90,
+      "id": "d21:Z:90",
+      "margin_f64": 1.2535645002657159,
+      "members": [
+        13037,
+        13151,
+        13260,
+        13374,
+        13483,
+        13706,
+        14043,
+        14133
+      ],
+      "n_faults": 8,
+      "not_decided_at": [],
+      "per_p": {
+        "0.003": {
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.3": null,
+            "R4.4": null
+          },
+          "two_proofs": true
+        },
+        "0.006": {
+          "R4.2": true,
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "certified": true,
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.2": null,
+            "R4.3": null,
+            "R4.4": null
+          },
+          "r42_information": {
+            "confirmed_as_shipped": true,
+            "note": null
+          },
+          "two_proofs": true
+        }
+      },
+      "positions_on_path_1": [
+        0,
+        1,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "prediction": "fails",
+      "r42_does_not_hold": false,
+      "r43_min_margin_over_radius": 36876052.97653145,
+      "record": 90,
+      "residual_weight": 1,
+      "source": "d17:Z:7893",
+      "symptom_weight": 5,
+      "two_proofs_at": [
+        "0.006",
+        "0.003"
+      ]
+    },
+    {
+      "basis": "Z",
+      "candidate": "s7:P21-E2:Z:8849",
+      "certified_at_p0.006": true,
+      "family": "P21-E2",
+      "file_index": 94,
+      "id": "d21:Z:94",
+      "margin_f64": 1.4660567547655052,
+      "members": [
+        13037,
+        13151,
+        13260,
+        13374,
+        13597,
+        13706,
+        13929,
+        14133
+      ],
+      "n_faults": 8,
+      "not_decided_at": [],
+      "per_p": {
+        "0.003": {
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.3": null,
+            "R4.4": null
+          },
+          "two_proofs": true
+        },
+        "0.006": {
+          "R4.2": true,
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "certified": true,
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.2": null,
+            "R4.3": null,
+            "R4.4": null
+          },
+          "r42_information": {
+            "confirmed_as_shipped": true,
+            "note": null
+          },
+          "two_proofs": true
+        }
+      },
+      "positions_on_path_1": [
+        0,
+        2,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10
+      ],
+      "prediction": "fails",
+      "r42_does_not_hold": false,
+      "r43_min_margin_over_radius": 46927660.59532424,
+      "record": 94,
+      "residual_weight": 1,
+      "source": "d17:Z:8849",
+      "symptom_weight": 7,
+      "two_proofs_at": [
+        "0.006",
+        "0.003"
+      ]
+    },
+    {
+      "basis": "Z",
+      "candidate": "s7:P21-E2:Z:8894",
+      "certified_at_p0.006": true,
+      "family": "P21-E2",
+      "file_index": 98,
+      "id": "d21:Z:98",
+      "margin_f64": 1.0616754586873567,
+      "members": [
+        13037,
+        13151,
+        13260,
+        13374,
+        13483,
+        13706,
+        13929,
+        14133
+      ],
+      "n_faults": 8,
+      "not_decided_at": [],
+      "per_p": {
+        "0.003": {
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.3": null,
+            "R4.4": null
+          },
+          "two_proofs": true
+        },
+        "0.006": {
+          "R4.2": true,
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "certified": true,
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.2": null,
+            "R4.3": null,
+            "R4.4": null
+          },
+          "r42_information": {
+            "confirmed_as_shipped": true,
+            "note": null
+          },
+          "two_proofs": true
+        }
+      },
+      "positions_on_path_1": [
+        0,
+        2,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "prediction": "fails",
+      "r42_does_not_hold": false,
+      "r43_min_margin_over_radius": 32802257.63145025,
+      "record": 98,
+      "residual_weight": 1,
+      "source": "d17:Z:8894",
+      "symptom_weight": 7,
+      "two_proofs_at": [
+        "0.006",
+        "0.003"
+      ]
+    },
+    {
+      "basis": "Z",
+      "candidate": "s7:P21-E2:Z:9564",
+      "certified_at_p0.006": true,
+      "family": "P21-E2",
+      "file_index": 102,
+      "id": "d21:Z:102",
+      "margin_f64": 0.34709829290067606,
+      "members": [
+        13037,
+        13151,
+        13260,
+        13374,
+        13597,
+        13706,
+        13820,
+        14133
+      ],
+      "n_faults": 8,
+      "not_decided_at": [],
+      "per_p": {
+        "0.003": {
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.3": null,
+            "R4.4": null
+          },
+          "two_proofs": true
+        },
+        "0.006": {
+          "R4.2": true,
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "certified": true,
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.2": null,
+            "R4.3": null,
+            "R4.4": null
+          },
+          "r42_information": {
+            "confirmed_as_shipped": true,
+            "note": null
+          },
+          "two_proofs": true
+        }
+      },
+      "positions_on_path_1": [
+        0,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10
+      ],
+      "prediction": "fails",
+      "r42_does_not_hold": false,
+      "r43_min_margin_over_radius": 20469907.199853808,
+      "record": 102,
+      "residual_weight": 1,
+      "source": "d17:Z:9564",
+      "symptom_weight": 5,
+      "two_proofs_at": [
+        "0.006",
+        "0.003"
+      ]
+    },
+    {
+      "basis": "Z",
+      "candidate": "s7:P21-E2:Z:9609",
+      "certified_at_p0.006": true,
+      "family": "P21-E2",
+      "file_index": 106,
+      "id": "d21:Z:106",
+      "margin_f64": 0.34709829290067606,
+      "members": [
+        13037,
+        13151,
+        13260,
+        13374,
+        13483,
+        13706,
+        13820,
+        14133
+      ],
+      "n_faults": 8,
+      "not_decided_at": [],
+      "per_p": {
+        "0.003": {
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.3": null,
+            "R4.4": null
+          },
+          "two_proofs": true
+        },
+        "0.006": {
+          "R4.2": true,
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "certified": true,
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.2": null,
+            "R4.3": null,
+            "R4.4": null
+          },
+          "r42_information": {
+            "confirmed_as_shipped": true,
+            "note": null
+          },
+          "two_proofs": true
+        }
+      },
+      "positions_on_path_1": [
+        0,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "prediction": "fails",
+      "r42_does_not_hold": false,
+      "r43_min_margin_over_radius": 20469907.199853808,
+      "record": 106,
+      "residual_weight": 1,
+      "source": "d17:Z:9609",
+      "symptom_weight": 5,
+      "two_proofs_at": [
+        "0.006",
+        "0.003"
+      ]
+    },
+    {
+      "basis": "Z",
+      "candidate": "s7:P21-E2:Z:11852",
+      "certified_at_p0.006": true,
+      "family": "P21-E2",
+      "file_index": 110,
+      "id": "d21:Z:110",
+      "margin_f64": 1.4660567547655052,
+      "members": [
+        13037,
+        13151,
+        13260,
+        13374,
+        13597,
+        13706,
+        13929,
+        14043
+      ],
+      "n_faults": 8,
+      "not_decided_at": [],
+      "per_p": {
+        "0.003": {
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.3": null,
+            "R4.4": null
+          },
+          "two_proofs": true
+        },
+        "0.006": {
+          "R4.2": true,
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "certified": true,
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.2": null,
+            "R4.3": null,
+            "R4.4": null
+          },
+          "r42_information": {
+            "confirmed_as_shipped": true,
+            "note": null
+          },
+          "two_proofs": true
+        }
+      },
+      "positions_on_path_1": [
+        1,
+        2,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10
+      ],
+      "prediction": "fails",
+      "r42_does_not_hold": false,
+      "r43_min_margin_over_radius": 46927660.59532424,
+      "record": 110,
+      "residual_weight": 1,
+      "source": "d17:Z:11852",
+      "symptom_weight": 6,
+      "two_proofs_at": [
+        "0.006",
+        "0.003"
+      ]
+    },
+    {
+      "basis": "Z",
+      "candidate": "s7:P21-E2:Z:11897",
+      "certified_at_p0.006": true,
+      "family": "P21-E2",
+      "file_index": 114,
+      "id": "d21:Z:114",
+      "margin_f64": 1.464137440588184,
+      "members": [
+        13037,
+        13151,
+        13260,
+        13374,
+        13483,
+        13706,
+        13929,
+        14043
+      ],
+      "n_faults": 8,
+      "not_decided_at": [],
+      "per_p": {
+        "0.003": {
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.3": null,
+            "R4.4": null
+          },
+          "two_proofs": true
+        },
+        "0.006": {
+          "R4.2": true,
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "certified": true,
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.2": null,
+            "R4.3": null,
+            "R4.4": null
+          },
+          "r42_information": {
+            "confirmed_as_shipped": true,
+            "note": null
+          },
+          "two_proofs": true
+        }
+      },
+      "positions_on_path_1": [
+        1,
+        2,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "prediction": "fails",
+      "r42_does_not_hold": false,
+      "r43_min_margin_over_radius": 46877884.47173078,
+      "record": 114,
+      "residual_weight": 1,
+      "source": "d17:Z:11897",
+      "symptom_weight": 6,
+      "two_proofs_at": [
+        "0.006",
+        "0.003"
+      ]
+    },
+    {
+      "basis": "Z",
+      "candidate": "s7:P21-E2:Z:12567",
+      "certified_at_p0.006": true,
+      "family": "P21-E2",
+      "file_index": 118,
+      "id": "d21:Z:118",
+      "margin_f64": 1.4660567547655052,
+      "members": [
+        13037,
+        13151,
+        13260,
+        13374,
+        13597,
+        13706,
+        13820,
+        14043
+      ],
+      "n_faults": 8,
+      "not_decided_at": [],
+      "per_p": {
+        "0.003": {
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.3": null,
+            "R4.4": null
+          },
+          "two_proofs": true
+        },
+        "0.006": {
+          "R4.2": true,
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "certified": true,
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.2": null,
+            "R4.3": null,
+            "R4.4": null
+          },
+          "r42_information": {
+            "confirmed_as_shipped": true,
+            "note": null
+          },
+          "two_proofs": true
+        }
+      },
+      "positions_on_path_1": [
+        1,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10
+      ],
+      "prediction": "fails",
+      "r42_does_not_hold": false,
+      "r43_min_margin_over_radius": 46927660.59532424,
+      "record": 118,
+      "residual_weight": 1,
+      "source": "d17:Z:12567",
+      "symptom_weight": 6,
+      "two_proofs_at": [
+        "0.006",
+        "0.003"
+      ]
+    },
+    {
+      "basis": "Z",
+      "candidate": "s7:P21-E2:Z:12612",
+      "certified_at_p0.006": true,
+      "family": "P21-E2",
+      "file_index": 122,
+      "id": "d21:Z:122",
+      "margin_f64": 1.464137440588184,
+      "members": [
+        13037,
+        13151,
+        13260,
+        13374,
+        13483,
+        13706,
+        13820,
+        14043
+      ],
+      "n_faults": 8,
+      "not_decided_at": [],
+      "per_p": {
+        "0.003": {
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.3": null,
+            "R4.4": null
+          },
+          "two_proofs": true
+        },
+        "0.006": {
+          "R4.2": true,
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "certified": true,
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.2": null,
+            "R4.3": null,
+            "R4.4": null
+          },
+          "r42_information": {
+            "confirmed_as_shipped": true,
+            "note": null
+          },
+          "two_proofs": true
+        }
+      },
+      "positions_on_path_1": [
+        1,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "prediction": "fails",
+      "r42_does_not_hold": false,
+      "r43_min_margin_over_radius": 46877884.47173078,
+      "record": 122,
+      "residual_weight": 1,
+      "source": "d17:Z:12612",
+      "symptom_weight": 6,
+      "two_proofs_at": [
+        "0.006",
+        "0.003"
+      ]
+    },
+    {
+      "basis": "Z",
+      "candidate": "s7:P21-E2:Z:19491",
+      "certified_at_p0.006": true,
+      "family": "P21-E2",
+      "file_index": 126,
+      "id": "d21:Z:126",
+      "margin_f64": 1.464137440588184,
+      "members": [
+        12045,
+        12259,
+        12368,
+        12591,
+        12705,
+        12814,
+        12928,
+        13037
+      ],
+      "n_faults": 8,
+      "not_decided_at": [],
+      "per_p": {
+        "0.003": {
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.3": null,
+            "R4.4": null
+          },
+          "two_proofs": true
+        },
+        "0.006": {
+          "R4.2": true,
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "certified": true,
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.2": null,
+            "R4.3": null,
+            "R4.4": null
+          },
+          "r42_information": {
+            "confirmed_as_shipped": true,
+            "note": null
+          },
+          "two_proofs": true
+        }
+      },
+      "positions_on_path_1": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        16,
+        17,
+        19
+      ],
+      "prediction": "fails",
+      "r42_does_not_hold": false,
+      "r43_min_margin_over_radius": 46877884.47173078,
+      "record": 126,
+      "residual_weight": 1,
+      "source": "d17:Z:19491",
+      "symptom_weight": 6,
+      "two_proofs_at": [
+        "0.006",
+        "0.003"
+      ]
+    },
+    {
+      "basis": "Z",
+      "candidate": "s7:P21-E2:Z:19492",
+      "certified_at_p0.006": true,
+      "family": "P21-E2",
+      "file_index": 130,
+      "id": "d21:Z:130",
+      "margin_f64": 1.1759868299087408,
+      "members": [
+        12054,
+        12259,
+        12368,
+        12591,
+        12705,
+        12814,
+        12928,
+        13037
+      ],
+      "n_faults": 8,
+      "not_decided_at": [],
+      "per_p": {
+        "0.003": {
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.3": null,
+            "R4.4": null
+          },
+          "two_proofs": true
+        },
+        "0.006": {
+          "R4.2": true,
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "certified": true,
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.2": null,
+            "R4.3": null,
+            "R4.4": null
+          },
+          "r42_information": {
+            "confirmed_as_shipped": true,
+            "note": null
+          },
+          "two_proofs": true
+        }
+      },
+      "positions_on_path_1": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        16,
+        17,
+        20
+      ],
+      "prediction": "fails",
+      "r42_does_not_hold": false,
+      "r43_min_margin_over_radius": 43617291.90198523,
+      "record": 130,
+      "residual_weight": 1,
+      "source": "d17:Z:19492",
+      "symptom_weight": 5,
+      "two_proofs_at": [
+        "0.006",
+        "0.003"
+      ]
+    },
+    {
+      "basis": "Z",
+      "candidate": "s7:P21-E2:Z:19493",
+      "certified_at_p0.006": true,
+      "family": "P21-E2",
+      "file_index": 134,
+      "id": "d21:Z:134",
+      "margin_f64": 1.464137440588184,
+      "members": [
+        12045,
+        12144,
+        12368,
+        12591,
+        12705,
+        12814,
+        12928,
+        13037
+      ],
+      "n_faults": 8,
+      "not_decided_at": [],
+      "per_p": {
+        "0.003": {
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.3": null,
+            "R4.4": null
+          },
+          "two_proofs": true
+        },
+        "0.006": {
+          "R4.2": true,
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "certified": true,
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.2": null,
+            "R4.3": null,
+            "R4.4": null
+          },
+          "r42_information": {
+            "confirmed_as_shipped": true,
+            "note": null
+          },
+          "two_proofs": true
+        }
+      },
+      "positions_on_path_1": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        16,
+        18,
+        19
+      ],
+      "prediction": "fails",
+      "r42_does_not_hold": false,
+      "r43_min_margin_over_radius": 46877884.47173078,
+      "record": 134,
+      "residual_weight": 1,
+      "source": "d17:Z:19493",
+      "symptom_weight": 6,
+      "two_proofs_at": [
+        "0.006",
+        "0.003"
+      ]
+    },
+    {
+      "basis": "Z",
+      "candidate": "s7:P21-E2:Z:19494",
+      "certified_at_p0.006": true,
+      "family": "P21-E2",
+      "file_index": 138,
+      "id": "d21:Z:138",
+      "margin_f64": 0.9004652561666044,
+      "members": [
+        12054,
+        12144,
+        12368,
+        12591,
+        12705,
+        12814,
+        12928,
+        13037
+      ],
+      "n_faults": 8,
+      "not_decided_at": [],
+      "per_p": {
+        "0.003": {
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.3": null,
+            "R4.4": null
+          },
+          "two_proofs": true
+        },
+        "0.006": {
+          "R4.2": true,
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "certified": true,
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.2": null,
+            "R4.3": null,
+            "R4.4": null
+          },
+          "r42_information": {
+            "confirmed_as_shipped": true,
+            "note": null
+          },
+          "two_proofs": true
+        }
+      },
+      "positions_on_path_1": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        16,
+        18,
+        20
+      ],
+      "prediction": "fails",
+      "r42_does_not_hold": false,
+      "r43_min_margin_over_radius": 28811350.770429492,
+      "record": 138,
+      "residual_weight": 1,
+      "source": "d17:Z:19494",
+      "symptom_weight": 7,
+      "two_proofs_at": [
+        "0.006",
+        "0.003"
+      ]
+    },
+    {
+      "basis": "Z",
+      "candidate": "s7:P21-E2:Z:19495",
+      "certified_at_p0.006": true,
+      "family": "P21-E2",
+      "file_index": 142,
+      "id": "d21:Z:142",
+      "margin_f64": 0.2635660135157101,
+      "members": [
+        12045,
+        12054,
+        12368,
+        12591,
+        12705,
+        12814,
+        12928,
+        13037
+      ],
+      "n_faults": 8,
+      "not_decided_at": [],
+      "per_p": {
+        "0.003": {
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.3": null,
+            "R4.4": null
+          },
+          "two_proofs": true
+        },
+        "0.006": {
+          "R4.2": true,
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "certified": true,
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.2": null,
+            "R4.3": null,
+            "R4.4": null
+          },
+          "r42_information": {
+            "confirmed_as_shipped": true,
+            "note": null
+          },
+          "two_proofs": true
+        }
+      },
+      "positions_on_path_1": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        16,
+        19,
+        20
+      ],
+      "prediction": "fails",
+      "r42_does_not_hold": false,
+      "r43_min_margin_over_radius": 12151690.760992749,
+      "record": 142,
+      "residual_weight": 1,
+      "source": "d17:Z:19495",
+      "symptom_weight": 5,
+      "two_proofs_at": [
+        "0.006",
+        "0.003"
+      ]
+    },
+    {
+      "basis": "Z",
+      "candidate": "s7:P21-E2:Z:19501",
+      "certified_at_p0.006": true,
+      "family": "P21-E2",
+      "file_index": 146,
+      "id": "d21:Z:146",
+      "margin_f64": 1.4645927288023082,
+      "members": [
+        12045,
+        12259,
+        12368,
+        12482,
+        12705,
+        12814,
+        12928,
+        13037
+      ],
+      "n_faults": 8,
+      "not_decided_at": [],
+      "per_p": {
+        "0.003": {
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.3": null,
+            "R4.4": null
+          },
+          "two_proofs": true
+        },
+        "0.006": {
+          "R4.2": true,
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "certified": true,
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.2": null,
+            "R4.3": null,
+            "R4.4": null
+          },
+          "r42_information": {
+            "confirmed_as_shipped": true,
+            "note": null
+          },
+          "two_proofs": true
+        }
+      },
+      "positions_on_path_1": [
+        10,
+        11,
+        12,
+        13,
+        15,
+        16,
+        17,
+        19
+      ],
+      "prediction": "fails",
+      "r42_does_not_hold": false,
+      "r43_min_margin_over_radius": 46899391.14666875,
+      "record": 146,
+      "residual_weight": 1,
+      "source": "d17:Z:19501",
+      "symptom_weight": 6,
+      "two_proofs_at": [
+        "0.006",
+        "0.003"
+      ]
+    },
+    {
+      "basis": "Z",
+      "candidate": "s7:P21-E2:Z:19502",
+      "certified_at_p0.006": true,
+      "family": "P21-E2",
+      "file_index": 150,
+      "id": "d21:Z:150",
+      "margin_f64": 1.4645927288023082,
+      "members": [
+        12054,
+        12259,
+        12368,
+        12482,
+        12705,
+        12814,
+        12928,
+        13037
+      ],
+      "n_faults": 8,
+      "not_decided_at": [],
+      "per_p": {
+        "0.003": {
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.3": null,
+            "R4.4": null
+          },
+          "two_proofs": true
+        },
+        "0.006": {
+          "R4.2": true,
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "certified": true,
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.2": null,
+            "R4.3": null,
+            "R4.4": null
+          },
+          "r42_information": {
+            "confirmed_as_shipped": true,
+            "note": null
+          },
+          "two_proofs": true
+        }
+      },
+      "positions_on_path_1": [
+        10,
+        11,
+        12,
+        13,
+        15,
+        16,
+        17,
+        20
+      ],
+      "prediction": "fails",
+      "r42_does_not_hold": false,
+      "r43_min_margin_over_radius": 46899391.14666875,
+      "record": 150,
+      "residual_weight": 1,
+      "source": "d17:Z:19502",
+      "symptom_weight": 5,
+      "two_proofs_at": [
+        "0.006",
+        "0.003"
+      ]
+    },
+    {
+      "basis": "Z",
+      "candidate": "s7:P21-E2:Z:19503",
+      "certified_at_p0.006": true,
+      "family": "P21-E2",
+      "file_index": 154,
+      "id": "d21:Z:154",
+      "margin_f64": 1.4645927288023082,
+      "members": [
+        12045,
+        12144,
+        12368,
+        12482,
+        12705,
+        12814,
+        12928,
+        13037
+      ],
+      "n_faults": 8,
+      "not_decided_at": [],
+      "per_p": {
+        "0.003": {
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.3": null,
+            "R4.4": null
+          },
+          "two_proofs": true
+        },
+        "0.006": {
+          "R4.2": true,
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "certified": true,
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.2": null,
+            "R4.3": null,
+            "R4.4": null
+          },
+          "r42_information": {
+            "confirmed_as_shipped": true,
+            "note": null
+          },
+          "two_proofs": true
+        }
+      },
+      "positions_on_path_1": [
+        10,
+        11,
+        12,
+        13,
+        15,
+        16,
+        18,
+        19
+      ],
+      "prediction": "fails",
+      "r42_does_not_hold": false,
+      "r43_min_margin_over_radius": 46899391.14666875,
+      "record": 154,
+      "residual_weight": 1,
+      "source": "d17:Z:19503",
+      "symptom_weight": 6,
+      "two_proofs_at": [
+        "0.006",
+        "0.003"
+      ]
+    },
+    {
+      "basis": "Z",
+      "candidate": "s7:P21-E2:Z:19504",
+      "certified_at_p0.006": true,
+      "family": "P21-E2",
+      "file_index": 158,
+      "id": "d21:Z:158",
+      "margin_f64": 1.4645927288023082,
+      "members": [
+        12054,
+        12144,
+        12368,
+        12482,
+        12705,
+        12814,
+        12928,
+        13037
+      ],
+      "n_faults": 8,
+      "not_decided_at": [],
+      "per_p": {
+        "0.003": {
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.3": null,
+            "R4.4": null
+          },
+          "two_proofs": true
+        },
+        "0.006": {
+          "R4.2": true,
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "certified": true,
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.2": null,
+            "R4.3": null,
+            "R4.4": null
+          },
+          "r42_information": {
+            "confirmed_as_shipped": true,
+            "note": null
+          },
+          "two_proofs": true
+        }
+      },
+      "positions_on_path_1": [
+        10,
+        11,
+        12,
+        13,
+        15,
+        16,
+        18,
+        20
+      ],
+      "prediction": "fails",
+      "r42_does_not_hold": false,
+      "r43_min_margin_over_radius": 46899391.14666875,
+      "record": 158,
+      "residual_weight": 1,
+      "source": "d17:Z:19504",
+      "symptom_weight": 7,
+      "two_proofs_at": [
+        "0.006",
+        "0.003"
+      ]
+    },
+    {
+      "basis": "Z",
+      "candidate": "s7:P21-E2:Z:19505",
+      "certified_at_p0.006": true,
+      "family": "P21-E2",
+      "file_index": 162,
+      "id": "d21:Z:162",
+      "margin_f64": 0.9013277522709027,
+      "members": [
+        12045,
+        12054,
+        12368,
+        12482,
+        12705,
+        12814,
+        12928,
+        13037
+      ],
+      "n_faults": 8,
+      "not_decided_at": [],
+      "per_p": {
+        "0.003": {
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.3": null,
+            "R4.4": null
+          },
+          "two_proofs": true
+        },
+        "0.006": {
+          "R4.2": true,
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "certified": true,
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.2": null,
+            "R4.3": null,
+            "R4.4": null
+          },
+          "r42_information": {
+            "confirmed_as_shipped": true,
+            "note": null
+          },
+          "two_proofs": true
+        }
+      },
+      "positions_on_path_1": [
+        10,
+        11,
+        12,
+        13,
+        15,
+        16,
+        19,
+        20
+      ],
+      "prediction": "fails",
+      "r42_does_not_hold": false,
+      "r43_min_margin_over_radius": 46899391.14666875,
+      "record": 162,
+      "residual_weight": 1,
+      "source": "d17:Z:19505",
+      "symptom_weight": 5,
+      "two_proofs_at": [
+        "0.006",
+        "0.003"
+      ]
+    },
+    {
+      "basis": "Z",
+      "candidate": "s7:P21-T:Z:455",
+      "certified_at_p0.006": true,
+      "family": "P21-T",
+      "file_index": 176,
+      "id": "d21:Z:176",
+      "margin_f64": 0.5471167615982266,
+      "members": [
+        12045,
+        12144,
+        12368,
+        12591,
+        12705,
+        12928,
+        13037,
+        13260
+      ],
+      "n_faults": 8,
+      "not_decided_at": [],
+      "per_p": {
+        "0.003": {
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.3": null,
+            "R4.4": null
+          },
+          "two_proofs": true
+        },
+        "0.006": {
+          "R4.2": true,
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "certified": true,
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.2": null,
+            "R4.3": null,
+            "R4.4": null
+          },
+          "r42_information": {
+            "confirmed_as_shipped": true,
+            "note": null
+          },
+          "two_proofs": true
+        }
+      },
+      "positions_on_path_1": [
+        8,
+        10,
+        11,
+        13,
+        14,
+        16,
+        18,
+        19
+      ],
+      "prediction": "fails",
+      "r42_does_not_hold": false,
+      "r43_min_margin_over_radius": 13088113.74724033,
+      "record": 176,
+      "residual_weight": 1,
+      "source": "d17:Z:455",
+      "symptom_weight": 10,
+      "two_proofs_at": [
+        "0.006",
+        "0.003"
+      ]
+    },
+    {
+      "basis": "Z",
+      "candidate": "s7:P21-T:Z:483",
+      "certified_at_p0.006": true,
+      "family": "P21-T",
+      "file_index": 177,
+      "id": "d21:Z:177",
+      "margin_f64": 0.8517394219451874,
+      "members": [
+        12054,
+        12144,
+        12259,
+        12482,
+        12814,
+        12928,
+        13037,
+        13374
+      ],
+      "n_faults": 8,
+      "not_decided_at": [],
+      "per_p": {
+        "0.003": {
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.3": null,
+            "R4.4": null
+          },
+          "two_proofs": true
+        },
+        "0.006": {
+          "R4.2": true,
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "certified": true,
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.2": null,
+            "R4.3": null,
+            "R4.4": null
+          },
+          "r42_information": {
+            "confirmed_as_shipped": true,
+            "note": null
+          },
+          "two_proofs": true
+        }
+      },
+      "positions_on_path_1": [
+        7,
+        10,
+        11,
+        12,
+        15,
+        17,
+        18,
+        20
+      ],
+      "prediction": "fails",
+      "r42_does_not_hold": false,
+      "r43_min_margin_over_radius": 20799958.907708704,
+      "record": 177,
+      "residual_weight": 1,
+      "source": "d17:Z:483",
+      "symptom_weight": 9,
+      "two_proofs_at": [
+        "0.006",
+        "0.003"
+      ]
+    },
+    {
+      "basis": "Z",
+      "candidate": "s7:P21-T:Z:513",
+      "certified_at_p0.006": true,
+      "family": "P21-T",
+      "file_index": 178,
+      "id": "d21:Z:178",
+      "margin_f64": 0.5471167615982266,
+      "members": [
+        12054,
+        12144,
+        12368,
+        12482,
+        12591,
+        12814,
+        12928,
+        13151
+      ],
+      "n_faults": 8,
+      "not_decided_at": [],
+      "per_p": {
+        "0.003": {
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.3": null,
+            "R4.4": null
+          },
+          "two_proofs": true
+        },
+        "0.006": {
+          "R4.2": true,
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "certified": true,
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.2": null,
+            "R4.3": null,
+            "R4.4": null
+          },
+          "r42_information": {
+            "confirmed_as_shipped": true,
+            "note": null
+          },
+          "two_proofs": true
+        }
+      },
+      "positions_on_path_1": [
+        9,
+        11,
+        12,
+        14,
+        15,
+        16,
+        18,
+        20
+      ],
+      "prediction": "fails",
+      "r42_does_not_hold": false,
+      "r43_min_margin_over_radius": 13088113.74724033,
+      "record": 178,
+      "residual_weight": 1,
+      "source": "d17:Z:513",
+      "symptom_weight": 9,
+      "two_proofs_at": [
+        "0.006",
+        "0.003"
+      ]
+    },
+    {
+      "basis": "Z",
+      "candidate": "s7:P21-T:Z:523",
+      "certified_at_p0.006": true,
+      "family": "P21-T",
+      "file_index": 179,
+      "id": "d21:Z:179",
+      "margin_f64": 1.0173043723897046,
+      "members": [
+        12045,
+        12259,
+        12368,
+        12591,
+        12705,
+        12928,
+        13037,
+        13374
+      ],
+      "n_faults": 8,
+      "not_decided_at": [],
+      "per_p": {
+        "0.003": {
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.3": null,
+            "R4.4": null
+          },
+          "two_proofs": true
+        },
+        "0.006": {
+          "R4.2": true,
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "certified": true,
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.2": null,
+            "R4.3": null,
+            "R4.4": null
+          },
+          "r42_information": {
+            "confirmed_as_shipped": true,
+            "note": null
+          },
+          "two_proofs": true
+        }
+      },
+      "positions_on_path_1": [
+        7,
+        10,
+        11,
+        13,
+        14,
+        16,
+        17,
+        19
+      ],
+      "prediction": "fails",
+      "r42_does_not_hold": false,
+      "r43_min_margin_over_radius": 26572460.805656932,
+      "record": 179,
+      "residual_weight": 1,
+      "source": "d17:Z:523",
+      "symptom_weight": 10,
+      "two_proofs_at": [
+        "0.006",
+        "0.003"
+      ]
+    },
+    {
+      "basis": "Z",
+      "candidate": "s7:P21-T:Z:532",
+      "certified_at_p0.006": true,
+      "family": "P21-T",
+      "file_index": 180,
+      "id": "d21:Z:180",
+      "margin_f64": 0.34709829290067606,
+      "members": [
+        12705,
+        12814,
+        13151,
+        13374,
+        13483,
+        13706,
+        13820,
+        14133
+      ],
+      "n_faults": 8,
+      "not_decided_at": [],
+      "per_p": {
+        "0.003": {
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.3": null,
+            "R4.4": null
+          },
+          "two_proofs": true
+        },
+        "0.006": {
+          "R4.2": true,
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "certified": true,
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.2": null,
+            "R4.3": null,
+            "R4.4": null
+          },
+          "r42_information": {
+            "confirmed_as_shipped": true,
+            "note": null
+          },
+          "two_proofs": true
+        }
+      },
+      "positions_on_path_1": [
+        0,
+        3,
+        4,
+        6,
+        7,
+        9,
+        12,
+        13
+      ],
+      "prediction": "fails",
+      "r42_does_not_hold": false,
+      "r43_min_margin_over_radius": 20469907.199853808,
+      "record": 180,
+      "residual_weight": 1,
+      "source": "d17:Z:532",
+      "symptom_weight": 9,
+      "two_proofs_at": [
+        "0.006",
+        "0.003"
+      ]
+    },
+    {
+      "basis": "Z",
+      "candidate": "s7:P21-T:Z:536",
+      "certified_at_p0.006": true,
+      "family": "P21-T",
+      "file_index": 181,
+      "id": "d21:Z:181",
+      "margin_f64": 1.0223887106782157,
+      "members": [
+        12928,
+        13151,
+        13260,
+        13374,
+        13483,
+        13706,
+        13929,
+        14133
+      ],
+      "n_faults": 8,
+      "not_decided_at": [],
+      "per_p": {
+        "0.003": {
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.3": null,
+            "R4.4": null
+          },
+          "two_proofs": true
+        },
+        "0.006": {
+          "R4.2": true,
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "certified": true,
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.2": null,
+            "R4.3": null,
+            "R4.4": null
+          },
+          "r42_information": {
+            "confirmed_as_shipped": true,
+            "note": null
+          },
+          "two_proofs": true
+        }
+      },
+      "positions_on_path_1": [
+        0,
+        2,
+        4,
+        6,
+        7,
+        8,
+        9,
+        11
+      ],
+      "prediction": "fails",
+      "r42_does_not_hold": false,
+      "r43_min_margin_over_radius": 24406158.854322866,
+      "record": 181,
+      "residual_weight": 1,
+      "source": "d17:Z:536",
+      "symptom_weight": 9,
+      "two_proofs_at": [
+        "0.006",
+        "0.003"
+      ]
+    },
+    {
+      "basis": "Z",
+      "candidate": "s7:P21-T:Z:542",
+      "certified_at_p0.006": true,
+      "family": "P21-T",
+      "file_index": 182,
+      "id": "d21:Z:182",
+      "margin_f64": 0.051107030484117244,
+      "members": [
+        12928,
+        13151,
+        13260,
+        13483,
+        13597,
+        13820,
+        13929,
+        14133
+      ],
+      "n_faults": 8,
+      "not_decided_at": [],
+      "per_p": {
+        "0.003": {
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.3": null,
+            "R4.4": null
+          },
+          "two_proofs": true
+        },
+        "0.006": {
+          "R4.2": true,
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "certified": true,
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.2": null,
+            "R4.3": null,
+            "R4.4": null
+          },
+          "r42_information": {
+            "confirmed_as_shipped": true,
+            "note": null
+          },
+          "two_proofs": true
+        }
+      },
+      "positions_on_path_1": [
+        0,
+        2,
+        3,
+        5,
+        6,
+        8,
+        9,
+        11
+      ],
+      "prediction": "fails",
+      "r42_does_not_hold": false,
+      "r43_min_margin_over_radius": 1221855.1995439345,
+      "record": 182,
+      "residual_weight": 1,
+      "source": "d17:Z:542",
+      "symptom_weight": 9,
+      "two_proofs_at": [
+        "0.006",
+        "0.003"
+      ]
+    },
+    {
+      "basis": "Z",
+      "candidate": "s7:P21-T:Z:543",
+      "certified_at_p0.006": true,
+      "family": "P21-T",
+      "file_index": 183,
+      "id": "d21:Z:183",
+      "margin_f64": 1.0223887106782157,
+      "members": [
+        12928,
+        13151,
+        13260,
+        13374,
+        13483,
+        13706,
+        13820,
+        14043
+      ],
+      "n_faults": 8,
+      "not_decided_at": [],
+      "per_p": {
+        "0.003": {
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.3": null,
+            "R4.4": null
+          },
+          "two_proofs": true
+        },
+        "0.006": {
+          "R4.2": true,
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "certified": true,
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.2": null,
+            "R4.3": null,
+            "R4.4": null
+          },
+          "r42_information": {
+            "confirmed_as_shipped": true,
+            "note": null
+          },
+          "two_proofs": true
+        }
+      },
+      "positions_on_path_1": [
+        1,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        11
+      ],
+      "prediction": "fails",
+      "r42_does_not_hold": false,
+      "r43_min_margin_over_radius": 24406158.854322866,
+      "record": 183,
+      "residual_weight": 1,
+      "source": "d17:Z:543",
+      "symptom_weight": 8,
+      "two_proofs_at": [
+        "0.006",
+        "0.003"
+      ]
+    },
+    {
+      "basis": "Z",
+      "candidate": "s7:P21-T:Z:579",
+      "certified_at_p0.006": true,
+      "family": "P21-T",
+      "file_index": 184,
+      "id": "d21:Z:184",
+      "margin_f64": 0.34709829290067606,
+      "members": [
+        12482,
+        13037,
+        13151,
+        13374,
+        13483,
+        13706,
+        13820,
+        14133
+      ],
+      "n_faults": 8,
+      "not_decided_at": [],
+      "per_p": {
+        "0.003": {
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.3": null,
+            "R4.4": null
+          },
+          "two_proofs": true
+        },
+        "0.006": {
+          "R4.2": true,
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "certified": true,
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.2": null,
+            "R4.3": null,
+            "R4.4": null
+          },
+          "r42_information": {
+            "confirmed_as_shipped": true,
+            "note": null
+          },
+          "two_proofs": true
+        }
+      },
+      "positions_on_path_1": [
+        0,
+        3,
+        4,
+        6,
+        7,
+        9,
+        10,
+        15
+      ],
+      "prediction": "fails",
+      "r42_does_not_hold": false,
+      "r43_min_margin_over_radius": 20469907.199853808,
+      "record": 184,
+      "residual_weight": 1,
+      "source": "d17:Z:579",
+      "symptom_weight": 9,
+      "two_proofs_at": [
+        "0.006",
+        "0.003"
+      ]
+    },
+    {
+      "basis": "Z",
+      "candidate": "s7:P21-T:Z:645",
+      "certified_at_p0.006": true,
+      "family": "P21-T",
+      "file_index": 185,
+      "id": "d21:Z:185",
+      "margin_f64": 1.1304757633856761,
+      "members": [
+        13037,
+        13151,
+        13260,
+        13374,
+        13483,
+        13820,
+        14043,
+        14133
+      ],
+      "n_faults": 8,
+      "not_decided_at": [],
+      "per_p": {
+        "0.003": {
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.3": null,
+            "R4.4": null
+          },
+          "two_proofs": true
+        },
+        "0.006": {
+          "R4.2": true,
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "certified": true,
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.2": null,
+            "R4.3": null,
+            "R4.4": null
+          },
+          "r42_information": {
+            "confirmed_as_shipped": true,
+            "note": null
+          },
+          "two_proofs": true
+        }
+      },
+      "positions_on_path_1": [
+        0,
+        1,
+        3,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "prediction": "fails",
+      "r42_does_not_hold": false,
+      "r43_min_margin_over_radius": 28080504.393709958,
+      "record": 185,
+      "residual_weight": 1,
+      "source": "d17:Z:645",
+      "symptom_weight": 5,
+      "two_proofs_at": [
+        "0.006",
+        "0.003"
+      ]
+    },
+    {
+      "basis": "Z",
+      "candidate": "s7:P21-T:Z:698",
+      "certified_at_p0.006": true,
+      "family": "P21-T",
+      "file_index": 186,
+      "id": "d21:Z:186",
+      "margin_f64": 0.051107030484117244,
+      "members": [
+        12928,
+        13151,
+        13260,
+        13483,
+        13597,
+        13706,
+        13820,
+        14043
+      ],
+      "n_faults": 8,
+      "not_decided_at": [],
+      "per_p": {
+        "0.003": {
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.3": null,
+            "R4.4": null
+          },
+          "two_proofs": true
+        },
+        "0.006": {
+          "R4.2": true,
+          "R4.3": true,
+          "R4.4": true,
+          "a2_reason": null,
+          "a2_verdict": "below",
+          "certified": true,
+          "hit": true,
+          "hit_in_the_candidates_step": true,
+          "hit_in_the_reevaluation": true,
+          "notes": {
+            "R4.2": null,
+            "R4.3": null,
+            "R4.4": null
+          },
+          "r42_information": {
+            "confirmed_as_shipped": true,
+            "note": null
+          },
+          "two_proofs": true
+        }
+      },
+      "positions_on_path_1": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        11
+      ],
+      "prediction": "fails",
+      "r42_does_not_hold": false,
+      "r43_min_margin_over_radius": 1221855.1995439345,
+      "record": 186,
+      "residual_weight": 1,
+      "source": "d17:Z:698",
+      "symptom_weight": 8,
+      "two_proofs_at": [
+        "0.006",
+        "0.003"
+      ]
+    }
+  ],
+  "hits_certified_at_p0.006": 66,
+  "hits_with_the_two_proofs": 66,
+  "inputs_sha256": {
+    "compare_fast_d9_summary.json": "cca2a5a4c20ae082ad5f8e79b165b16d475931e0a2128425267d0de9b52c0433",
+    "s5b_fast_d21_X_paths.json": "34fd42a48c7bd24fed55c6d6ef8d428c79d55be3529e4a21bc2434a7c56a86db",
+    "s5b_fast_d21_Z_paths.json": "255371843146dcc37670deec7ba80cec4bc59837443d238a1c5a521c4e1d4bf8",
+    "s5b_fast_d21_summary.json": "784008cf51f505c25128bdc14e9c29f8d56ffacd07102a4d8f752b8e6fa08426",
+    "s6_rule3_ledger_fast.json": "ff5ebf67f4774e784aa43de11f325fb3f5bc34dfb72baf816f0982ee7a77dc6d",
+    "s7_candidates.json": "424a9d40fb9c79a62fb017f2634ba24c6a30ce2dd627dceeb1695b2b3facc6e9"
+  },
+  "ledger": {
+    "cap": 500000,
+    "counted_after_being_made": 0,
+    "counted_before_being_made": 2978,
+    "counted_by_session_7": 2978,
+    "counted_in_the_earlier_run": 348,
+    "counted_in_this_run": 2630,
+    "left_under_the_cap": 3857,
+    "never_above": 496708,
+    "planned_at_most": 3302,
+    "prior": 493165,
+    "reserve_1_used_for_rows_counted_after_being_made": 0,
+    "reserve_2_touched": false,
+    "reserves_of_session_6": [
+      2692,
+      600
+    ],
+    "reserves_touched": false,
+    "rows": [
+      {
+        "at_most": 2,
+        "earlier_run": 2,
+        "keys": [
+          "rule2_zero_syndrome"
+        ],
+        "this_run": 0,
+        "use": "stop rule 2 at d = 21: the zero syndrome, both bases (my copy)"
+      },
+      {
+        "at_most": 148,
+        "earlier_run": 148,
+        "keys": [
+          "candidates_f64"
+        ],
+        "this_run": 0,
+        "use": "the 148 candidates, one double-precision pass each"
+      },
+      {
+        "at_most": 148,
+        "earlier_run": 66,
+        "keys": [
+          "rule4_reevaluation"
+        ],
+        "this_run": 0,
+        "use": "rule 4: one double-precision re-evaluation per hit: at most"
+      },
+      {
+        "at_most": 296,
+        "earlier_run": 132,
+        "keys": [
+          "r43_passes"
+        ],
+        "this_run": 0,
+        "use": "R4.3: two interval passes per hit: at most"
+      },
+      {
+        "at_most": 2560,
+        "earlier_run": 0,
+        "keys": [
+          "nvidia_rows"
+        ],
+        "this_run": 2560,
+        "use": "part B: NVIDIA's module on the hits at p = 0.006, 5 per row and basis, 256 rows per basis with hits: at most"
+      },
+      {
+        "at_most": 148,
+        "earlier_run": 0,
+        "keys": [
+          "confirm_hits_my_copy"
+        ],
+        "this_run": 66,
+        "use": "part B: the pass that the comparison program makes of my copy on each distinct hit sent: at most"
+      },
+      {
+        "at_most": 241,
+        "earlier_run": 0,
+        "keys": [
+          "rule4_reevaluation_again",
+          "r43_passes_again",
+          "nvidia_warmup_rows"
+        ],
+        "this_run": 4,
+        "use": "what the table leaves unused (241 of the 3543): certificates made again in part A after R4.3's memory guard, and in part B the warm-up rows of NVIDIA's module (at most 4, which part A never takes)"
+      },
+      {
+        "at_most": 2050,
+        "earlier_run": 0,
+        "keys": [
+          "part_b_rows_counted_after_they_were_made"
+        ],
+        "this_run": 0,
+        "use": "ROWS COUNTED AFTER THEY WERE MADE (the driver of NVIDIA's code repeated an attempt by itself), against reserve 1 of session 6"
+      }
+    ],
+    "session_may_count": 3543,
+    "total_of_rule_3": 496143
+  },
+  "ledger_records": {
+    "part_b": {
+      "code_sha256": {
+        "confirm_hits.py": "0a1b0fa2c7944d921bdb46a641d1d2f2d34f0d358aabeea600a31e0fc2b76734",
+        "my_copy": {
+          "_util.py": "ef4b951b24ea23730c0650612410b35677b0049efc1c4b8de9737598d9977ae7",
+          "circuit.py": "323500578fd9c5cbc632aec328e2c898239b8f2a4431b38714e85ec8fb4581cc",
+          "encode.py": "1431a21a663d809f48299caffade43b31f02124f687081dd2439766f53b0819a",
+          "model.py": "cea492bf3a6ebf7ff68e69a1bb3f77487af6547980968297fe91cf287a3e6543",
+          "pipeline.py": "8f392081baf5cfd7f0b0bf4bcac74b33253772edd1058d13667b4120abd920cd",
+          "st_reader.py": "3b475e4a4766341ba339cc668114085a98a8d7015a88befa8777e4dc77d48682"
+        },
+        "reference_dump.py": "3348ee8cc01fe8df32c58c8bea684e13d334e6d8d1855fb382a706751ad782b0"
+      },
+      "confirm_hits_my_copy": 66,
+      "file_sha256": "727c29eb03ad634fc61e1fbb7ae1e9af39dba419b2fb4c726c4db48f27da3cbd",
+      "list_digest": "eb810b37a6410525663c658e4e41c78bfda751c15678d56d53da3497685cb3a3",
+      "meaning": "part B reserved NVIDIA's rows: it is THE one further run of session 7 (S7.08); a run whose earlier ledger holds this record is refused",
+      "nvidia_warmup_rows": 4,
+      "p": 0.006,
+      "rows": 2560,
+      "utc": "2026-11-26T14:23:51Z"
+    },
+    "r42_outcome": {
+      "comparison_exit_code": 30,
+      "dump_exit_code": 0,
+      "outcome": "ran",
+      "reasons": [],
+      "rows_reserved": 2560,
+      "utc": "2026-11-26T14:26:52Z"
+    }
+  },
+  "machine": "Tesla T4 (CUDA compute capability 7.5)",
+  "margin_of_rule_1b": 0.014380839148401492,
+  "margins": {
+    "P21-CTRL": {
+      "candidates": 41,
+      "hits": 0,
+      "hits_inside_the_margin_of_rule_1b": 0,
+      "inside_the_margin_of_rule_1b": 0,
+      "median": 1.3025552189339729,
+      "smallest": 0.2635660135157101,
+      "smallest_over_the_hits": null
+    },
+    "P21-E1": {
+      "candidates": 41,
+      "hits": 0,
+      "hits_inside_the_margin_of_rule_1b": 0,
+      "inside_the_margin_of_rule_1b": 0,
+      "median": 0.9004652561666044,
+      "smallest": 0.051107030484117244,
+      "smallest_over_the_hits": null
+    },
+    "P21-E2": {
+      "candidates": 41,
+      "hits": 41,
+      "hits_inside_the_margin_of_rule_1b": 0,
+      "inside_the_margin_of_rule_1b": 0,
+      "median": 1.3192371410621802,
+      "smallest": 0.2635660135157101,
+      "smallest_over_the_hits": 0.2635660135157101
+    },
+    "P21-T": {
+      "candidates": 25,
+      "hits": 25,
+      "hits_inside_the_margin_of_rule_1b": 0,
+      "inside_the_margin_of_rule_1b": 0,
+      "median": 0.6380433891683617,
+      "smallest": 0.051107030484117244,
+      "smallest_over_the_hits": 0.051107030484117244
+    }
+  },
+  "minutes": "6 of 540",
+  "n_hits": 66,
+  "not_decided": [],
+  "part": "B",
+  "part_b_records_say": {
+    "beyond_the_reserve": {
+      "attempts": [],
+      "comparison_passes_beyond_the_reserve": 0,
+      "rows_of_attempts_made_again_by_the_driver": 0,
+      "warm_up_rows_beyond_the_reserve": 0
+    },
+    "confirm_hits_emulation_fp16": 0,
+    "confirm_hits_my_copy_f64": 66,
+    "notes": [],
+    "nvidia_compile_warmup_rows": 4,
+    "nvidia_hooked_rows": 1536,
+    "nvidia_runs_not_finished": 0,
+    "nvidia_unmodified_program_rows": 1024,
+    "passes_beyond_the_reserve": 0,
+    "reserved_by_use": {
+      "confirm_hits_my_copy": 66,
+      "nvidia_rows": 2560,
+      "nvidia_warmup_rows": 4
+    }
+  },
+  "per_source": [
+    {
+      "basis": "X",
+      "control": "does not fail",
+      "eight": "fails",
+      "pattern": [
+        0,
+        1,
+        4,
+        5,
+        7,
+        8
+      ],
+      "seven": "does not fail",
+      "source": "d17:X:7848"
+    },
+    {
+      "basis": "X",
+      "control": "does not fail",
+      "eight": "fails",
+      "pattern": [
+        0,
+        2,
+        4,
+        5,
+        7,
+        8
+      ],
+      "seven": "does not fail",
+      "source": "d17:X:8849"
+    },
+    {
+      "basis": "X",
+      "control": "does not fail",
+      "eight": "fails",
+      "pattern": [
+        0,
+        2,
+        4,
+        6,
+        7,
+        8
+      ],
+      "seven": "does not fail",
+      "source": "d17:X:8894"
+    },
+    {
+      "basis": "X",
+      "control": "does not fail",
+      "eight": "fails",
+      "pattern": [
+        0,
+        3,
+        4,
+        5,
+        7,
+        8
+      ],
+      "seven": "does not fail",
+      "source": "d17:X:9564"
+    },
+    {
+      "basis": "X",
+      "control": "does not fail",
+      "eight": "fails",
+      "pattern": [
+        0,
+        3,
+        4,
+        6,
+        7,
+        8
+      ],
+      "seven": "does not fail",
+      "source": "d17:X:9609"
+    },
+    {
+      "basis": "X",
+      "control": "does not fail",
+      "eight": "fails",
+      "pattern": [
+        1,
+        2,
+        4,
+        5,
+        7,
+        8
+      ],
+      "seven": "does not fail",
+      "source": "d17:X:11852"
+    },
+    {
+      "basis": "X",
+      "control": "does not fail",
+      "eight": "fails",
+      "pattern": [
+        1,
+        2,
+        4,
+        6,
+        7,
+        8
+      ],
+      "seven": "does not fail",
+      "source": "d17:X:11897"
+    },
+    {
+      "basis": "X",
+      "control": "does not fail",
+      "eight": "fails",
+      "pattern": [
+        1,
+        3,
+        4,
+        5,
+        7,
+        8
+      ],
+      "seven": "does not fail",
+      "source": "d17:X:12567"
+    },
+    {
+      "basis": "X",
+      "control": "does not fail",
+      "eight": "fails",
+      "pattern": [
+        1,
+        3,
+        4,
+        6,
+        7,
+        8
+      ],
+      "seven": "does not fail",
+      "source": "d17:X:12612"
+    },
+    {
+      "basis": "X",
+      "control": "does not fail",
+      "eight": "fails",
+      "pattern": [
+        1,
+        3,
+        4,
+        6,
+        7,
+        8
+      ],
+      "seven": "does not fail",
+      "source": "d17:X:19491"
+    },
+    {
+      "basis": "X",
+      "control": "does not fail",
+      "eight": "fails",
+      "pattern": [
+        0,
+        3,
+        4,
+        6,
+        7,
+        8
+      ],
+      "seven": "does not fail",
+      "source": "d17:X:19492"
+    },
+    {
+      "basis": "X",
+      "control": "does not fail",
+      "eight": "fails",
+      "pattern": [
+        1,
+        2,
+        4,
+        6,
+        7,
+        8
+      ],
+      "seven": "does not fail",
+      "source": "d17:X:19493"
+    },
+    {
+      "basis": "X",
+      "control": "does not fail",
+      "eight": "fails",
+      "pattern": [
+        0,
+        2,
+        4,
+        6,
+        7,
+        8
+      ],
+      "seven": "does not fail",
+      "source": "d17:X:19494"
+    },
+    {
+      "basis": "X",
+      "control": "does not fail",
+      "eight": "fails",
+      "pattern": [
+        0,
+        1,
+        4,
+        6,
+        7,
+        8
+      ],
+      "seven": "does not fail",
+      "source": "d17:X:19495"
+    },
+    {
+      "basis": "X",
+      "control": "does not fail",
+      "eight": "fails",
+      "pattern": [
+        1,
+        2,
+        3,
+        6,
+        7,
+        8
+      ],
+      "seven": "does not fail",
+      "source": "d17:X:19496"
+    },
+    {
+      "basis": "X",
+      "control": "does not fail",
+      "eight": "fails",
+      "pattern": [
+        0,
+        2,
+        3,
+        6,
+        7,
+        8
+      ],
+      "seven": "does not fail",
+      "source": "d17:X:19497"
+    },
+    {
+      "basis": "X",
+      "control": "does not fail",
+      "eight": "fails",
+      "pattern": [
+        1,
+        3,
+        4,
+        5,
+        7,
+        8
+      ],
+      "seven": "does not fail",
+      "source": "d17:X:19501"
+    },
+    {
+      "basis": "X",
+      "control": "does not fail",
+      "eight": "fails",
+      "pattern": [
+        0,
+        3,
+        4,
+        5,
+        7,
+        8
+      ],
+      "seven": "does not fail",
+      "source": "d17:X:19502"
+    },
+    {
+      "basis": "X",
+      "control": "does not fail",
+      "eight": "fails",
+      "pattern": [
+        1,
+        2,
+        4,
+        5,
+        7,
+        8
+      ],
+      "seven": "does not fail",
+      "source": "d17:X:19503"
+    },
+    {
+      "basis": "X",
+      "control": "does not fail",
+      "eight": "fails",
+      "pattern": [
+        0,
+        2,
+        4,
+        5,
+        7,
+        8
+      ],
+      "seven": "does not fail",
+      "source": "d17:X:19504"
+    },
+    {
+      "basis": "X",
+      "control": "does not fail",
+      "eight": "fails",
+      "pattern": [
+        0,
+        1,
+        4,
+        5,
+        7,
+        8
+      ],
+      "seven": "does not fail",
+      "source": "d17:X:19505"
+    },
+    {
+      "basis": "Z",
+      "control": "does not fail",
+      "eight": "fails",
+      "pattern": [
+        0,
+        1,
+        4,
+        5,
+        7,
+        8
+      ],
+      "seven": "does not fail",
+      "source": "d17:Z:7848"
+    },
+    {
+      "basis": "Z",
+      "control": "does not fail",
+      "eight": "fails",
+      "pattern": [
+        0,
+        1,
+        4,
+        6,
+        7,
+        8
+      ],
+      "seven": "does not fail",
+      "source": "d17:Z:7893"
+    },
+    {
+      "basis": "Z",
+      "control": "does not fail",
+      "eight": "fails",
+      "pattern": [
+        0,
+        2,
+        4,
+        5,
+        7,
+        8
+      ],
+      "seven": "does not fail",
+      "source": "d17:Z:8849"
+    },
+    {
+      "basis": "Z",
+      "control": "does not fail",
+      "eight": "fails",
+      "pattern": [
+        0,
+        2,
+        4,
+        6,
+        7,
+        8
+      ],
+      "seven": "does not fail",
+      "source": "d17:Z:8894"
+    },
+    {
+      "basis": "Z",
+      "control": "does not fail",
+      "eight": "fails",
+      "pattern": [
+        0,
+        3,
+        4,
+        5,
+        7,
+        8
+      ],
+      "seven": "does not fail",
+      "source": "d17:Z:9564"
+    },
+    {
+      "basis": "Z",
+      "control": "does not fail",
+      "eight": "fails",
+      "pattern": [
+        0,
+        3,
+        4,
+        6,
+        7,
+        8
+      ],
+      "seven": "does not fail",
+      "source": "d17:Z:9609"
+    },
+    {
+      "basis": "Z",
+      "control": "does not fail",
+      "eight": "fails",
+      "pattern": [
+        1,
+        2,
+        4,
+        5,
+        7,
+        8
+      ],
+      "seven": "does not fail",
+      "source": "d17:Z:11852"
+    },
+    {
+      "basis": "Z",
+      "control": "does not fail",
+      "eight": "fails",
+      "pattern": [
+        1,
+        2,
+        4,
+        6,
+        7,
+        8
+      ],
+      "seven": "does not fail",
+      "source": "d17:Z:11897"
+    },
+    {
+      "basis": "Z",
+      "control": "does not fail",
+      "eight": "fails",
+      "pattern": [
+        1,
+        3,
+        4,
+        5,
+        7,
+        8
+      ],
+      "seven": "does not fail",
+      "source": "d17:Z:12567"
+    },
+    {
+      "basis": "Z",
+      "control": "does not fail",
+      "eight": "fails",
+      "pattern": [
+        1,
+        3,
+        4,
+        6,
+        7,
+        8
+      ],
+      "seven": "does not fail",
+      "source": "d17:Z:12612"
+    },
+    {
+      "basis": "Z",
+      "control": "does not fail",
+      "eight": "fails",
+      "pattern": [
+        1,
+        3,
+        4,
+        6,
+        7,
+        8
+      ],
+      "seven": "does not fail",
+      "source": "d17:Z:19491"
+    },
+    {
+      "basis": "Z",
+      "control": "does not fail",
+      "eight": "fails",
+      "pattern": [
+        0,
+        3,
+        4,
+        6,
+        7,
+        8
+      ],
+      "seven": "does not fail",
+      "source": "d17:Z:19492"
+    },
+    {
+      "basis": "Z",
+      "control": "does not fail",
+      "eight": "fails",
+      "pattern": [
+        1,
+        2,
+        4,
+        6,
+        7,
+        8
+      ],
+      "seven": "does not fail",
+      "source": "d17:Z:19493"
+    },
+    {
+      "basis": "Z",
+      "control": "does not fail",
+      "eight": "fails",
+      "pattern": [
+        0,
+        2,
+        4,
+        6,
+        7,
+        8
+      ],
+      "seven": "does not fail",
+      "source": "d17:Z:19494"
+    },
+    {
+      "basis": "Z",
+      "control": "does not fail",
+      "eight": "fails",
+      "pattern": [
+        0,
+        1,
+        4,
+        6,
+        7,
+        8
+      ],
+      "seven": "does not fail",
+      "source": "d17:Z:19495"
+    },
+    {
+      "basis": "Z",
+      "control": "does not fail",
+      "eight": "fails",
+      "pattern": [
+        1,
+        3,
+        4,
+        5,
+        7,
+        8
+      ],
+      "seven": "does not fail",
+      "source": "d17:Z:19501"
+    },
+    {
+      "basis": "Z",
+      "control": "does not fail",
+      "eight": "fails",
+      "pattern": [
+        0,
+        3,
+        4,
+        5,
+        7,
+        8
+      ],
+      "seven": "does not fail",
+      "source": "d17:Z:19502"
+    },
+    {
+      "basis": "Z",
+      "control": "does not fail",
+      "eight": "fails",
+      "pattern": [
+        1,
+        2,
+        4,
+        5,
+        7,
+        8
+      ],
+      "seven": "does not fail",
+      "source": "d17:Z:19503"
+    },
+    {
+      "basis": "Z",
+      "control": "does not fail",
+      "eight": "fails",
+      "pattern": [
+        0,
+        2,
+        4,
+        5,
+        7,
+        8
+      ],
+      "seven": "does not fail",
+      "source": "d17:Z:19504"
+    },
+    {
+      "basis": "Z",
+      "control": "does not fail",
+      "eight": "fails",
+      "pattern": [
+        0,
+        1,
+        4,
+        5,
+        7,
+        8
+      ],
+      "seven": "does not fail",
+      "source": "d17:Z:19505"
+    }
+  ],
+  "plan": "PLAN_SESION_7.md",
+  "plan_sha256_of_the_file": "a295bb3e406f9fc7173ba363591e71b8500560e17c02cc50c369a0080745d1ac",
+  "plan_sha256_pinned": "a295bb3e406f9fc7173ba363591e71b8500560e17c02cc50c369a0080745d1ac",
+  "ps": [
+    0.006,
+    0.003
+  ],
+  "r42": {
+    "bases": [
+      "X",
+      "Z"
+    ],
+    "comparison_exit_code": 30,
+    "comparison_hard": [],
+    "dump_problems": [],
+    "hits_sent": 66,
+    "nvidia_commit": "12bbeb13c5cfc1a064171ac91b07aea61f2eaae8",
+    "outcome": "ran",
+    "p": 0.006,
+    "reasons": [],
+    "rows_per_basis": 256,
+    "rows_reserved": 2560
+  },
+  "r43": {
+    "backend": {
+      "error": null,
+      "exact_rounding": true,
+      "failures_before_it": [],
+      "fallback": false,
+      "gmpy2_is_the_pinned_version": true,
+      "gmpy2_pin": "2.2.1",
+      "library_calls_so_far": 40050642,
+      "mpfr_version": "MPFR 4.2.1",
+      "name": "gmpy2",
+      "selftest": {
+        "arguments": 35,
+        "ok": true,
+        "widest_enclosure_in_ulps": 1
+      },
+      "version": "2.2.1"
+    },
+    "budget_min": 150.0,
+    "certificate_seconds": 693.1233320236206,
+    "certificates_made_again": 0,
+    "certified": 66,
+    "checks_on_every_hit": {
+      "two_path_checked_in_this_step": 66
+    },
+    "cut": null,
+    "failed": 0,
+    "gmpy2_pin": "2.2.1",
+    "n_hits": 66,
+    "no_pass_left": 0,
+    "not_decided": 0,
+    "not_reached": 0,
+    "seconds_per_certificate": {
+      "max": 11.076458930969238,
+      "mean": 10.501886638728054,
+      "n": 66
+    },
+    "step_seconds": 806.3694336414337
+  },
+  "r43_starts": null,
+  "r44": {
+    "a2": {
+      "backend": "s5a_radius.w_min_and_verdict (part A's module)",
+      "errors": 0,
+      "not_reached": 0,
+      "per_graph": {
+        "d21_X_p0.003": {
+          "attained_by": "the boundary-to-boundary path",
+          "backend": "s5a_radius.w_min_and_verdict (part A's module)",
+          "boundary_path_weight": 94.09520784795178,
+          "components_joining_X_and_Z_detectors": 0,
+          "restricted_weights": true,
+          "w_min": 94.09520784795178,
+          "w_min_edges": 21
+        },
+        "d21_X_p0.006": {
+          "attained_by": "the boundary-to-boundary path",
+          "backend": "s5a_radius.w_min_and_verdict (part A's module)",
+          "boundary_path_weight": 79.52161916051679,
+          "components_joining_X_and_Z_detectors": 0,
+          "restricted_weights": true,
+          "w_min": 79.52161916051679,
+          "w_min_edges": 21
+        },
+        "d21_Z_p0.003": {
+          "attained_by": "the boundary-to-boundary path",
+          "backend": "s5a_radius.w_min_and_verdict (part A's module)",
+          "boundary_path_weight": 94.62100551706689,
+          "components_joining_X_and_Z_detectors": 0,
+          "restricted_weights": true,
+          "w_min": 94.62100551706689,
+          "w_min_edges": 21
+        },
+        "d21_Z_p0.006": {
+          "attained_by": "the boundary-to-boundary path",
+          "backend": "s5a_radius.w_min_and_verdict (part A's module)",
+          "boundary_path_weight": 80.04724517557679,
+          "components_joining_X_and_Z_detectors": 0,
+          "restricted_weights": true,
+          "w_min": 80.04724517557679,
+          "w_min_edges": 21
+        }
+      },
+      "verdicts": {
+        "below": 132
+      },
+      "when": "after every certificate of the step, in the same order"
+    },
+    "cut": null,
+    "does_not_hold": 0,
+    "holds": 132,
+    "max_events": 24,
+    "n_hit_p": 132,
+    "n_hits": 66,
+    "not_decided": 0,
+    "not_decided_more_events": 0,
+    "not_reached": 0,
+    "step_seconds": 46.571617603302
+  },
+  "readings": {
+    "not_decided": null,
+    "sentences": [
+      {
+        "applies": true,
+        "id": "S7.01",
+        "name": "predicted_sets",
+        "text": "Of the 41 sets of seven faults predicted to fail at d = 21 (family P21-E1), 0 are failing sets of our implementation (a hit at p = 0.006: 0; at p = 0.003: 0); 0 satisfy the two proofs (at p = 0.006: 0; at p = 0.003: 0; not decided: 0); 0 are certified at p = 0.006.  Of the 41 sets of eight faults predicted to fail at d = 21 (family P21-E2), 41 are failing sets of our implementation (a hit at p = 0.006: 41; at p = 0.003: 41); 41 satisfy the two proofs (at p = 0.006: 41; at p = 0.003: 41; not decided: 0); 41 are certified at p = 0.006.  Of the 25 failing sets of our double-precision copy at d = 17, 14 of them certified there, placed at d = 21 (family P21-T, seven or eight faults), 25 are failing sets of our implementation (a hit at p = 0.006: 25; at p = 0.003: 25); 25 satisfy the two proofs (at p = 0.006: 25; at p = 0.003: 25; not decided: 0); 25 are certified at p = 0.006.  The three families are given apart and are not added up (totals over the families, where a program prints them, are bookkeeping and are not quoted).  The 41 sources of P21-E1 and P21-E2 are 12 distinct patterns of six edges, placed in two bases and at the two ends of the path: 'x of 41' is not 41 independent tests; the outcome of the control, of the seven-fault set and of the eight-fault set of each source is in the per-source table.  The sets and the predictions were fixed before the session, in a file whose SHA-256 is 424a9d40fb9c79a62fb017f2634ba24c6a30ce2dd627dceeb1695b2b3facc6e9; they were built from the failing sets of d = 17."
+      },
+      {
+        "applies": true,
+        "id": "S7.02",
+        "name": "control_sets",
+        "text": "Of the 41 control sets of six faults, predicted not to fail, 0 fail."
+      },
+      {
+        "applies": true,
+        "id": "S7.03",
+        "name": "smallest_known",
+        "text": "The smallest failing set that we know at d = 21 has 7 faults (certified at p = 0.006: R4.2, R4.3 and R4.4 hold; 6 set(s) of that size), fewer than half the code distance (10.5); it is an upper bound, from sets built on one path per basis by a rule derived at d = 17.  NOT SAID: that the smallest failing weight at d = 21 is that number; that sets of fewer faults are corrected."
+      },
+      {
+        "applies": false,
+        "id": "S7.04",
+        "name": "no_predicted_set_fails",
+        "text": "Does not apply (at least one predicted set fails)."
+      },
+      {
+        "applies": true,
+        "id": "S7.05",
+        "name": "list_by_distance",
+        "text": "The list by distance may be given side by side with half the distance: 3 at d = 9 (4.5), 4 at d = 11 (5.5) and at d = 13 (6.5), 6 at d = 17 (8.5), and at d = 21 (10.5): 7 (certified at p = 0.006).  All are upper bounds from searches and tests of different kinds.  No law in d is fitted.  What may be said beyond the list is only what this plan tested: whether a rule written from the sets of d = 17 gave failing sets at d = 21, and in how many cases (P21-E1: 0 of 41; P21-E2: 41 of 41; P21-T: 25 of 25; each family apart)."
+      },
+      {
+        "applies": true,
+        "id": "S7.06",
+        "name": "inside_the_guarantee",
+        "text": "These sets are subsets of one path per basis, whose detectors lie in round 1; they are inside the matcher's guarantee by construction (eight edges of that path weigh less than half of it), so that PyMatching alone being right on them is not a finding.  Found: rounds of the detectors of path 1: X [1], Z [1]; candidates on which PyMatching alone is wrong: 0; verdicts of the right class of the raw syndrome against W_min / 2 over the decided (hit, p): {'below': 132} (not reached: 0)."
+      },
+      {
+        "applies": true,
+        "id": "S7.07",
+        "name": "no_logical_error_rates",
+        "text": "Nothing in this session is a statement about logical error rates."
+      },
+      {
+        "applies": true,
+        "id": "S7.08",
+        "name": "one_further_run",
+        "text": "Part B is the one further run of this plan: it evaluates no candidate and decides R4.2 at p = 0.006 only.  What R4.3 or R4.4 left 'not decided' in part A stays not decided.  (This run is part B.)"
+      },
+      {
+        "applies": true,
+        "id": "S7.09",
+        "name": "agreement_with_nvidia_at_d21",
+        "text": "Our implementation agreed with NVIDIA's code at d = 21 on the 512 hit rows compared (circuit, network input, decisions) -- 66 distinct hit(s), each row repeated, at p = 0.006.  NOT 'was validated at d = 21'."
+      },
+      {
+        "applies": false,
+        "id": "S7.10",
+        "name": "hard_check_failed_at_d21",
+        "text": "Does not apply: no hard check on NVIDIA's code failed at d = 21."
+      }
+    ]
+  },
+  "reason": "R4.2 of part B of PLAN_SESION_7.md ran at p = 0.006",
+  "reported_apart_r42_does_not_hold": [],
+  "rounds": 21,
+  "rules_sha256": "e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a",
+  "session": 7,
+  "source_patterns": 12,
+  "status": "THE STEPS ENDED",
+  "steps": [
+    [
+      "00_weights_fast",
+      "0",
+      "0"
+    ],
+    [
+      "00_model_fast",
+      "0",
+      "1"
+    ],
+    [
+      "01_selfcheck_7",
+      "0",
+      "1"
+    ],
+    [
+      "01_selfcheck",
+      "0",
+      "81"
+    ],
+    [
+      "02_b_plan",
+      "0",
+      "11"
+    ],
+    [
+      "03b_setup_nvidia",
+      "0",
+      "42"
+    ],
+    [
+      "03c_reserve",
+      "0",
+      "3"
+    ],
+    [
+      "03d_dump",
+      "0",
+      "138"
+    ],
+    [
+      "03e_confirm",
+      "30",
+      "41"
+    ],
+    [
+      "03f_outcome",
+      "0",
+      "3"
+    ],
+    [
+      "03g_nvidia_passes",
+      "0",
+      "3"
+    ]
+  ],
+  "stopped": null,
+  "tables": {
+    "P21-CTRL": {
+      "X": {
+        "both_wrong": 0,
+        "candidates": 21,
+        "certified_p0.006": 0,
+        "evaluated": 21,
+        "hits": 0,
+        "hits_p0.003": 0,
+        "hits_p0.006": 0,
+        "hits_whose_control_fails": 0,
+        "not_decided": 0,
+        "pipeline_wrong": 0,
+        "pipeline_wrong_p0.003": 0,
+        "pipeline_wrong_p0.006": 0,
+        "pymatching_alone_wrong": 0,
+        "pymatching_alone_wrong_p0.003": 0,
+        "pymatching_alone_wrong_p0.006": 0,
+        "r42_does_not_hold": 0,
+        "two_proofs": 0,
+        "two_proofs_p0.003": 0,
+        "two_proofs_p0.006": 0
+      },
+      "Z": {
+        "both_wrong": 0,
+        "candidates": 20,
+        "certified_p0.006": 0,
+        "evaluated": 20,
+        "hits": 0,
+        "hits_p0.003": 0,
+        "hits_p0.006": 0,
+        "hits_whose_control_fails": 0,
+        "not_decided": 0,
+        "pipeline_wrong": 0,
+        "pipeline_wrong_p0.003": 0,
+        "pipeline_wrong_p0.006": 0,
+        "pymatching_alone_wrong": 0,
+        "pymatching_alone_wrong_p0.003": 0,
+        "pymatching_alone_wrong_p0.006": 0,
+        "r42_does_not_hold": 0,
+        "two_proofs": 0,
+        "two_proofs_p0.003": 0,
+        "two_proofs_p0.006": 0
+      },
+      "all": {
+        "both_wrong": 0,
+        "candidates": 41,
+        "certified_p0.006": 0,
+        "evaluated": 41,
+        "hits": 0,
+        "hits_p0.003": 0,
+        "hits_p0.006": 0,
+        "hits_whose_control_fails": 0,
+        "not_decided": 0,
+        "pipeline_wrong": 0,
+        "pipeline_wrong_p0.003": 0,
+        "pipeline_wrong_p0.006": 0,
+        "pymatching_alone_wrong": 0,
+        "pymatching_alone_wrong_p0.003": 0,
+        "pymatching_alone_wrong_p0.006": 0,
+        "r42_does_not_hold": 0,
+        "two_proofs": 0,
+        "two_proofs_p0.003": 0,
+        "two_proofs_p0.006": 0
+      }
+    },
+    "P21-E1": {
+      "X": {
+        "both_wrong": 0,
+        "candidates": 21,
+        "certified_p0.006": 0,
+        "evaluated": 21,
+        "hits": 0,
+        "hits_p0.003": 0,
+        "hits_p0.006": 0,
+        "hits_whose_control_fails": 0,
+        "not_decided": 0,
+        "pipeline_wrong": 0,
+        "pipeline_wrong_p0.003": 0,
+        "pipeline_wrong_p0.006": 0,
+        "pymatching_alone_wrong": 0,
+        "pymatching_alone_wrong_p0.003": 0,
+        "pymatching_alone_wrong_p0.006": 0,
+        "r42_does_not_hold": 0,
+        "two_proofs": 0,
+        "two_proofs_p0.003": 0,
+        "two_proofs_p0.006": 0
+      },
+      "Z": {
+        "both_wrong": 0,
+        "candidates": 20,
+        "certified_p0.006": 0,
+        "evaluated": 20,
+        "hits": 0,
+        "hits_p0.003": 0,
+        "hits_p0.006": 0,
+        "hits_whose_control_fails": 0,
+        "not_decided": 0,
+        "pipeline_wrong": 0,
+        "pipeline_wrong_p0.003": 0,
+        "pipeline_wrong_p0.006": 0,
+        "pymatching_alone_wrong": 0,
+        "pymatching_alone_wrong_p0.003": 0,
+        "pymatching_alone_wrong_p0.006": 0,
+        "r42_does_not_hold": 0,
+        "two_proofs": 0,
+        "two_proofs_p0.003": 0,
+        "two_proofs_p0.006": 0
+      },
+      "all": {
+        "both_wrong": 0,
+        "candidates": 41,
+        "certified_p0.006": 0,
+        "evaluated": 41,
+        "hits": 0,
+        "hits_p0.003": 0,
+        "hits_p0.006": 0,
+        "hits_whose_control_fails": 0,
+        "not_decided": 0,
+        "pipeline_wrong": 0,
+        "pipeline_wrong_p0.003": 0,
+        "pipeline_wrong_p0.006": 0,
+        "pymatching_alone_wrong": 0,
+        "pymatching_alone_wrong_p0.003": 0,
+        "pymatching_alone_wrong_p0.006": 0,
+        "r42_does_not_hold": 0,
+        "two_proofs": 0,
+        "two_proofs_p0.003": 0,
+        "two_proofs_p0.006": 0
+      }
+    },
+    "P21-E2": {
+      "X": {
+        "both_wrong": 0,
+        "candidates": 21,
+        "certified_p0.006": 21,
+        "evaluated": 21,
+        "hits": 21,
+        "hits_p0.003": 21,
+        "hits_p0.006": 21,
+        "hits_whose_control_fails": 0,
+        "not_decided": 0,
+        "pipeline_wrong": 21,
+        "pipeline_wrong_p0.003": 21,
+        "pipeline_wrong_p0.006": 21,
+        "pymatching_alone_wrong": 0,
+        "pymatching_alone_wrong_p0.003": 0,
+        "pymatching_alone_wrong_p0.006": 0,
+        "r42_does_not_hold": 0,
+        "two_proofs": 21,
+        "two_proofs_p0.003": 21,
+        "two_proofs_p0.006": 21
+      },
+      "Z": {
+        "both_wrong": 0,
+        "candidates": 20,
+        "certified_p0.006": 20,
+        "evaluated": 20,
+        "hits": 20,
+        "hits_p0.003": 20,
+        "hits_p0.006": 20,
+        "hits_whose_control_fails": 0,
+        "not_decided": 0,
+        "pipeline_wrong": 20,
+        "pipeline_wrong_p0.003": 20,
+        "pipeline_wrong_p0.006": 20,
+        "pymatching_alone_wrong": 0,
+        "pymatching_alone_wrong_p0.003": 0,
+        "pymatching_alone_wrong_p0.006": 0,
+        "r42_does_not_hold": 0,
+        "two_proofs": 20,
+        "two_proofs_p0.003": 20,
+        "two_proofs_p0.006": 20
+      },
+      "all": {
+        "both_wrong": 0,
+        "candidates": 41,
+        "certified_p0.006": 41,
+        "evaluated": 41,
+        "hits": 41,
+        "hits_p0.003": 41,
+        "hits_p0.006": 41,
+        "hits_whose_control_fails": 0,
+        "not_decided": 0,
+        "pipeline_wrong": 41,
+        "pipeline_wrong_p0.003": 41,
+        "pipeline_wrong_p0.006": 41,
+        "pymatching_alone_wrong": 0,
+        "pymatching_alone_wrong_p0.003": 0,
+        "pymatching_alone_wrong_p0.006": 0,
+        "r42_does_not_hold": 0,
+        "two_proofs": 41,
+        "two_proofs_p0.003": 41,
+        "two_proofs_p0.006": 41
+      }
+    },
+    "P21-T": {
+      "X": {
+        "both_wrong": 0,
+        "candidates": 10,
+        "certified_p0.006": 10,
+        "evaluated": 10,
+        "hits": 10,
+        "hits_p0.003": 10,
+        "hits_p0.006": 10,
+        "hits_whose_control_fails": 0,
+        "not_decided": 0,
+        "pipeline_wrong": 10,
+        "pipeline_wrong_p0.003": 10,
+        "pipeline_wrong_p0.006": 10,
+        "pymatching_alone_wrong": 0,
+        "pymatching_alone_wrong_p0.003": 0,
+        "pymatching_alone_wrong_p0.006": 0,
+        "r42_does_not_hold": 0,
+        "two_proofs": 10,
+        "two_proofs_p0.003": 10,
+        "two_proofs_p0.006": 10
+      },
+      "Z": {
+        "both_wrong": 0,
+        "candidates": 15,
+        "certified_p0.006": 15,
+        "evaluated": 15,
+        "hits": 15,
+        "hits_p0.003": 15,
+        "hits_p0.006": 15,
+        "hits_whose_control_fails": 0,
+        "not_decided": 0,
+        "pipeline_wrong": 15,
+        "pipeline_wrong_p0.003": 15,
+        "pipeline_wrong_p0.006": 15,
+        "pymatching_alone_wrong": 0,
+        "pymatching_alone_wrong_p0.003": 0,
+        "pymatching_alone_wrong_p0.006": 0,
+        "r42_does_not_hold": 0,
+        "two_proofs": 15,
+        "two_proofs_p0.003": 15,
+        "two_proofs_p0.006": 15
+      },
+      "all": {
+        "both_wrong": 0,
+        "candidates": 25,
+        "certified_p0.006": 25,
+        "evaluated": 25,
+        "hits": 25,
+        "hits_p0.003": 25,
+        "hits_p0.006": 25,
+        "hits_whose_control_fails": 0,
+        "not_decided": 0,
+        "pipeline_wrong": 25,
+        "pipeline_wrong_p0.003": 25,
+        "pipeline_wrong_p0.006": 25,
+        "pymatching_alone_wrong": 0,
+        "pymatching_alone_wrong_p0.003": 0,
+        "pymatching_alone_wrong_p0.006": 0,
+        "r42_does_not_hold": 0,
+        "two_proofs": 25,
+        "two_proofs_p0.003": 25,
+        "two_proofs_p0.006": 25
+      }
+    }
+  },
+  "totals_over_the_families": "n_hits, hits_with_the_two_proofs and hits_certified_at_p0.006 add the four families, controls included: bookkeeping, not quoted (plan S7.01)",
+  "what_this_session_is": "not a search by enumeration or by sampling: 148 fault sets fixed in advance, each with the outcome predicted for it; for rule 3 it is counted like a search (every forward pass is in the ledger)",
+  "written_utc": "2026-11-26T14:26:56Z"
+}

@@ -1,0 +1,390 @@
+[session 2026-11-25T15:55:44Z] Idea A, session 6 (mode: session).  Output: /kaggle/temp/ideaA_work/session6
+[session 2026-11-25T15:55:44Z] machine: 4 logical CPUs; Linux 6.18.55+; Kaggle: 1; session cap: 540 min, of which 0 already used
+               total        used        free      shared  buff/cache   available
+Mem:              31           1          25           0           5          30
+Swap:              0           0           0
+        | RULES GATE: file /kaggle/working/ideaA_code/REGLAS_DE_PARADA.md
+        | RULES GATE: SHA-256 e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a (11544 bytes)
+        | RULES GATE: text of the 'Segundo cambio' block without its last line (lines 37-109): SHA-256 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d; pinned in rules_gate.py: 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d; identical: yes
+        | RULES GATE: ACCEPTED: line 111 of the rules file is the last line of the 'Segundo cambio' block and reads '> **Aceptación:** ACEPTADO por el autor el 16-11-2026'; the text of the block without that line is the pinned text (SHA-256 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d) (date 2026-11-16)
+[session 2026-11-25T15:55:44Z] stop rules file: /kaggle/working/ideaA_code/REGLAS_DE_PARADA.md; SHA-256 e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a; rules_gate.py found the author's acceptance
+[session 2026-11-25T15:55:44Z] plan of the session: /kaggle/working/ideaA_code/PLAN_SESION_6.md; SHA-256 e04c20057b0499c3351efa42045316a8ced31b2cb1abbcb8bdb2b96d59b4a2d6; pinned in src/s6_core.py: e04c20057b0499c3351efa42045316a8ced31b2cb1abbcb8bdb2b96d59b4a2d6
+[session 2026-11-25T15:55:45Z] earlier runs of session 6 declared: 0; session6_prior/ present: 0
+[session 2026-11-25T15:55:45Z] START 00_gmpy2 (time limit 10 min); log: /kaggle/temp/ideaA_work/session6/logs/00_gmpy2.log
+[session 2026-11-25T15:55:48Z] END   00_gmpy2: exit code 0 after 0 min 3 s
+        | Collecting gmpy2==2.2.1
+        |   Downloading gmpy2-2.2.1-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (2.8 kB)
+        | Downloading gmpy2-2.2.1-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (1.7 MB)
+        |    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.7/1.7 MB 9.2 MB/s  0:00:00
+        | Installing collected packages: gmpy2
+        | Successfully installed gmpy2-2.2.1
+[session 2026-11-25T15:55:48Z] gmpy2 2.2.1 (the pinned version): R4.3 uses MPFR
+        | PLAN_SESION_6.md SHA-256 e04c20057b0499c3351efa42045316a8ced31b2cb1abbcb8bdb2b96d59b4a2d6 (the pinned value)
+        | REGLAS_DE_PARADA.md SHA-256 e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a (the accepted file)
+        | inputs: compare_fast_d9_summary.json cca2a5a4c20a, s5b_fast_d17_X_paths.json 205e0322e175, s5b_fast_d17_Z_paths.json 87f965f789bf, s5b_fast_d17_summary.json 532b100ff9a2, s5b_rule3_ledger_fast.json 5a6ea5a692c2
+        | the inputs say: rule 1 of the Fast model PASS, margin 0.014380839148401492; prior of rule 3 132857 + 312935 = 445792; circuits at d' = 17 and mechanisms as pinned; path 1: X 17 mechanisms of weight 64.03748875113983, Z 17 of weight 64.5631147661998
+        | part A's module s5a_radius.py: present, SHA-256 46f2a0d2ed5e6e62fb3aae28419a48bd0f9af93b714a229eb72dbd846ab54d22
+        | libraries: {"gmpy2": "2.2.1", "machine": "x86_64", "mpmath": "1.3.0", "numpy": "2.1.3", "platform": "Linux-6.18.55+-x86_64-with-glibc2.39", "pymatching": "2.4.0", "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]", "stim": "1.16.0", "torch": "2.11.0+cu130"}
+        | mode: session
+        | rule 3, Fast model: prior 445792 (base 445792; earlier runs of session 6: 0 passes, 0 run(s); declared earlier runs: 0); already started in this folder: 0; planned for session 6: 50916; left for the search: 45028
+        | RESULT: INPUTS OK
+[session 2026-11-25T15:55:53Z] python: /usr/bin/python3; code hash: 9e5e77b5b5df621004dde9632cba4b4b58d7791a9b6b8192b388332ce4206ff4; graphics card: Tesla T4 (CUDA compute capability 7.5); REQUIRE_GPU=1; start: start_1795622144_112
+[session 2026-11-25T15:55:53Z] free disk space in the output folder: 2513 GB
+[session 2026-11-25T15:55:53Z] START 00_weights_fast (time limit 5 min); log: /kaggle/temp/ideaA_work/session6/logs/00_weights_fast.log
+[session 2026-11-25T15:55:54Z] END   00_weights_fast: exit code 0 after 0 min 1 s
+        |     receptive_field    = 9
+        | tensors     : 8, 912772 elements in total
+        |     key                    dtype shape                    elements          min          max       max|v|
+        |     net.0.bias             F16   (128,)                        128   [three statistics of the weight file removed in the public deposit]
+        |     net.0.weight           F16   (128, 4, 3, 3, 3)           13824   [three statistics of the weight file removed in the public deposit]
+        |     net.3.bias             F16   (128,)                        128   [three statistics of the weight file removed in the public deposit]
+        |     net.3.weight           F16   (128, 128, 3, 3, 3)        442368   [three statistics of the weight file removed in the public deposit]
+        |     net.6.bias             F16   (128,)                        128   [three statistics of the weight file removed in the public deposit]
+        |     net.6.weight           F16   (128, 128, 3, 3, 3)        442368   [three statistics of the weight file removed in the public deposit]
+        |     net.9.bias             F16   (4,)                            4   [three statistics of the weight file removed in the public deposit]
+        |     net.9.weight           F16   (4, 128, 3, 3, 3)           13824   [three statistics of the weight file removed in the public deposit]
+        | RESULT: OK
+[session 2026-11-25T15:55:54Z] START 00_model_fast (time limit 5 min); log: /kaggle/temp/ideaA_work/session6/logs/00_model_fast.log
+[session 2026-11-25T15:55:54Z] END   00_model_fast: exit code 0 after 0 min 0 s
+        | parameters       : 912772
+        | all values fp16  : True
+        |     layer         in   out       max|w|       max|b|     max_o sum|w|
+        |     net.0          4   128   [three statistics of the weight file removed in the public deposit]
+        |     net.3        128   128   [three statistics of the weight file removed in the public deposit]
+        |     net.6        128   128   [three statistics of the weight file removed in the public deposit]
+        |     net.9        128     4   [three statistics of the weight file removed in the public deposit]
+        | weights-only bound on |fp16 logit - exact logit| (the margin of the ORIGINAL stop rule 1,
+        | most favourable rounding model)           : 7.14148e+07
+        | weights-only bound on |logit|              : 1.76875e+10
+        | (compare_reference.py reports how many decisions such a margin would swallow)
+        | RESULT: OK
+[session 2026-11-25T15:55:54Z] START 01_selfcheck (time limit 8 min); log: /kaggle/temp/ideaA_work/session6/logs/01_selfcheck.log
+[session 2026-11-25T15:57:21Z] END   01_selfcheck: exit code 0 after 1 min 27 s
+        | 
+        | FLAGS
+        |   (none)
+        | 
+        | Exit code of this summary: 0 (no hit).  0 no hit; 14 incomplete (no hit file after the search had started counting, so whether there are hits is not known; or the search's step limit was reached); 20 hits, none demonstrated; 21 rule 5(a) holds; 11 a real difference or stop rule 2; 13 a defect; 15 the 32-bit screen disagrees with my copy
+        | Nothing was shut down or deleted by the session.  Nothing was published.
+        | 
+        | pass  test_session4.test_the_step_limit_of_the_search_is_not_exhausted   0.01s
+        | pass  test_session4.test_the_verdicts_rule_5a_and_the_exit_codes_on_constructed_inputs   0.00s
+        | ------------------------------------------------------------------------------
+        | tests passed: 154   failed: 0   total time: 85.6s
+        | RESULT: OK
+[session 2026-11-25T15:57:21Z] START 01_selfcheck_5b (time limit 5 min); log: /kaggle/temp/ideaA_work/session6/logs/01_selfcheck_5b.log
+[session 2026-11-25T15:58:12Z] END   01_selfcheck_5b: exit code 0 after 0 min 51 s
+        |   counted apart (stop rule 2, confirm_hits.py's own pass, what NVIDIA's records say ran): null
+        | 
+        | FLAGS
+        |   (none)
+        | 
+        | Exit code of this summary: 15 (the 32-bit screen disagrees with my copy).  0 no hit; 14 incomplete; 20 hits, none certified; 21 a certified failing set; 11 a real difference or stop rule 2; 13 a defect; 15 the 32-bit screen disagrees with my copy
+        | Nothing was shut down or deleted by the session.  Nothing was published.
+        | 
+        | pass  test_session5b.test_the_summary_and_the_readings_on_constructed_files         0.04s
+        | ------------------------------------------------------------------------------
+        | tests passed: 23   failed: 0   total time: 50.0s
+        | RESULT: OK
+[session 2026-11-25T15:58:12Z] START 01_selfcheck_6 (time limit 15 min); log: /kaggle/temp/ideaA_work/session6/logs/01_selfcheck_6.log
+[session 2026-11-25T16:00:19Z] END   01_selfcheck_6: exit code 0 after 2 min 7 s
+        | [2026-11-25T16:00:13Z +   111.1s] R4.4 oracle d'=17 basis X p=0.006: 25472 edges, rebuild check True, derived from PyMatching 2.4.0's source, max events 20; components joining X and Z detectors 0 (3.2 s)
+        | [2026-11-25T16:00:17Z +   114.6s] R4.4 oracle d'=17 basis X p=0.003: 25472 edges, rebuild check True, derived from PyMatching 2.4.0's source, max events 20; components joining X and Z detectors 0 (3.4 s)
+        | [2026-11-25T16:00:17Z +   114.6s] R4.4: 2 (hit, p): holds 0, does not hold 0, not decided 2 (more than 20 events 2, not reached 0); the matcher's guarantee: verdicts {} (not reached inside the limit: 0; errors: 0)
+        | INFO d' = 17, random network, one set through rule 4: R4.3 holds True in 7 s (certificate 3.1 s, library gmpy2); R4.4 in 7 s: holds 0, does not hold 0, not decided 2 (s: decided; s': more than 20 events (236): not decided); the matcher's guarantee: {}
+        | pass  test_session6.test_real_d17_a_few_batches_of_the_search_and_rule_4_on_one_set_with_a_random_network   37.29s
+        | INFO d' = 17: the pins hold and path 1 is the stored list in the stored order in both bases; states and path 1 built in 10 s; no pass of any network was made
+        | pass  test_session6.test_real_d17_the_pins_and_path_1_without_any_pass_of_a_network               0.12s
+        | INFO the real Fast weight file: 4 convolutions, channels (4, 128, 128, 128, 4), receptive field 9, SHA-256 as pinned; no forward pass was made
+        | pass  test_session6.test_real_the_fast_weight_file_its_structure_only                             0.03s
+        | ------------------------------------------------------------------------------
+        | tests passed: 32   failed: 0   total time: 125.3s
+        | RESULT: OK
+[session 2026-11-25T16:00:19Z] START 01_port_check (time limit 25 min); log: /kaggle/temp/ideaA_work/session6/logs/01_port_check.log
+[session 2026-11-25T16:01:28Z] END   01_port_check: exit code 0 after 1 min 9 s
+        | [2026-11-25T16:00:35Z +    16.5s]   position  9: mechanism   8257 (p 0.00717): Z check at (12, 14), round 1; Z check at (14, 16), round 1
+        | [2026-11-25T16:00:35Z +    16.5s]   position 10: mechanism   8163 (p 0.00717): Z check at (10, 12), round 1; Z check at (12, 14), round 1
+        | [2026-11-25T16:00:35Z +    16.5s]   position 11: mechanism   8074 (p 0.00717): Z check at (8, 10), round 1; Z check at (10, 12), round 1
+        | [2026-11-25T16:00:35Z +    16.5s]   position 12: mechanism   7980 (p 0.00717): Z check at (6, 8), round 1; Z check at (8, 10), round 1
+        | [2026-11-25T16:00:35Z +    16.5s]   position 13: mechanism   7891 (p 0.00717): Z check at (4, 6), round 1; Z check at (6, 8), round 1
+        | [2026-11-25T16:00:35Z +    16.5s]   position 14: mechanism   7796 (p 0.00756): Z check at (2, 4), round 1; Z check at (4, 6), round 1
+        | [2026-11-25T16:00:35Z +    16.5s]   position 15: mechanism   7717 (p 0.00559): Z check at (4, 2), round 1; Z check at (2, 4), round 1
+        | [2026-11-25T16:00:35Z +    16.5s]   position 16: mechanism   7726 (p 0.0181, flips the observable): Z check at (4, 2), round 1
+        | [2026-11-25T16:01:01Z +    42.4s] port check d'=17 basis X: 100 inputs; largest Delta_near 1.1451391187966564e-05, Delta_all 9.186736209443325e-05; 0 inputs violate a limit; 0 screen logits not finite
+        | [2026-11-25T16:01:27Z +    68.3s] port check d'=17 basis Z: 100 inputs; largest Delta_near 1.4056298274778278e-05, Delta_all 9.457381516497776e-05; 0 inputs violate a limit; 0 screen logits not finite
+        | port check d' = 17 (start: fresh): passed True; screen {'device': 'cuda', 'dtype': 'float32', 'gpu_name': 'Tesla T4', 'tf32_probe_exact': True}; zero syndrome (decisions equal to 1): {'X': {'screen': 0, 'my_copy_f64': 0}, 'Z': {'screen': 0, 'my_copy_f64': 0}}; screen logits not finite: {'X': 0, 'Z': 0}
+        | RESULT: PORT CHECK PASSED
+[session 2026-11-25T16:01:28Z] the port check of this start passed: this start may screen
+[session 2026-11-25T16:01:28Z] START 02_search (time limit 70 min); log: /kaggle/temp/ideaA_work/session6/logs/02_search.log
+[session 2026-11-25T16:15:52Z] END   02_search: exit code 8 after 14 min 24 s
+        | family A8 basis Z: 300 of 300 evaluated (budget used); hits 76 ({"0.003": 76, "0.006": 76})
+        | family R7 basis X: 300 of 300 evaluated (budget used); hits 51 ({"0.003": 51, "0.006": 51})
+        | family R7 basis Z: 300 of 300 evaluated (budget used); hits 47 ({"0.003": 47, "0.006": 47})
+        | family A5 basis X: 6188 of 6188 evaluated (budget used); hits 0 ({"0.003": 0, "0.006": 0})
+        | family A5 basis Z: 6188 of 6188 evaluated (budget used); hits 0 ({"0.003": 0, "0.006": 0})
+        | family A6 basis X: 12376 of 12376 evaluated (budget used); hits 42 ({"0.003": 42, "0.006": 42})
+        | family A6 basis Z: 12376 of 12376 evaluated (budget used); hits 32 ({"0.003": 32, "0.006": 32})
+        | basis X: 19564 evaluated; HITS 203; PyMatching alone fails 0 (both fail 0); inside the margin 598
+        | basis Z: 19564 evaluated; HITS 164; PyMatching alone fails 0 (both fail 0); inside the margin 645
+        | screen: re-evaluated 1957 (screen hits 367, inside the margin 1243, 1 % sample 384); screened, not re-evaluated: {"allowance_ended": null, "by_cause": {}, "total": 0}; Delta_near largest 1.1866105618096867e-05, Delta_all largest 8.555532865628379e-05
+        | HITS IN ALL: 367 (by number of faults {"6": 74, "7": 123, "8": 170}); on the list of section 4: {"X": 128, "Z": 128} (each is only a candidate for a certified set: rule 4 asks for the demonstration)
+        | [2026-11-25T16:15:51Z +   862.8s] search d' = 17: exit code 8; ended True; all families ended True; hits 367
+[session 2026-11-25T16:15:53Z] CUBLAS_WORKSPACE_CONFIG=:4096:8 was for the 32-bit screen only (steps 01-02); from now on the machine's own setting (not set)
+[session 2026-11-25T16:15:53Z] hits in all: 367; on the list of plan section 4: 256
+[session 2026-11-25T16:15:53Z] START 03a_nvidia_rows (time limit 2 min); log: /kaggle/temp/ideaA_work/session6/logs/03a_nvidia_rows.log
+[session 2026-11-25T16:15:56Z] END   03a_nvidia_rows: exit code 0 after 0 min 3 s
+        | NVIDIA_ROWS X,Z 256 256 5120
+[session 2026-11-25T16:15:56Z] R4.2: 256 distinct hits, 256 rows per basis (X,Z); of the 40 minutes: 10 for the set-up, 20 for the dump, 10 for the comparison
+[session 2026-11-25T16:15:56Z] START 03b_setup_nvidia (time limit 10 min); log: /kaggle/temp/ideaA_work/session6/logs/03b_setup_nvidia.log
+[session 2026-11-25T16:16:39Z] END   03b_setup_nvidia: exit code 0 after 0 min 43 s
+        | weight files (nothing is downloaded):
+        |   /kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-nvidia-ising-weights/ising_decoder_surface_code_1_fast_r9_v1.0.77_fp16.safetensors: present, sha256 matches the published value
+        |   /kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-nvidia-ising-weights/ising_decoder_surface_code_1_accurate_r13_v1.0.86_fp16.safetensors: present, sha256 matches the published value
+        | wrote /kaggle/temp/ideaA_work/setup_env.sh:
+        | # written by vm/setup.sh (mode hosted); read by vm/run_session1.sh.
+        | # Values already set in the environment win over these.
+        | : "${IDEA_A_PYTHON:=/usr/bin/python3}"
+        | : "${IDEA_A_NVIDIA_DIR:=/tmp/ideaA_nvidia/Ising-Decoding}"
+        | export IDEA_A_PYTHON IDEA_A_NVIDIA_DIR
+        | 
+        | ===== [setup 2026-11-25T16:16:39Z] done =====
+        | SETUP OK (part: nvidia)
+[session 2026-11-25T16:16:39Z] FLAG: NVIDIA's repository was cloned at the pinned commit because the search left hits on its list; NVIDIA's code runs on the hit rows of the list only (no zero-syndrome row, no calibration row), with the machine's own cuBLAS setting (CUBLAS_WORKSPACE_CONFIG not set)
+[session 2026-11-25T16:16:39Z] START 03c_reserve (time limit 2 min); log: /kaggle/temp/ideaA_work/session6/logs/03c_reserve.log
+[session 2026-11-25T16:16:43Z] END   03c_reserve: exit code 0 after 0 min 4 s
+        | RESULT: RESERVED 5120 passes for NVIDIA's rows under nvidia_rows (256 rows x 2 bases x 2 p x 5); the session has counted 46605; ledger total 492397 of 500000
+[session 2026-11-25T16:16:43Z] START 03d_dump (time limit 20 min); log: /kaggle/temp/ideaA_work/session6/logs/03d_dump.log
+[session 2026-11-25T16:20:01Z] END   03d_dump: exit code 0 after 3 min 18 s
+        | [2026-11-25T16:19:01Z +   138.6s]     asshipped Z: after the warm-up NVIDIA's module runs torch._dynamo.eval_frame.OptimizedModule; wrapped by torch.compile: CONFIRMED; graphs compiled during the warm-up (PyTorch's own counters, information): 0
+        | [2026-11-25T16:19:02Z +   139.0s]     ok: 256 shots in 0.4 s (0.0011 s per shot), logits torch.float16, torch.compile called=True (module wrapped after the warm-up: CONFIRMED), 256 logical errors (PyMatching alone: 0); zero syndrome: no zero-syndrome row (--no-zero-row)
+        | [2026-11-25T16:19:02Z +   139.0s]   basis Z: variant asshipped_nocompile on cuda
+        | [2026-11-25T16:19:02Z +   139.3s]     ok: 256 shots in 0.4 s (0.0012 s per shot), logits torch.float16, torch.compile called=False (module wrapped after the warm-up: not applicable), 256 logical errors (PyMatching alone: 0); zero syndrome: no zero-syndrome row (--no-zero-row)
+        | [2026-11-25T16:19:02Z +   139.4s]     NVIDIA's launcher (torch.compile=1), 256 shots per basis
+        | [2026-11-25T16:19:35Z +   172.3s]     unmodified program (compile1, launcher): {"X": {"baseline_mismatches": 0, "compared_on": 256, "compared_with": "asshipped", "final_mismatches": 0, "logical_errors_baseline": 0, "logical_errors_pipeline": 256, "n_shots": 256, "observables_mismatches": 0, "residual_shots_differing": 0}, "Z": {"baseline_mismatches": 0, "compared_on": 256, "compared_with": "asshipped", "final_mismatches": 0, "logical_errors_baseline": 0, "logical_errors_pipeline": 256, "n_shots": 256, "observables_mismatches": 0, "residual_shots_differing": 0}}
+        | [2026-11-25T16:19:35Z +   172.3s]     NVIDIA's launcher (torch.compile=0), 256 shots per basis
+        | [2026-11-25T16:19:59Z +   195.8s]     unmodified program (compile0, launcher): {"X": {"baseline_mismatches": 0, "compared_on": 256, "compared_with": "asshipped_nocompile", "final_mismatches": 0, "logical_errors_baseline": 0, "logical_errors_pipeline": 256, "n_shots": 256, "observables_mismatches": 0, "residual_shots_differing": 0}, "Z": {"baseline_mismatches": 0, "compared_on": 256, "compared_with": "asshipped_nocompile", "final_mismatches": 0, "logical_errors_baseline": 0, "logical_errors_pipeline": 256, "n_shots": 256, "observables_mismatches": 0, "residual_shots_differing": 0}}
+        | [2026-11-25T16:19:59Z +   195.9s] case fast_d17_T17_p0.0030: done in 1.4 min
+        | [2026-11-25T16:19:59Z +   195.9s] cases written: 2 of 2; problems recorded: 0
+        | [2026-11-25T16:19:59Z +   195.9s] deployed 16-bit tier (graphics card): complete
+        | [2026-11-25T16:19:59Z +   195.9s] RESULT: OK (exact tier complete)
+[session 2026-11-25T16:20:01Z] START 03e_confirm (time limit 9 min); log: /kaggle/temp/ideaA_work/session6/logs/03e_confirm.log
+[session 2026-11-25T16:21:15Z] END   03e_confirm: exit code 30 after 1 min 14 s
+        | basis Z hit record 231 members [7726, 7796, 7980, 8074, 8806, 8895, 9063]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+        | basis Z hit record 235 members [7717, 7796, 7891, 8257, 8346, 8529, 8712]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+        | basis Z hit record 243 members [7980, 8346, 8440, 8623, 8712, 8989, 9063]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+        | basis Z hit record 708 members [8163, 8257, 8529, 8623, 8806, 8895, 9063]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+        | basis Z hit record 736 members [7891, 7980, 8163, 8257, 8806, 8895, 9063]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+        | basis Z hit record 740 members [8163, 8257, 8346, 8529, 8623, 8806, 8895]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+        | basis Z hit record 760 members [7717, 7796, 7980, 8074, 8806, 8989, 9063]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+        | basis Z hit record 779 members [7717, 7796, 7980, 8163, 8257, 8440, 8529]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+        | basis Z hit record 780 members [8074, 8163, 8440, 8623, 8712, 8895, 8989]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+        | basis Z hit record 794 members [7717, 7726, 7980, 8074, 8257, 8346, 8806]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+        | basis Z hit record 795 members [7717, 7726, 7980, 8074, 8257, 8346, 8529]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+        | basis Z hit record 799 members [7717, 7796, 7891, 8712, 8806, 8895, 9063]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+[session 2026-11-25T16:21:15Z] START 03f_outcome (time limit 1 min); log: /kaggle/temp/ideaA_work/session6/logs/03f_outcome.log
+[session 2026-11-25T16:21:19Z] END   03f_outcome: exit code 0 after 0 min 4 s
+        | RESULT: R4.2 OUTCOME: ran
+[session 2026-11-25T16:21:19Z] R4.2 ran: every case of the dump is complete and the comparison ended with its code 30 or 0
+[session 2026-11-25T16:21:19Z] START 03g_nvidia_passes (time limit 1 min); log: /kaggle/temp/ideaA_work/session6/logs/03g_nvidia_passes.log
+[session 2026-11-25T16:21:22Z] END   03g_nvidia_passes: exit code 0 after 0 min 3 s
+        | from the records (counted apart): {"confirm_hits_emulation_fp16": 0, "confirm_hits_my_copy_f64": 256, "nvidia_compile_warmup_rows": 8, "nvidia_hooked_rows": 3072, "nvidia_runs_not_finished": 0, "nvidia_unmodified_program_rows": 2048}; reserved in the ledger before the dump: 5120
+[session 2026-11-25T16:21:22Z] START 04_r43 (time limit 120 min); log: /kaggle/temp/ideaA_work/session6/logs/04_r43.log
+[session 2026-11-25T16:40:58Z] END   04_r43: exit code 0 after 19 min 36 s
+        | [2026-11-25T16:23:19Z +   117.2s] d'=17 basis Z: 4896 detectors, 94838 mechanisms, the search's circuits (1.8 s)
+        | [2026-11-25T16:24:01Z +   158.5s] R4.3 memory guard: the process holds 2.02 GB (limit 14.00 GB; machine's available memory 28.29 GB)
+        | [2026-11-25T16:26:10Z +   287.7s] R4.3 memory guard: the process holds 3.02 GB (limit 14.00 GB; machine's available memory 27.25 GB)
+        | [2026-11-25T16:28:20Z +   418.2s] R4.3 memory guard: the process holds 4.02 GB (limit 14.00 GB; machine's available memory 26.22 GB)
+        | [2026-11-25T16:30:25Z +   542.6s] R4.3 memory guard: the process holds 5.00 GB (limit 14.00 GB; machine's available memory 25.16 GB)
+        | [2026-11-25T16:32:33Z +   671.3s] R4.3 memory guard: the process holds 6.01 GB (limit 14.00 GB; machine's available memory 24.13 GB)
+        | [2026-11-25T16:34:42Z +   800.1s] R4.3 memory guard: the process holds 7.01 GB (limit 14.00 GB; machine's available memory 23.09 GB)
+        | [2026-11-25T16:36:50Z +   928.1s] R4.3 memory guard: the process holds 8.02 GB (limit 14.00 GB; machine's available memory 22.03 GB)
+        | [2026-11-25T16:38:57Z +  1054.5s] R4.3 memory guard: the process holds 9.01 GB (limit 14.00 GB; machine's available memory 20.96 GB)
+        | [2026-11-25T16:40:57Z +  1174.9s] R4.3: 256 hits on the list; certified 256, failed 0, not decided 0 (not reached 0, no pass left 0); 1086 s of certificates; rigorous library: gmpy2
+        | [2026-11-25T16:40:57Z +  1174.9s] R4.3 memory guard: peak resident memory 9.94 GB over 775 checks
+        | RESULT: R4.3 ended: certified 256, failed 0, not decided 0
+[session 2026-11-25T16:40:58Z] START 05_r44 (time limit 40 min); log: /kaggle/temp/ideaA_work/session6/logs/05_r44.log
+[session 2026-11-25T16:41:29Z] END   05_r44: exit code 0 after 0 min 31 s
+        | [2026-11-25T16:41:01Z +     2.6s] R4.4: up to 24 events (memory available (MemAvailable of /proc/meminfo) >= 4 x the subset table's peak at 24 events (about 0.7 GB, PLAN_SESION_4.md section 3); else 20 events)
+        | [2026-11-25T16:41:04Z +     5.9s] R4.4 oracle d'=17 basis X p=0.006: 25472 edges, rebuild check True, derived from PyMatching 2.4.0's source, max events 24; components joining X and Z detectors 0 (3.3 s)
+        | /kaggle/working/ideaA_code/src/exact_matching.py:520: RuntimeWarning: invalid value encountered in subtract
+        |   num = np.abs(D - Dt)[both]
+        | [2026-11-25T16:41:08Z +     9.3s] R4.4 oracle d'=17 basis X p=0.003: 25472 edges, rebuild check True, derived from PyMatching 2.4.0's source, max events 24; components joining X and Z detectors 0 (3.3 s)
+        | [2026-11-25T16:41:12Z +    14.0s] R4.4 oracle d'=17 basis Z p=0.006: 25472 edges, rebuild check True, derived from PyMatching 2.4.0's source, max events 24; components joining X and Z detectors 0 (3.3 s)
+        | [2026-11-25T16:41:16Z +    17.6s] R4.4 oracle d'=17 basis Z p=0.003: 25472 edges, rebuild check True, derived from PyMatching 2.4.0's source, max events 24; components joining X and Z detectors 0 (3.5 s)
+        | [2026-11-25T16:41:29Z +    30.2s] R4.4: 512 (hit, p): holds 512, does not hold 0, not decided 0 (more than 24 events 0, not reached 0); the matcher's guarantee: verdicts {'below': 512} (not reached inside the limit: 0; errors: 0)
+        | RESULT: R4.4 ended: holds 512, does not hold 0, not decided 0; the matcher's guarantee: verdicts {"below": 512} (not reached inside the limit: 0)
+[session 2026-11-25T16:41:30Z] the matcher's guarantee inside R4.4 (after its certificates): s5a_radius.w_min_and_verdict (part A's module); verdicts {'below': 512}
+[session 2026-11-25T16:41:30Z] end of the sequence of steps after 46 min (steps.tsv says which steps ran); NVIDIA cloned: yes, at the pinned commit 12bbeb13c5cfc1a064171ac91b07aea61f2eaae8, because the search left hits on its list
+IDEA A -- SESSION 6 SUMMARY (PLAN_SESION_6.md: the Fast model at d = 17, sets of five to eight faults on one minimum-weight logical path per basis; rule 4 on the hits of the list)
+written (UTC): 2026-11-25T16:41:31Z
+status       : THE STEPS ENDED
+reason       : all steps of PLAN_SESION_6.md ran (mode session)
+mode         : session
+minutes used : 46 of 540; graphics card: Tesla T4 (CUDA compute capability 7.5)
+REGLAS_DE_PARADA.md SHA-256: e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a
+PLAN_SESION_6.md    SHA-256: e04c20057b0499c3351efa42045316a8ced31b2cb1abbcb8bdb2b96d59b4a2d6 (pinned in src/s6_core.py: e04c20057b0499c3351efa42045316a8ced31b2cb1abbcb8bdb2b96d59b4a2d6)
+code: hash of src/ and vm/ 9e5e77b5b5df621004dde9632cba4b4b58d7791a9b6b8192b388332ce4206ff4
+earlier runs of session 6 declared by the run script: 0
+input compare_fast_d9_summary.json: SHA-256 cca2a5a4c20ae082ad5f8e79b165b16d475931e0a2128425267d0de9b52c0433
+input s5b_fast_d17_X_paths.json: SHA-256 205e0322e1758126c139e0512c5f4c69015bdd5673ad6bc25aa53f03347f21ad
+input s5b_fast_d17_Z_paths.json: SHA-256 87f965f789bf82c4764d5234ef15420b140f18e302277fb2b451a17c3fc470b4
+input s5b_fast_d17_summary.json: SHA-256 532b100ff9a2e00b083412b39d5a0673098ed6b6bee0b05aa2ba8c5ecf58809b
+input s5b_rule3_ledger_fast.json: SHA-256 5a6ea5a692c225cb952b9808d013842f2238a26762ba9feaf28ea903982db115
+libraries: {"gmpy2": "2.2.1", "machine": "x86_64", "mpmath": "1.3.0", "numpy": "2.1.3", "platform": "Linux-6.18.55+-x86_64-with-glibc2.39", "pymatching": "2.4.0", "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]", "stim": "1.16.0", "torch": "2.11.0+cu130"}
+
+STEPS AND TIMES (name, exit code, seconds; 124 = the step's time limit fired, 137 = killed after it, 125 = not started: the session cap; several rows 04_r43 = R4.3 started again inside its limit after its memory guard)
+  00_gmpy2    0    3
+  00_weights_fast    0    1
+  00_model_fast    0    0
+  01_selfcheck    0    87
+  01_selfcheck_5b    0    51
+  01_selfcheck_6    0    127
+  01_port_check    0    69
+  02_search    8    864
+  03a_nvidia_rows    0    3
+  03b_setup_nvidia    0    43
+  03c_reserve    0    4
+  03d_dump    0    198
+  03e_confirm    30    74
+  03f_outcome    0    4
+  03g_nvidia_passes    0    3
+  04_r43    0    1176
+  05_r44    0    31
+
+WHAT THE PLAN LETS THE RESULT SAY (section 5, read in advance; each sentence has its identifier and is applied mechanically; 'applies' / 'does not apply')
+  S5.01 certified_failing_set [applies]: A failing set of 6 faults is certified at d = 17: R4.2, R4.3 and R4.4 hold at the same p for 74 set(s) of 6 faults (family A6; basis X, Z; p = 0.006, 0.003).  The smallest certified failing set that we know at d = 17 has 6 faults, fewer than half the code distance (8.5).  Like the values at the other distances, 6 is an upper bound on the smallest failing weight there.  Certified sets by number of faults: 6: 74, 7: 123, 8: 59.
+  S5.02 one_path_upper_bound [applies]: k = 6 comes from the subsets of one minimum-weight logical path per basis.  Nothing off that path was examined at five to eight faults.  In two of the three earlier searches the smallest failing set found off the logical paths had one fault fewer than the smallest on them (Fast, d = 9: 3 against 4; Accurate, d = 13: 4 against 5; Fast, d = 13: 4 and 4).  k is an upper bound of that kind.
+  S5.03 sizes_below_k [applies]: For every size below k = 6, what was examined: five faults: all 6,188 subsets of five mechanisms of one minimum-weight logical path per basis; no hit.  It is not said that the smallest failing weight at d = 17 is 6, nor that sets of fewer faults are corrected.
+  S5.04 hits_none_certified [does not apply]: Not applicable (at least one hit is certified).
+  S5.05 no_hit [does not apply]: Not applicable (there are hits).
+  S5.06 positive_control [applies]: A7 and A8 are the positive control of this session (session 5 had none at d = 17): their hits (A7: 25, A8: 170) show that these programs can find a failing set there.  They do not validate session 5's null at two to four faults.
+  S5.07 decided_by_the_screen_alone [applies]: For the 37,171 candidates that the screen decided alone (of 39,128), 'not a failing set' rests on the measured agreement between the screen and double precision, not on a proof, and holds in double precision, not in the shipped 16-bit arithmetic; 1,243 candidates had a screen decision inside the margin of rule 1b (the screen's own count: it is what sent them to double precision), and 1,243 have the smallest |logit| of a decision of their stored record inside it (double precision where the candidate was re-evaluated, the screen otherwise).
+  S5.08 sample_fractions [applies]: A7 and A8 are uniform samples, without replacement, of the subsets of that one path: A7 basis X: 16 hit(s) at either p among the 400 drawn of 19,448 (p = 0.006: 16, p = 0.003: 16); fraction 0.0400; exact 95 % interval for a sample without replacement (hypergeometric): 451 to 1,242 failing subsets of the 19,448 (0.0232 to 0.0639); A7 basis Z: 9 hit(s) at either p among the 400 drawn of 19,448 (p = 0.006: 9, p = 0.003: 9); fraction 0.0225; exact 95 % interval for a sample without replacement (hypergeometric): 204 to 818 failing subsets of the 19,448 (0.0105 to 0.0421); A8 basis X: 94 hit(s) at either p among the 300 drawn of 24,310 (p = 0.006: 94, p = 0.003: 94); fraction 0.3133; exact 95 % interval for a sample without replacement (hypergeometric): 6,359 to 8,965 failing subsets of the 24,310 (0.2616 to 0.3688); A8 basis Z: 76 hit(s) at either p among the 300 drawn of 24,310 (p = 0.006: 76, p = 0.003: 76); fraction 0.2533; exact 95 % interval for a sample without replacement (hypergeometric): 4,993 to 7,443 failing subsets of the 24,310 (0.2054 to 0.3062).  They say nothing about fault sets that do not lie on that path.  R7 is adaptive: no fraction of it estimates anything (R7: basis X 300 candidate(s), 51 hit(s), basis Z 300 candidate(s), 47 hit(s)); a seven-fault hit of R7 is a failing set like any other and is said to come from R7.
+  S5.09 list_by_distance [applies]: With the results of the other distances the paper may list side by side the smallest certified failing weight known at each distance and half the code distance: d = 9: 3 (4.5); d = 11: 4 (5.5); d = 13: 4 (6.5); d = 17: 6 (8.5); d = 21: none known; two to four faults searched, five to ten not (10.5); with, at each distance, the sizes and families searched.  All are upper bounds, from searches of different sizes and families.  No law in d is fitted or tested, and the sentence that the smallest failing weight grows (or does not grow) with the distance is not written on their strength.  In a figure the value at d = 17 is marked as an upper bound from one path per basis, and no line joins the points.
+  S5.10 nvidia_at_d17 [applies]: R4.2 ran: our implementation agreed with NVIDIA's code at d = 17 on the 256 hit(s) compared (256 rows per basis and p, the hit rows repeated; circuit, network input, decisions).  NOT 'was validated at d = 17'.
+  S5.11 above_half_w_min [does not apply]: No certified failing set has the right class of the raw syndrome above W_min/2 (verdicts of the certified (set, p): {'below': 512}).  For the comparison with the matcher the statement that counts is this verdict, not the number of faults against 8.5.
+  S5.12 pymatching_alone_fails [applies]: Candidates on which PyMatching alone fails, by number of faults: {} (of which both fail: {}).  Such sets are not failing sets of the pipeline, whatever the pipeline does on them.
+  S5.13 screen_hits_not_reevaluated [does not apply]: No screen hit was left without its re-evaluation.
+  S5.14 one_further_run [applies]: One further run, with no new candidate and the same code (but for the driver's arguments, section 4) and order, may decide what was left 'not decided'; no other rerun after results are seen.
+  S5.15 no_logical_error_rates [applies]: Nothing in this session is a statement about logical error rates, and nothing in it supports a statement that the pipeline is worse than PyMatching at the error rates where they are benchmarked.
+  hits in all 367 (by number of faults {"6": 74, "7": 123, "8": 170}); on the list 256; beyond the list {"X": 75, "Z": 36} (by size {"X": {"8": 75}, "Z": {"8": 36}}); CERTIFIED FAILING SETS 256; smallest size of a hit: 6; of a certified set: 6
+
+THE SEARCH AT d' = 17
+  exit code 8; ended True; all families ended True; cut: None; nothing more is screened because: None; cut by its time limit (not continued by a later run): None; numbers as planned True; start: fresh; 855.348406791687 s
+  path 1 basis X: [2447, 2418, 2811, 3154, 3497, 3840, 4183, 4526, 4869, 5212, 5555, 5898, 6241, 6584, 6927, 7270, 7554]; weight 64.03748875113983; computed again: equal; rounds of its detectors [1]
+  path 1 basis Z: [9063, 8989, 8895, 8806, 8712, 8623, 8529, 8440, 8346, 8257, 8163, 8074, 7980, 7891, 7796, 7717, 7726]; weight 64.5631147661998; computed again: equal; rounds of its detectors [1]
+  basis X: circuits {"0.003": "4f03e697284c60746bba2b27d7f1d02bc06a9704f98e6837fd97a9dc31f6b451", "0.006": "e778f3e05345f9d5f951f877eda23667ca32b3246788bfaa6a069321af5f479a"}; 94839 mechanisms; 19564 candidates; hits 203; PyMatching alone fails 0 (both fail 0); a decision inside the margin 598; decided by the screen alone 18606
+  basis Z: circuits {"0.003": "aae2f9c252a42cbda7b09e2d4100f320f737a1a5d0dca508bc123ced2bbe2929", "0.006": "ac7334d422179022d90024c00edfbfb33054b29afcbb9d8802606edf7696915e"}; 94838 mechanisms; 19564 candidates; hits 164; PyMatching alone fails 0 (both fail 0); a decision inside the margin 645; decided by the screen alone 18565
+  family A5 basis X (all, size 5): 6188 evaluated of 6188 (population 6188; budget used); hits at either p 0, per p {"0.003": 0, "0.006": 0}; PyMatching alone fails 0, both fail 0; screen hits not re-evaluated 0; over completed batches {"candidates": 6188, "fraction": 0.0, "hits": 0}
+  family A5 basis Z (all, size 5): 6188 evaluated of 6188 (population 6188; budget used); hits at either p 0, per p {"0.003": 0, "0.006": 0}; PyMatching alone fails 0, both fail 0; screen hits not re-evaluated 0; over completed batches {"candidates": 6188, "fraction": 0.0, "hits": 0}
+  family A6 basis X (all, size 6): 12376 evaluated of 12376 (population 12376; budget used); hits at either p 42, per p {"0.003": 42, "0.006": 42}; PyMatching alone fails 0, both fail 0; screen hits not re-evaluated 0; over completed batches {"candidates": 12376, "fraction": 0.003393665158371041, "hits": 42}
+  family A6 basis Z (all, size 6): 12376 evaluated of 12376 (population 12376; budget used); hits at either p 32, per p {"0.003": 32, "0.006": 32}; PyMatching alone fails 0, both fail 0; screen hits not re-evaluated 0; over completed batches {"candidates": 12376, "fraction": 0.002585649644473174, "hits": 32}
+  family A7 basis X (sample, size 7): 400 evaluated of 400 (population 19448; budget used); hits at either p 16, per p {"0.003": 16, "0.006": 16}; PyMatching alone fails 0, both fail 0; screen hits not re-evaluated 0; over completed batches {"candidates": 400, "fraction": 0.04, "hits": 16}; exact 95 % interval (hypergeometric) [451, 1242]
+  family A7 basis Z (sample, size 7): 400 evaluated of 400 (population 19448; budget used); hits at either p 9, per p {"0.003": 9, "0.006": 9}; PyMatching alone fails 0, both fail 0; screen hits not re-evaluated 0; over completed batches {"candidates": 400, "fraction": 0.0225, "hits": 9}; exact 95 % interval (hypergeometric) [204, 818]
+  family A8 basis X (sample, size 8): 300 evaluated of 300 (population 24310; budget used); hits at either p 94, per p {"0.003": 94, "0.006": 94}; PyMatching alone fails 0, both fail 0; screen hits not re-evaluated 0; over completed batches {"candidates": 300, "fraction": 0.31333333333333335, "hits": 94}; exact 95 % interval (hypergeometric) [6359, 8965]
+  family A8 basis Z (sample, size 8): 300 evaluated of 300 (population 24310; budget used); hits at either p 76, per p {"0.003": 76, "0.006": 76}; PyMatching alone fails 0, both fail 0; screen hits not re-evaluated 0; over completed batches {"candidates": 300, "fraction": 0.25333333333333335, "hits": 76}; exact 95 % interval (hypergeometric) [4993, 7443]
+  family R7 basis X (children, size 7): 300 evaluated of 300 (population 19448; budget used); hits at either p 51, per p {"0.003": 51, "0.006": 51}; PyMatching alone fails 0, both fail 0; screen hits not re-evaluated 0; over completed batches {"candidates": 300, "fraction": 0.17, "hits": 51}
+  family R7 basis Z (children, size 7): 300 evaluated of 300 (population 19448; budget used); hits at either p 47, per p {"0.003": 47, "0.006": 47}; PyMatching alone fails 0, both fail 0; screen hits not re-evaluated 0; over completed batches {"candidates": 300, "fraction": 0.15666666666666668, "hits": 47}
+  by number of faults: candidates {"5": 12376, "6": 24752, "7": 1400, "8": 600}; hits {"6": 74, "7": 123, "8": 170}; PyMatching alone fails {}; both fail {}; screen hits not re-evaluated {}
+  the samples: {"drawn": {"A7": {"X": 400, "Z": 400}, "A8": {"X": 300, "Z": 300}}, "info": {"call": "numpy.random.default_rng(seed).choice(C(len(path 1), k), size=n, replace=False, shuffle=True)", "drawn_utc": "2026-11-25T16:01:45Z", "numpy": "2.1.3", "seeds": {"A7": {"X": 20266003, "Z": 20266004}, "A8": {"X": 20266005, "Z": 20266006}}}}
+  smallest margin (|logit| of a decision): {"of_a_candidate": {"X": 0.009072889925038519, "Z": 0.012224966321001673}, "of_a_hit": {"X": 0.009072889925038519, "Z": 0.012224966321001673}}
+  screen: re-evaluated 1957 (screen hits 367, inside the margin 1243, the 1 % sample 384); screened, not re-evaluated {"allowance_ended": null, "by_cause": {}, "total": 0}; allowance {"allowance": 5500, "left": 3543, "reserve": 256, "used": 1957, "used_in_this_run": 1957}
+      Delta_near (limit 1e-3): n 1957, largest 1.19e-05, 99.9% 1.19e-05, median 4.07e-06; Delta_all (limit 0.01): n 1957, largest 8.56e-05, 99.9% 8.56e-05, median 6.8e-05
+  port check: passed True; basis X: 100 inputs, Delta_near largest 1.1451391187966564e-05, Delta_all largest 9.186736209443325e-05, 0 violating a limit; basis Z: 100 inputs, Delta_near largest 1.4056298274778278e-05, Delta_all largest 9.457381516497776e-05, 0 violating a limit
+  checks after the families (subsets of path 1 of the stated size, all of A5 and A6, no index drawn twice, R7 from hits of A8; two paths on 200 per basis and on every hit of the list): {"X": {"plan_checks": true, "two_paths": {"checked": 326, "hits_checked": 128, "how": "200 drawn with numpy default_rng(20266041) + every hit of the list", "passed": true, "sample": 200, "seconds": 31.991265773773193, "seed": 20266041}}, "Z": {"plan_checks": true, "two_paths": {"checked": 326, "hits_checked": 128, "how": "200 drawn with numpy default_rng(20266042) + every hit of the list", "passed": true, "sample": 200, "seconds": 31.5867338180542, "seed": 20266042}}}
+  the search's parts (s): {"f64": 484.2, "matching": 2.7, "postprocess": 59.3, "record": 12.7, "screen": 208.6}
+
+RULE 4 (plan section 4): R4.2, then R4.3 and R4.4 by number of faults, 25 from X then 25 from Z in turn
+  R4.2 (files from: this run): outcome: ran; rows 256 per basis (X,Z), reserved in the ledger before the dump: 5120; comparison: exit code 30; AT LEAST ONE HIT HOLDS IN ALL FOUR OF NVIDIA'S AS-SHIPPED RUNS: still only a candidate for a case (rule 4 asks for steps 3 and 4 of the plan); confirmed as shipped 256 of 256
+  R4.3: 256 hits; certified 256, failed 0, not decided 0 (not reached 0, no pass left 0); certificates made again 0; 1086 s of certificates of the 120.0 min; by number of faults {"6": {"certified": 74, "failed": 0, "not_decided": 0}, "7": {"certified": 123, "failed": 0, "not_decided": 0}, "8": {"certified": 59, "failed": 0, "not_decided": 0}}; seconds per certificate {"max": 4.4645676612854, "mean": 4.243150757625699, "n": 256}
+        rigorous library: gmpy2 2.2.1; gmpy2 pinned 2.2.1 (installed version is the pin: True); the fallback: False; starts of the step (memory guard): 1
+  R4.4: max events 24; 512 (hit, p): holds 512, does not hold 0, not decided 0 (more events 0, not reached 0)
+  the matcher's guarantee W_min/2, after R4.4's certificates (s5a_radius.w_min_and_verdict (part A's module)): verdicts {"below": 512}; not reached inside R4.4's limit: 0; errors: 0; of the certified (set, p): {"below": 512}
+        d17_X_p0.003: W_min 75.83508758723623 (17 edges); components joining X and Z detectors 0; restricted weights True
+        d17_X_p0.006: W_min 64.03748875113982 (17 edges); components joining X and Z detectors 0; restricted weights True
+        d17_Z_p0.003: W_min 76.36088525635134 (17 edges); components joining X and Z detectors 0; restricted weights True
+        d17_Z_p0.006: W_min 64.5631147661998 (17 edges); components joining X and Z detectors 0; restricted weights True
+  CERTIFIED 256 (at both p 256): by number of faults {"6": 74, "7": 123, "8": 59} (p: {"6": ["0.006", "0.003"], "7": ["0.006", "0.003"], "8": ["0.006", "0.003"]}); by family, size and basis {"A6, 6 faults, basis X": 42, "A6, 6 faults, basis Z": 32, "A7, 7 faults, basis X": 16, "A7, 7 faults, basis Z": 9, "A8, 8 faults, basis X": 19, "A8, 8 faults, basis Z": 40, "R7, 7 faults, basis X": 51, "R7, 7 faults, basis Z": 47}
+  the certificates disagree on 0 (hit, p)
+  not decided: 0 hits; steps not decided {}; by reason {}; failing steps {}
+    d17:X:7848 CERTIFIED at 0.006,0.003 family A6, 6 faults, members [2418, 2447, 3497, 3840, 4526, 4869]: p=0.003 certified [right class below W_min/2]; p=0.006 certified [right class below W_min/2]
+    d17:X:8849 CERTIFIED at 0.006,0.003 family A6, 6 faults, members [2447, 2811, 3497, 3840, 4526, 4869]: p=0.003 certified [right class below W_min/2]; p=0.006 certified [right class below W_min/2]
+    d17:X:8894 CERTIFIED at 0.006,0.003 family A6, 6 faults, members [2447, 2811, 3497, 4183, 4526, 4869]: p=0.003 certified [right class below W_min/2]; p=0.006 certified [right class below W_min/2]
+    d17:X:9564 CERTIFIED at 0.006,0.003 family A6, 6 faults, members [2447, 3154, 3497, 3840, 4526, 4869]: p=0.003 certified [right class below W_min/2]; p=0.006 certified [right class below W_min/2]
+    d17:X:9609 CERTIFIED at 0.006,0.003 family A6, 6 faults, members [2447, 3154, 3497, 4183, 4526, 4869]: p=0.003 certified [right class below W_min/2]; p=0.006 certified [right class below W_min/2]
+    d17:X:9610 CERTIFIED at 0.006,0.003 family A6, 6 faults, members [2447, 3154, 3497, 4183, 4526, 5212]: p=0.003 certified [right class below W_min/2]; p=0.006 certified [right class below W_min/2]
+    d17:X:11852 CERTIFIED at 0.006,0.003 family A6, 6 faults, members [2418, 2811, 3497, 3840, 4526, 4869]: p=0.003 certified [right class below W_min/2]; p=0.006 certified [right class below W_min/2]
+    d17:X:11897 CERTIFIED at 0.006,0.003 family A6, 6 faults, members [2418, 2811, 3497, 4183, 4526, 4869]: p=0.003 certified [right class below W_min/2]; p=0.006 certified [right class below W_min/2]
+    d17:X:12567 CERTIFIED at 0.006,0.003 family A6, 6 faults, members [2418, 3154, 3497, 3840, 4526, 4869]: p=0.003 certified [right class below W_min/2]; p=0.006 certified [right class below W_min/2]
+    d17:X:12612 CERTIFIED at 0.006,0.003 family A6, 6 faults, members [2418, 3154, 3497, 4183, 4526, 4869]: p=0.003 certified [right class below W_min/2]; p=0.006 certified [right class below W_min/2]
+    d17:X:12613 CERTIFIED at 0.006,0.003 family A6, 6 faults, members [2418, 3154, 3497, 4183, 4526, 5212]: p=0.003 certified [right class below W_min/2]; p=0.006 certified [right class below W_min/2]
+    d17:X:12657 CERTIFIED at 0.006,0.003 family A6, 6 faults, members [2418, 3154, 3497, 4526, 4869, 5212]: p=0.003 certified [right class below W_min/2]; p=0.006 certified [right class below W_min/2]
+    d17:X:12786 CERTIFIED at 0.006,0.003 family A6, 6 faults, members [2418, 3154, 3840, 4183, 4869, 5212]: p=0.003 certified [right class below W_min/2]; p=0.006 certified [right class below W_min/2]
+    d17:X:14569 CERTIFIED at 0.006,0.003 family A6, 6 faults, members [2811, 3154, 3497, 3840, 4526, 4869]: p=0.003 certified [right class below W_min/2]; p=0.006 certified [right class below W_min/2]
+    d17:X:14614 CERTIFIED at 0.006,0.003 family A6, 6 faults, members [2811, 3154, 3497, 4183, 4526, 4869]: p=0.003 certified [right class below W_min/2]; p=0.006 certified [right class below W_min/2]
+    d17:X:14615 CERTIFIED at 0.006,0.003 family A6, 6 faults, members [2811, 3154, 3497, 4183, 4526, 5212]: p=0.003 certified [right class below W_min/2]; p=0.006 certified [right class below W_min/2]
+    d17:X:14659 CERTIFIED at 0.006,0.003 family A6, 6 faults, members [2811, 3154, 3497, 4526, 4869, 5212]: p=0.003 certified [right class below W_min/2]; p=0.006 certified [right class below W_min/2]
+    d17:X:14779 CERTIFIED at 0.006,0.003 family A6, 6 faults, members [2811, 3154, 3840, 4183, 4526, 4869]: p=0.003 certified [right class below W_min/2]; p=0.006 certified [right class below W_min/2]
+    d17:X:14780 CERTIFIED at 0.006,0.003 family A6, 6 faults, members [2811, 3154, 3840, 4183, 4526, 5212]: p=0.003 certified [right class below W_min/2]; p=0.006 certified [right class below W_min/2]
+    d17:X:14788 CERTIFIED at 0.006,0.003 family A6, 6 faults, members [2811, 3154, 3840, 4183, 4869, 5212]: p=0.003 certified [right class below W_min/2]; p=0.006 certified [right class below W_min/2]
+    d17:X:19274 CERTIFIED at 0.006,0.003 family A6, 6 faults, members [4183, 4869, 5555, 6241, 6584, 7270]: p=0.003 certified [right class below W_min/2]; p=0.006 certified [right class below W_min/2]
+    d17:X:19275 CERTIFIED at 0.006,0.003 family A6, 6 faults, members [4183, 4869, 5555, 6241, 6584, 7554]: p=0.003 certified [right class below W_min/2]; p=0.006 certified [right class below W_min/2]
+    d17:X:19379 CERTIFIED at 0.006,0.003 family A6, 6 faults, members [4526, 4869, 5212, 6241, 6584, 6927]: p=0.003 certified [right class below W_min/2]; p=0.006 certified [right class below W_min/2]
+    d17:X:19380 CERTIFIED at 0.006,0.003 family A6, 6 faults, members [4526, 4869, 5212, 6241, 6584, 7270]: p=0.003 certified [right class below W_min/2]; p=0.006 certified [right class below W_min/2]
+    d17:X:19400 CERTIFIED at 0.006,0.003 family A6, 6 faults, members [4526, 4869, 5555, 6241, 6584, 7270]: p=0.003 certified [right class below W_min/2]; p=0.006 certified [right class below W_min/2]
+    d17:Z:7848 CERTIFIED at 0.006,0.003 family A6, 6 faults, members [8346, 8440, 8623, 8712, 8989, 9063]: p=0.003 certified [right class below W_min/2]; p=0.006 certified [right class below W_min/2]
+    d17:Z:7893 CERTIFIED at 0.006,0.003 family A6, 6 faults, members [8346, 8440, 8529, 8712, 8989, 9063]: p=0.003 certified [right class below W_min/2]; p=0.006 certified [right class below W_min/2]
+    d17:Z:8849 CERTIFIED at 0.006,0.003 family A6, 6 faults, members [8346, 8440, 8623, 8712, 8895, 9063]: p=0.003 certified [right class below W_min/2]; p=0.006 certified [right class below W_min/2]
+    d17:Z:8894 CERTIFIED at 0.006,0.003 family A6, 6 faults, members [8346, 8440, 8529, 8712, 8895, 9063]: p=0.003 certified [right class below W_min/2]; p=0.006 certified [right class below W_min/2]
+    d17:Z:8903 CERTIFIED at 0.006,0.003 family A6, 6 faults, members [8257, 8346, 8529, 8712, 8895, 9063]: p=0.003 certified [right class below W_min/2]; p=0.006 certified [right class below W_min/2]
+    d17:Z:9564 CERTIFIED at 0.006,0.003 family A6, 6 faults, members [8346, 8440, 8623, 8712, 8806, 9063]: p=0.003 certified [right class below W_min/2]; p=0.006 certified [right class below W_min/2]
+    d17:Z:9609 CERTIFIED at 0.006,0.003 family A6, 6 faults, members [8346, 8440, 8529, 8712, 8806, 9063]: p=0.003 certified [right class below W_min/2]; p=0.006 certified [right class below W_min/2]
+    d17:Z:9610 CERTIFIED at 0.006,0.003 family A6, 6 faults, members [8257, 8440, 8529, 8712, 8806, 9063]: p=0.003 certified [right class below W_min/2]; p=0.006 certified [right class below W_min/2]
+    d17:Z:9618 CERTIFIED at 0.006,0.003 family A6, 6 faults, members [8257, 8346, 8529, 8712, 8806, 9063]: p=0.003 certified [right class below W_min/2]; p=0.006 certified [right class below W_min/2]
+    d17:Z:11852 CERTIFIED at 0.006,0.003 family A6, 6 faults, members [8346, 8440, 8623, 8712, 8895, 8989]: p=0.003 certified [right class below W_min/2]; p=0.006 certified [right class below W_min/2]
+    d17:Z:11897 CERTIFIED at 0.006,0.003 family A6, 6 faults, members [8346, 8440, 8529, 8712, 8895, 8989]: p=0.003 certified [right class below W_min/2]; p=0.006 certified [right class below W_min/2]
+    d17:Z:11906 CERTIFIED at 0.006,0.003 family A6, 6 faults, members [8257, 8346, 8529, 8712, 8895, 8989]: p=0.003 certified [right class below W_min/2]; p=0.006 certified [right class below W_min/2]
+    d17:Z:12567 CERTIFIED at 0.006,0.003 family A6, 6 faults, members [8346, 8440, 8623, 8712, 8806, 8989]: p=0.003 certified [right class below W_min/2]; p=0.006 certified [right class below W_min/2]
+    d17:Z:12612 CERTIFIED at 0.006,0.003 family A6, 6 faults, members [8346, 8440, 8529, 8712, 8806, 8989]: p=0.003 certified [right class below W_min/2]; p=0.006 certified [right class below W_min/2]
+    d17:Z:12613 CERTIFIED at 0.006,0.003 family A6, 6 faults, members [8257, 8440, 8529, 8712, 8806, 8989]: p=0.003 certified [right class below W_min/2]; p=0.006 certified [right class below W_min/2]
+    d17:Z:12621 CERTIFIED at 0.006,0.003 family A6, 6 faults, members [8257, 8346, 8529, 8712, 8806, 8989]: p=0.003 certified [right class below W_min/2]; p=0.006 certified [right class below W_min/2]
+    d17:Z:19379 CERTIFIED at 0.006,0.003 family A6, 6 faults, members [7796, 7891, 7980, 8257, 8346, 8440]: p=0.003 certified [right class below W_min/2]; p=0.006 certified [right class below W_min/2]
+    d17:Z:19434 CERTIFIED at 0.006,0.003 family A6, 6 faults, members [7796, 7891, 7980, 8163, 8257, 8440]: p=0.003 certified [right class below W_min/2]; p=0.006 certified [right class below W_min/2]
+    d17:Z:19435 CERTIFIED at 0.006,0.003 family A6, 6 faults, members [7717, 7891, 7980, 8163, 8257, 8440]: p=0.003 certified [right class below W_min/2]; p=0.006 certified [right class below W_min/2]
+    d17:Z:19436 CERTIFIED at 0.006,0.003 family A6, 6 faults, members [7726, 7891, 7980, 8163, 8257, 8440]: p=0.003 certified [right class below W_min/2]; p=0.006 certified [right class below W_min/2]
+    d17:Z:19490 CERTIFIED at 0.006,0.003 family A6, 6 faults, members [7796, 7891, 7980, 8163, 8257, 8346]: p=0.003 certified [right class below W_min/2]; p=0.006 certified [right class below W_min/2]
+    d17:Z:19491 CERTIFIED at 0.006,0.003 family A6, 6 faults, members [7717, 7891, 7980, 8163, 8257, 8346]: p=0.003 certified [right class below W_min/2]; p=0.006 certified [right class below W_min/2]
+    d17:Z:19492 CERTIFIED at 0.006,0.003 family A6, 6 faults, members [7726, 7891, 7980, 8163, 8257, 8346]: p=0.003 certified [right class below W_min/2]; p=0.006 certified [right class below W_min/2]
+    d17:Z:19493 CERTIFIED at 0.006,0.003 family A6, 6 faults, members [7717, 7796, 7980, 8163, 8257, 8346]: p=0.003 certified [right class below W_min/2]; p=0.006 certified [right class below W_min/2]
+    d17:Z:19494 CERTIFIED at 0.006,0.003 family A6, 6 faults, members [7726, 7796, 7980, 8163, 8257, 8346]: p=0.003 certified [right class below W_min/2]; p=0.006 certified [right class below W_min/2]
+    d17:X:19401 CERTIFIED at 0.006,0.003 family A6, 6 faults, members [4526, 4869, 5555, 6241, 6584, 7554]: p=0.003 certified [right class below W_min/2]; p=0.006 certified [right class below W_min/2]
+    d17:X:19435 CERTIFIED at 0.006,0.003 family A6, 6 faults, members [4526, 5212, 5555, 6241, 6584, 7270]: p=0.003 certified [right class below W_min/2]; p=0.006 certified [right class below W_min/2]
+    d17:X:19436 CERTIFIED at 0.006,0.003 family A6, 6 faults, members [4526, 5212, 5555, 6241, 6584, 7554]: p=0.003 certified [right class below W_min/2]; p=0.006 certified [right class below W_min/2]
+    d17:X:19437 CERTIFIED at 0.006,0.003 family A6, 6 faults, members [4526, 5212, 5555, 6241, 6927, 7270]: p=0.003 certified [right class below W_min/2]; p=0.006 certified [right class below W_min/2]
+    d17:X:19438 CERTIFIED at 0.006,0.003 family A6, 6 faults, members [4526, 5212, 5555, 6241, 6927, 7554]: p=0.003 certified [right class below W_min/2]; p=0.006 certified [right class below W_min/2]
+    d17:X:19491 CERTIFIED at 0.006,0.003 family A6, 6 faults, members [4869, 5212, 5555, 6241, 6584, 7270]: p=0.003 certified [right class below W_min/2]; p=0.006 certified [right class below W_min/2]
+    d17:X:19492 CERTIFIED at 0.006,0.003 family A6, 6 faults, members [4869, 5212, 5555, 6241, 6584, 7554]: p=0.003 certified [right class below W_min/2]; p=0.006 certified [right class below W_min/2]
+    d17:X:19493 CERTIFIED at 0.006,0.003 family A6, 6 faults, members [4869, 5212, 5555, 6241, 6927, 7270]: p=0.003 certified [right class below W_min/2]; p=0.006 certified [right class below W_min/2]
+    d17:X:19494 CERTIFIED at 0.006,0.003 family A6, 6 faults, members [4869, 5212, 5555, 6241, 6927, 7554]: p=0.003 certified [right class below W_min/2]; p=0.006 certified [right class below W_min/2]
+    d17:X:19495 CERTIFIED at 0.006,0.003 family A6, 6 faults, members [4869, 5212, 5555, 6241, 7270, 7554]: p=0.003 certified [right class below W_min/2]; p=0.006 certified [right class below W_min/2]
+
+RULE 3 LEDGER OF THE FAST MODEL (cap 500,000; every forward pass of my copy and NVIDIA's rows on the hits)
+  prior 445792 (session 3: 131291; session 5, part A: 1566; part B: 312935; earlier runs of session 6: 0) + started in this run 47373 = 493165 of 500000
+  session 6 counted 47373: ordinary passes 47373 of the 50916 planned (guard of every run but the repeat of R4.2); the repeat of R4.2 0 (its guard: 54208 for the session); the rows of the port check and of the search hold 41485 of 45028
+  THE FINAL SPLIT OF THE RESERVES (the one that counts, plan section 4; the record of the repeat of R4.2 below gives the split at the moment its rows were reserved): above the planned total: 0; drawn from reserve 1 (2692): 0; from reserve 2 (600): 0
+    port check of the screen (100 inputs per basis, screen and double precision)               planned    400; this run    400; earlier runs      0
+    candidates, screened once each                                                             planned  39128; this run  39128; earlier runs      0
+    double-precision evaluations of the search: at most                                        planned   5500; this run   1957; earlier runs      0
+    rule 4: one double-precision re-evaluation per hit of the list (128 per basis)             planned    256; this run    256; earlier runs      0
+    R4.3: two interval passes per such hit                                                     planned    512; this run    512; earlier runs      0
+    NVIDIA's module on those hits: 5 per row, basis and p; 256 rows per basis with hits        planned   5120; this run   5120; earlier runs      0
+  records kept in the ledger (R4.2; the one further run): {"r42_first": {"code_sha256": {"confirm_hits.py": "0a1b0fa2c7944d921bdb46a641d1d2f2d34f0d358aabeea600a31e0fc2b76734", "my_copy": {"_util.py": "ef4b951b24ea23730c0650612410b35677b0049efc1c4b8de9737598d9977ae7", "circuit.py": "323500578fd9c5cbc632aec328e2c898239b8f2a4431b38714e85ec8fb4581cc", "encode.py": "1431a21a663d809f48299caffade43b31f02124f687081dd2439766f53b0819a", "model.py": "cea492bf3a6ebf7ff68e69a1bb3f77487af6547980968297fe91cf287a3e6543", "pipeline.py": "8f392081baf5cfd7f0b0bf4bcac74b33253772edd1058d13667b4120abd920cd", "st_reader.py": "3b475e4a4766341ba339cc668114085a98a8d7015a88befa8777e4dc77d48682"}, "reference_dump.py": "3348ee8cc01fe8df32c58c8bea684e13d334e6d8d1855fb382a706751ad782b0"}, "file_sha256": "3ccb033bbc3b627ec47c2fe5fe88e601b362f55314d7e8154b2845ac5920c829", "list_digest": "ccba1c536ce408bf74a348c43daeadd1c709f39fd0885f4356127caf28fa8bad", "rows": 5120, "utc": "2026-11-25T16:16:42Z"}, "r42_outcome_first": {"comparison_exit_code": 30, "dump_exit_code": 0, "outcome": "ran", "reasons": [], "rows_reserved": 5120, "utc": "2026-11-25T16:21:18Z"}}
+  counted apart (stop rule 2, confirm_hits.py's own pass, what NVIDIA's records say ran): {"confirm_hits_my_copy_f64_d17": 256, "nvidia_compile_warmup_rows_d17": 8, "nvidia_hooked_rows_d17": 3072, "nvidia_unmodified_program_rows_d17": 2048, "rule2_zero_syndrome_f64_d17": 2, "rule2_zero_syndrome_port_d17": 2}; their sum: 5388; with the ledger's 47373: 52761
+
+FLAGS
+  NVIDIA's repository was cloned at the pinned commit because the search left hits on its list; NVIDIA's code runs on the hit rows of the list only (no zero-syndrome row, no calibration row), with the machine's own cuBLAS setting (CUBLAS_WORKSPACE_CONFIG not set)
+
+Exit code of this summary: 21 (AT LEAST ONE CERTIFIED FAILING SET (R4.2, R4.3 and R4.4 hold at the same p)).  0 no hit; 20 hits, none certified; 21 a certified failing set; 14 something incomplete; 10 stopped early; 11 rule 1 or 2; 13 a defect; 15 the screen disagrees with my copy
+Nothing was shut down or deleted by the session.  Nothing was published.
+
+[session 2026-11-25T16:41:32Z] Nothing was shut down or deleted. The author decides what happens next.

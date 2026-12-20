@@ -1,0 +1,52 @@
+cff-version: 1.2.0
+message: "If you use this repository or its results, please cite the manuscript below."
+title: "Certified Test Cases for AI Decoders in Quantum Error Correction: Failures Below Half the Code Distance (reproduction repository)"
+type: software
+authors:
+  - family-names: "Bonilla Vargas"
+    given-names: "Nicolás"
+    orcid: "https://orcid.org/0009-0006-6155-4391"
+    affiliation: "Universidad Nacional de Colombia"
+    email: "ngbonillav@unal.edu.co"
+abstract: >-
+  Reproduction deposit of the paper "Certified Test Cases for AI Decoders in Quantum Error Correction: Failures Below Half the Code Distance". It holds certified test cases for NVIDIA's two open-weight pre-decoders, each followed by
+  PyMatching: sets of circuit-level faults on which the pipeline returns the wrong logical outcome while
+  PyMatching alone, on the same syndrome, returns the right one. The smallest certified sets found have, for
+  the Fast model, three faults at d = 9, four at d = 11 and 13, six at d = 17 and seven at d = 21, and, for the
+  Accurate model, four at d = 13. For the Fast model at d = 9 every single fault and every pair of faults was
+  evaluated and none is a failing set, so the smallest failing weight there is three. Each set comes with two
+  proofs (an interval enclosure of the network and exact minimum weights of both logical classes) and the
+  recorded outcomes of the runs of NVIDIA's code. It also holds a preregistered study that
+  fine-tunes one of the models on these sets, with its registered package and its outputs per shot, and the counts of
+  the two sampled
+  measurements, the rules and plans written before each stage with their digests, the audit code as it ran,
+  the stored results and logs of every run, and a verification script with three levels. Neither the weight
+  files nor any file of NVIDIA's code is in the deposit, except the lines quoted in the patch files of that study.
+repository-code: "https://github.com/nicolasbonilla/certified-test-cases-qec-decoders"
+url: "https://github.com/nicolasbonilla/certified-test-cases-qec-decoders"
+doi: "10.5281/zenodo.25459425"
+version: "1.0.0"
+license:
+  - "MIT"
+  - "CC-BY-4.0"
+keywords:
+  - quantum error correction
+  - surface code
+  - neural decoder
+  - AI decoder
+  - fine-tuning
+  - pre-decoder
+  - minimum-weight perfect matching
+  - interval arithmetic
+  - certified counterexample
+  - smallest failing weight
+  - reproducible research
+preferred-citation:
+  type: unpublished
+  title: "Certified Test Cases for AI Decoders in Quantum Error Correction: Failures Below Half the Code Distance"
+  authors:
+    - family-names: "Bonilla Vargas"
+      given-names: "Nicolás"
+      orcid: "https://orcid.org/0009-0006-6155-4391"
+  year: 2026
+  notes: "Manuscript."

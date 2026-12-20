@@ -1,0 +1,68 @@
+{
+ "H1": {
+  "non_tied": 0,
+  "p": null,
+  "rejected": false,
+  "verdict": "not testable"
+ },
+ "H2a": {
+  "rejected": false
+ },
+ "H2c": {
+  "rejected": false
+ },
+ "H2b": {
+  "rejected": false
+ },
+ "guards": {
+  "all_ok": true
+ },
+ "A0W": {},
+ "E2_E4": {},
+ "outcome": "R1'"
+}
+{
+ "H1": {
+  "non_tied": 300,
+  "p": 9.99990000099999e-06,
+  "rejected": true
+ },
+ "H2a": {
+  "rejected": true
+ },
+ "H2c": {
+  "rejected": true
+ },
+ "H2b": {
+  "rejected": true
+ },
+ "guards": {
+  "all_ok": true
+ },
+ "A0W": {},
+ "E2_E4": {},
+ "outcome": "R1"
+}
+{
+ "H1": {
+  "non_tied": 300,
+  "p": 9.99990000099999e-06,
+  "rejected": true
+ },
+ "H2a": {
+  "rejected": true
+ },
+ "H2c": {
+  "rejected": true
+ },
+ "H2b": {
+  "rejected": true
+ },
+ "guards": {
+  "all_ok": false
+ },
+ "A0W": {},
+ "E2_E4": {},
+ "outcome": "R5"
+}
+SYNTH_JSON={"identity": {"H1": "not testable", "H2a": false, "guards": true, "outcome": "R1'", "pass": true}, "effect": {"H1_p": 9.99990000099999e-06, "H1": true, "H2a": true, "H2c": true, "H2b": true, "outcome": "R1", "pass": true}, "collapse": {"guards": false, "outcome": "R5", "pass": true}}

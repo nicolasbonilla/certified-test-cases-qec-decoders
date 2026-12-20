@@ -1,0 +1,212 @@
+{
+ "apart": {
+  "port_check_f64": 800,
+  "port_check_screen": 800,
+  "rule2_f64": 8,
+  "rule2_screen": 8
+ },
+ "caps": {
+  "double_precision_passes": 2000,
+  "passes_of_nvidias_module": 12000,
+  "screen_passes_apart_foreseen": 808,
+  "screened_shots": 512,
+  "screened_shots_per_order_and_basis": {
+   "1": 64,
+   "2": 64,
+   "3": 64,
+   "4": 64
+  }
+ },
+ "created_utc": "2026-11-27T10:34:31Z",
+ "f64": {
+  "1": {
+   "X": {
+    "both_wrong": 0,
+    "discordant": 0,
+    "sample": 0,
+    "technical": 64
+   },
+   "Z": {
+    "both_wrong": 0,
+    "discordant": 0,
+    "sample": 0,
+    "technical": 64
+   }
+  },
+  "2": {
+   "X": {
+    "both_wrong": 0,
+    "discordant": 0,
+    "sample": 0,
+    "technical": 64
+   },
+   "Z": {
+    "both_wrong": 0,
+    "discordant": 0,
+    "sample": 0,
+    "technical": 64
+   }
+  },
+  "3": {
+   "X": {
+    "both_wrong": 0,
+    "discordant": 0,
+    "sample": 0,
+    "technical": 64
+   },
+   "Z": {
+    "both_wrong": 0,
+    "discordant": 0,
+    "sample": 0,
+    "technical": 64
+   }
+  },
+  "4": {
+   "X": {
+    "both_wrong": 0,
+    "discordant": 0,
+    "sample": 0,
+    "technical": 64
+   },
+   "Z": {
+    "both_wrong": 0,
+    "discordant": 0,
+    "sample": 0,
+    "technical": 64
+   }
+  }
+ },
+ "nvidia": {
+  "1": {
+   "X": {
+    "passes": 1280,
+    "rows": 256,
+    "warmup_rows": 2
+   },
+   "Z": {
+    "passes": 1280,
+    "rows": 256,
+    "warmup_rows": 2
+   }
+  },
+  "2": {
+   "X": {
+    "passes": 1280,
+    "rows": 256,
+    "warmup_rows": 2
+   },
+   "Z": {
+    "passes": 1280,
+    "rows": 256,
+    "warmup_rows": 2
+   }
+  },
+  "3": {
+   "X": {
+    "passes": 1280,
+    "rows": 256,
+    "warmup_rows": 2
+   },
+   "Z": {
+    "passes": 1280,
+    "rows": 256,
+    "warmup_rows": 2
+   }
+  },
+  "4": {
+   "X": {
+    "passes": 1280,
+    "rows": 256,
+    "warmup_rows": 2
+   },
+   "Z": {
+    "passes": 1280,
+    "rows": 256,
+    "warmup_rows": 2
+   }
+  }
+ },
+ "nvidia_counted_after": [],
+ "orders": {
+  "1": {
+   "d": 9,
+   "model": "fast",
+   "p": 0.0015
+  },
+  "2": {
+   "d": 9,
+   "model": "fast",
+   "p": 0.001
+  },
+  "3": {
+   "d": 11,
+   "model": "fast",
+   "p": 0.0015
+  },
+  "4": {
+   "d": 9,
+   "model": "accurate",
+   "p": 0.0015
+  }
+ },
+ "plan": "PLAN_MEDIDA_G.md",
+ "plan_sha256": "2f2e7074dc8843084355978d5f2a7900e11001a5f7dcbd7c762207154a208d02",
+ "prior": {
+  "apart": {
+   "port_check_f64": 0,
+   "port_check_screen": 0,
+   "rule2_f64": 0,
+   "rule2_screen": 0
+  },
+  "carried_sha256": [],
+  "f64": 0,
+  "ledgers_of_other_runs_ignored": [],
+  "source": []
+ },
+ "run": "T",
+ "screened": {
+  "1": {
+   "X": 64,
+   "Z": 64
+  },
+  "2": {
+   "X": 64,
+   "Z": 64
+  },
+  "3": {
+   "X": 64,
+   "Z": 64
+  },
+  "4": {
+   "X": 64,
+   "Z": 64
+  }
+ },
+ "spent": false,
+ "spent_why": [],
+ "starts": [
+  {
+   "code_hash": "805f4f90b01425bcbcc544be6eb88aee76f2a6eaf954c071dc75bad8214ed488",
+   "pid": 473,
+   "run": "T",
+   "this_start": true,
+   "utc": "2026-11-27T10:34:31Z"
+  }
+ ],
+ "technical_test": true,
+ "totals": {
+  "double_precision_passes": 1320,
+  "double_precision_passes_left": 680,
+  "double_precision_passes_of_the_measurement": 512,
+  "passes_of_nvidias_module": 10256,
+  "passes_of_nvidias_module_counted_after_they_were_made": 0,
+  "passes_of_nvidias_module_left": 1744,
+  "passes_of_nvidias_module_reserved_before_the_dumps": 10256,
+  "screen_passes_apart_not_in_the_cap": 808,
+  "screened_shots": 512,
+  "screened_shots_left": 0
+ },
+ "updated_utc": "2026-11-27T10:39:44Z",
+ "what": "the ledger of run G-T of measurement G (PLAN_MEDIDA_G.md section 3); NOT the ledger of rule 3 and NOT the ledger of measurement F, which no program of G reads or writes; the ledgers are given side by side and never added",
+ "writes": 53
+}

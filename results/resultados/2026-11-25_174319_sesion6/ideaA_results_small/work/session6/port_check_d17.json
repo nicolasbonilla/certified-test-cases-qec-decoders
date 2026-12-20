@@ -1,0 +1,136 @@
+{
+  "bases": {
+    "X": {
+      "circuit_sha256": {
+        "0.003": "4f03e697284c60746bba2b27d7f1d02bc06a9704f98e6837fd97a9dc31f6b451",
+        "0.006": "e778f3e05345f9d5f951f877eda23667ca32b3246788bfaa6a069321af5f479a"
+      },
+      "decisions_differing_inside_the_margin": 0,
+      "decisions_differing_outside_the_margin": 0,
+      "delta_all": {
+        "largest": 9.186736209443325e-05,
+        "median": 6.876504451192034e-05,
+        "n": 100,
+        "q999": 9.173959781965734e-05
+      },
+      "delta_near": {
+        "largest": 1.1451391187966564e-05,
+        "median": 4.997577431664624e-06,
+        "n": 100,
+        "q999": 1.1329703423627487e-05
+      },
+      "inputs": 100,
+      "inputs_violating_a_limit": 0,
+      "inputs_with_a_screen_decision_inside_the_margin": 21,
+      "kinds": {
+        "path subset": 20,
+        "random set": 19,
+        "shot p=0.003": 30,
+        "shot p=0.006": 30,
+        "zero syndrome": 1
+      },
+      "non_finite_screen_logits": 0,
+      "num_mechanisms": 94839,
+      "seconds_my_copy": 25.193523406982422,
+      "seconds_screen": 0.6964569091796875,
+      "seed": 20266051,
+      "violations": [],
+      "zero_syndrome_decisions_on": {
+        "my_copy_f64": 0,
+        "screen": 0
+      }
+    },
+    "Z": {
+      "circuit_sha256": {
+        "0.003": "aae2f9c252a42cbda7b09e2d4100f320f737a1a5d0dca508bc123ced2bbe2929",
+        "0.006": "ac7334d422179022d90024c00edfbfb33054b29afcbb9d8802606edf7696915e"
+      },
+      "decisions_differing_inside_the_margin": 0,
+      "decisions_differing_outside_the_margin": 0,
+      "delta_all": {
+        "largest": 9.457381516497776e-05,
+        "median": 7.05244849275033e-05,
+        "n": 100,
+        "q999": 9.391676205475361e-05
+      },
+      "delta_near": {
+        "largest": 1.4056298274778278e-05,
+        "median": 4.693834536717567e-06,
+        "n": 100,
+        "q999": 1.3854559112795531e-05
+      },
+      "inputs": 100,
+      "inputs_violating_a_limit": 0,
+      "inputs_with_a_screen_decision_inside_the_margin": 25,
+      "kinds": {
+        "path subset": 20,
+        "random set": 19,
+        "shot p=0.003": 30,
+        "shot p=0.006": 30,
+        "zero syndrome": 1
+      },
+      "non_finite_screen_logits": 0,
+      "num_mechanisms": 94838,
+      "seconds_my_copy": 25.148699522018433,
+      "seconds_screen": 0.6701326370239258,
+      "seed": 20266052,
+      "violations": [],
+      "zero_syndrome_decisions_on": {
+        "my_copy_f64": 0,
+        "screen": 0
+      }
+    }
+  },
+  "distance": 17,
+  "fingerprint_data": "3a95a947000efe6df9356acea4077f2f9ca2b230bdb056900db148ba579596f9",
+  "finished_utc": "2026-11-25T16:01:27Z",
+  "inputs_per_basis": 100,
+  "limits": {
+    "delta_all": 0.01,
+    "delta_near": 0.001,
+    "near": 1.0
+  },
+  "limits_passed": true,
+  "margin": 0.014380839148401492,
+  "passed": true,
+  "plan": "PLAN_SESION_6.md section 3, the port check at d' = 17",
+  "screen": {
+    "block_shots_fixed": null,
+    "calls": 0,
+    "cols_bytes": 2000000000.0,
+    "cpu_fallback": false,
+    "device": "cuda",
+    "dtype": "float32",
+    "gpu_capability": [
+      7,
+      5
+    ],
+    "gpu_name": "Tesla T4",
+    "layers": 4,
+    "max_block_shots": 64,
+    "on_gpu": true,
+    "seconds_launching_and_waiting": 0.0,
+    "settings": {
+      "allow_tf32_cudnn": false,
+      "allow_tf32_matmul": false,
+      "cublas_workspace_config": ":4096:8",
+      "cuda_available": true,
+      "cuda_runtime": "13.0",
+      "cudnn_benchmark": false,
+      "cudnn_deterministic": true,
+      "cudnn_version": 92700,
+      "deterministic_algorithms": true,
+      "errors_while_setting": {},
+      "float32_matmul_precision": "highest",
+      "torch": "2.11.0+cu130"
+    },
+    "shots": 0,
+    "tf32_probe_exact": true,
+    "weights_sha256": "22db7ad25b584d7588493d6ef815381c8d1263cfb29f212391a591b285ad0a05",
+    "what": "PyTorch port of src/model.py (im2col + torch.matmul per block, bias added after, GELU tanh), written from model.py, not from NVIDIA's code; its decisions decide nothing by themselves"
+  },
+  "start_id": "start_1795622144_112",
+  "started_utc": "2026-11-25T16:00:35Z",
+  "statement": "the screen's soundness rests on measured differences, not on a proof",
+  "zero_syndrome_gives_a_correction": false
+}

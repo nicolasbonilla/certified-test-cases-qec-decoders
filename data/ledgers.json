@@ -1,0 +1,83 @@
+{
+ "cap_per_model": 500000,
+ "counted_when_this_file_was_built": {
+  "accurate": 500000,
+  "fast": 131291
+ },
+ "ledgers": [
+  {
+   "cap": 500000,
+   "evaluations_started": 97756,
+   "file": "results/resultados/2026-11-18_144215_sesion2/ideaA_results_small/work/session2/search_fast_d9/fast_d9_T9_multi_rule3_ledger.json",
+   "model": "fast",
+   "prior_evaluations": 24152,
+   "total": 121908,
+   "weights_sha256": "22db7ad25b584d7588493d6ef815381c8d1263cfb29f212391a591b285ad0a05",
+   "written_by": "session 2"
+  },
+  {
+   "cap": 500000,
+   "evaluations_started": 9383,
+   "file": "results/resultados/2026-11-19_211645_sesion3/ideaA_results_small/work/session3/s3_rule3_ledger_fast.json",
+   "model": "fast",
+   "prior_evaluations": 121908,
+   "total": 131291,
+   "weights_sha256": "22db7ad25b584d7588493d6ef815381c8d1263cfb29f212391a591b285ad0a05",
+   "written_by": "session 3"
+  },
+  {
+   "cap": 500000,
+   "evaluations_started": 48,
+   "file": "results/resultados/2026-11-19_211645_sesion3/ideaA_results_small/work/session3/s3_rule3_ledger_accurate.json",
+   "model": "accurate",
+   "prior_evaluations": 0,
+   "total": 48,
+   "weights_sha256": "a78bc059543aca37a56ca6c7c4ebb791df7830f274a3bfc773e6605ce07e925b",
+   "written_by": "session 3"
+  },
+  {
+   "cap": 500000,
+   "evaluations_started": 499952,
+   "file": "results/dataset_code/session4_prior/s4_rule3_ledger_accurate.json",
+   "model": "accurate",
+   "prior_evaluations": 48,
+   "total": 500000,
+   "weights_sha256": "a78bc059543aca37a56ca6c7c4ebb791df7830f274a3bfc773e6605ce07e925b",
+   "written_by": "session 4, first run"
+  },
+  {
+   "cap": 500000,
+   "evaluations_started": 0,
+   "file": "results/resultados/2026-11-20_225137_sesion4/ideaA_results_small/work/session4/search/s4_rule3_ledger_accurate.json",
+   "model": "accurate",
+   "prior_evaluations": 500000,
+   "total": 500000,
+   "weights_sha256": "a78bc059543aca37a56ca6c7c4ebb791df7830f274a3bfc773e6605ce07e925b",
+   "written_by": "session 4, second run"
+  }
+ ],
+ "note": "sessions 2 and 3 counted every forward pass of the copy for the Fast model; session 4 counted each candidate of the Accurate model once (rules/PLAN_SESION_4.md, section 1)",
+ "schema": "ledgers/1",
+ "sources": [
+  {
+   "path": "results/resultados/2026-11-18_144215_sesion2/ideaA_results_small/work/session2/search_fast_d9/fast_d9_T9_multi_rule3_ledger.json",
+   "sha256": "19e9014da2b3c98b1b9621987c5eee42142ec922672d118412b512120bc737f6"
+  },
+  {
+   "path": "results/resultados/2026-11-19_211645_sesion3/ideaA_results_small/work/session3/s3_rule3_ledger_fast.json",
+   "sha256": "8e51bbe50ba2acad89f8c07e705b1856a8297c6023e40d63074bb9aa44dcbde5"
+  },
+  {
+   "path": "results/resultados/2026-11-19_211645_sesion3/ideaA_results_small/work/session3/s3_rule3_ledger_accurate.json",
+   "sha256": "91e410f7ca53d96bbd42ab2f63fcd46314f7d64177690c3161f14312cc021656"
+  },
+  {
+   "path": "results/dataset_code/session4_prior/s4_rule3_ledger_accurate.json",
+   "sha256": "49ce89bd7ea2a77179a087a292aa6e8eb8c9386669dc036e2d2cea16f5b272cc"
+  },
+  {
+   "path": "results/resultados/2026-11-20_225137_sesion4/ideaA_results_small/work/session4/search/s4_rule3_ledger_accurate.json",
+   "sha256": "68ce31cf368f7083ad6eaefbcec737796787a735102673530f9b619ee08ad2e1"
+  }
+ ]
+}

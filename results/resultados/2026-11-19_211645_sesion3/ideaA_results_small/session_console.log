@@ -1,0 +1,338 @@
+[session 2026-11-19T19:46:57Z] Idea A, session 3.  Output: /kaggle/temp/ideaA_work/session3
+[session 2026-11-19T19:46:57Z] machine: 4 logical CPUs; Linux 6.18.55+; Kaggle: 1; session cap: 540 min, of which 0 already used
+               total        used        free      shared  buff/cache   available
+Mem:              31           1          24           0           5          30
+Swap:              0           0           0
+        | RULES GATE: file /kaggle/working/ideaA_code/REGLAS_DE_PARADA.md
+        | RULES GATE: SHA-256 e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a (11544 bytes)
+        | RULES GATE: text of the 'Segundo cambio' block without its last line (lines 37-109): SHA-256 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d; pinned in rules_gate.py: 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d; identical: yes
+        | RULES GATE: ACCEPTED: line 111 of the rules file is the last line of the 'Segundo cambio' block and reads '> **Aceptación:** ACEPTADO por el autor el 16-11-2026'; the text of the block without that line is the pinned text (SHA-256 96c26cf374ba10be7185d2afcdb3269677dbc507d8935fb4303a639c78e2411d) (date 2026-11-16)
+[session 2026-11-19T19:46:57Z] stop rules file: /kaggle/working/ideaA_code/REGLAS_DE_PARADA.md; SHA-256 e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a; rules_gate.py found the author's acceptance
+[session 2026-11-19T19:46:57Z] plan of the session: /kaggle/working/ideaA_code/PLAN_SESION_3.md; SHA-256 26a42827b37f1e2b567437a1e4d1205e5dd7c252a10231760fb217e38e68d6fb
+[session 2026-11-19T19:46:58Z] START 00_gmpy2 (time limit 10 min); log: /kaggle/temp/ideaA_work/session3/logs/00_gmpy2.log
+[session 2026-11-19T19:47:00Z] END   00_gmpy2: exit code 0 after 0 min 2 s
+        | Collecting gmpy2==2.2.1
+        |   Downloading gmpy2-2.2.1-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (2.8 kB)
+        | Downloading gmpy2-2.2.1-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (1.7 MB)
+        |    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.7/1.7 MB 10.2 MB/s  0:00:00
+        | Installing collected packages: gmpy2
+        | Successfully installed gmpy2-2.2.1
+[session 2026-11-19T19:47:00Z] gmpy2 2.2.1 (the pinned version): R4.3 uses MPFR
+        | session-2 inputs: 490 hits (X 283, Z 207); three-fault hits 8; SHA-256 checked: 10 files
+        | rule 3, fast model: prior 121908 (sessions 1-2 121908)
+        | rule 3, accurate model: prior 0 (sessions 1-2 0)
+        | RESULT: INPUTS OK
+[session 2026-11-19T19:47:04Z] python: /usr/bin/python3; code hash: 043a7bb1d8e47d3d470ebf1028f8fa7e96ead302c490ce223a28a655fa5175de; graphics card: Tesla T4 (CUDA compute capability 7.5); REQUIRE_GPU=1
+[session 2026-11-19T19:47:04Z] free disk space in the output folder: 2514 GB
+[session 2026-11-19T19:47:04Z] START 00_weights_fast (time limit 5 min); log: /kaggle/temp/ideaA_work/session3/logs/00_weights_fast.log
+[session 2026-11-19T19:47:04Z] END   00_weights_fast: exit code 0 after 0 min 0 s
+        |     receptive_field    = 9
+        | tensors     : 8, 912772 elements in total
+        |     key                    dtype shape                    elements          min          max       max|v|
+        |     net.0.bias             F16   (128,)                        128   [three statistics of the weight file removed in the public deposit]
+        |     net.0.weight           F16   (128, 4, 3, 3, 3)           13824   [three statistics of the weight file removed in the public deposit]
+        |     net.3.bias             F16   (128,)                        128   [three statistics of the weight file removed in the public deposit]
+        |     net.3.weight           F16   (128, 128, 3, 3, 3)        442368   [three statistics of the weight file removed in the public deposit]
+        |     net.6.bias             F16   (128,)                        128   [three statistics of the weight file removed in the public deposit]
+        |     net.6.weight           F16   (128, 128, 3, 3, 3)        442368   [three statistics of the weight file removed in the public deposit]
+        |     net.9.bias             F16   (4,)                            4   [three statistics of the weight file removed in the public deposit]
+        |     net.9.weight           F16   (4, 128, 3, 3, 3)           13824   [three statistics of the weight file removed in the public deposit]
+        | RESULT: OK
+[session 2026-11-19T19:47:04Z] START 00_model_fast (time limit 5 min); log: /kaggle/temp/ideaA_work/session3/logs/00_model_fast.log
+[session 2026-11-19T19:47:05Z] END   00_model_fast: exit code 0 after 0 min 1 s
+        | parameters       : 912772
+        | all values fp16  : True
+        |     layer         in   out       max|w|       max|b|     max_o sum|w|
+        |     net.0          4   128   [three statistics of the weight file removed in the public deposit]
+        |     net.3        128   128   [three statistics of the weight file removed in the public deposit]
+        |     net.6        128   128   [three statistics of the weight file removed in the public deposit]
+        |     net.9        128     4   [three statistics of the weight file removed in the public deposit]
+        | weights-only bound on |fp16 logit - exact logit| (the margin of the ORIGINAL stop rule 1,
+        | most favourable rounding model)           : 7.14148e+07
+        | weights-only bound on |logit|              : 1.76875e+10
+        | (compare_reference.py reports how many decisions such a margin would swallow)
+        | RESULT: OK
+[session 2026-11-19T19:47:05Z] START 00_weights_accurate (time limit 5 min); log: /kaggle/temp/ideaA_work/session3/logs/00_weights_accurate.log
+[session 2026-11-19T19:47:05Z] END   00_weights_accurate: exit code 0 after 0 min 0 s
+        |     net.0.weight           F16   (128, 4, 3, 3, 3)           13824   [three statistics of the weight file removed in the public deposit]
+        |     net.12.bias            F16   (128,)                        128   [three statistics of the weight file removed in the public deposit]
+        |     net.12.weight          F16   (128, 128, 3, 3, 3)        442368   [three statistics of the weight file removed in the public deposit]
+        |     net.15.bias            F16   (4,)                            4   [three statistics of the weight file removed in the public deposit]
+        |     net.15.weight          F16   (4, 128, 3, 3, 3)           13824   [three statistics of the weight file removed in the public deposit]
+        |     net.3.bias             F16   (128,)                        128   [three statistics of the weight file removed in the public deposit]
+        |     net.3.weight           F16   (128, 128, 3, 3, 3)        442368   [three statistics of the weight file removed in the public deposit]
+        |     net.6.bias             F16   (128,)                        128   [three statistics of the weight file removed in the public deposit]
+        |     net.6.weight           F16   (128, 128, 3, 3, 3)        442368   [three statistics of the weight file removed in the public deposit]
+        |     net.9.bias             F16   (128,)                        128   [three statistics of the weight file removed in the public deposit]
+        |     net.9.weight           F16   (128, 128, 3, 3, 3)        442368   [three statistics of the weight file removed in the public deposit]
+        | RESULT: OK
+[session 2026-11-19T19:47:05Z] START 00_model_accurate (time limit 5 min); log: /kaggle/temp/ideaA_work/session3/logs/00_model_accurate.log
+[session 2026-11-19T19:47:05Z] END   00_model_accurate: exit code 0 after 0 min 0 s
+        |     layer         in   out       max|w|       max|b|     max_o sum|w|
+        |     net.0          4   128   [three statistics of the weight file removed in the public deposit]
+        |     net.3        128   128   [three statistics of the weight file removed in the public deposit]
+        |     net.6        128   128   [three statistics of the weight file removed in the public deposit]
+        |     net.9        128   128   [three statistics of the weight file removed in the public deposit]
+        |     net.12       128   128   [three statistics of the weight file removed in the public deposit]
+        |     net.15       128     4   [three statistics of the weight file removed in the public deposit]
+        | weights-only bound on |fp16 logit - exact logit| (the margin of the ORIGINAL stop rule 1,
+        | most favourable rounding model)           : 1.74798e+13
+        | weights-only bound on |logit|              : 2.4121e+15
+        | (compare_reference.py reports how many decisions such a margin would swallow)
+        | RESULT: OK
+[session 2026-11-19T19:47:05Z] START 01_selfcheck (time limit 45 min); log: /kaggle/temp/ideaA_work/session3/logs/01_selfcheck.log
+[session 2026-11-19T19:47:56Z] END   01_selfcheck: exit code 0 after 0 min 51 s
+        | [2026-11-19T19:47:52Z +    39.7s] d=3 basis X: 24 detectors, 178 mechanisms; circuits {"0.003": "112f3cf511686ff35f98c04f014cb413e2e74096b76b76bc480733e99204676c", "0.006": "44a1b74d98f6d35beeefb798b6ac74b4d154489a72cfa780a1213901b59a7b44"} (0.0 s)
+        | pass  test_session3.test_the_r43_budget_is_enforced_inside_a_certificate   0.06s
+        | pass  test_session3.test_the_selection_of_the_cases_to_transfer   0.00s
+        | pass  test_session3.test_the_session2_inputs_when_the_dataset_carries_them   0.03s
+        | pass  test_session3.test_the_sums_the_grid_and_p_star           0.01s
+        | [2026-11-19T19:47:52Z +    39.8s] d=3 basis X: 24 detectors, 178 mechanisms; circuits {"0.003": "112f3cf511686ff35f98c04f014cb413e2e74096b76b76bc480733e99204676c", "0.006": "44a1b74d98f6d35beeefb798b6ac74b4d154489a72cfa780a1213901b59a7b44"} (0.0 s)
+        | [2026-11-19T19:47:53Z +    40.3s] d=3 basis Z: 24 detectors, 177 mechanisms; circuits {"0.003": "4e626fba0090b3fd0854094b5acee3911caf5862c54d91e351e13851c4213a61", "0.006": "64c39d6a89c6afe719648c2a9f4a73ca9d606c38fd7a55883c2b4db4aa3d054c"} (0.0 s)
+        | pass  test_session3.test_the_transfer_maps_a_fault_to_itself_when_d_is_the_same   3.46s
+        | pass  test_session3.test_translations_in_time_keep_the_faults_inside_and_change_nothing_else   0.16s
+        | ------------------------------------------------------------------------------
+        | tests passed: 110   failed: 0   total time: 50.7s
+        | RESULT: OK
+[session 2026-11-19T19:47:56Z] START 02_section1 (time limit 285 min); log: /kaggle/temp/ideaA_work/session3/logs/02_section1.log
+[session 2026-11-19T20:00:57Z] END   02_section1: exit code 0 after 13 min 1 s
+        | [2026-11-19T19:47:58Z +     0.4s] basis X: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -4.69528
+        | [2026-11-19T19:47:58Z +     0.5s] basis Z: zero syndrome, mode f64: decisions equal to 1: 0; read-only cells equal to 1: 0; largest decision logit -4.75443
+        | [2026-11-19T19:47:58Z +     1.0s] d=9 basis X: 720 detectors, 11899 mechanisms; circuits {"0.003": "0fa86bd7b534da215f58cb4611236db52d60ddc588da819b0d547a91026195e2", "0.006": "2f0e9b8d357fd57b289185ce23ecf4550e66f399354cc35ea26865df8cf939fe"} (0.5 s)
+        | [2026-11-19T19:47:59Z +     1.5s] d=9 basis Z: 720 detectors, 11898 mechanisms; circuits {"0.003": "08fadb55e9b763334da2373c9e09baa95f5f1ce0d2f9558e9f72970387bc8bc6", "0.006": "31630d37b979a95bf322970d5bb05975b5248c649269d42683a07d8965b77fda"} (0.5 s)
+        | [2026-11-19T19:48:17Z +    19.5s] oracle d=9 basis X p=0.006: 3296 edges; rebuild from the model equals matcher.edges(): True; derived from PyMatching 2.4.0's source; rho 7.51e-08
+        | /kaggle/working/ideaA_code/src/exact_matching.py:502: RuntimeWarning: invalid value encountered in subtract
+        |   num = np.abs(D - Dt)[both]
+        | [2026-11-19T19:48:17Z +    19.8s] oracle d=9 basis X p=0.003: 3296 edges; rebuild from the model equals matcher.edges(): True; derived from PyMatching 2.4.0's source; rho 6.54e-08
+        | [2026-11-19T19:48:17Z +    20.1s] oracle d=9 basis Z p=0.006: 3296 edges; rebuild from the model equals matcher.edges(): True; derived from PyMatching 2.4.0's source; rho 7.48e-08
+        | [2026-11-19T19:48:18Z +    20.3s] oracle d=9 basis Z p=0.003: 3296 edges; rebuild from the model equals matcher.edges(): True; derived from PyMatching 2.4.0's source; rho 6.52e-08
+        | [2026-11-19T19:48:22Z +    24.4s] section 1: R4.4 done for 490 hits at both p
+        | [2026-11-19T20:00:56Z +   778.3s] section 1: demonstrated at some p 490 (3 faults 8, 4 faults 482); R4.3 certified 490, failed 0, not reached 0
+[session 2026-11-19T20:00:57Z] START 03_transfer (time limit 120 min); log: /kaggle/temp/ideaA_work/session3/logs/03_transfer.log
+[session 2026-11-19T20:02:03Z] END   03_transfer: exit code 0 after 1 min 6 s
+        | [2026-11-19T20:01:12Z +    13.8s] d=13 basis Z: 2184 detectors, 40072 mechanisms; circuits {"0.003": "80fc9ab72879016efdd95f037952a2ca5b582625ac84bd4be315d202db5ab40e", "0.006": "c944e5f37b91a00de5d1c084e4c5d260c621e5b0c5ec16f54323c8724cd30fa3"} (1.7 s)
+        | [2026-11-19T20:01:14Z +    16.2s] transfer d=13 basis Z: 17 of 17 images possible
+        | [2026-11-19T20:01:19Z +    21.0s] oracle d=11 basis X p=0.006: 6350 edges; rebuild from the model equals matcher.edges(): True; derived from PyMatching 2.4.0's source; rho 7.51e-08
+        | /kaggle/working/ideaA_code/src/exact_matching.py:502: RuntimeWarning: invalid value encountered in subtract
+        |   num = np.abs(D - Dt)[both]
+        | [2026-11-19T20:01:20Z +    21.5s] oracle d=11 basis X p=0.003: 6350 edges; rebuild from the model equals matcher.edges(): True; derived from PyMatching 2.4.0's source; rho 6.54e-08
+        | [2026-11-19T20:01:38Z +    39.5s] oracle d=11 basis Z p=0.006: 6350 edges; rebuild from the model equals matcher.edges(): True; derived from PyMatching 2.4.0's source; rho 7.48e-08
+        | [2026-11-19T20:01:38Z +    40.0s] oracle d=11 basis Z p=0.003: 6350 edges; rebuild from the model equals matcher.edges(): True; derived from PyMatching 2.4.0's source; rho 6.52e-08
+        | [2026-11-19T20:01:49Z +    51.0s] oracle d=13 basis X p=0.006: 10872 edges; rebuild from the model equals matcher.edges(): True; derived from PyMatching 2.4.0's source; rho 7.51e-08
+        | [2026-11-19T20:01:50Z +    52.0s] oracle d=13 basis X p=0.003: 10872 edges; rebuild from the model equals matcher.edges(): True; derived from PyMatching 2.4.0's source; rho 6.54e-08
+        | [2026-11-19T20:02:02Z +    63.6s] file for NVIDIA's module: /kaggle/temp/ideaA_work/session3/nvidia_fast_d11.npz (X, Z; 256 rows per basis)
+        | [2026-11-19T20:02:02Z +    63.6s] file for NVIDIA's module: /kaggle/temp/ideaA_work/session3/nvidia_fast_d13.npz (X; 256 rows per basis)
+[session 2026-11-19T20:02:03Z] START 04_setup_nvidia (time limit 15 min); log: /kaggle/temp/ideaA_work/session3/logs/04_setup_nvidia.log
+[session 2026-11-19T20:02:42Z] END   04_setup_nvidia: exit code 0 after 0 min 39 s
+        | weight files (nothing is downloaded):
+        |   /kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-nvidia-ising-weights/ising_decoder_surface_code_1_fast_r9_v1.0.77_fp16.safetensors: present, sha256 matches the published value
+        |   /kaggle/input/datasets/KAGGLE_ACCOUNT/ideaa-nvidia-ising-weights/ising_decoder_surface_code_1_accurate_r13_v1.0.86_fp16.safetensors: present, sha256 matches the published value
+        | wrote /kaggle/temp/ideaA_work/setup_env.sh:
+        | # written by vm/setup.sh (mode hosted); read by vm/run_session1.sh.
+        | # Values already set in the environment win over these.
+        | : "${IDEA_A_PYTHON:=/usr/bin/python3}"
+        | : "${IDEA_A_NVIDIA_DIR:=/tmp/ideaA_nvidia/Ising-Decoding}"
+        | export IDEA_A_PYTHON IDEA_A_NVIDIA_DIR
+        | 
+        | ===== [setup 2026-11-19T20:02:42Z] done =====
+        | SETUP OK (part: nvidia)
+[session 2026-11-19T20:02:42Z] FLAG: NVIDIA's repository was cloned at the pinned commit because there are transferred hits (nvidia_fast_d11 nvidia_fast_d13)
+[session 2026-11-19T20:02:43Z] START 05_dump_nvidia_fast_d11 (time limit 60 min); log: /kaggle/temp/ideaA_work/session3/logs/05_dump_nvidia_fast_d11.log
+[session 2026-11-19T20:05:13Z] END   05_dump_nvidia_fast_d11: exit code 0 after 2 min 30 s
+        | [2026-11-19T20:04:17Z +    94.2s]     asshipped Z: after the warm-up NVIDIA's module runs torch._dynamo.eval_frame.OptimizedModule; wrapped by torch.compile: CONFIRMED; graphs compiled during the warm-up (PyTorch's own counters, information): 0
+        | [2026-11-19T20:04:17Z +    94.3s]     ok: 256 shots in 0.1 s (0.0003 s per shot), logits torch.float16, torch.compile called=True (module wrapped after the warm-up: CONFIRMED), 256 logical errors (PyMatching alone: 0); zero syndrome: 0 thresholded outputs equal to 1 over all voxels
+        | [2026-11-19T20:04:17Z +    94.3s]   basis Z: variant asshipped_nocompile on cuda
+        | [2026-11-19T20:04:17Z +    94.4s]     ok: 256 shots in 0.1 s (0.0003 s per shot), logits torch.float16, torch.compile called=False (module wrapped after the warm-up: not applicable), 256 logical errors (PyMatching alone: 0); zero syndrome: 0 thresholded outputs equal to 1 over all voxels
+        | [2026-11-19T20:04:17Z +    94.4s]     NVIDIA's launcher (torch.compile=1), 256 shots per basis
+        | [2026-11-19T20:04:49Z +   126.1s]     unmodified program (compile1, launcher): {"X": {"baseline_mismatches": 0, "compared_on": 256, "compared_with": "asshipped", "final_mismatches": 0, "logical_errors_baseline": 0, "logical_errors_pipeline": 256, "n_shots": 256, "observables_mismatches": 0, "residual_shots_differing": 0}, "Z": {"baseline_mismatches": 0, "compared_on": 256, "compared_with": "asshipped", "final_mismatches": 0, "logical_errors_baseline": 0, "logical_errors_pipeline": 256, "n_shots": 256, "observables_mismatches": 0, "residual_shots_differing": 0}}
+        | [2026-11-19T20:04:49Z +   126.1s]     NVIDIA's launcher (torch.compile=0), 256 shots per basis
+        | [2026-11-19T20:05:11Z +   148.3s]     unmodified program (compile0, launcher): {"X": {"baseline_mismatches": 0, "compared_on": 256, "compared_with": "asshipped_nocompile", "final_mismatches": 0, "logical_errors_baseline": 0, "logical_errors_pipeline": 256, "n_shots": 256, "observables_mismatches": 0, "residual_shots_differing": 0}, "Z": {"baseline_mismatches": 0, "compared_on": 256, "compared_with": "asshipped_nocompile", "final_mismatches": 0, "logical_errors_baseline": 0, "logical_errors_pipeline": 256, "n_shots": 256, "observables_mismatches": 0, "residual_shots_differing": 0}}
+        | [2026-11-19T20:05:11Z +   148.3s] case fast_d11_T11_p0.0030: done in 1.0 min
+        | [2026-11-19T20:05:11Z +   148.3s] cases written: 2 of 2; problems recorded: 0
+        | [2026-11-19T20:05:11Z +   148.3s] deployed 16-bit tier (graphics card): complete
+        | [2026-11-19T20:05:11Z +   148.3s] RESULT: OK (exact tier complete)
+[session 2026-11-19T20:05:13Z] START 06_confirm_nvidia_fast_d11 (time limit 25 min); log: /kaggle/temp/ideaA_work/session3/logs/06_confirm_nvidia_fast_d11.log
+[session 2026-11-19T20:05:18Z] END   06_confirm_nvidia_fast_d11: exit code 30 after 0 min 5 s
+        | margin of rule 1b used: 0.0143808391
+        | basis X hit record 0 members [942, 1191, 1637, 1860]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+        | basis X hit record 1 members [942, 1414, 1637, 1860]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+        | basis X hit record 2 members [1191, 1414, 1637, 1860]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+        | basis X hit record 3 members [1191, 1414, 1637, 2083]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+        | basis X hit record 4 members [1191, 1414, 1860, 2083]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+        | basis X hit record 5 members [1860, 2083, 2306, 2752]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+        | basis X hit record 6 members [1860, 2083, 2306, 2940]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+        | basis X hit record 7 members [1860, 2083, 2529, 2752]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+        | basis Z hit record 0 members [3252, 3311, 3434, 3498]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+        | basis Z hit record 1 members [3252, 3311, 3375, 3498]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+        | basis Z hit record 2 members [3252, 3311, 3375, 3434]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+[session 2026-11-19T20:05:18Z] START 05_dump_nvidia_fast_d13 (time limit 60 min); log: /kaggle/temp/ideaA_work/session3/logs/05_dump_nvidia_fast_d13.log
+[session 2026-11-19T20:07:40Z] END   05_dump_nvidia_fast_d13: exit code 0 after 2 min 22 s
+        | [2026-11-19T20:06:43Z +    85.1s]     asshipped X: after the warm-up NVIDIA's module runs torch._dynamo.eval_frame.OptimizedModule; wrapped by torch.compile: CONFIRMED; graphs compiled during the warm-up (PyTorch's own counters, information): 0
+        | [2026-11-19T20:06:43Z +    85.2s]     ok: 256 shots in 0.2 s (0.0005 s per shot), logits torch.float16, torch.compile called=True (module wrapped after the warm-up: CONFIRMED), 256 logical errors (PyMatching alone: 0); zero syndrome: 0 thresholded outputs equal to 1 over all voxels
+        | [2026-11-19T20:06:43Z +    85.2s]   basis X: variant asshipped_nocompile on cuda
+        | [2026-11-19T20:06:43Z +    85.4s]     ok: 256 shots in 0.2 s (0.0005 s per shot), logits torch.float16, torch.compile called=False (module wrapped after the warm-up: not applicable), 256 logical errors (PyMatching alone: 0); zero syndrome: 0 thresholded outputs equal to 1 over all voxels
+        | [2026-11-19T20:06:43Z +    85.5s]     NVIDIA's launcher (torch.compile=1), 256 shots per basis
+        | [2026-11-19T20:07:16Z +   117.8s]     unmodified program (compile1, launcher): {"X": {"baseline_mismatches": 0, "compared_on": 256, "compared_with": "asshipped", "final_mismatches": 0, "logical_errors_baseline": 0, "logical_errors_pipeline": 256, "n_shots": 256, "observables_mismatches": 0, "residual_shots_differing": 0}}
+        | [2026-11-19T20:07:16Z +   117.8s]     NVIDIA's launcher (torch.compile=0), 256 shots per basis
+        | [2026-11-19T20:07:38Z +   139.9s]     unmodified program (compile0, launcher): {"X": {"baseline_mismatches": 0, "compared_on": 256, "compared_with": "asshipped_nocompile", "final_mismatches": 0, "logical_errors_baseline": 0, "logical_errors_pipeline": 256, "n_shots": 256, "observables_mismatches": 0, "residual_shots_differing": 0}}
+        | [2026-11-19T20:07:38Z +   139.9s] case fast_d13_T13_p0.0030: done in 1.0 min
+        | [2026-11-19T20:07:38Z +   139.9s] cases written: 2 of 2; problems recorded: 0
+        | [2026-11-19T20:07:38Z +   139.9s] deployed 16-bit tier (graphics card): complete
+        | [2026-11-19T20:07:38Z +   139.9s] RESULT: OK (exact tier complete)
+[session 2026-11-19T20:07:40Z] START 06_confirm_nvidia_fast_d13 (time limit 25 min); log: /kaggle/temp/ideaA_work/session3/logs/06_confirm_nvidia_fast_d13.log
+[session 2026-11-19T20:07:43Z] END   06_confirm_nvidia_fast_d13: exit code 30 after 0 min 3 s
+        | CONFIRMATION OF THE HITS WITH NVIDIA'S MODULE (PLAN_SESION_2.md section 2, step 2)
+        | verdict: AT LEAST ONE HIT HOLDS IN ALL FOUR OF NVIDIA'S AS-SHIPPED RUNS: still only a candidate for a case (rule 4 asks for steps 3 and 4 of the plan) (exit code 30)
+        | hits examined: 1; confirmed as shipped at some p: 1
+        | margin of rule 1b used: 0.0143808391
+        | basis X hit record 0 members [1655, 1918, 2444, 2707]: p=0.003: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True; p=0.006: asshipped=True, asshipped_nocompile=True, confirmed_as_shipped=True, copies_agree=True, mine_f64=True, nvidia_fp64=True, runner_compile0=True, runner_compile1=True
+[session 2026-11-19T20:07:43Z] START 07_section4 (time limit 180 min); log: /kaggle/temp/ideaA_work/session3/logs/07_section4.log
+[session 2026-11-19T20:09:17Z] END   07_section4: exit code 0 after 1 min 34 s
+        | [2026-11-19T20:07:45Z +     0.4s] R4.3: rigorous library gmpy2 2.2.1 (MPFR MPFR 4.2.1)
+        | [2026-11-19T20:07:45Z +     0.9s] d=9 basis X: 720 detectors, 11899 mechanisms; circuits {"0.003": "0fa86bd7b534da215f58cb4611236db52d60ddc588da819b0d547a91026195e2", "0.006": "2f0e9b8d357fd57b289185ce23ecf4550e66f399354cc35ea26865df8cf939fe"} (0.4 s)
+        | [2026-11-19T20:07:46Z +     1.7s] oracle d=9 basis X p=0.006: 3296 edges; rebuild from the model equals matcher.edges(): True; derived from PyMatching 2.4.0's source; rho 7.51e-08
+        | /kaggle/working/ideaA_code/src/exact_matching.py:502: RuntimeWarning: invalid value encountered in subtract
+        |   num = np.abs(D - Dt)[both]
+        | [2026-11-19T20:07:46Z +     2.0s] oracle d=9 basis X p=0.003: 3296 edges; rebuild from the model equals matcher.edges(): True; derived from PyMatching 2.4.0's source; rho 6.54e-08
+        | [2026-11-19T20:07:47Z +     2.5s] d=9 basis Z: 720 detectors, 11898 mechanisms; circuits {"0.003": "08fadb55e9b763334da2373c9e09baa95f5f1ce0d2f9558e9f72970387bc8bc6", "0.006": "31630d37b979a95bf322970d5bb05975b5248c649269d42683a07d8965b77fda"} (0.5 s)
+        | [2026-11-19T20:07:48Z +     3.7s] oracle d=9 basis Z p=0.006: 3296 edges; rebuild from the model equals matcher.edges(): True; derived from PyMatching 2.4.0's source; rho 7.48e-08
+        | [2026-11-19T20:07:48Z +     4.0s] oracle d=9 basis Z p=0.003: 3296 edges; rebuild from the model equals matcher.edges(): True; derived from PyMatching 2.4.0's source; rho 6.52e-08
+        | [2026-11-19T20:08:55Z +    70.7s] section 4 (step 07): 515 pipeline sets and 252 PyMatching sets in the grid universe (0 entered through grid values only); certified at 0.006 or 0.003: 515 and 252 (information)
+[session 2026-11-19T20:09:18Z] START 08_section4_grid (time limit 180 min); log: /kaggle/temp/ideaA_work/session3/logs/08_section4_grid.log
+[session 2026-11-19T20:13:45Z] END   08_section4_grid: exit code 0 after 4 min 27 s
+        | [2026-11-19T20:10:37Z +    78.5s] section 4 grid: p = 3.162e-05 (index 10) done after 1.3 min
+        | [2026-11-19T20:10:39Z +    80.0s] section 4 grid: p = 2.818e-05 (index 9) done after 1.3 min
+        | [2026-11-19T20:10:40Z +    81.6s] section 4 grid: p = 2.512e-05 (index 8) done after 1.4 min
+        | [2026-11-19T20:10:42Z +    83.2s] section 4 grid: p = 2.239e-05 (index 7) done after 1.4 min
+        | [2026-11-19T20:10:44Z +    84.7s] section 4 grid: p = 1.995e-05 (index 6) done after 1.4 min
+        | [2026-11-19T20:10:45Z +    86.2s] section 4 grid: p = 1.778e-05 (index 5) done after 1.4 min
+        | [2026-11-19T20:10:47Z +    87.7s] section 4 grid: p = 1.585e-05 (index 4) done after 1.5 min
+        | [2026-11-19T20:10:48Z +    89.2s] section 4 grid: p = 1.413e-05 (index 3) done after 1.5 min
+        | [2026-11-19T20:10:50Z +    90.8s] section 4 grid: p = 1.259e-05 (index 2) done after 1.5 min
+        | [2026-11-19T20:10:51Z +    92.4s] section 4 grid: p = 1.122e-05 (index 1) done after 1.5 min
+        | [2026-11-19T20:10:53Z +    93.9s] section 4 grid: p = 1e-05 (index 0) done after 1.6 min
+        | [2026-11-19T20:10:53Z +    94.0s] section 4 grid: 61 of 61 grid values decided (errors 0: {}); rule 5(b): p* = 0.01 (grid index 60) > 1e-4: F_pipe >= F_PM with the sets certified at that value
+[session 2026-11-19T20:13:45Z] end of the sequence of steps after 27 min (steps.tsv says which steps ran); NVIDIA cloned: yes, at the pinned commit 12bbeb13c5cfc1a064171ac91b07aea61f2eaae8, because there are transferred hits
+IDEA A -- SESSION 3 SUMMARY (PLAN_SESION_3.md: rule 4 for the hits of session 2, rule 5)
+written (UTC): 2026-11-19T20:13:46Z
+status       : THE STEPS ENDED
+reason       : all steps of PLAN_SESION_3.md ran
+minutes used : 27 of 540; graphics card: Tesla T4 (CUDA compute capability 7.5)
+REGLAS_DE_PARADA.md SHA-256: e93c4866320142b1613825d9f8fb2e9373f166f0aa1ab92889d5f710ff58245a
+PLAN_SESION_3.md    SHA-256: 26a42827b37f1e2b567437a1e4d1205e5dd7c252a10231760fb217e38e68d6fb
+code: hash of src/ and vm/ 043a7bb1d8e47d3d470ebf1028f8fa7e96ead302c490ce223a28a655fa5175de; fingerprint of the numerical code 9a4e2e02dceab11d7f5fb3319c304f40467255bfb10ad7549a24de9a278328b5
+
+STEPS (name, exit code, seconds; 124 = time limit, 125 = not started, session cap)
+  00_gmpy2    0    2
+  00_weights_fast    0    0
+  00_model_fast    0    1
+  00_weights_accurate    0    0
+  00_model_accurate    0    0
+  01_selfcheck    0    51
+  02_section1    0    781
+  03_transfer    0    66
+  04_setup_nvidia    0    39
+  05_dump_nvidia_fast_d11    0    150
+  06_confirm_nvidia_fast_d11    30    5
+  05_dump_nvidia_fast_d13    0    142
+  06_confirm_nvidia_fast_d13    30    3
+  07_section4    0    94
+  08_section4_grid    0    267
+
+RULE 5 (what is worth an article; each YES / no / NOT DECIDED)
+  5(a) a demonstrated case in the Accurate model (d = 13)                     : no
+  5(b) p* > 1e-4 at d = 9 (sets certified at each grid value, plan section 4) : YES  (p* = 0.01; p* = 0.01 (grid index 60) > 1e-4: F_pipe >= F_PM with the sets certified at that value)
+       grid values decided 61 of 61 (undecided 0); {"both_zero": 0, "ge": 61, "lt": 0, "no_pm": 0}
+       note: PLAN_SESION_3.md section 4: both sides are lower bounds of the two logical error rates.  At each grid value only the sets evaluated and certified with the matcher at that value are counted (precision of 2026-11-19, section 6): a set counts there only if R4.4 (its analogue on the PyMatching side) holds with the matcher at that value AND that matcher's own decoding fails as its side needs, so each sum is a lower bound at that value.  Pipeline side: the cases demonstrated at 0.006 or 0.003 in section 1 (plan section 4) and their translations in time; a translation enters if it is a hit in my copy at 0.006, 0.003 or some grid value and its R4.3 holds (one whose R4.3 was not reached within the time or the budget is left out, counted: F_pipe can only be undercounted).  PyMatching side: every 5-subset of family A's minimum-weight paths and every translation, with no filter.  Probabilities in the circuit's detector error model (stim, approximate_disjoint_errors=True, mechanisms independent)
+  5(c) a 3-fault case demonstrated at d = 9, 11 and 13                        : no  (d=9 YES, d=11 no, d=13 no)
+
+SECTION 1: RULE 4 FOR THE 490 HITS OF SESSION 2 (Fast, d = 9, T = 9)
+  demonstrated at some p: 490 (3 faults 8, 4 faults 482); at both p: 480
+  R4.3: certified 490, failed 0, not reached 0; 752.2 s used of the budget of 240.0 min (plan: 240.0 min)
+  R4.3 is the rigorous certificate (plan section 6, 2026-11-19): tanh enclosed at every interval end by gmpy2 2.2.1 (MPFR MPFR 4.2.1) with directed rounding; no assumption about numpy's tanh or exp; gmpy2 pinned 2.2.1, installed version is the pin: True
+  R4.3 also rests on three facts about the exact GELU (its minimum lies in [-0.80, -0.70]; that minimum is >= -0.1705; |g'| <= 0.03 on [-0.80, -0.70]), proven in the self-checks of step 01 by mpmath interval arithmetic on [-2, 0] with analytic arguments for x <= -2 and x >= 0
+  information (the version that assumes 1e-13 for numpy's tanh and exp): holds 490, fails 0; rigorous holds and it fails 0; rigorous fails and it holds 0
+  against session 2's flagged list: symptom weight and observable flip equal for all hits: True; residual weight differs 0; decision margin differs beyond its 9 written digits 0
+    basis X, 3 faults, p=0.006: demonstrated 5; not demonstrated 0; not decided 0
+    basis X, 3 faults, p=0.003: demonstrated 5; not demonstrated 0; not decided 0
+    basis X, 4 faults, p=0.006: demonstrated 275; not demonstrated 3; not decided 0  [failing steps: R4.2 3, R4.4 3, re-evaluation: a hit at this p in my copy 3]
+    basis X, 4 faults, p=0.003: demonstrated 276; not demonstrated 2; not decided 0  [failing steps: R4.2 2, R4.4 2, re-evaluation: a hit at this p in my copy 2]
+    basis Z, 3 faults, p=0.006: demonstrated 3; not demonstrated 0; not decided 0
+    basis Z, 3 faults, p=0.003: demonstrated 3; not demonstrated 0; not decided 0
+    basis Z, 4 faults, p=0.006: demonstrated 199; not demonstrated 5; not decided 0  [failing steps: R4.2 5, R4.4 5, re-evaluation: a hit at this p in my copy 5]
+    basis Z, 4 faults, p=0.003: demonstrated 204; not demonstrated 0; not decided 0
+  re-evaluation disagreeing with session 2 (a hit, p): 0
+  R4.3: largest radius 8e-08; smallest |centre| / radius 2.84e+04
+  R4.4 delta from: derived from PyMatching 2.4.0's source (980)
+  the 3-fault hits:
+    X:1847 members [803, 986, 1182]: p=0.003 demonstrated; p=0.006 demonstrated
+    X:2032 members [362, 1535, 1718]: p=0.003 demonstrated; p=0.006 demonstrated
+    X:3111 members [112, 986, 1169]: p=0.003 demonstrated; p=0.006 demonstrated
+    X:10072 members [807, 986, 1182]: p=0.003 demonstrated; p=0.006 demonstrated
+    X:10985 members [803, 986, 1181]: p=0.003 demonstrated; p=0.006 demonstrated
+    Z:11602 members [1980, 2043, 2677]: p=0.003 demonstrated; p=0.006 demonstrated
+    Z:16744 members [1380, 1980, 2035]: p=0.003 demonstrated; p=0.006 demonstrated
+    Z:19028 members [1986, 2043, 2828]: p=0.003 demonstrated; p=0.006 demonstrated
+
+SECTIONS 2 AND 3: THE TRANSFER TO d' = 11 AND 13, AND THE ACCURATE MODEL AT d = 13
+  cases transferred: 8 with 3 faults, 40 with 4 faults
+    d11|possible: 48
+    d13|possible: 48
+  fast_d11: transferred hits 11 (3 faults 0); demonstrated at some p 11 (3 faults 0); R4.3 holds 11, not decided 0 (information: the 1e-13 version holds 11)
+  fast_d13: transferred hits 1 (3 faults 0); demonstrated at some p 1 (3 faults 0); R4.3 holds 1, not decided 0 (information: the 1e-13 version holds 1)
+  accurate_d13: transferred hits 0 (3 faults 0); demonstrated at some p 0 (3 faults 0); R4.3 holds 0, not decided 0 (information: the 1e-13 version holds 0)
+  the transferred cases against the plan's selection on the final section 1 (round 3): complete True (3-fault cases complete True)
+  NVIDIA's module on nvidia_fast_d11: ran True; exit code 30; confirmed as shipped 11 of 11; AT LEAST ONE HIT HOLDS IN ALL FOUR OF NVIDIA'S AS-SHIPPED RUNS: still only a candidate for a case (rule 4 asks for steps 3 and 4 of the plan)
+  NVIDIA's module on nvidia_fast_d13: ran True; exit code 30; confirmed as shipped 1 of 1; AT LEAST ONE HIT HOLDS IN ALL FOUR OF NVIDIA'S AS-SHIPPED RUNS: still only a candidate for a case (rule 4 asks for steps 3 and 4 of the plan)
+
+SECTION 4: F_pipe AND F_PM ON THE 61-POINT GRID (d = 9)
+  information, sets certified at 0.006 or 0.003: pipeline 515, PyMatching 252 (at both p: 505, 252)
+    pipeline basis X: {"cases": 283, "entered_the_grid_universe_through_grid_values_only": 0, "grid_values_checked_for_the_others": 61, "r43_candidates_hit_at_0.006_or_0.003": 13, "r43_candidates_hit_only_at_grid_values": 0, "translation_counts": {"not possible: a different gate": 1956, "not possible: no instruction at that round and position": 73, "possible and distinct": 22, "translations attempted": 2051}, "translations_not_possible_listed_in_section4_results": 2029}
+    pipeline basis Z: {"cases": 207, "entered_the_grid_universe_through_grid_values_only": 0, "grid_values_checked_for_the_others": 61, "r43_candidates_hit_at_0.006_or_0.003": 12, "r43_candidates_hit_only_at_grid_values": 0, "translation_counts": {"not possible: a different gate": 1452, "not possible: no instruction at that round and position": 51, "possible and distinct": 16, "translations attempted": 1519}, "translations_not_possible_listed_in_section4_results": 1503}
+    pymatching basis X: {"paths": 1, "subsets_of_size_5": 126, "translation_counts": {"not possible: a different gate": 917, "not possible: no instruction at that round and position": 91, "translations attempted": 1008}, "translations_not_possible_listed_in_section4_results": 1008}
+    pymatching basis Z: {"paths": 1, "subsets_of_size_5": 126, "translation_counts": {"not possible: a different gate": 917, "not possible: no instruction at that round and position": 91, "translations attempted": 1008}, "translations_not_possible_listed_in_section4_results": 1008}
+  grid universe (sets evaluated at every grid value): {"X": {"pipeline": 296, "pipeline_not_in_it": {"not in the grid universe: not a hit at 0.006, 0.003 or any grid value in my copy (it cannot count at any grid value)": 9}, "pymatching": 126}, "Z": {"pipeline": 219, "pipeline_not_in_it": {"not in the grid universe: not a hit at 0.006, 0.003 or any grid value in my copy (it cannot count at any grid value)": 4}, "pymatching": 126}}
+  translations that entered the grid universe through grid values only (not a hit at 0.006 or 0.003): X 0; Z 0
+  RULE 5(b) (each grid value, sets evaluated and certified there): YES  (p* = 0.01, index 60; p* = 0.01 (grid index 60) > 1e-4: F_pipe >= F_PM with the sets certified at that value)
+  note next to p*: PLAN_SESION_3.md section 4: both sides are lower bounds of the two logical error rates.  At each grid value only the sets evaluated and certified with the matcher at that value are counted (precision of 2026-11-19, section 6): a set counts there only if R4.4 (its analogue on the PyMatching side) holds with the matcher at that value AND that matcher's own decoding fails as its side needs, so each sum is a lower bound at that value.  Pipeline side: the cases demonstrated at 0.006 or 0.003 in section 1 (plan section 4) and their translations in time; a translation enters if it is a hit in my copy at 0.006, 0.003 or some grid value and its R4.3 holds (one whose R4.3 was not reached within the time or the budget is left out, counted: F_pipe can only be undercounted).  PyMatching side: every 5-subset of family A's minimum-weight paths and every translation, with no filter.  Probabilities in the circuit's detector error model (stim, approximate_disjoint_errors=True, mechanisms independent)
+  grid values: 61 of 61 decided, 0 undecided (highest first); comparisons {"both_zero": 0, "ge": 61, "lt": 0, "no_pm": 0}; certified sets whose PyMatching decoding disagrees: 0
+    p=0.01 (index 60): ge; pipeline sets certified 496 of 515, PyMatching sets 252 of 252; log F_pipe -61.82, log F_PM -64.32
+    p=0.00562 (index 55): ge; pipeline sets certified 507 of 515, PyMatching sets 252 of 252; log F_pipe -42.56, log F_PM -45.78
+    p=0.00316 (index 50): ge; pipeline sets certified 513 of 515, PyMatching sets 252 of 252; log F_pipe -32.59, log F_PM -36.6
+    p=0.00178 (index 45): ge; pipeline sets certified 513 of 515, PyMatching sets 252 of 252; log F_pipe -27.82, log F_PM -32.69
+    p=0.001 (index 40): ge; pipeline sets certified 513 of 515, PyMatching sets 252 of 252; log F_pipe -25.93, log F_PM -31.75
+    p=0.000562 (index 35): ge; pipeline sets certified 513 of 515, PyMatching sets 252 of 252; log F_pipe -25.65, log F_PM -32.48
+    p=0.000316 (index 30): ge; pipeline sets certified 513 of 515, PyMatching sets 252 of 252; log F_pipe -26.25, log F_PM -34.15
+    p=0.000178 (index 25): ge; pipeline sets certified 513 of 515, PyMatching sets 252 of 252; log F_pipe -27.35, log F_PM -36.35
+    p=0.000112 (index 21): ge; pipeline sets certified 513 of 515, PyMatching sets 252 of 252; log F_pipe -28.44, log F_PM -38.33
+    p=0.0001 (index 20): ge; pipeline sets certified 513 of 515, PyMatching sets 252 of 252; log F_pipe -28.73, log F_PM -38.84
+    p=3.16e-05 (index 10): ge; pipeline sets certified 513 of 515, PyMatching sets 252 of 252; log F_pipe -31.87, log F_PM -44.26
+    p=1e-05 (index 0): ge; pipeline sets certified 513 of 515, PyMatching sets 252 of 252; log F_pipe -35.23, log F_PM -49.91
+  the marks of every set at every grid value are in section4_results.json (grid_values.rows, universe_keys)
+  information, family A only (the like-for-like side) against F_PM at each grid value: YES  (p* = 0.01)
+  information sets certified at some p: YES (p* = 0.01; p* = 0.01 (grid index 60); rule 5(b) needs p* > 1e-4 (index > 20))
+    p=1e-05: log F_pipe -35.23, log F_PM -49.91
+    p=0.0001: log F_pipe -28.73, log F_PM -38.84
+    p=0.001: log F_pipe -25.93, log F_PM -31.75
+    p=0.01: log F_pipe -61.82, log F_PM -64.32
+  information sets certified at both p: YES (p* = 0.01; p* = 0.01 (grid index 60); rule 5(b) needs p* > 1e-4 (index > 20))
+    (information only: the sets certified at p = 0.006 / 0.003 counted at every grid value; neither p is a grid value, so these sums are lower bounds only where each counted set is certified at that value; rule 5(b) comes from the grid values (rule5b_each_grid_value))
+  information (round 2, R1-m2), F_pipe by family at p = 1e-4: A: 52 sets, log F -32.18214854278965; B: 463 sets, log F -28.757741206407886; C: 0 sets, log F -inf
+  information, family A only against F_PM, sets certified at 0.006 / 0.003: YES  (p* = 0.01; p* = 0.01 (grid index 60); rule 5(b) needs p* > 1e-4 (index > 20))
+    the pipeline side holds the demonstrated cases of families A, B and C and their translations; the PyMatching side only the 5-subsets of family A's minimum-weight path(s) and their translations (plan section 4); family A alone is the like-for-like comparison (information, round 2, R1-m2)
+  information, PyMatching alone sampled, basis X: p=0.006 29515/1000000, p=0.004 4843/1000000, p=0.003 1258/1000000; fit A p^5: A = 4529585605.152827, free exponent 4.546026549980337
+  information, PyMatching alone sampled, basis Z: p=0.006 29329/1000000, p=0.004 4962/1000000, p=0.003 1262/1000000; fit A p^5: A = 4561597508.379616, free exponent 4.5282725362167096
+
+RULE 3 LEDGERS (session 3 + before; cap 500,000 per model)
+  accurate: 48 in session 3 + 0 before = 48 of 500000
+  fast: 9383 in session 3 + 121908 before = 131291 of 500000
+  accurate: 'before' = sessions 1-2 only (0); no earlier session-3 run was added
+  fast: 'before' = sessions 1-2 only (121908); no earlier session-3 run was added
+
+FLAGS
+  NVIDIA's repository was cloned at the pinned commit because there are transferred hits (nvidia_fast_d11 nvidia_fast_d13)
+
+Exit code of this summary: 21 (0 no demonstrated case; 20 demonstrated cases, no condition of rule 5; 21 a condition of rule 5 holds; 11 a real difference on NVIDIA's module)
+Nothing was shut down or deleted by the session.
+
+[session 2026-11-19T20:13:47Z] Nothing was shut down or deleted. The author decides what happens next (decision date 2026-11-29).

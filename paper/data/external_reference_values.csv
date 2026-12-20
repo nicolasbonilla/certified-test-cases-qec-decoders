@@ -1,0 +1,33 @@
+# Values that the paper quotes from a source outside this deposit.  They were read from that source, not computed.
+# Source: C. Chamberland, J. Olle, M. Li, S. Thornton and I. Baratta, "Fast and accurate AI-based pre-decoders for
+# surface codes", arXiv:2604.12841v1 (14 Apr 2026), Tables 4 and 5.  Their captions: "LER improvement factor
+# (X-basis) for models 1, 4 and 5 of Table 2 followed by uncorrelated PyMatching compared to uncorrelated PyMatching
+# alone. All data is obtained at p=0.006." (Table 4) and the same at p=0.003, with "(*) Extrapolated" (Table 5).
+# Model 1 is the model that the paper calls Fast, model 4 the one that it calls Accurate (the two with public
+# weights); model 5 is not listed here.  Read on 2026-12-11 from the HTML version of v1; the values noted when the
+# audit began (November 2026) agree.
+source,table,p,basis,model,d,improvement_factor,note
+arXiv:2604.12841v1,4,0.006,X,1,5,1.29,
+arXiv:2604.12841v1,4,0.006,X,1,9,1.24,
+arXiv:2604.12841v1,4,0.006,X,1,13,1.27,
+arXiv:2604.12841v1,4,0.006,X,1,17,1.29,
+arXiv:2604.12841v1,4,0.006,X,1,21,1.33,
+arXiv:2604.12841v1,4,0.006,X,1,31,1.44,
+arXiv:2604.12841v1,4,0.006,X,4,5,1.44,
+arXiv:2604.12841v1,4,0.006,X,4,9,1.66,
+arXiv:2604.12841v1,4,0.006,X,4,13,1.76,
+arXiv:2604.12841v1,4,0.006,X,4,17,1.98,
+arXiv:2604.12841v1,4,0.006,X,4,21,2.28,
+arXiv:2604.12841v1,4,0.006,X,4,31,3.21,
+arXiv:2604.12841v1,5,0.003,X,1,5,1.43,
+arXiv:2604.12841v1,5,0.003,X,1,9,1.10,
+arXiv:2604.12841v1,5,0.003,X,1,13,0.91,
+arXiv:2604.12841v1,5,0.003,X,1,17,0.84,
+arXiv:2604.12841v1,5,0.003,X,1,21,0.70,
+arXiv:2604.12841v1,5,0.003,X,1,31,1.37,extrapolated
+arXiv:2604.12841v1,5,0.003,X,4,5,1.71,
+arXiv:2604.12841v1,5,0.003,X,4,9,1.90,
+arXiv:2604.12841v1,5,0.003,X,4,13,1.32,
+arXiv:2604.12841v1,5,0.003,X,4,17,1.17,
+arXiv:2604.12841v1,5,0.003,X,4,21,1.31,
+arXiv:2604.12841v1,5,0.003,X,4,31,3.02,extrapolated
